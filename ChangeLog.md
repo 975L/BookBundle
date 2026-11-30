@@ -1,5 +1,12 @@
 # Changelog
 
+## v2.43.0
+
+Symfony 8.2 required for the routing condition service
+
+- Requires `symfony/routing` ^8.2 (30/11/2026)
+- `BookRoutePrefix` takes `AsRoutingConditionService` from the Routing component (30/11/2026)
+
 ## v2.42.0
 
 Printables laid from a manifest, colorings previewed before their day

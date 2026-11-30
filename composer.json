@@ -31,6 +31,7 @@
         "symfony/form": "^8.0",
         "symfony/framework-bundle": "^8.0",
         "symfony/intl": "^8.0",
+        "symfony/routing": "^8.2",
         "symfony/ux-live-component": "^3.3",
         "symfony/ux-twig-component": "^3.3",
         "symfony/validator": "^8.0",
