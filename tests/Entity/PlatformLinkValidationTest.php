@@ -11,6 +11,7 @@
 namespace c975L\BookBundle\Tests\Entity;
 
 use c975L\BookBundle\Entity\Book;
+use c975L\BookBundle\Entity\BookEdition;
 use c975L\BookBundle\Entity\BookLink;
 use c975L\BookBundle\Entity\BookVideo;
 use c975L\BookBundle\Entity\Contributor;
@@ -98,6 +99,15 @@ class PlatformLinkValidationTest extends TestCase
     {
         $this->assertCount(1, new \ReflectionProperty(Book::class, 'links')->getAttributes(Assert\Valid::class));
         $this->assertCount(1, new \ReflectionProperty(Contributor::class, 'links')->getAttributes(Assert\Valid::class));
+    }
+
+    // An edition is checked with its book, its price and pages never below zero
+    public function testABookValidatesItsEditions(): void
+    {
+        $this->assertCount(1, new \ReflectionProperty(Book::class, 'editions')->getAttributes(Assert\Valid::class));
+        $this->assertCount(0, $this->validator()->validateProperty(new BookEdition()->setPages(0)->setPrice(0), 'pages'));
+        $this->assertCount(1, $this->validator()->validateProperty(new BookEdition()->setPages(-1), 'pages'));
+        $this->assertCount(1, $this->validator()->validateProperty(new BookEdition()->setPrice(-1), 'price'));
     }
 
     // A volume number beyond its SMALLINT column, or below zero, is refused before the flush

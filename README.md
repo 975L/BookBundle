@@ -42,7 +42,7 @@ The full [installation](#installation) section below walks through the remaining
   - [c975l-book-display-pages](skills/c975l-book-display-pages/SKILL.md) — the public pages, their sections and the components a site overrides
   - [c975l-book-customization](skills/c975l-book-customization/SKILL.md) — the site's own vocabulary, what its catalog lists, the platforms and the url prefixes
   - [c975l-book-lifecycle](skills/c975l-book-lifecycle/SKILL.md) — new versions, duplicating, the trash, and the export and import
-- **MCP** — an AI agent works with the catalog through the site's MCP endpoint (CoreBundle's `/api/mcp`), with the rights of its token's account: `book_list`, `book_get`, `book_create`, `book_edit` (see [MCP tools](#mcp-tools)).
+- **MCP** — an AI agent works with the catalog through the site's MCP endpoint (CoreBundle's `/api/mcp`), with the rights of its token's account: books and their sheet, series, people, characters, planches, categories, the catalog page, translations, and for an administrator publishing, showing, hiding and the trash (see [MCP tools](#mcp-tools)).
 
 ## Reference
 
@@ -1233,14 +1233,39 @@ of them sharing a photograph would read as a bug.
 
 ## MCP tools
 
-The catalog brings its tools to the site's MCP endpoint, `/api/mcp`, which c975l/core-bundle serves and opens (see its README, "Opening the site to AI agents"): `Mcp\BookMcpProvider`, under the `book` key of the agent tokens, for an account holding `site-role-editor` as on the back office. An agent's edit of a book already visible shows on the site at once, as an editor's would; what it adds stays hidden until a human publishes it.
+The catalog brings its tools to the site's MCP endpoint, `/api/mcp`, which c975l/core-bundle serves and opens (see its README, "Opening the site to AI agents"): `Mcp\BookMcpProvider`, under the `book` key of the agent tokens. Every screen of the catalog has its tools, each checking the role of its screen with `McpGuard` and running the entity's constraints before the flush: `site-role-editor` to read and write, `site-role-admin` to publish, show, hide, delete and set a price. What an editor adds is hidden or a draft; an edit of a row already visible shows on the site at once, as on the back office. Pictures and files are uploaded on the back office. A reading token is given none of the tools that write.
 
-| Tool | Does |
-| --- | --- |
-| `book_list` | The books whose title holds the `search` words, every book without them, drafts included, the latest first |
-| `book_get` | A `book`: title, summary, number, serie and its `serieId`, language, the book it `translates`, publication day (none for a draft) |
-| `book_create` | A draft book added with its `title` and optionally its `summary`, `number`, `language` (`fr`, `en`, `es`), `serie` and the book it `translates`, linked both ways while that one names no other translation; its slug made unique, publishing stays a human's |
-| `book_edit` | Only the `title`, `summary`, `number`, `language`, `serie` or book it `translates` given of a `book` changed, the translation linked both ways as on `book_create` |
+| Tool | Role | Does |
+| --- | --- | --- |
+| `book_list` | editor | The books whose title holds the `search` words, every book without them, drafts included, the latest first |
+| `book_get` | editor | A `book`: title, summary, number, serie and its `serieId`, language, the book it `translates`, publication day (none for a draft) |
+| `book_create` | editor | A draft book added with its `title` and optionally its `summary`, `number`, `language` (`fr`, `en`, `es`), `serie` and the book it `translates`, linked both ways while that one names no other translation; its slug made unique |
+| `book_edit` | editor | Only the `title`, `summary`, `number`, `language`, `serie` or book it `translates` given of a `book` changed |
+| `book_details` | editor | The rest of a book's sheet: age, author, illustrator, categories, credits, links, editions, videos, crowdfunding, the book it is a new version of, and the roles, link kinds, edition kinds and channels the site offers |
+| `book_details_edit` | editor, admin for `previousVersion` | Only the `age`, `author`, `illustrator`, `crowdfunding`, `crowdfundingEnd` or `previousVersion` given changed (the older book then leaving the catalog), 0 or an empty text clearing it |
+| `book_credits` | editor | Every credit of a book replaced by the `credits` given, in their order, each a `contributor` and a `role` the site offers; a pair already credited kept as the same row |
+| `book_links` | editor | Every link of a book replaced by the `links` given, in their order, each a `kind` the site offers and its `url` |
+| `book_edition_save` | editor, admin for `price`, `channels`, `outOfPrint` | An edition added (its `kind` required) or the one named changed in what is given: ISBN, pages, format, and what the shop and the feeds sell — price in cents, channels, out of print |
+| `book_video_save` | editor | A video added or the one named changed: the `url` of its player, its `title` and the day it went `online` |
+| `book_part_delete` | admin | An `edition` (its files with it) or a `video` of a book deleted |
+| `book_serie_list`, `book_serie_get` | editor | The series, hidden ones included, and one with its summary, people and how many books and planches it holds |
+| `book_serie_create`, `book_serie_edit` | editor | A serie added hidden, or only what is given written: title, summary, kind (`book`, `strip`), language, author, illustrator (0 clearing them), position |
+| `book_contributor_list`, `book_contributor_get` | editor | The people credited, and one with what credits them |
+| `book_contributor_create`, `book_contributor_edit` | editor | A person added hidden, or only what is given written: name, presentation, website, position |
+| `book_character_list`, `book_character_get` | editor | The characters, of one `serie` or of all, and one with its presentation |
+| `book_character_create`, `book_character_edit` | editor | A character added to its serie, or only what is given written: name, serie, presentation, group, position |
+| `book_strip_list`, `book_strip_get` | editor | The planches, of one `serie` or of all, and one with its summary, source and characters |
+| `book_strip_create`, `book_strip_edit` | editor | A planche added hidden and without a day, or only what is given written: title, serie, number, summary, source, characters of its serie (those given replacing the others) |
+| `book_category_list`, `book_category_get` | editor | The categories, and one with its summary, subject codes and books |
+| `book_category_create`, `book_category_edit` | editor | A category added hidden, or only what is given written: title, summary, `codes` by scheme (`clil`, `thema`, `bisac`), books (those given replacing the others), position |
+| `book_settings_get`, `book_settings_edit` | editor | The intro of the catalog page, read and written |
+| `book_translation`, `book_translate` | editor | The texts of a row (or of the catalog page, kind `settings`) in each other language of the site, and those of one language written, an empty text falling back on the source |
+| `book_publish` | admin | A book or a planche given its publication `day` (`YYYY-MM-DD` or `today`), an empty day taking it back to a draft |
+| `book_visibility` | admin | A book, serie, person, planche or category shown or hidden, a serie or a person still showing something staying shown |
+| `book_trashed` | admin | The rows of a family waiting in the trash |
+| `book_trash` | admin | A row put in the trash, its page answering 410 until restored; a character deleted outright; a serie or a person still holding books refused |
+| `book_restore` | admin | A row of the trash brought back to the site |
+| `book_purge` | admin | A row of the trash removed for good, its url answering 410 for good |
 
 ## AI agent skills
 

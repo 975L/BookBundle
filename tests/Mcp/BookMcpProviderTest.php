@@ -13,7 +13,15 @@ namespace c975L\BookBundle\Tests\Mcp;
 use c975L\BookBundle\Command\BookPublishCommand;
 use c975L\BookBundle\Entity\Book;
 use c975L\BookBundle\Entity\Serie;
+use c975L\BookBundle\Mcp\BookDetailTools;
 use c975L\BookBundle\Mcp\BookMcpProvider;
+use c975L\BookBundle\Mcp\CatalogAdminTools;
+use c975L\BookBundle\Mcp\CategoryTools;
+use c975L\BookBundle\Mcp\CharacterTools;
+use c975L\BookBundle\Mcp\ContributorTools;
+use c975L\BookBundle\Mcp\SerieTools;
+use c975L\BookBundle\Mcp\StripTools;
+use c975L\BookBundle\Mcp\TranslationTools;
 use c975L\BookBundle\Repository\BookRepository;
 use c975L\BookBundle\Repository\SerieRepository;
 use c975L\ConfigBundle\Contract\UserInterface;
@@ -41,8 +49,14 @@ class BookMcpProviderTest extends TestCase
 
         $this->assertSame('book', $this->provider()->getMcpKey());
         $this->assertStringContainsString('at once', $this->provider()->getMcpInstructions());
-        $this->assertSame(['book_list', 'book_get', 'book_create', 'book_edit'], array_map(static fn ($tool): string => $tool->name, $tools));
-        $this->assertSame([false, false, true, true], array_map(static fn ($tool): bool => $tool->writes, $tools));
+        $names = array_map(static fn ($tool): string => $tool->name, $tools);
+        $this->assertSame(['book_list', 'book_get', 'book_create', 'book_edit'], \array_slice($names, 0, 4));
+        $this->assertCount(41, array_unique($names));
+
+        // Reading tools never write, the trash and the purge are destructive and the only ones
+        $writes = array_filter($tools, static fn ($tool): bool => $tool->writes);
+        $this->assertSame(['book_create', 'book_edit', 'book_details_edit', 'book_credits', 'book_links', 'book_edition_save', 'book_video_save', 'book_part_delete', 'book_serie_create', 'book_serie_edit', 'book_contributor_create', 'book_contributor_edit', 'book_character_create', 'book_character_edit', 'book_strip_create', 'book_strip_edit', 'book_category_create', 'book_category_edit', 'book_settings_edit', 'book_translate', 'book_publish', 'book_visibility', 'book_trash', 'book_restore', 'book_purge'], array_values(array_map(static fn ($tool): string => $tool->name, $writes)));
+        $this->assertSame(['book_part_delete', 'book_trash', 'book_purge'], array_values(array_map(static fn ($tool): string => $tool->name, array_filter($tools, static fn ($tool): bool => $tool->destroys))));
     }
 
     // A draft added with a slug kept unique, no publication day, an empty title refused
@@ -194,7 +208,7 @@ class BookMcpProviderTest extends TestCase
         $security->method('isGranted')->willReturn($granted);
         $security->method('getUser')->willReturn($this->user);
 
-        return new BookMcpProvider($repository ?? $this->createStub(BookRepository::class), $series ?? $this->createStub(SerieRepository::class), $entityManager ?? $this->createStub(EntityManagerInterface::class), $config, $security, new MockClock('2026-11-21 10:00'), $projectDir);
+        return new BookMcpProvider($repository ?? $this->createStub(BookRepository::class), $series ?? $this->createStub(SerieRepository::class), $entityManager ?? $this->createStub(EntityManagerInterface::class), $config, $security, new MockClock('2026-11-21 10:00'), $projectDir, $this->createStub(SerieTools::class), $this->createStub(ContributorTools::class), $this->createStub(CharacterTools::class), $this->createStub(StripTools::class), $this->createStub(CategoryTools::class), $this->createStub(TranslationTools::class), $this->createStub(CatalogAdminTools::class), $this->createStub(BookDetailTools::class));
     }
 
     // A new version kept for its day is read with the book, none otherwise

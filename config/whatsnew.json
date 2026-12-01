@@ -1,5 +1,15 @@
 [
     {
+        "date": "2026-11-30",
+        "description": [
+            {
+                "en": "Books: an AI agent connected to the site now works on the whole catalog, as on the back office: books and their sheet, series, people, characters, planches, categories, the catalog page and translations. What it adds stays hidden; publishing, showing, hiding, the trash and prices need an administrator's token. An agent token naming no bundle receives these tools too.",
+                "fr": "Livres : un agent IA connecté au site travaille désormais sur tout le catalogue, comme au back-office : livres et leur fiche, séries, personnes, personnages, planches, catégories, page du catalogue et traductions. Ce qu'il ajoute reste caché ; publier, montrer, cacher, la corbeille et les prix demandent le jeton d'un administrateur. Un jeton d'agent qui ne nomme aucun bundle reçoit aussi ces outils.",
+                "es": "Libros: un agente de IA conectado al sitio trabaja ahora en todo el catálogo, como en el back-office: libros y su ficha, series, personas, personajes, planchas, categorías, la página del catálogo y las traducciones. Lo que añade queda oculto; publicar, mostrar, ocultar, la papelera y los precios requieren el token de un administrador. Un token de agente que no nombra ningún bundle también recibe estas herramientas."
+            }
+        ]
+    },
+    {
         "date": "2026-11-26",
         "description": [
             {

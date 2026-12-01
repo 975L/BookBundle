@@ -1,5 +1,18 @@
 # Changelog
 
+## v2.44.0
+
+MCP tools for every screen of the catalog, publishing kept to admins
+
+- Added `Mcp\CatalogRows`, the role, row lookup, unique slug and constraint checks every catalog tool shares (30/11/2026)
+- Added MCP tools for series, people, characters, planches, categories and the catalog page (`Mcp\SerieTools`, `ContributorTools`, `CharacterTools`, `StripTools`, `CategoryTools`), what an editor adds staying hidden and a planche showing only characters of its serie (30/11/2026)
+- Added `book_details`, `book_details_edit`, `book_credits`, `book_links`, `book_edition_save`, `book_video_save` and `book_part_delete` for the rest of a book's sheet (`Mcp\BookDetailTools`), an edition's price an admin's (30/11/2026)
+- Added `book_translation` and `book_translate` for the texts of every row in the site's other languages (`Mcp\TranslationTools`) (30/11/2026)
+- Added `book_publish`, `book_visibility`, `book_trashed`, `book_trash`, `book_restore` and `book_purge` for administrators (`Mcp\CatalogAdminTools`) (30/11/2026)
+- `BookBlockOwnerResolver` tells the MCP block tools the role and the block picker context of its screens (`BlockOwnerScreenInterface`) (30/11/2026)
+- An edition is validated with its book, its pages never below zero (01/12/2026)
+- Requires `c975l/core-bundle` ^1.108 for `McpGuard` and `BlockOwnerScreenInterface` (30/11/2026)
+
 ## v2.43.0
 
 Symfony 8.2 required for the routing condition service

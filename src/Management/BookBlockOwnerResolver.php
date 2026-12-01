@@ -17,10 +17,11 @@ use c975L\BookBundle\Repository\ContributorRepository;
 use c975L\BookBundle\Repository\SerieRepository;
 use c975L\BookBundle\Repository\StripRepository;
 use c975L\UiBundle\Contract\BlockOwnerResolverInterface;
+use c975L\UiBundle\Contract\BlockOwnerScreenInterface;
 use c975L\UiBundle\Contract\HasBlocksInterface;
 
 // Lets BlockMoveController relocate a Book's, a Serie's, a Strip's, a Contributor's, a BookCategory's or the catalog index's Block without depending on any of the six classes
-class BookBlockOwnerResolver implements BlockOwnerResolverInterface
+class BookBlockOwnerResolver implements BlockOwnerResolverInterface, BlockOwnerScreenInterface
 {
     // Shared with BookCrudController/SerieCrudController/StripCrudController's own blockMoveRowAttr() calls, so the owner-type strings only ever exist in one place
     public const TYPE_BOOK = 'book';
@@ -59,5 +60,17 @@ class BookBlockOwnerResolver implements BlockOwnerResolverInterface
             self::TYPE_SETTINGS => $this->settingsRepository->findSingle(),
             default => null,
         };
+    }
+
+    // The catalog is the editor's, as on its screens, which restrict no kind
+    public function getBlockRoleKey(string $ownerType): string
+    {
+        return 'site-role-editor';
+    }
+
+    // The context their screens build the block picker with
+    public function getBlockContext(string $ownerType, HasBlocksInterface $owner): ?string
+    {
+        return null;
     }
 }

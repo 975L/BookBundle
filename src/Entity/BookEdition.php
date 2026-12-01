@@ -41,6 +41,7 @@ class BookEdition implements \Stringable
     private ?string $isbn = null;
 
     #[ORM\Column(nullable: true)]
+    #[Assert\PositiveOrZero]
     private ?int $pages = null;
 
     // What this version is physically - "15 x 21 cm", "PDF", "MP3" - held here rather than on the book: a paperback and an ebook of the same story are never the same object

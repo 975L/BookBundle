@@ -123,4 +123,13 @@ class BookBlockOwnerResolverTest extends TestCase
     {
         $this->assertSame('book_category', BookBlockOwnerResolver::TYPE_CATEGORY);
     }
+
+    // The role and the block picker's context its screens use, for the MCP block tools
+    public function testScreen(): void
+    {
+        $resolver = $this->resolver();
+
+        $this->assertSame('site-role-editor', $resolver->getBlockRoleKey('item'));
+        $this->assertNull($resolver->getBlockContext(BookBlockOwnerResolver::TYPE_BOOK, new Book()));
+    }
 }
