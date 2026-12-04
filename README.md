@@ -4,6 +4,7 @@
 [![Packagist Version](https://img.shields.io/packagist/v/c975l/book-bundle)](https://packagist.org/packages/c975l/book-bundle)
 [![PHP Version](https://img.shields.io/packagist/php-v/c975l/book-bundle)](https://packagist.org/packages/c975l/book-bundle)
 [![Codacy Grade](https://app.codacy.com/project/badge/Grade/a9a849a68d024496875550ae58ab4c2d)](https://app.codacy.com/gh/975L/BookBundle/dashboard)
+[![OpenSSF Scorecard](https://api.scorecard.dev/projects/github.com/975L/BookBundle/badge)](https://scorecard.dev/viewer/?uri=github.com/975L/BookBundle)
 
 <p align="center"><img src=".github/images/BookBundle.svg" alt="BookBundle"></p>
 
