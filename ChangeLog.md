@@ -1,5 +1,11 @@
 # Changelog
 
+## v2.45.0
+
+Book and serie blocks keep the language being read
+
+- Book, to-be-published, printable and serie blocks list the rows written in the request's language, every row when none is (04/12/2026)
+
 ## v2.44.3
 
 OpenSSF Scorecard

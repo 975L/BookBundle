@@ -368,6 +368,11 @@ would freeze one single draw until the catalog itself changed.
 and not an entity, block data being stored as JSON, the same way `book_serie_strips` names its series and
 `book_series` its own, both reading a comma-separated list and drawing the rows in the order they were typed.
 
+`book_books`, `book_to_be_published`, `book_printables` and `book_series` keep the rows written in the language
+being read (the request's locale, compared with `getLanguage()`), a book and its translation being two rows; when
+none is written in it, they show every row rather than an empty section. Series named by slug are shown whatever
+their language. The block cache key already carries the locale (UiBundle's `BlockExtension`).
+
 A seventh kind, `book_reader`, holds its own content instead of querying anything: `Form\Block\ReaderBlockType`
 stores the album's pages in order then its recording, and a `cues` row for each page the voice turns
 (`Form\Block\ReaderCueType` — the second of the recording it is turned at), none where the pages are turned by

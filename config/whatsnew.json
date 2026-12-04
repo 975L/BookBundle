@@ -1,5 +1,15 @@
 [
     {
+        "date": "2026-12-04",
+        "description": [
+            {
+                "en": "Books: the blocks listing books and series on a page only show those written in the language the visitor reads the site in, a book and its translation no longer appearing side by side. When nothing is written in that language yet, every book is shown.",
+                "fr": "Livres : les blocks qui listent livres et séries sur une page n'affichent que ceux écrits dans la langue dans laquelle le visiteur lit le site, un livre et sa traduction n'apparaissant plus côte à côte. Si rien n'est encore écrit dans cette langue, tous les livres sont affichés.",
+                "es": "Libros: los bloques que listan libros y series en una página solo muestran los escritos en el idioma en que el visitante lee el sitio, un libro y su traducción ya no aparecen uno al lado del otro. Si aún no hay nada escrito en ese idioma, se muestran todos los libros."
+            }
+        ]
+    },
+    {
         "date": "2026-11-30",
         "description": [
             {

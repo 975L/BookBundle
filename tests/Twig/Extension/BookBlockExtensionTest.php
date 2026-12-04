@@ -22,6 +22,8 @@ use c975L\BookBundle\Service\SerieServiceInterface;
 use c975L\BookBundle\Service\StripServiceInterface;
 use c975L\BookBundle\Twig\Extension\BookBlockExtension;
 use PHPUnit\Framework\TestCase;
+use Symfony\Component\HttpFoundation\Request;
+use Symfony\Component\HttpFoundation\RequestStack;
 
 // What the seven catalog block kinds put on a page, resolved live at render rather than stored in the block's data
 class BookBlockExtensionTest extends TestCase
@@ -38,18 +40,20 @@ class BookBlockExtensionTest extends TestCase
         return array_map(static fn (string $slug) => new Serie()->setTitle($slug)->setSlug($slug), $slugs);
     }
 
-    // Doctrine assigns the identifier itself, which a row built here never goes through
-    private function setId(object $entity, int $id): void
-    {
-        new \ReflectionProperty($entity::class, 'id')->setValue($entity, $id);
-    }
-
     private function extension(
         ?BookServiceInterface $bookService = null,
         ?SerieServiceInterface $serieService = null,
         ?BookCategoryServiceInterface $categoryService = null,
         ?ContributorServiceInterface $contributorService = null,
+        ?string $locale = null,
     ): BookBlockExtension {
+        $requestStack = new RequestStack();
+        if (null !== $locale) {
+            $request = new Request();
+            $request->setLocale($locale);
+            $requestStack->push($request);
+        }
+
         return new BookBlockExtension(
             $categoryService ?? $this->createStub(BookCategoryServiceInterface::class),
             $bookService ?? $this->createStub(BookServiceInterface::class),
@@ -57,6 +61,7 @@ class BookBlockExtensionTest extends TestCase
             $contributorService ?? $this->createStub(ContributorServiceInterface::class),
             $serieService ?? $this->createStub(SerieServiceInterface::class),
             $this->createStub(StripServiceInterface::class),
+            $requestStack,
         );
     }
 
@@ -82,7 +87,7 @@ class BookBlockExtensionTest extends TestCase
     public function testABlockNamingACategoryReadsThatShelfAlone(): void
     {
         $bookService = $this->createMock(BookServiceInterface::class);
-        $bookService->expects($this->once())->method('findPublishedByCategory')->with('romans', 3)->willReturn($this->books(3));
+        $bookService->expects($this->once())->method('findPublishedByCategory')->with('romans')->willReturn($this->books(5));
         $bookService->expects($this->never())->method('findAllPublished');
 
         $this->assertCount(3, $this->extension(bookService: $bookService)->getBooks(3, categorySlug: 'romans'));
@@ -171,5 +176,86 @@ class BookBlockExtensionTest extends TestCase
         $serieService->method('findOneBySlugWithSortedBooks')->willReturn(null);
 
         $this->assertSame([], $this->extension(serieService: $serieService)->getSerieStrips('inconnue'));
+    }
+
+    /** @return list<Book> */
+    private function booksIn(string ...$languages): array
+    {
+        return array_map(static fn (string $language) => new Book()->setTitle($language)->setLanguage($language), $languages);
+    }
+
+    // A book and its translation are two rows: the catalog is asked for the language being read alone
+    public function testTheCatalogKeepsTheLanguageBeingRead(): void
+    {
+        $bookService = $this->createMock(BookServiceInterface::class);
+        $bookService->expects($this->once())->method('findAllPublished')->with(4, 'en')->willReturn($this->booksIn('en', 'en'));
+
+        $this->assertCount(2, $this->extension(bookService: $bookService, locale: 'en')->getBooks(4));
+    }
+
+    // Nothing written in the language being read yet: the whole catalog rather than an empty section
+    public function testACatalogWithNothingInThatLanguageFallsBackOnEveryBook(): void
+    {
+        $bookService = $this->createMock(BookServiceInterface::class);
+        $bookService->expects($this->exactly(2))->method('findAllPublished')->willReturnCallback(
+            fn (?int $number, ?string $language = null): array => null === $language ? $this->booksIn('fr', 'fr') : []
+        );
+
+        $this->assertCount(2, $this->extension(bookService: $bookService, locale: 'es')->getBooks(4));
+    }
+
+    // A shelf is read whole, then kept to the language being read before the maximum cuts it
+    public function testAShelfKeepsTheLanguageBeingReadBeforeTheMaximum(): void
+    {
+        $bookService = $this->createStub(BookServiceInterface::class);
+        $bookService->method('findPublishedByCategory')->willReturn($this->booksIn('fr', 'en', 'fr', 'en', 'fr'));
+
+        $books = $this->extension(bookService: $bookService, locale: 'en')->getBooks(3, categorySlug: 'romans');
+
+        $this->assertSame(['en', 'en'], array_map(static fn (Book $book): ?string => $book->getLanguage(), $books));
+    }
+
+    // The books coming out are those of the language being read too
+    public function testTheBooksToBePublishedKeepTheLanguageBeingRead(): void
+    {
+        $bookService = $this->createStub(BookServiceInterface::class);
+        $bookService->method('findAllToBePublished')->willReturn($this->booksIn('fr', 'en', 'fr'));
+
+        $this->assertCount(2, $this->extension(bookService: $bookService, locale: 'fr')->getToBePublished());
+    }
+
+    // The books holding a document to print are those of the language being read as well
+    public function testThePrintablesKeepTheLanguageBeingRead(): void
+    {
+        $bookService = $this->createStub(BookServiceInterface::class);
+        $bookService->method('findAllWithPrintables')->willReturn($this->booksIn('fr', 'en', 'fr'));
+
+        $this->assertCount(1, $this->extension(bookService: $bookService, locale: 'en')->getPrintables());
+    }
+
+    // No request being rendered, no language is read: every row, a row written in no language not being singled out
+    public function testWithoutARequestEveryRowIsKept(): void
+    {
+        $books = $this->booksIn('fr', 'en');
+        $books[] = new Book()->setTitle('none');
+        $bookService = $this->createStub(BookServiceInterface::class);
+        $bookService->method('findAllToBePublished')->willReturn($books);
+
+        $this->assertCount(3, $this->extension(bookService: $bookService)->getToBePublished());
+    }
+
+    // The series a block lists keep the language being read, the ones it names being shown whatever theirs
+    public function testTheSeriesKeepTheLanguageBeingReadUnlessNamed(): void
+    {
+        $series = $this->series('serie-1', 'serie-2');
+        $series[0]->setLanguage('fr');
+        $series[1]->setLanguage('en');
+        $serieService = $this->createStub(SerieServiceInterface::class);
+        $serieService->method('findAll')->willReturn($series);
+
+        $extension = $this->extension(serieService: $serieService, locale: 'en');
+
+        $this->assertSame(['serie-2'], array_map(static fn (Serie $serie): ?string => $serie->getSlug(), $extension->getSeries()));
+        $this->assertCount(2, $extension->getSeries(serieSlugs: 'serie-1, serie-2'));
     }
 }
