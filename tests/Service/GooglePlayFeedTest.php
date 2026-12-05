@@ -17,6 +17,7 @@ use c975L\BookBundle\Entity\BookMedia;
 use c975L\BookBundle\Enum\BookEditionFileKind;
 use c975L\BookBundle\Repository\BookRepository;
 use c975L\BookBundle\Service\BookOnixBuilder;
+use c975L\BookBundle\Service\BookPendingVersions;
 use c975L\BookBundle\Service\GooglePlayFeed;
 use c975L\ConfigBundle\Service\ConfigServiceInterface;
 use PHPUnit\Framework\TestCase;
@@ -28,6 +29,9 @@ use Symfony\Component\Filesystem\Filesystem;
 class GooglePlayFeedTest extends TestCase
 {
     private string $projectDir;
+
+    /** @var list<?string> the titles of the books the builder was handed */
+    private array $handed = [];
 
     protected function setUp(): void
     {
@@ -150,19 +154,41 @@ class GooglePlayFeedTest extends TestCase
         $this->assertSame([], $this->feed([$book])->audiobooks());
     }
 
-    /** @param list<Book>|null $books */
-    private function feed(?array $books = null): GooglePlayFeed
+    // A new version waiting for its day goes into the ONIX for Google to take pre-orders, and its being kept renames the file
+    public function testAVersionStillToComeIsAnnouncedAndRenamesTheOnix(): void
+    {
+        $version = new Book()->setTitle('item-1')->setPublished(new \DateTimeImmutable('+10 days'))->setModification(new \DateTimeImmutable('2026-04-02'));
+        $version->addEdition(new BookEdition()->setKind('digital')->setFormat('EPUB')->setIsbn('9780000000001')->setChannels(['google']));
+
+        $onix = $this->feed(null, [$version])->onix('https://example.org');
+
+        $this->assertSame('EditionsTest_20260402.xml', $onix['name']);
+        $this->assertSame(['Le Loup', 'item-1'], $this->handed);
+    }
+
+    /**
+     * @param list<Book>|null $books
+     * @param list<Book>      $forthcoming
+     */
+    private function feed(?array $books = null, array $forthcoming = []): GooglePlayFeed
     {
         $repository = $this->createStub(BookRepository::class);
         $repository->method('findAllForOnix')->willReturn($books ?? [$this->book()]);
 
         $builder = $this->createStub(BookOnixBuilder::class);
-        $builder->method('build')->willReturnCallback(static fn (array $books, string $sender, string $baseUrl, ?\Closure $keep = null, bool $freeAsZeroPrice = false): string => $freeAsZeroPrice ? '<ONIXMessage free="0.00"/>' : '<ONIXMessage/>');
+        $builder->method('build')->willReturnCallback(function (array $books, string $sender, string $baseUrl, ?\Closure $keep = null, bool $freeAsZeroPrice = false): string {
+            $this->handed = array_map(static fn (Book $book): ?string => $book->getTitle(), $books);
+
+            return $freeAsZeroPrice ? '<ONIXMessage free="0.00"/>' : '<ONIXMessage/>';
+        });
 
         $configService = $this->createStub(ConfigServiceInterface::class);
         $configService->method('get')->willReturnCallback(static fn (string $key): ?string => ['book-onix-publisher' => 'Éditions Test', 'book-google-collection' => ' 337R84F '][$key] ?? null);
 
-        return new GooglePlayFeed($repository, $builder, $configService, new TagAwareAdapter(new ArrayAdapter()), $this->projectDir, $this->projectDir . '/cache');
+        $pendingVersions = $this->createStub(BookPendingVersions::class);
+        $pendingVersions->method('forthcoming')->willReturn($forthcoming);
+
+        return new GooglePlayFeed($repository, $builder, $configService, new TagAwareAdapter(new ArrayAdapter()), $pendingVersions, $this->projectDir, $this->projectDir . '/cache');
     }
 
     private function book(): Book

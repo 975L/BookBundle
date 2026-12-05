@@ -3,6 +3,16 @@
         "date": "2026-12-05",
         "description": [
             {
+                "en": "Books: a new version of a book waiting for its day is now announced in advance in the ONIX and Google Play feeds, with its cover, so stores can take pre-orders before it comes out.",
+                "fr": "Livres : la nouvelle version d'un livre qui attend son jour est désormais annoncée à l'avance dans les flux ONIX et Google Play, avec sa couverture, pour que les librairies prennent les précommandes avant sa sortie.",
+                "es": "Libros: la nueva versión de un libro que espera su día se anuncia ahora por adelantado en los flujos ONIX y Google Play, con su portada, para que las librerías acepten reservas antes de su salida."
+            }
+        ]
+    },
+    {
+        "date": "2026-12-05",
+        "description": [
+            {
                 "en": "Books: visitors can tell you about a problem on a book (a typo, a wrong detail) through a discreet link under its page, sent to you by e-mail. Off by default: turn it on for books in Report settings, then choose book by book on each book's edit screen.",
                 "fr": "Livres : les visiteurs peuvent vous signaler un problème sur un livre (une coquille, une information erronée) par un lien discret sous sa page, qui vous arrive par e-mail. Désactivé par défaut : activez-le pour les livres dans Réglages des signalements, puis choisissez livre par livre sur l'écran de modification de chacun.",
                 "es": "Libros: los visitantes pueden avisarle de un problema en un libro (una errata, un dato erróneo) mediante un enlace discreto bajo su página, que le llega por correo electrónico. Desactivado por defecto: actívelo para los libros en Ajustes de los avisos y luego elija libro por libro en la pantalla de edición de cada uno."

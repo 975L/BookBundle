@@ -34,6 +34,7 @@ class GooglePlayFeed
         private readonly BookOnixBuilder $onixBuilder,
         private readonly ConfigServiceInterface $configService,
         private readonly TagAwareCacheInterface $cache,
+        private readonly BookPendingVersions $pendingVersions,
         #[Autowire(param: 'kernel.project_dir')]
         private readonly string $projectDir,
         #[Autowire(param: 'kernel.cache_dir')]
@@ -47,11 +48,12 @@ class GooglePlayFeed
         return preg_replace('/[^A-Za-z0-9]/', '', (string) $this->configService->get('book-google-collection')) ?? '';
     }
 
-    // The single ONIX file, named after the publisher and the day the catalog last changed: a new name is what tells the crawler there is something to fetch again
+    // The single ONIX file, named after the publisher and the day the catalog last changed: a new name is what tells the crawler there is something to fetch again. A new version waiting for its day is announced in it, for Google to take pre-orders, its files following on the day
     /** @return array{name: string, content: string, modified: \DateTimeImmutable} */
     public function onix(string $baseUrl): array
     {
         $books = $this->bookRepository->findAllForOnix();
+        $books = [...$books, ...$this->pendingVersions->forthcoming($books)];
         $publisher = BookOnixBuilder::publisher($this->configService);
         $content = $this->onixBuilder->build($books, $publisher, $baseUrl, self::sent(...), freeAsZeroPrice: true);
         $modified = $this->lastModified($books);

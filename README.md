@@ -227,6 +227,7 @@ showcase — contributes the same file through its own stylesheet provider.
 | `book_listen` | *unset* | `book-route-listen` | A book played: its pages turning along the recording when it carries a `cues` file, its cover and the player otherwise. 404 while the book is still to come (`Book::isToBePublished()`) |
 | `book_listen_json` | *unset* | `book-route-listen` | The listening pages as JSON, at the prefix followed by `.json`: each book's recording, cover and fourth cover, pages and timecodes under absolute urls, its serie, credits, videos and listens, the address of its own page (null where the site serves none), plus the fields of its own the site lists in `book-listen-data`, and under `openings` the absolute urls of UiBundle's `app-opening` site graphics, the pictures an app shows as it opens, and under each book's `colorings` its drawings to colour out today (see [Drawings to colour on screen](#drawings-to-colour-on-screen)), answered with a weak `ETag` |
 | `book_onix` | *unset* | `book-route-onix` | The catalog as an ONIX 3.0 feed (see [ONIX feed](#onix-feed)) |
+| `book_onix_forthcoming_cover` | *unset* | `book-route-onix` | The cover of a new version waiting for its day, at `/{onix_prefix}/{slug}/cover.{extension}`, which the feeds point the stores to before it is out; 404 for any other slug, for a book the feed no longer sends and once the version is out |
 | `book_release_alert_new` | `/book/release-alert/{id}` | — | Where an address is left to be told a book is out — `noindex` |
 | `book_release_alert_strip_new` | `/book/release-alert/strip/{id}` | — | The same for a scheduled planche — `noindex` |
 | `book_release_alert_unsubscribe` | `/book/release-alert/{token}/unsubscribe` | — | The link the acknowledgement e-mail carries, opening a page with a button — `noindex` |
@@ -1049,7 +1050,10 @@ Each edition holding an ISBN-13 and ticked "ONIX" in its channels is one product
 contributors with their summary as biography, its language, its page count — or, for an audio edition, the playing time `AudioDurationReader`
 reads from the edition's MP3, the book's ones for want of it —, the categories' codes as subjects, the publication date and the price.
 An ebook or an audiobook points to the book's printed edition holding an ISBN, or is said digital only (`EditionType` DGO). A book
-dated ahead is announced as forthcoming, for the stores to take preorders; an edition ticked "Out of print" is
+dated ahead is announced as forthcoming, for the stores to take preorders — and so is a new version waiting for its day under
+`var/book/versions` (`BookPendingVersions`): its editions whose ISBN the feed does not send yet go out as a book of their own, under the live
+book's serie, categories and credits, with the manifest's title, summary and day and the cover it keeps (served by `book_onix_forthcoming_cover`,
+none while the ONIX route is off), never saved nor tied to a saved row; an edition ticked "Out of print" is
 announced so (`PublishingStatus` 07, `ProductAvailability` 51), the stores keeping its record without selling it; an edition with no price is
 announced as one still to come, or to be asked of the publisher once it is out. An ISBN-10 is left out rather
 than sent truncated. The guided project *Ouvrir le catalogue aux librairies* walks the two settings.
@@ -1073,7 +1077,8 @@ plain directory listings the crawler reads:
 Basic with `book-google-user` and `book-google-password` — alphanumeric, as Google asks. Until the four settings
 are set, nothing answers. The list of files is cached until the catalog changes, and a cover kept in another
 format is converted once into `var/cache/<env>/book-google/`; the ONIX is renamed only by a change to a book sent
-to Google or to the files of its editions. Only the digital and audio editions ticked "Google" are sent: an ebook with its EPUB and PDF — never the
+to Google or to the files of its editions, or by a new version kept for its day, which the ONIX announces for pre-orders
+while its files follow on the day. Only the digital and audio editions ticked "Google" are sent: an ebook with its EPUB and PDF — never the
 booklet —, an audiobook with its recording once it has its own square front cover, the pages' portrait one being
 no stand-in. An edition priced 0 is priced 0.00, Google reading no other way of saying a book is free. On an Apache server running PHP-FPM, check the
 `Authorization` header reaches PHP (the Symfony `.htaccess` passes it on).

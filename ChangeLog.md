@@ -1,5 +1,12 @@
 # Changelog
 
+## v2.48.0
+
+New versions waiting for their day announced ahead in the feeds
+
+- `BookPendingVersions`, a new version kept under `var/book/versions` announced as forthcoming in the ONIX and Google Play feeds, its ISBNs not sent yet only (05/12/2026)
+- `book_onix_forthcoming_cover`, the cover of a version still to come served under the ONIX route until it is out (05/12/2026)
+
 ## v2.47.0
 
 Visitors report a problem on a book
