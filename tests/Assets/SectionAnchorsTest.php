@@ -126,6 +126,12 @@ class SectionAnchorsTest extends TestCase
         }
     }
 
+    // A section a provider adds prints its fragment with the variables it carries, next to the book and the section (see UiBundle's PageSection::$context)
+    public function testTheFragmentOfASectionGetsTheVariablesItCarries(): void
+    {
+        $this->assertStringContainsString('{book: book|default(null), section: section}|merge(section.context|default({}))', $this->sectionFragment());
+    }
+
     // The card every section of a book's page is printed in, embedded rather than a component (see templates/book/_section.html.twig)
     private function sectionFragment(): string
     {

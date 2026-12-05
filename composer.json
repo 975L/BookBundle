@@ -23,7 +23,7 @@
     ],
     "require": {
         "php": ">=8.4",
-        "c975l/core-bundle": "^1.108",
+        "c975l/core-bundle": "^1.111",
         "doctrine/dbal": "^4.5",
         "doctrine/orm": "^3.7",
         "easycorp/easyadmin-bundle": "^5.10",
@@ -39,10 +39,10 @@
     },
     "require-dev": {
         "chrome-php/chrome": "^1.16",
-        "phpstan/phpstan": "2.3.7",
+        "phpstan/phpstan": "2.4.0",
         "phpstan/phpstan-deprecation-rules": "^2.0",
         "phpunit/phpunit": "^13.2",
-        "rector/rector": "2.9.2",
+        "rector/rector": "2.9.3",
         "symfony/property-info": "^8.0"
     },
     "minimum-stability": "dev",

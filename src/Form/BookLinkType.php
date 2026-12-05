@@ -40,6 +40,7 @@ class BookLinkType extends AbstractType
             ->add('url', UrlType::class, [
                 'label' => 'label.link_url',
                 'help' => 'label.link_url-help',
+                'default_protocol' => 'http',
             ])
         ;
     }

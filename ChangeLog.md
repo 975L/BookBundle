@@ -1,5 +1,15 @@
 # Changelog
 
+## v2.46.0
+
+Sections added book by book by UiBundle's page section providers
+
+- Book page: sections UiBundle's `PageSectionProviderInterface` adds to one book laid after the section they name, with their fragment and its variables (04/12/2026)
+- Hero: a section added by a provider offered by a button, the buttons following the page's order (04/12/2026)
+- Link and video address fields completing an address typed without its scheme with `http://` (05/12/2026)
+- c975l/core-bundle required at ^1.111 (04/12/2026)
+- Quality tools updated to PHPStan 2.4.0 and Rector 2.9.3, Rector's new rules applied (04/12/2026)
+
 ## v2.45.1
 
 Rector and PHPStan pinned

@@ -24,6 +24,9 @@ use c975L\BookBundle\Entity\CharacterMedia;
 use c975L\BookBundle\Entity\Serie;
 use c975L\BookBundle\Service\BookCustomizationRegistry;
 use c975L\BookBundle\Twig\BookSectionsExtension;
+use c975L\UiBundle\Contract\PageSectionProviderInterface;
+use c975L\UiBundle\Model\PageSection;
+use c975L\UiBundle\Registry\PageSectionRegistry;
 use PHPUnit\Framework\TestCase;
 use Symfony\Contracts\Translation\TranslatorInterface;
 
@@ -327,9 +330,10 @@ class BookSectionsExtensionTest extends TestCase
 
         $this->assertNull(BookSectionsExtension::cover($book));
 
-        $book->addPage(new BookMedia()->setName('page-1.webp'));
+        $page = new BookMedia()->setName('page-1.webp');
+        $book->addPage($page);
 
-        $this->assertSame('page-1.webp', BookSectionsExtension::cover($book)?->getName());
+        $this->assertSame($page, BookSectionsExtension::cover($book));
     }
 
     // The pages are a collection of their own (Book::getPages()), uploaded on their own field: a recording does not enter it
@@ -418,9 +422,6 @@ class BookSectionsExtensionTest extends TestCase
         return $book;
     }
 
-    /**
-     * @return array<int, string>
-     */
     // A section this bundle does not have: the site declares it with the fragment printing it, and it takes its place in the page like the others
     public function testASectionTheSiteAddsTakesItsPlaceInThePage(): void
     {
@@ -432,6 +433,27 @@ class BookSectionsExtensionTest extends TestCase
         $this->assertSame(['idee', 'informations'], array_column($sections, 'anchor'));
         $this->assertSame('components/Story/Idea.html.twig', $sections[0]['template']);
         $this->assertSame("L'idée", $sections[0]['label']);
+    }
+
+    // A section a provider adds to this very book comes right after the one it names, carrying its fragment, its variables and whether the opening offers it
+    public function testASectionAProviderAddsComesAfterTheOneItNames(): void
+    {
+        $book = new Book()->setPublished(new \DateTimeImmutable('-1 day'));
+        $book->addPrintable(new BookPrintable());
+        $added = new PageSection('item-1', 'Item 1', 'item-1.html.twig', ['items' => [1]], after: 'printables', anchor: 'item-anchor', cacheable: true);
+
+        $sections = $this->extensionAdding([$added])->book($book);
+
+        $this->assertSame(['printables', 'item-anchor', 'informations'], array_column($sections, 'anchor'));
+        $this->assertSame(['key' => 'item-1', 'anchor' => 'item-anchor', 'label' => 'Item 1', 'intro' => '', 'template' => 'item-1.html.twig', 'context' => ['items' => [1]], 'offered' => true, 'cache' => true], $sections[1]);
+    }
+
+    // A section naming none the page holds closes the page, and a key the page already holds, or one of the bundle's own it left out, is never laid: the page would route it to the bundle's component
+    public function testASectionAfterNothingTheBookHoldsClosesThePage(): void
+    {
+        $sections = $this->extensionAdding([new PageSection('item-1', 'Item 1', 'item-1.html.twig', after: 'printables'), new PageSection('informations', 'Item 2', 'item-2.html.twig'), new PageSection('shops', 'Item 3', 'item-3.html.twig')])->book(new Book());
+
+        $this->assertSame(['informations', 'item-1'], array_column($sections, 'key'));
     }
 
     // Without a fragment the card would come out titled and empty: the declaration then only dresses a section of the bundle, which it always did
@@ -480,6 +502,16 @@ class BookSectionsExtensionTest extends TestCase
         $registry = new BookCustomizationRegistry([] === $sections ? [] : [$this->siteDeclaring($sections)], self::registryTranslator());
 
         return new BookSectionsExtension($registry, $translator);
+    }
+
+    // The bundle's own sections with those a provider adds to every book
+    /** @param list<PageSection> $added */
+    private function extensionAdding(array $added): BookSectionsExtension
+    {
+        $provider = $this->createStub(PageSectionProviderInterface::class);
+        $provider->method('getPageSections')->willReturnCallback(static fn (string $page): array => 'book' === $page ? $added : []);
+
+        return new BookSectionsExtension(new BookCustomizationRegistry([], self::registryTranslator()), $this->translator(), new PageSectionRegistry([$provider]));
     }
 
     /** @param array<string, string> $kinds */

@@ -17,6 +17,7 @@ use c975L\BookBundle\Entity\CharacterMedia;
 use c975L\BookBundle\Entity\Media;
 use c975L\BookBundle\Entity\Serie;
 use c975L\BookBundle\Service\BookCustomizationRegistry;
+use c975L\UiBundle\Registry\PageSectionRegistry;
 use Symfony\Contracts\Translation\TranslatorInterface;
 use Twig\Attribute\AsTwigFunction;
 
@@ -44,6 +45,7 @@ class BookSectionsExtension
     public function __construct(
         private readonly BookCustomizationRegistry $customizationRegistry,
         private readonly TranslatorInterface $translator,
+        private readonly PageSectionRegistry $pageSectionRegistry = new PageSectionRegistry([]),
     ) {
     }
 
@@ -82,7 +84,36 @@ class BookSectionsExtension
             ], $locale),
         );
 
-        return $this->laidOut($sections, $locale);
+        return $this->withPageSections($this->laidOut($sections, $locale), $book, $locale);
+    }
+
+    // The sections other bundles or the site add to this very book (see UiBundle's PageSectionProviderInterface, page "book"), each laid right after the one it names, at the page's end when it names none the page holds, a key the page already holds or one of this bundle's own left out - the page would route it to the component printing that section of the bundle (see book/_sections.html.twig)
+    /**
+     * @param array<int, array<string, mixed>> $sections
+     *
+     * @return array<int, array<string, mixed>>
+     */
+    private function withPageSections(array $sections, Book $book, ?string $locale): array
+    {
+        foreach ($this->pageSectionRegistry->sectionsFor('book', $book, (string) $locale) as $added) {
+            $keys = array_column($sections, 'key');
+            if (\in_array($added->key, $keys, true) || \in_array($added->key, self::OWN_KEYS, true)) {
+                continue;
+            }
+            $position = null === $added->after ? false : array_search($added->after, $keys, true);
+            array_splice($sections, false === $position ? \count($sections) : (int) $position + 1, 0, [[
+                'key' => $added->key,
+                'anchor' => $added->anchor ?? $added->key,
+                'label' => $added->label,
+                'intro' => (string) $added->intro,
+                'template' => $added->template,
+                'context' => $added->context,
+                'offered' => $added->offered,
+                'cache' => $added->cacheable,
+            ]]);
+        }
+
+        return $sections;
     }
 
     // The site's own layout laid over the bundle's: its order, its words for each section, its icon and its entrance effect, and the fragment it adds inside the card (see BookCustomizationProviderInterface::getSections()). A site declaring nothing gets the list back untouched

@@ -798,6 +798,29 @@ anything they print changes and at midnight. They stay live for an editor, and f
 section declares `cache: false`, or carries a `template` without `cache: true` — a fragment may print something
 of one visitor, a form and its csrf token, so it is held only when the site says it can be.
 
+#### Adding a section book by book
+
+`getSections()` places a rubric on every book. A section that only some books hold — games drawn from a
+story, a recipe with its ingredients — comes from UiBundle's `PageSectionProviderInterface` instead
+(autoconfigured): for the page `book`, the provider returns a `PageSection` per book that has something to
+show, and none otherwise. It is laid right after the section its `after` names (the page's end when the book
+holds none of that key), printed in the card every section takes with its `template`, `book`, `section`
+and the `context` it carries, and offered by a button in the hero unless `offered` is false. A key the page
+already holds, or one of the bundle's own sections, is never laid. `cacheable: true` lets the page hold it in its
+cache, emptied at midnight and on the `book_catalog` tag: a provider printing data of its own invalidates that tag
+when the data changes, or leaves the section live:
+
+```php
+public function getPageSections(string $page, object $subject, string $locale): iterable
+{
+    if ('book' !== $page || !$subject instanceof Book || [] === $games = $this->games($subject)) {
+        return [];
+    }
+
+    yield new PageSection('games', 'Play', 'book/_games.html.twig', ['games' => $games], after: 'printables', cacheable: true);
+}
+```
+
 A label is passed to the translator, so it can be a key of the `book` domain as well as plain words: a
 string the catalog holds no entry for is printed as it stands.
 

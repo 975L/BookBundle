@@ -30,9 +30,15 @@ class HeroMarkupTest extends TestCase
     {
         $hero = $this->hero();
 
-        $this->assertStringContainsString('sectionsByKey[key] is defined', $hero);
+        $this->assertStringContainsString("sections|filter(section => section.key|default('') in", $hero);
         $this->assertStringContainsString('#{{ sectionsByKey[key].anchor }}', $hero);
         $this->assertStringNotContainsString("'shops' in anchors", $hero);
+    }
+
+    // A section a provider adds is offered in the opening where the page lays it, unless it says otherwise (see UiBundle's PageSection)
+    public function testASectionAProviderAddsIsOfferedToo(): void
+    {
+        $this->assertStringContainsString('section.offered|default(false)', $this->hero());
     }
 
     // What has been written and said about the book is reached from the hero like the four gestures above it: both sections were rendered lower down and nothing offered them, a reader having to scroll past every card to find out they existed
