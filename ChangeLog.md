@@ -1,5 +1,11 @@
 # Changelog
 
+## v2.46.1
+
+Rector and PHPStan no longer pinned
+
+- Rector and PHPStan no longer pinned, the CI installing Rector in its latest release again (05/12/2026)
+
 ## v2.46.0
 
 Sections added book by book by UiBundle's page section providers
