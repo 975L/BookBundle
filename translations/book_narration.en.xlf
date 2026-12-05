@@ -222,6 +222,10 @@
                 <source>narration.guided_step_book_creation_published</source>
                 <target>Date the publication. A book with no date, or with a date still ahead, stays out of the public lists and shows up among the ones to be published.</target>
             </trans-unit>
+            <trans-unit id="w3Muaga">
+                <source>narration.guided_step_book_creation_report</source>
+                <target>Choose whether visitors may report a problem under this book. Left on the general setting, the book follows the site's report settings.</target>
+            </trans-unit>
             <trans-unit id="rNl4b5r">
                 <source>narration.guided_step_book_creation_save</source>
                 <target>Save the book.</target>

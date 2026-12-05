@@ -330,6 +330,10 @@
                 <source>description.guided_step_book_creation_published</source>
                 <target>Un libro sin fecha, o con una fecha futura, queda fuera de las listas públicas y aparece entre las próximas publicaciones.</target>
             </trans-unit>
+            <trans-unit id="qKmbdpy">
+                <source>description.guided_step_book_creation_report</source>
+                <target>Los visitantes pueden avisar de un problema bajo la página del libro si los avisos están abiertos. Dejado en el ajuste general, el libro sigue los Ajustes de los avisos, cerrados para los libros hasta que los abra.</target>
+            </trans-unit>
             <trans-unit id="Gcj9PEQ">
                 <source>description.guided_step_book_creation_serie</source>
                 <target>El libro ocupa su lugar en la serie, cuya página muestra entonces sus tomos.</target>
@@ -2073,6 +2077,10 @@
             <trans-unit id="WRbMRY9">
                 <source>label.guided_step_book_creation_published</source>
                 <target>Fechar la publicación</target>
+            </trans-unit>
+            <trans-unit id="St9PERz">
+                <source>label.guided_step_book_creation_report</source>
+                <target>Abrir o cerrar los avisos</target>
             </trans-unit>
             <trans-unit id="X0hP6co">
                 <source>label.guided_step_book_creation_save</source>

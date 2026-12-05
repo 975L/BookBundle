@@ -222,6 +222,10 @@
                 <source>narration.guided_step_book_creation_published</source>
                 <target>Datez la parution. Un livre sans date, ou dont la date est à venir, reste hors des listes publiques et apparaît parmi les parutions à venir.</target>
             </trans-unit>
+            <trans-unit id="w3Muaga">
+                <source>narration.guided_step_book_creation_report</source>
+                <target>Choisissez si les visiteurs peuvent signaler un problème sous ce livre. Laissé sur le réglage général, le livre suit les réglages des signalements du site.</target>
+            </trans-unit>
             <trans-unit id="rNl4b5r">
                 <source>narration.guided_step_book_creation_save</source>
                 <target>Enregistrez le livre.</target>

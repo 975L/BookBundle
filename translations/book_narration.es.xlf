@@ -222,6 +222,10 @@
                 <source>narration.guided_step_book_creation_published</source>
                 <target>Feche la publicación. Un libro sin fecha, o con una fecha futura, queda fuera de las listas públicas y aparece entre las próximas publicaciones.</target>
             </trans-unit>
+            <trans-unit id="w3Muaga">
+                <source>narration.guided_step_book_creation_report</source>
+                <target>Elija si los visitantes pueden avisar de un problema bajo este libro. Dejado en el ajuste general, el libro sigue los ajustes de los avisos del sitio.</target>
+            </trans-unit>
             <trans-unit id="rNl4b5r">
                 <source>narration.guided_step_book_creation_save</source>
                 <target>Guarde el libro.</target>

@@ -330,6 +330,10 @@
                 <source>description.guided_step_book_creation_published</source>
                 <target>A book with no date, or with a date still ahead, stays out of the public lists and shows up among the ones to be published.</target>
             </trans-unit>
+            <trans-unit id="qKmbdpy">
+                <source>description.guided_step_book_creation_report</source>
+                <target>Visitors may report a problem under the book's page when reports are open. Left on the general setting, the book follows the Report settings, closed for books until you open them.</target>
+            </trans-unit>
             <trans-unit id="Gcj9PEQ">
                 <source>description.guided_step_book_creation_serie</source>
                 <target>The book takes its place in the serie, whose page then lists its volumes.</target>
@@ -2073,6 +2077,10 @@
             <trans-unit id="WRbMRY9">
                 <source>label.guided_step_book_creation_published</source>
                 <target>Date the publication</target>
+            </trans-unit>
+            <trans-unit id="St9PERz">
+                <source>label.guided_step_book_creation_report</source>
+                <target>Open or close reports</target>
             </trans-unit>
             <trans-unit id="X0hP6co">
                 <source>label.guided_step_book_creation_save</source>

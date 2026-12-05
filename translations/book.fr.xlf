@@ -330,6 +330,10 @@
                 <source>description.guided_step_book_creation_published</source>
                 <target>Un livre sans date, ou dont la date est à venir, reste hors des listes publiques et apparaît parmi les parutions à venir.</target>
             </trans-unit>
+            <trans-unit id="qKmbdpy">
+                <source>description.guided_step_book_creation_report</source>
+                <target>Les visiteurs peuvent signaler un problème sous la page du livre, si les signalements sont ouverts. Laissé sur le réglage général, le livre suit les Réglages des signalements, fermés pour les livres tant que vous ne les ouvrez pas.</target>
+            </trans-unit>
             <trans-unit id="Gcj9PEQ">
                 <source>description.guided_step_book_creation_serie</source>
                 <target>Le livre prend sa place dans la série, dont la page liste alors ses tomes.</target>
@@ -2073,6 +2077,10 @@
             <trans-unit id="WRbMRY9">
                 <source>label.guided_step_book_creation_published</source>
                 <target>Dater la parution</target>
+            </trans-unit>
+            <trans-unit id="St9PERz">
+                <source>label.guided_step_book_creation_report</source>
+                <target>Ouvrir ou fermer les signalements</target>
             </trans-unit>
             <trans-unit id="X0hP6co">
                 <source>label.guided_step_book_creation_save</source>

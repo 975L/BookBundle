@@ -165,6 +165,10 @@ address — a page of its own, the sheet's html being cached per fragment where 
 shows its cover, summary and details only until then: no pages, flipbook, videos, recording, printables nor
 reviews section, nor does the page of a book of a hidden serie, the form that section
 folds onto answering 404 for a book `BookFavoriteItemProvider` does not name.
+The "report a problem" fold (`ui_report('book', book.id)`) follows the reviews section under the same
+guard, and `BookReportTargetProvider` resolves a report through `BookFavoriteItemProvider` too, so a book
+nobody may reach is reported on by nobody either; books are closed to reports until an administrator opens
+the `book` kind on *Report settings*, each book carrying its own choice on its edit screen (`ReportStateField`).
 
 `BookReleaseAlert` holds one row per waiting visitor: the book, the address, the locale it was taken in, a
 token and the failed sends counted on it (`attempts`), and **nothing else**. Subscribing is acknowledged at

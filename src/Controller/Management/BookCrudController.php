@@ -32,6 +32,7 @@ use c975L\BookBundle\Management\BookImportProvider;
 use c975L\BookBundle\Service\BookCatalogExporter;
 use c975L\BookBundle\Service\BookCustomizationRegistry;
 use c975L\BookBundle\Service\BookDuplicator;
+use c975L\BookBundle\Service\BookFavoriteItemProvider;
 use c975L\BookBundle\Service\BookMediaMoveRowAttrBuilder;
 use c975L\BookBundle\Service\BookPublicUrlResolver;
 use c975L\BookBundle\Service\BookTrashManager;
@@ -40,6 +41,7 @@ use c975L\ConfigBundle\Management\EasyAdminActionHelper;
 use c975L\ConfigBundle\Service\ConfigServiceInterface;
 use c975L\UiBundle\Contract\SocialContentStatusProviderInterface;
 use c975L\UiBundle\Controller\Management\Trait\SocialStatusCrudTrait;
+use c975L\UiBundle\Field\ReportStateField;
 use c975L\UiBundle\Form\BlockType;
 use c975L\UiBundle\Form\TrixEditorType;
 use c975L\UiBundle\Service\BlockMoveRowAttrBuilder;
@@ -185,6 +187,8 @@ class BookCrudController extends AbstractCrudController
             BooleanField::new('hidden')
                 ->setLabel(t('label.hidden', [], 'book'))
                 ->setHelp(t('label.hidden-help', [], 'book')),
+            // Beside the switch hiding it: whether visitors may report a problem under this book, or as the general setting says
+            ReportStateField::new(BookFavoriteItemProvider::OWNER_TYPE),
             AssociationField::new('serie')
                 ->setLabel(t('label.serie', [], 'book'))
                 ->setFormTypeOptions([

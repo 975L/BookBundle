@@ -360,6 +360,13 @@ class BookGuidedProjectProvider implements GuidedProjectProviderInterface
                     'highlight' => '#Book_published',
                 ],
                 [
+                    // Whether visitors may report a problem under this book, or as the general setting says (see BookReportTargetProvider)
+                    'label' => 'label.guided_step_book_creation_report',
+                    'description' => 'description.guided_step_book_creation_report',
+                    'narration' => 'narration.guided_step_book_creation_report',
+                    'highlight' => '#Book_reportState',
+                ],
+                [
                     // Same autocompleted association as the serie's, left empty for a book crediting whoever its serie does (see Book::getEffectiveAuthor())
                     'label' => 'label.guided_step_book_creation_author',
                     'description' => 'description.guided_step_book_creation_author',
@@ -373,34 +380,7 @@ class BookGuidedProjectProvider implements GuidedProjectProviderInterface
                     'narration' => 'narration.guided_step_book_creation_contributors',
                     'highlight' => '[data-book-contributors]',
                 ],
-                [
-                    // The second tab of the form, an ISBN belonging to an edition and no longer to the book itself (see BookCrudController)
-                    'label' => 'label.guided_step_book_creation_page_tab',
-                    'description' => 'description.guided_step_book_creation_page_tab',
-                    'narration' => 'narration.guided_step_book_creation_page_tab',
-                    'highlight' => '.form-tabs-tablist .nav-item:nth-child(2) .nav-link',
-                ],
-                [
-                    // The editions are edited right here: a collection prints no field id, so the row's own marker is what the tour points at (see BookCrudController)
-                    'label' => 'label.guided_step_book_creation_editions',
-                    'description' => 'description.guided_step_book_creation_editions',
-                    'narration' => 'narration.guided_step_book_creation_editions',
-                    'highlight' => '[data-book-editions]',
-                ],
-                [
-                    // The button unfolding one more edition, its price, the files it is sold as and its channels set inside the panel it opens
-                    'label' => 'label.guided_step_book_creation_editions_add',
-                    'description' => 'description.guided_step_book_creation_editions_add',
-                    'narration' => 'narration.guided_step_book_creation_editions_add',
-                    'highlight' => '[data-book-editions] .field-collection-add-button',
-                ],
-                [
-                    // Where the edition just added goes, EasyAdmin unfolding a new row of a complex collection (see BookChannel)
-                    'label' => 'label.guided_step_book_creation_edition_channels',
-                    'description' => 'description.guided_step_book_creation_edition_channels',
-                    'narration' => 'narration.guided_step_book_creation_edition_channels',
-                    'highlight' => self::EDITION_ADDED . ' [id$="_channels"]',
-                ],
+                ...$this->bookCreationEditionSteps(),
                 [
                     'label' => 'label.guided_step_book_creation_save',
                     'narration' => 'narration.guided_step_book_creation_save',
@@ -411,6 +391,41 @@ class BookGuidedProjectProvider implements GuidedProjectProviderInterface
                     'description' => 'description.guided_step_book_creation_done',
                     'narration' => 'narration.guided_step_book_creation_done',
                 ],
+            ],
+        ];
+    }
+
+    // The book's editions, on the form's second tab: where an ISBN, a price and the channels selling it are written
+    private function bookCreationEditionSteps(): array
+    {
+        return [
+            [
+                // The second tab of the form, an ISBN belonging to an edition and no longer to the book itself (see BookCrudController)
+                'label' => 'label.guided_step_book_creation_page_tab',
+                'description' => 'description.guided_step_book_creation_page_tab',
+                'narration' => 'narration.guided_step_book_creation_page_tab',
+                'highlight' => '.form-tabs-tablist .nav-item:nth-child(2) .nav-link',
+            ],
+            [
+                // The editions are edited right here: a collection prints no field id, so the row's own marker is what the tour points at (see BookCrudController)
+                'label' => 'label.guided_step_book_creation_editions',
+                'description' => 'description.guided_step_book_creation_editions',
+                'narration' => 'narration.guided_step_book_creation_editions',
+                'highlight' => '[data-book-editions]',
+            ],
+            [
+                // The button unfolding one more edition, its price, the files it is sold as and its channels set inside the panel it opens
+                'label' => 'label.guided_step_book_creation_editions_add',
+                'description' => 'description.guided_step_book_creation_editions_add',
+                'narration' => 'narration.guided_step_book_creation_editions_add',
+                'highlight' => '[data-book-editions] .field-collection-add-button',
+            ],
+            [
+                // Where the edition just added goes, EasyAdmin unfolding a new row of a complex collection (see BookChannel)
+                'label' => 'label.guided_step_book_creation_edition_channels',
+                'description' => 'description.guided_step_book_creation_edition_channels',
+                'narration' => 'narration.guided_step_book_creation_edition_channels',
+                'highlight' => self::EDITION_ADDED . ' [id$="_channels"]',
             ],
         ];
     }

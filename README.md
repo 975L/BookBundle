@@ -89,6 +89,7 @@ Add BookBundle on top of the [c975L core](https://github.com/975L/CoreBundle) to
 - The same listening pages as JSON, for a reader living outside the site: every book, its credits, its videos, the absolute urls of its files and of the two routes a listen is counted through (`playStart`, `play`) in one answer
 - How many times a book was heard far enough — `ui-play-ratio` of it, timed by the server on a ticket taken from `ui_play_start` — on the site and in its apps, shown on its page and its listening page once past `book-plays-minimum`
 - Reader reviews on a book's page once it is out, behind UiBundle's `ui-enable-reviews` setting
+- A discreet "report a problem" fold under a book's page, under the same conditions as its reviews: books are offered to UiBundle's visitor reports as `book` (`BookReportTargetProvider`), closed until an administrator opens them on *Report settings*, and each book carries its own choice on its edit screen (`ReportStateField`)
 - The site's age warning stated on a book declaring an age — one sentence written once in the back office (CoreBundle's `site-age-warning`), printed on every such book and said in the book's own language where the site translated it
 - The four catalog indexes describable from the back office — title and shared sentence written in *Descriptions d'urls*, over the bundle's own labels
 - Deletion goes through a trash, and the urls that leave the site answer 410 rather than 404 — a renamed one 301s to its new address

@@ -1,5 +1,15 @@
 [
     {
+        "date": "2026-12-05",
+        "description": [
+            {
+                "en": "Books: visitors can tell you about a problem on a book (a typo, a wrong detail) through a discreet link under its page, sent to you by e-mail. Off by default: turn it on for books in Report settings, then choose book by book on each book's edit screen.",
+                "fr": "Livres : les visiteurs peuvent vous signaler un problème sur un livre (une coquille, une information erronée) par un lien discret sous sa page, qui vous arrive par e-mail. Désactivé par défaut : activez-le pour les livres dans Réglages des signalements, puis choisissez livre par livre sur l'écran de modification de chacun.",
+                "es": "Libros: los visitantes pueden avisarle de un problema en un libro (una errata, un dato erróneo) mediante un enlace discreto bajo su página, que le llega por correo electrónico. Desactivado por defecto: actívelo para los libros en Ajustes de los avisos y luego elija libro por libro en la pantalla de edición de cada uno."
+            }
+        ]
+    },
+    {
         "date": "2026-12-04",
         "description": [
             {

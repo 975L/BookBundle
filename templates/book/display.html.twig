@@ -70,6 +70,8 @@
         {# What readers wrote about this book, and the fold leading to the form. Nothing at all until the site enables "ui-enable-reviews": the function answers an empty string and the section does not show. Left out as well for a book not out yet or of a serie set aside, the form it folds onto answering 404 for those (see BookFavoriteItemProvider). Held in the very cache the blocks above are held in, tagged so that publishing a review empties it - nothing in it belongs to one visitor (see ReviewRuntime::section()) #}
         {% if not book.toBePublished and not book.serie.hidden|default(false) %}
             {{ ui_reviews_section('book', book.id) }}
+            {# The discreet "report a problem" fold, drawn only once the site and the book are open to reports (see BookReportTargetProvider), live since it reads the report settings #}
+            {{ ui_report('book', book.id) }}
         {% endif %}
     </div>
 

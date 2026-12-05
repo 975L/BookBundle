@@ -1,5 +1,15 @@
 # Changelog
 
+## v2.47.0
+
+Visitors report a problem on a book
+
+- `BookReportTargetProvider`, books offered to UiBundle's visitor reports as `book`, closed until an administrator opens them (05/12/2026)
+- Book page: a "report a problem" fold under the reviews section, under the same conditions (05/12/2026)
+- Book edit screen: the book's own report setting (05/12/2026)
+- Guided project `book-creation`: a step on the book's report setting (05/12/2026)
+- `c975l/core-bundle` ^1.112.1 required (05/12/2026)
+
 ## v2.46.1
 
 Rector and PHPStan no longer pinned
