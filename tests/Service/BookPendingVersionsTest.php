@@ -100,6 +100,30 @@ class BookPendingVersionsTest extends TestCase
         $this->assertNull($versions->cover('../item-1'));
     }
 
+    // Google wants a pre-order's content ahead: the files the manifest names for that ISBN, inside the version's folder and in an extension their kind takes
+    public function testTheFilesOfAVersionStillToComeAreReadByIsbn(): void
+    {
+        $this->keep('item-1', new \DateTimeImmutable('+10 days'), ['editions' => [
+            ['kind' => 'digital', 'isbn' => '978-0-00-000000-1', 'channels' => ['google'], 'files' => ['epub' => ['file' => 'book.epub', 'readAloud' => true], 'pdf' => 'cover.jpg', 'booklet' => '../item-2/book.pdf', 'unknown' => 'book.epub']],
+        ]]);
+        file_put_contents($this->folder('item-1') . '/book.epub', 'epub');
+        $versions = $this->versions();
+
+        $this->assertSame(['epub' => realpath($this->folder('item-1') . '/book.epub')], $versions->files('item-1', '9780000000001'), 'never a file of another kind nor out of its folder');
+        $this->assertSame([], $versions->files('item-1', '9780000000002'));
+        $this->assertSame([], $versions->files('item-2', '9780000000001'));
+    }
+
+    // A version kept or published changes what a cache of the files is keyed by
+    public function testTheStampFollowsTheKeptVersions(): void
+    {
+        $versions = $this->versions();
+        $before = $versions->stamp();
+        $this->keep('item-1', new \DateTimeImmutable('+10 days'));
+
+        $this->assertNotSame($before, $versions->stamp());
+    }
+
     // A kept version: its manifest with two editions, one of them holding the audio ISBN the live book already sends, and a cover beside it
     /** @param array<string, mixed> $extra */
     private function keep(string $slug, \DateTimeImmutable $day, array $extra = []): void

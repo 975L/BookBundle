@@ -48,7 +48,7 @@ class GooglePlayFeed
         return preg_replace('/[^A-Za-z0-9]/', '', (string) $this->configService->get('book-google-collection')) ?? '';
     }
 
-    // The single ONIX file, named after the publisher and the day the catalog last changed: a new name is what tells the crawler there is something to fetch again. A new version waiting for its day is announced in it, for Google to take pre-orders, its files following on the day
+    // The single ONIX file, named after the publisher and the day the catalog last changed: a new name is what tells the crawler there is something to fetch again. A new version waiting for its day is announced in it, for Google to take pre-orders
     /** @return array{name: string, content: string, modified: \DateTimeImmutable} */
     public function onix(string $baseUrl): array
     {
@@ -65,7 +65,7 @@ class GooglePlayFeed
         ];
     }
 
-    // Each ebook's own files and its front cover, keyed by the name the crawler asks for - "<ISBN>.epub", "<ISBN>.pdf", "<ISBN>_frontcover.jpg", "<ISBN>_backcover.jpg" - only those on disk, the front cover made from the pages' one for want of the edition's own. The booklet stays home: it is printed by a buyer, not read in a store. Kept until the catalog changes, the crawler asking for every file in turn
+    // Each ebook's own files and its front cover, keyed by the name the crawler asks for - "<ISBN>.epub", "<ISBN>.pdf", "<ISBN>_frontcover.jpg", "<ISBN>_backcover.jpg" - only those on disk, the front cover made from the pages' one for want of the edition's own. The booklet stays home: it is printed by a buyer, not read in a store. A new version waiting for its day hands its files over as soon as it is kept, Google wanting a pre-order's content three days before it comes out. Kept until the catalog or the waiting versions change, the crawler asking for every file in turn
     /** @return array<string, array{path: string, modified: \DateTimeImmutable}> */
     public function ebooks(): array
     {
@@ -82,7 +82,7 @@ class GooglePlayFeed
     /** @return array<string, array{path: string, modified: \DateTimeImmutable}> */
     private function files(bool $audio): array
     {
-        return $this->cache->get(self::CACHE_KEY . ($audio ? 'audiobooks' : 'ebooks'), function (ItemInterface $item) use ($audio): array {
+        return $this->cache->get(self::CACHE_KEY . ($audio ? 'audiobooks' : 'ebooks') . '_' . $this->pendingVersions->stamp(), function (ItemInterface $item) use ($audio): array {
             $item->tag([BookBlockCacheInvalidator::CACHE_TAG_CATALOG]);
 
             return $this->collect($audio);
@@ -93,29 +93,69 @@ class GooglePlayFeed
     private function collect(bool $audio): array
     {
         $files = [];
-        foreach ($this->bookRepository->findAllForOnix() as $book) {
-            foreach ($book->getEditions() as $edition) {
-                $isbn = preg_replace('/\D/', '', (string) $edition->getIsbn()) ?? '';
-                if (13 !== \strlen($isbn) || !self::sent($edition) || $audio !== BookOnixBuilder::isAudio($edition)) {
-                    continue;
-                }
+        $books = $this->bookRepository->findAllForOnix();
+        foreach ($books as $book) {
+            $this->collectBook($files, $book, $audio, false);
+        }
 
-                $sent = $this->editionFiles($edition, $isbn, $audio);
-                if ([] !== $sent) {
-                    $files += $sent;
-                    if (!isset($files[$isbn . '_frontcover.jpg'])) {
-                        $this->addCover($files, $book, $isbn);
-                    }
+        // An ISBN already sent stays with its live edition, the versions to come holding only new ones (see BookPendingVersions)
+        foreach ($this->pendingVersions->forthcoming($books) as $book) {
+            $this->collectBook($files, $book, $audio, true);
+        }
+
+        return $files;
+    }
+
+    // The files of a book's editions sent, a version still to come reading them beside its manifest
+    /** @param array<string, array{path: string, modified: \DateTimeImmutable}> $files */
+    private function collectBook(array &$files, Book $book, bool $audio, bool $pending): void
+    {
+        foreach ($book->getEditions() as $edition) {
+            $isbn = preg_replace('/\D/', '', (string) $edition->getIsbn()) ?? '';
+            if (13 !== \strlen($isbn) || !self::sent($edition) || $audio !== BookOnixBuilder::isAudio($edition)) {
+                continue;
+            }
+
+            $sent = $this->editionFiles($pending ? $this->pendingFiles($book, $isbn) : $this->savedFiles($edition), $isbn, $audio);
+            if ([] !== $sent) {
+                $files += $sent;
+                if (!isset($files[$isbn . '_frontcover.jpg'])) {
+                    $this->addCover($files, $isbn, $pending ? $this->pendingVersions->cover((string) $book->getSlug()) : $this->pagesCover($book));
                 }
+            }
+        }
+    }
+
+    // A saved edition's files on disk, by kind
+    /** @return array<string, array{path: string, modified: \DateTimeImmutable}> */
+    private function savedFiles(BookEdition $edition): array
+    {
+        $files = [];
+        foreach ($edition->getFiles() as $file) {
+            $kind = $file->getKind();
+            $path = null === $file->getName() ? null : $this->projectDir . '/' . PrivateDirectory::resolve($file) . '/' . $file->getName();
+            if (null !== $kind && !isset($files[$kind]) && null !== $path && is_file($path)) {
+                $files[$kind] = ['path' => $path, 'modified' => $file->getUpdatedAt() ?? new \DateTimeImmutable('@' . filemtime($path))];
             }
         }
 
         return $files;
     }
 
-    // The edition's book files and covers as drawn found on disk, under the names Google matches them by
+    // A version still to come's files, by kind, dated the day they were kept
     /** @return array<string, array{path: string, modified: \DateTimeImmutable}> */
-    private function editionFiles(BookEdition $edition, string $isbn, bool $audio): array
+    private function pendingFiles(Book $book, string $isbn): array
+    {
+        return array_map(static fn (string $path): array => ['path' => $path, 'modified' => new \DateTimeImmutable('@' . filemtime($path))], $this->pendingVersions->files((string) $book->getSlug(), $isbn));
+    }
+
+    // The edition's book files and covers as drawn, under the names Google matches them by
+    /**
+     * @param array<string, array{path: string, modified: \DateTimeImmutable}> $onDisk
+     *
+     * @return array<string, array{path: string, modified: \DateTimeImmutable}>
+     */
+    private function editionFiles(array $onDisk, string $isbn, bool $audio): array
     {
         $kinds = $audio
             ? [BookEditionFileKind::Audio->value => $isbn, BookEditionFileKind::CoverFront->value => $isbn . '_frontcover.jpg']
@@ -123,16 +163,10 @@ class GooglePlayFeed
 
         $files = [];
         foreach ($kinds as $kind => $name) {
-            $file = $edition->getFileOf(BookEditionFileKind::from($kind));
-            if (null === $file?->getName()) {
-                continue;
-            }
-
-            $path = $this->projectDir . '/' . PrivateDirectory::resolve($file) . '/' . $file->getName();
-            if (is_file($path)) {
+            if (isset($onDisk[$kind])) {
                 // The recording keeps its own extension, mp3 or m4a
-                $name = $isbn === $name ? $isbn . '.' . strtolower(pathinfo($path, \PATHINFO_EXTENSION)) : $name;
-                $files[$name] = ['path' => $path, 'modified' => $file->getUpdatedAt() ?? new \DateTimeImmutable('@' . filemtime($path))];
+                $name = $isbn === $name ? $isbn . '.' . strtolower(pathinfo($onDisk[$kind]['path'], \PATHINFO_EXTENSION)) : $name;
+                $files[$name] = $onDisk[$kind];
             }
         }
 
@@ -151,13 +185,20 @@ class GooglePlayFeed
         return $edition->hasChannel(BookChannel::Google) && (BookOnixBuilder::isEbook($edition) || BookOnixBuilder::isAudio($edition));
     }
 
-    // The cover the pages show, for an edition with no cover of its own, handed over as a JPEG since Google takes no WebP - converted once into the cache directory, again only when the cover changes
-    /** @param array<string, array{path: string, modified: \DateTimeImmutable}> $files */
-    private function addCover(array &$files, Book $book, string $isbn): void
+    // The cover the pages show, null when it is not on disk
+    private function pagesCover(Book $book): ?string
     {
         $cover = BookSectionsExtension::cover($book);
         $path = $this->projectDir . '/public/' . ltrim((string) $cover?->getName(), '/');
-        if (null === $cover?->getName() || !is_file($path)) {
+
+        return null !== $cover?->getName() && is_file($path) ? $path : null;
+    }
+
+    // The book's cover, for an edition with no cover of its own, handed over as a JPEG since Google takes no WebP - converted once into the cache directory, again only when the cover changes
+    /** @param array<string, array{path: string, modified: \DateTimeImmutable}> $files */
+    private function addCover(array &$files, string $isbn, ?string $path): void
+    {
+        if (null === $path) {
             return;
         }
 

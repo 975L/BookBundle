@@ -166,11 +166,30 @@ class GooglePlayFeedTest extends TestCase
         $this->assertSame(['Le Loup', 'item-1'], $this->handed);
     }
 
+    // A version still to come hands its files over before its day, its own cover converted like any other, an ISBN already sent staying with its live edition
+    public function testTheFilesOfAVersionStillToComeAreListedAhead(): void
+    {
+        $version = new Book()->setSlug('item-1')->setTitle('item-1');
+        $version->addEdition(new BookEdition()->setKind('digital')->setIsbn('9780000000001')->setChannels(['google']));
+        $version->addEdition(new BookEdition()->setKind('digital')->setIsbn('9782488750011')->setChannels(['google']));
+        $pending = [
+            '9780000000001' => ['epub' => $this->projectDir . '/private/medias/book/editions/loup-digital.epub'],
+            '9782488750011' => ['epub' => $this->projectDir . '/private/medias/book/editions/loup-audio.mp3'],
+        ];
+
+        $ebooks = $this->feed(null, [$version], $pending, $this->projectDir . '/public/medias/book/loup.png')->ebooks();
+
+        $this->assertSame($this->projectDir . '/private/medias/book/editions/loup-digital.epub', $ebooks['9780000000001.epub']['path']);
+        $this->assertSame($this->projectDir . '/cache/book-google/9780000000001_frontcover.jpg', $ebooks['9780000000001_frontcover.jpg']['path']);
+        $this->assertSame($this->projectDir . '/private/medias/book/editions/loup-digital.epub', $ebooks['9782488750011.epub']['path'], 'the live edition keeps its ISBN');
+    }
+
     /**
-     * @param list<Book>|null $books
-     * @param list<Book>      $forthcoming
+     * @param list<Book>|null              $books
+     * @param list<Book>                   $forthcoming
+     * @param array<array<string, string>> $pending     the files of the versions to come, by ISBN
      */
-    private function feed(?array $books = null, array $forthcoming = []): GooglePlayFeed
+    private function feed(?array $books = null, array $forthcoming = [], array $pending = [], ?string $pendingCover = null): GooglePlayFeed
     {
         $repository = $this->createStub(BookRepository::class);
         $repository->method('findAllForOnix')->willReturn($books ?? [$this->book()]);
@@ -187,6 +206,9 @@ class GooglePlayFeedTest extends TestCase
 
         $pendingVersions = $this->createStub(BookPendingVersions::class);
         $pendingVersions->method('forthcoming')->willReturn($forthcoming);
+        $pendingVersions->method('files')->willReturnCallback(static fn (string $slug, string $isbn): array => $pending[$isbn] ?? []);
+        $pendingVersions->method('cover')->willReturn($pendingCover);
+        $pendingVersions->method('stamp')->willReturn('stamp');
 
         return new GooglePlayFeed($repository, $builder, $configService, new TagAwareAdapter(new ArrayAdapter()), $pendingVersions, $this->projectDir, $this->projectDir . '/cache');
     }

@@ -1077,8 +1077,8 @@ plain directory listings the crawler reads:
 Basic with `book-google-user` and `book-google-password` — alphanumeric, as Google asks. Until the four settings
 are set, nothing answers. The list of files is cached until the catalog changes, and a cover kept in another
 format is converted once into `var/cache/<env>/book-google/`; the ONIX is renamed only by a change to a book sent
-to Google or to the files of its editions, or by a new version kept for its day, which the ONIX announces for pre-orders
-while its files follow on the day. Only the digital and audio editions ticked "Google" are sent: an ebook with its EPUB and PDF — never the
+to Google or to the files of its editions, or by a new version kept for its day, which the ONIX announces for pre-orders,
+its files and cover listed as soon as it is kept, Google wanting a pre-order's content three days before it comes out. Only the digital and audio editions ticked "Google" are sent: an ebook with its EPUB and PDF — never the
 booklet —, an audiobook with its recording once it has its own square front cover, the pages' portrait one being
 no stand-in. An edition priced 0 is priced 0.00, Google reading no other way of saying a book is free. On an Apache server running PHP-FPM, check the
 `Authorization` header reaches PHP (the Symfony `.htaccess` passes it on).

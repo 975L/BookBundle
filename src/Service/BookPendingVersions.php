@@ -15,14 +15,16 @@ use c975L\BookBundle\Entity\Book;
 use c975L\BookBundle\Entity\BookContributor;
 use c975L\BookBundle\Entity\BookEdition;
 use c975L\BookBundle\Entity\BookMedia;
+use c975L\BookBundle\Enum\BookEditionFileKind;
 use c975L\BookBundle\Routing\BookRoutePrefix;
+use c975L\ConfigBundle\Management\ArchivePath;
 use Symfony\Component\DependencyInjection\Attribute\Autowire;
 use Symfony\Component\Routing\Generator\UrlGeneratorInterface;
 
-// The new versions of books waiting for their day under BookPublishCommand::VERSIONS_DIRECTORY, announced by the feeds before it: a store takes a forthcoming edition as a pre-order, which only comes if the edition is announced ahead (see OnixController and GooglePlayFeed)
+// The new versions of books waiting for their day under BookPublishCommand::VERSIONS_DIRECTORY, announced by the feeds before it: a store takes a forthcoming edition as a pre-order, which only comes if the edition is announced ahead, Google wanting its files too (see OnixController and GooglePlayFeed)
 class BookPendingVersions
 {
-    // The pictures a cover is kept as, the only files of a waiting version served before its day
+    // The pictures a cover is kept as
     private const array COVER_EXTENSIONS = ['jpg', 'jpeg', 'png', 'webp'];
 
     public function __construct(
@@ -72,13 +74,62 @@ class BookPendingVersions
     // The cover of a version still to come, by its book's slug, null for any other: a picture of the version's folder only, never a file above it
     public function cover(string $slug): ?string
     {
+        $version = $this->version($slug);
+
+        return null === $version ? null : self::inside($version['folder'], $version['manifest']['medias']['cover'] ?? null, self::COVER_EXTENSIONS);
+    }
+
+    // The files a version still to come names for its edition of that ISBN, by kind, handed to a store ahead of the day for its pre-order (Google wants them three days before): each a file of the version's own folder in an extension its kind takes, none for a slug or an ISBN it does not hold
+    /** @return array<string, string> */
+    public function files(string $slug, string $isbn): array
+    {
+        $version = $this->version($slug);
+        $files = [];
+        foreach (\is_array($version['manifest']['editions'] ?? null) ? $version['manifest']['editions'] : [] as $edition) {
+            if (!\is_array($edition) || '' === self::digits($isbn) || self::digits(\is_string($edition['isbn'] ?? null) ? $edition['isbn'] : '') !== self::digits($isbn)) {
+                continue;
+            }
+
+            foreach (\is_array($edition['files'] ?? null) ? $edition['files'] : [] as $kind => $named) {
+                $kind = BookEditionFileKind::tryFrom((string) $kind);
+                $path = null === $kind ? null : self::inside($version['folder'], \is_array($named) ? ($named['file'] ?? null) : $named, $kind->extensions());
+                if (null !== $path) {
+                    $files[$kind->value] = $path;
+                }
+            }
+        }
+
+        return $files;
+    }
+
+    // Where the kept versions stand, their manifests and when each was kept: what a cache of their files is keyed by, a version kept or published changing it
+    public function stamp(): string
+    {
+        $stamp = '';
+        foreach (glob($this->projectDir . '/' . BookPublishCommand::VERSIONS_DIRECTORY . '/*/manifest.json') ?: [] as $path) {
+            $stamp .= $path . ':' . filemtime($path) . ';';
+        }
+
+        return md5($stamp);
+    }
+
+    // The folder and the manifest of a version still to come, by its book's slug, null for any other
+    /** @return array{folder: string, manifest: array<mixed>}|null */
+    private function version(string $slug): ?array
+    {
         $folder = $this->projectDir . '/' . BookPublishCommand::VERSIONS_DIRECTORY . '/' . $slug;
         $manifest = 1 === preg_match('/^[a-z0-9]+(-[a-z0-9]+)*$/', $slug) && is_file($folder . '/manifest.json') ? $this->manifest($folder . '/manifest.json') : null;
-        $name = $manifest['medias']['cover'] ?? null;
-        $file = \is_string($name) ? realpath($folder . '/' . $name) : false;
-        $root = realpath($folder);
 
-        return false !== $file && false !== $root && str_starts_with($file, $root . '/') && \in_array(strtolower(pathinfo($file, \PATHINFO_EXTENSION)), self::COVER_EXTENSIONS, true) ? $file : null;
+        return null === $manifest ? null : ['folder' => $folder, 'manifest' => $manifest];
+    }
+
+    // A file the manifest names inside the version's folder (see ArchivePath), in one of the extensions given, null for one above it or of another kind
+    /** @param list<string> $extensions */
+    private static function inside(string $folder, mixed $name, array $extensions): ?string
+    {
+        $file = ArchivePath::resolve($folder, $name);
+
+        return null !== $file && \in_array(strtolower(pathinfo($file, \PATHINFO_EXTENSION)), $extensions, true) ? $file : null;
     }
 
     // A manifest whose day is still ahead, with that day, null for one due or unreadable - a version due is the nightly --pending's to publish

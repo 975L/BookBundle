@@ -1,5 +1,12 @@
 # Changelog
 
+## v2.49.0
+
+Files of a version still to come sent to Google Play ahead of its day
+
+- `BookPendingVersions::files()`, the files a kept version names for an ISBN, and `stamp()`, what their cache is keyed by (07/12/2026)
+- `GooglePlayFeed`: a version still to come lists its files and cover as soon as it is kept, Google wanting a pre-order's content three days before its day (07/12/2026)
+
 ## v2.48.0
 
 New versions waiting for their day announced ahead in the feeds
