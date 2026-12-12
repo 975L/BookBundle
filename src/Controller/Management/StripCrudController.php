@@ -64,6 +64,9 @@ class StripCrudController extends AbstractCrudController
     public const string DELETE_PERMANENTLY_CSRF_TOKEN = 'book_strip_delete_permanently';
     public const string DUPLICATE_CSRF_TOKEN = 'book_strip_duplicate';
 
+    // The fixed id of the media tab, the same in every locale so the guided tours and links can point at it
+    public const string TAB_MEDIA = 'tab-media';
+
     // What the shared screen of the trash, of the exports and of the copy needs to name this very family (see Trait\TrashableCrudTrait)
     private const string DISPLAY_ROUTE = 'strip_display';
     private const string EXPORT_TABLE = 'book_strip';
@@ -123,6 +126,7 @@ class StripCrudController extends AbstractCrudController
         return [
             // Informations
             FormField::addTab(t('label.informations', [], 'book'))
+                ->setTabId(BookCrudController::TAB_INFORMATIONS)
                 ->hideOnIndex(),
             IntegerField::new('id')
                 ->setFormTypeOption('disabled', 'disabled')
@@ -179,6 +183,7 @@ class StripCrudController extends AbstractCrudController
 
             // Media
             FormField::addTab(t('label.media', [], 'book'))
+                ->setTabId(self::TAB_MEDIA)
                 ->hideOnIndex(),
             // One collection per role rather than one holding them all: the heading a file is filed under is what writes its role (see Strip::addCaseMedia()), so the page a planche was cut from is never mixed with the panels cut from it, and each pencil of the public page opens the collection its own section is drawn from (see BookEditUrlExtension)
             // The marker laid on the row is what BookGuidedProjectProvider's tour points at, a collection printing no field id of its own - it stays on the panels, which is what the tour asks the editor to attach
@@ -191,6 +196,7 @@ class StripCrudController extends AbstractCrudController
 
             // Blocks
             FormField::addTab(t('label.blocks', [], 'book'))
+                ->setTabId(BookCrudController::TAB_BLOCKS)
                 ->hideOnIndex(),
             CollectionField::new('blocks')
                 ->hideOnIndex()

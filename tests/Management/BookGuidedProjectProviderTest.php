@@ -10,6 +10,8 @@
 
 namespace c975L\BookBundle\Tests\Management;
 
+use c975L\BookBundle\Controller\Management\BookCrudController;
+use c975L\BookBundle\Controller\Management\StripCrudController;
 use c975L\BookBundle\Management\BookGuidedProjectProvider;
 use c975L\BookBundle\Service\BookMediaMoveRowAttrBuilder;
 use c975L\ConfigBundle\Service\ConfigServiceInterface;
@@ -257,6 +259,29 @@ class BookGuidedProjectProviderTest extends TestCase
                 }
             }
         }
+    }
+
+    // A tab is pointed at by the fixed id its screen gives it: an id no screen sets any longer would leave the step highlighting nothing
+    public function testEveryTabHighlightedIsOneAScreenSets(): void
+    {
+        $sources = '';
+        foreach (['BookCrudController', 'StripCrudController'] as $controller) {
+            $sources .= (string) file_get_contents(\dirname(__DIR__, 2) . '/src/Controller/Management/' . $controller . '.php');
+        }
+        $ids = [BookCrudController::TAB_INFORMATIONS, BookCrudController::TAB_PAGE, BookCrudController::TAB_BLOCKS, StripCrudController::TAB_MEDIA];
+        $found = false;
+
+        foreach ($this->highlights() as $highlight) {
+            if (preg_match_all('/#(?:tablist-)?(tab-[\w-]+)/', $highlight, $matches)) {
+                $found = true;
+                foreach ($matches[1] as $id) {
+                    $this->assertContains($id, $ids, sprintf('"%s" names a tab no screen sets', $highlight));
+                }
+            }
+        }
+
+        $this->assertTrue($found, 'No step points at a tab any longer');
+        $this->assertSame(substr_count($sources, 'FormField::addTab('), substr_count($sources, '->setTabId('), 'A tab of the book or strip screen has no fixed id');
     }
 
     // A label, description or narration with no translation reads as its own key in the panel, in whichever locale it is missing from

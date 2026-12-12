@@ -310,12 +310,12 @@ class BookRepository extends ServiceEntityRepository
         return $this->withCovers($books);
     }
 
-    // What the "book_printables" block lists: the books a reader can print something from today, each with all its documents joined so that the block reads the first one out (Book::getPublishedPrintables()) without a query per book - the filter an EXISTS rather than a join, which would cross the documents with themselves or leave the collection holding part of its rows
+    // What the "book_printables" block lists: the books a reader can print something from today, a row saved without its file not counting, each with all its documents joined so that the block reads the first one out (Book::getPublishedPrintables()) without a query per book - the filter an EXISTS rather than a join, which would cross the documents with themselves or leave the collection holding part of its rows
     /** @return Book[] */
     public function findAllWithPrintables(): array
     {
         return $this->publishedQueryBuilder()
-            ->andWhere('EXISTS (SELECT 1 FROM ' . BookPrintable::class . ' printable WHERE printable.book = b AND (printable.publishedOn IS NULL OR printable.publishedOn <= :today))')
+            ->andWhere('EXISTS (SELECT 1 FROM ' . BookPrintable::class . ' printable WHERE printable.book = b AND printable.name IS NOT NULL AND (printable.publishedOn IS NULL OR printable.publishedOn <= :today))')
             ->leftJoin('b.printables', 'printables')
             ->addSelect('printables')
             ->setParameter('today', new \DateTimeImmutable('today'), Types::DATE_IMMUTABLE)

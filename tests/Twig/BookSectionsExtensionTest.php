@@ -59,7 +59,7 @@ class BookSectionsExtensionTest extends TestCase
     {
         $book = new Book()->setPublished(new \DateTimeImmutable('-1 day'));
         $book->addMarketing(new BookMarketing());
-        $book->addPrintable(new BookPrintable());
+        $book->addPrintable(new BookPrintable()->setName('item.pdf'));
 
         $this->assertSame(['marketing', 'printables', 'informations'], $this->anchors($book));
     }
@@ -68,19 +68,19 @@ class BookSectionsExtensionTest extends TestCase
     public function testABookNotOutYetOffersNothingToPrint(): void
     {
         $coming = new Book()->setPublished(new \DateTimeImmutable('+1 month'));
-        $coming->addPrintable(new BookPrintable());
+        $coming->addPrintable(new BookPrintable()->setName('item.pdf'));
 
         $this->assertNotContains('printables', $this->anchors($coming));
-        $this->assertNotContains('printables', $this->anchors(new Book()->addPrintable(new BookPrintable())));
+        $this->assertNotContains('printables', $this->anchors(new Book()->addPrintable(new BookPrintable()->setName('item.pdf'))));
     }
 
     // A book whose every document waits for its day shows no section yet, and the grouping leaves out what is not out
     public function testADocumentDatedAheadStaysOffThePage(): void
     {
-        $later = new BookPrintable()->setKind('small')->setPublishedOn(new \DateTimeImmutable('+7 days'));
+        $later = new BookPrintable()->setName('item.pdf')->setKind('small')->setPublishedOn(new \DateTimeImmutable('+7 days'));
         $this->assertNotContains('printables', $this->anchors(new Book()->setPublished(new \DateTimeImmutable('-1 month'))->addPrintable($later)));
 
-        $out = new BookPrintable()->setKind('small');
+        $out = new BookPrintable()->setName('item.pdf')->setKind('small');
         $book = new Book()->addPrintable($later)->addPrintable($out);
         $this->assertSame([['label' => 'Small', 'printables' => [$out]]], $this->extensionNamingLevels(['small' => 'Small'])->printablesByKind($book));
     }
@@ -88,8 +88,8 @@ class BookSectionsExtensionTest extends TestCase
     // A level captions documents only if it holds one, in the order the site names them whatever the order of the rows
     public function testThePrintablesAreGroupedInTheOrderTheSiteNamesItsLevels(): void
     {
-        $big = new BookPrintable()->setKind('big');
-        $small = new BookPrintable()->setKind('small');
+        $big = new BookPrintable()->setName('item.pdf')->setKind('big');
+        $small = new BookPrintable()->setName('item.pdf')->setKind('small');
         $book = new Book()->addPrintable($big)->addPrintable($small);
 
         $groups = $this->extensionNamingLevels(['small' => 'Small', 'empty' => 'Empty', 'big' => 'Big'])->printablesByKind($book);
@@ -100,7 +100,7 @@ class BookSectionsExtensionTest extends TestCase
     // A level taken out of the vocabulary must not hide what was uploaded under it, and a site naming none gets one group under no label
     public function testADocumentUnderNoLevelTheSiteStillNamesStaysPrinted(): void
     {
-        $orphan = new BookPrintable()->setKind('gone');
+        $orphan = new BookPrintable()->setName('item.pdf')->setKind('gone');
         $book = new Book()->addPrintable($orphan);
 
         $this->assertSame([['label' => '', 'printables' => [$orphan]]], $this->extensionNamingLevels(['small' => 'Small'])->printablesByKind($book));
@@ -439,7 +439,7 @@ class BookSectionsExtensionTest extends TestCase
     public function testASectionAProviderAddsComesAfterTheOneItNames(): void
     {
         $book = new Book()->setPublished(new \DateTimeImmutable('-1 day'));
-        $book->addPrintable(new BookPrintable());
+        $book->addPrintable(new BookPrintable()->setName('item.pdf'));
         $added = new PageSection('item-1', 'Item 1', 'item-1.html.twig', ['items' => [1]], after: 'printables', anchor: 'item-anchor', cacheable: true);
 
         $sections = $this->extensionAdding([$added])->book($book);

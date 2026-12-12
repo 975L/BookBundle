@@ -92,6 +92,11 @@ class BookCrudController extends AbstractCrudController
     public const string DUPLICATE_CSRF_TOKEN = 'book_book_duplicate';
     public const string PUBLISH_VERSION_CSRF_TOKEN = 'book_book_publish_version';
 
+    // The fixed ids of the form tabs, the same in every locale so the guided tours and links can point at them - shared by StripCrudController for the tabs both screens hold
+    public const string TAB_INFORMATIONS = 'tab-informations';
+    public const string TAB_PAGE = 'tab-page';
+    public const string TAB_BLOCKS = 'tab-blocks';
+
     // What the shared screen of the trash, of the exports and of the copy needs to name this very family (see Trait\TrashableCrudTrait)
     private const string DISPLAY_ROUTE = 'book_display';
     private const string EXPORT_TABLE = 'book_book';
@@ -165,6 +170,7 @@ class BookCrudController extends AbstractCrudController
         return [
             // Informations
             FormField::addTab(t('label.informations', [], 'book'))
+                ->setTabId(self::TAB_INFORMATIONS)
                 ->hideOnIndex(),
             IntegerField::new('number')
                 ->setLabel(t('label.number', [], 'book'))
@@ -297,6 +303,7 @@ class BookCrudController extends AbstractCrudController
     {
         return [
             FormField::addTab(t('label.page', [], 'book'))
+                ->setTabId(self::TAB_PAGE)
                 ->hideOnIndex(),
             // Header - three fields rather than one collection asking which of the three a file is: the field it is dropped on is what says so (see Book::addCover() and its two siblings). Each holds one image only, hence allowAdd() closed as soon as it is there (see isEmpty()): a book has one cover, and "Add an item" under the one already laid invited a second nothing would have shown
             FormField::addFieldset(t('label.hero', [], 'book'))
@@ -486,6 +493,7 @@ class BookCrudController extends AbstractCrudController
     {
         return [
             FormField::addTab(t('label.blocks', [], 'book'))
+                ->setTabId(self::TAB_BLOCKS)
                 ->hideOnIndex(),
             CollectionField::new('blocks')
                 ->setLabel(false)

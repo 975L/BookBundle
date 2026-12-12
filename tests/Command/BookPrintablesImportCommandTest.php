@@ -46,7 +46,7 @@ class BookPrintablesImportCommandTest extends TestCase
     }
 
     /** @param array<string, mixed> $manifest */
-    private function import(array $manifest, bool $dryRun = false): CommandTester
+    private function import(array $manifest, bool $dryRun = false, ?EntityManagerInterface $em = null): CommandTester
     {
         file_put_contents($this->directory . '/lot/manifest.json', json_encode($manifest));
 
@@ -56,7 +56,7 @@ class BookPrintablesImportCommandTest extends TestCase
         $provider = $this->createStub(BookCustomizationProviderInterface::class);
         $provider->method('getPrintableKinds')->willReturn(['small' => 'item-1', 'big' => 'item-2']);
 
-        $command = new BookPrintablesImportCommand($this->createStub(EntityManagerInterface::class), $repository, new BookCustomizationRegistry([$provider], $this->createStub(TranslatorInterface::class)), $this->directory);
+        $command = new BookPrintablesImportCommand($em ?? $this->createStub(EntityManagerInterface::class), $repository, new BookCustomizationRegistry([$provider], $this->createStub(TranslatorInterface::class)), $this->directory);
         $tester = new CommandTester($command);
         $tester->execute(['manifest' => $this->directory . '/lot/manifest.json', '--dry-run' => $dryRun]);
 
@@ -86,6 +86,15 @@ class BookPrintablesImportCommandTest extends TestCase
         $this->assertSame('item-1', $printable->getTitle());
         $this->assertSame('small', $printable->getKind());
         $this->assertSame('2027-01-13', $printable->getPublishedOn()?->format('Y-m-d'));
+    }
+
+    // Vich uploads a new row on prePersist, fired by persist() itself: a document persisted before its file is set lands without it
+    public function testANewDocumentHoldsItsFileWhenPersisted(): void
+    {
+        $em = $this->createMock(EntityManagerInterface::class);
+        $em->expects($this->once())->method('persist')->with($this->callback(static fn (BookPrintable $printable): bool => $printable->getFile() instanceof ReplacingFile));
+
+        $this->import(['printables' => [['book' => 1, 'file' => 'Petits-Coloriages.pdf', 'kind' => 'small']]], false, $em);
     }
 
     // Run again, the document is known by its stored bytes: nothing uploaded, the day it carries kept when the manifest names none

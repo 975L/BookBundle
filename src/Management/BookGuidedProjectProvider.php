@@ -33,8 +33,14 @@ class BookGuidedProjectProvider implements GuidedProjectProviderInterface
     // The edition the user unfolded among those already saved, which EasyAdmin prints folded
     private const string EDITION_OPEN = '[data-book-editions] .accordion-collapse.show';
 
-    // The reader block just added: the last row of the open pane holding an "_data_autoAdvance", which is that kind's own field (see bookReaderProject())
-    private const string READER_ROW = '.tab-pane.active .field-collection-item:has([id$="_data_autoAdvance"]):last-child';
+    // The tab links and the blocks pane, by the fixed ids the screens give their tabs (see BookCrudController and StripCrudController), EasyAdmin prefixing a tab link's id with "tablist-"
+    private const string PAGE_TAB = '#tablist-' . BookCrudController::TAB_PAGE;
+    private const string BLOCKS_TAB = '#tablist-' . BookCrudController::TAB_BLOCKS;
+    private const string STRIP_MEDIA_TAB = '#tablist-' . StripCrudController::TAB_MEDIA;
+    private const string BLOCKS_PANE = '#' . BookCrudController::TAB_BLOCKS;
+
+    // The reader block just added: the last row of the blocks pane holding an "_data_autoAdvance", which is that kind's own field (see bookReaderProject())
+    private const string READER_ROW = self::BLOCKS_PANE . ' .field-collection-item:has([id$="_data_autoAdvance"]):last-child';
 
     public function __construct(
         private readonly AdminUrlGeneratorInterface $adminUrlGenerator,
@@ -404,7 +410,7 @@ class BookGuidedProjectProvider implements GuidedProjectProviderInterface
                 'label' => 'label.guided_step_book_creation_page_tab',
                 'description' => 'description.guided_step_book_creation_page_tab',
                 'narration' => 'narration.guided_step_book_creation_page_tab',
-                'highlight' => '.form-tabs-tablist .nav-item:nth-child(2) .nav-link',
+                'highlight' => self::PAGE_TAB,
             ],
             [
                 // The editions are edited right here: a collection prints no field id, so the row's own marker is what the tour points at (see BookCrudController)
@@ -458,7 +464,7 @@ class BookGuidedProjectProvider implements GuidedProjectProviderInterface
                     'label' => 'label.guided_step_book_media_move_tab',
                     'description' => 'description.guided_step_book_media_move_tab',
                     'narration' => 'narration.guided_step_book_media_move_tab',
-                    'highlight' => '.form-tabs-tablist .nav-item:nth-child(2) .nav-link',
+                    'highlight' => self::PAGE_TAB,
                 ],
                 [
                     'label' => 'label.guided_step_book_media_move_pages',
@@ -506,19 +512,19 @@ class BookGuidedProjectProvider implements GuidedProjectProviderInterface
                     'highlight' => '.action-edit',
                 ],
                 [
-                    // The last tab of the form, whatever the tabs before it
+                    // The blocks tab of the form
                     'label' => 'label.guided_step_book_composition_tab',
                     'description' => 'description.guided_step_book_composition_tab',
                     'narration' => 'narration.guided_step_book_composition_tab',
-                    'highlight' => '.form-tabs-tablist .nav-item:last-child .nav-link',
+                    'highlight' => self::BLOCKS_TAB,
                 ],
                 [
                     // The collection's add button in the active pane, adding a row opening the palette the step after this one points into (see UiBundle's block-collection.js)
                     'label' => 'label.guided_step_book_composition_add',
                     'description' => 'description.guided_step_book_composition_add',
                     'narration' => 'narration.guided_step_book_composition_add',
-                    // Scoped to the tab the step before it opens: a book form carries three block collections, one per tab, and the first of them - the one an unscoped selector finds - sits on a tab nobody is looking at. Named by the pane Bootstrap marks active rather than by its id, which EasyAdmin slugs from the translated label - "tab-blocs" in French, "tab-blocks" in English, "tab-bloques" in Spanish. The add button of a block's own medias, rendered inside its row and so before the collection's own, is left out
-                    'highlight' => '.tab-pane.active .field-collection-add-button:not(.field-collection-item .field-collection-add-button)',
+                    // Scoped to the blocks pane the step before it opens: a book form carries three block collections, one per tab, and the first of them - the one an unscoped selector finds - sits on a tab nobody is looking at. The add button of a block's own medias, rendered inside its row and so before the collection's own, is left out
+                    'highlight' => self::BLOCKS_PANE . ' .field-collection-add-button:not(.field-collection-item .field-collection-add-button)',
                 ],
                 [
                     // The silhouette of one listing kind in the palette, each tile carrying the kind it stands for (see UiBundle's block-picker.js). "book_books" stands for all of them, which read the same way
@@ -532,7 +538,7 @@ class BookGuidedProjectProvider implements GuidedProjectProviderInterface
                     'label' => 'label.guided_step_book_composition_heading',
                     'description' => 'description.guided_step_book_composition_heading',
                     'narration' => 'narration.guided_step_book_composition_heading',
-                    'highlight' => '.tab-pane.active .field-collection-item:has([id$="_data_random"]):last-child [id$="_data_title"]',
+                    'highlight' => self::BLOCKS_PANE . ' .field-collection-item:has([id$="_data_random"]):last-child [id$="_data_title"]',
                 ],
                 [
                     'label' => 'label.guided_step_book_composition_save',
@@ -575,7 +581,7 @@ class BookGuidedProjectProvider implements GuidedProjectProviderInterface
                     'label' => 'label.guided_step_book_printables_tab',
                     'description' => 'description.guided_step_book_printables_tab',
                     'narration' => 'narration.guided_step_book_printables_tab',
-                    'highlight' => '.form-tabs-tablist .nav-item:nth-child(2) .nav-link',
+                    'highlight' => self::PAGE_TAB,
                 ],
                 [
                     'label' => 'label.guided_step_book_printables_list',
@@ -619,7 +625,7 @@ class BookGuidedProjectProvider implements GuidedProjectProviderInterface
                     'label' => 'label.guided_step_book_printables_tab',
                     'description' => 'description.guided_step_book_printables_tab',
                     'narration' => 'narration.guided_step_book_printables_tab',
-                    'highlight' => '.form-tabs-tablist .nav-item:nth-child(2) .nav-link',
+                    'highlight' => self::PAGE_TAB,
                 ],
                 [
                     'label' => 'label.guided_step_book_colorings_list',
@@ -670,7 +676,7 @@ class BookGuidedProjectProvider implements GuidedProjectProviderInterface
                     'label' => 'label.guided_step_book_listen_tab',
                     'description' => 'description.guided_step_book_listen_tab',
                     'narration' => 'narration.guided_step_book_listen_tab',
-                    'highlight' => '.form-tabs-tablist .nav-item:nth-child(2) .nav-link',
+                    'highlight' => self::PAGE_TAB,
                 ],
                 [
                     'label' => 'label.guided_step_book_listen_pages',
@@ -732,7 +738,7 @@ class BookGuidedProjectProvider implements GuidedProjectProviderInterface
                     'label' => 'label.guided_step_book_video_tab',
                     'description' => 'description.guided_step_book_video_tab',
                     'narration' => 'narration.guided_step_book_video_tab',
-                    'highlight' => '.form-tabs-tablist .nav-item:nth-child(2) .nav-link',
+                    'highlight' => self::PAGE_TAB,
                 ],
                 [
                     'label' => 'label.guided_step_book_video_add',
@@ -785,18 +791,18 @@ class BookGuidedProjectProvider implements GuidedProjectProviderInterface
                     'highlight' => '.action-edit',
                 ],
                 [
-                    // The last tab of the form, whatever the tabs before it
+                    // The blocks tab of the form
                     'label' => 'label.guided_step_book_reader_tab',
                     'description' => 'description.guided_step_book_reader_tab',
                     'narration' => 'narration.guided_step_book_reader_tab',
-                    'highlight' => '.form-tabs-tablist .nav-item:last-child .nav-link',
+                    'highlight' => self::BLOCKS_TAB,
                 ],
                 [
                     // The collection's add button in the active pane, adding a row opening the palette the step after this one points into (see UiBundle's block-collection.js)
                     'label' => 'label.guided_step_book_reader_add',
                     'description' => 'description.guided_step_book_reader_add',
                     'narration' => 'narration.guided_step_book_reader_add',
-                    'highlight' => '.tab-pane.active .field-collection-add-button:not(.field-collection-item .field-collection-add-button)',
+                    'highlight' => self::BLOCKS_PANE . ' .field-collection-add-button:not(.field-collection-item .field-collection-add-button)',
                 ],
                 [
                     // The silhouette of the kind in the palette, each tile carrying the kind it stands for (see UiBundle's block-picker.js)
@@ -1084,7 +1090,7 @@ class BookGuidedProjectProvider implements GuidedProjectProviderInterface
                     'label' => 'label.guided_step_book_strip_creation_media_tab',
                     'description' => 'description.guided_step_book_strip_creation_media_tab',
                     'narration' => 'narration.guided_step_book_strip_creation_media_tab',
-                    'highlight' => '.form-tabs-tablist .nav-item:nth-child(2) .nav-link',
+                    'highlight' => self::STRIP_MEDIA_TAB,
                 ],
                 [
                     'label' => 'label.guided_step_book_strip_creation_medias',
@@ -1185,7 +1191,7 @@ class BookGuidedProjectProvider implements GuidedProjectProviderInterface
                     'label' => 'label.guided_step_book_version_publication_page_tab',
                     'description' => 'description.guided_step_book_version_publication_page_tab',
                     'narration' => 'narration.guided_step_book_version_publication_page_tab',
-                    'highlight' => '.form-tabs-tablist .nav-item:nth-child(2) .nav-link',
+                    'highlight' => self::PAGE_TAB,
                 ],
                 [
                     // The editions left with the twin, so the book that stays is waiting for the new one
@@ -1446,7 +1452,7 @@ class BookGuidedProjectProvider implements GuidedProjectProviderInterface
                     'label' => 'label.guided_step_book_edition_sale_tab',
                     'description' => 'description.guided_step_book_edition_sale_tab',
                     'narration' => 'narration.guided_step_book_edition_sale_tab',
-                    'highlight' => '.form-tabs-tablist .nav-item:nth-child(2) .nav-link',
+                    'highlight' => self::PAGE_TAB,
                 ],
                 [
                     // The editions are printed folded: the user unfolds the one to sell by its title
@@ -1516,7 +1522,7 @@ class BookGuidedProjectProvider implements GuidedProjectProviderInterface
                     'label' => 'label.guided_step_book_edition_withdrawal_tab',
                     'description' => 'description.guided_step_book_edition_withdrawal_tab',
                     'narration' => 'narration.guided_step_book_edition_withdrawal_tab',
-                    'highlight' => '.form-tabs-tablist .nav-item:nth-child(2) .nav-link',
+                    'highlight' => self::PAGE_TAB,
                 ],
                 [
                     'label' => 'label.guided_step_book_edition_withdrawal_unfold',

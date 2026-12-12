@@ -888,11 +888,11 @@ class Book implements HasBlocksInterface, TrashableInterface, \Stringable
         return $this->printables;
     }
 
-    // The documents a reader may print today, those dated ahead left out until their day
+    // The documents a reader may print today, those dated ahead left out until their day and a row saved without its file never offered, having nothing to link to
     /** @return list<BookPrintable> */
     public function getPublishedPrintables(): array
     {
-        return array_values($this->printables->filter(static fn (BookPrintable $printable): bool => $printable->isPublished())->toArray());
+        return array_values($this->printables->filter(static fn (BookPrintable $printable): bool => null !== $printable->getName() && $printable->isPublished())->toArray());
     }
 
     public function addPrintable(BookPrintable $printable): static

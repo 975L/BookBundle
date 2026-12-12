@@ -76,13 +76,21 @@ class BookPrintableTest extends TestCase
     // The book's page and the listing read only what is out today, in the order the book holds them
     public function testTheBookOffersOnlyItsPublishedDocuments(): void
     {
-        $out = new BookPrintable();
-        $later = new BookPrintable()->setPublishedOn(new \DateTimeImmutable('+7 days'));
-        $today = new BookPrintable()->setPublishedOn(new \DateTimeImmutable('today'));
+        $out = new BookPrintable()->setName('item-1.pdf');
+        $later = new BookPrintable()->setName('item-2.pdf')->setPublishedOn(new \DateTimeImmutable('+7 days'));
+        $today = new BookPrintable()->setName('item-3.pdf')->setPublishedOn(new \DateTimeImmutable('today'));
         $book = new Book()->addPrintable($out)->addPrintable($later)->addPrintable($today);
 
         $this->assertSame([$out, $today], $book->getPublishedPrintables());
         $this->assertSame([], new Book()->addPrintable($later)->getPublishedPrintables());
+    }
+
+    // A row saved without its file has nothing to link to, and asking asset() for a null name breaks the whole page
+    public function testADocumentWithoutItsFileIsNotOffered(): void
+    {
+        $book = new Book()->addPrintable(new BookPrintable());
+
+        $this->assertSame([], $book->getPublishedPrintables());
     }
 
     // Under a directory of their own, the slug naming the book the way every other file a book owns does

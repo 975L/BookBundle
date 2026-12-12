@@ -1,5 +1,14 @@
 # Changelog
 
+## v2.49.1
+
+Documents to print imported with their file
+
+- `c975l:book:printables:import` sets a new document's file before persisting it, Vich uploading on prePersist (12/12/2026)
+- `Book::getPublishedPrintables()` and the `book_printables` block skip a document saved without its file, which broke the book's page (12/12/2026)
+- The book and strip form tabs carry fixed ids (`BookCrudController::TAB_*`, `StripCrudController::TAB_MEDIA`), the guided tours pointing at them by id rather than by position (12/12/2026)
+- `easycorp/easyadmin-bundle` ^5.11 required (12/12/2026)
+
 ## v2.49.0
 
 Files of a version still to come sent to Google Play ahead of its day

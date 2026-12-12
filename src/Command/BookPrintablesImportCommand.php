@@ -95,14 +95,21 @@ class BookPrintablesImportCommand extends AbstractBookManifestImportCommand
     // Created at the end of its book's documents, or given the new file in place of the old one (none to upload for a document already holding its bytes), then whatever the entry names: a key left out keeps what a document already carries, its day possibly still ahead
     private function write(Book $book, ?BookPrintable $printable, ?string $upload, ?string $kind, ?string $title, ?\DateTimeImmutable $publishedOn): BookPrintable
     {
-        if (null === $printable) {
+        $created = null === $printable;
+        if ($created) {
             $printable = new BookPrintable()->setPosition($book->getPrintables()->count() + 1);
             $book->addPrintable($printable);
-            $this->em->persist($printable);
         }
+
+        // The file set before persist(): Vich uploads a new row on prePersist, which persist() itself fires, so a row persisted first was written without its file
         if (null !== $upload) {
             $printable->setFile(new ReplacingFile($upload, true, false, false));
         }
+
+        if ($created) {
+            $this->em->persist($printable);
+        }
+
         $printable
             ->setTitle($title ?? $printable->getTitle())
             ->setKind($kind ?? $printable->getKind())
