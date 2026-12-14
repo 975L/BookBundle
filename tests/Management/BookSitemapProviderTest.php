@@ -52,6 +52,7 @@ class BookSitemapProviderTest extends TestCase
         array $prefixes = [],
         array $locales = ['fr'],
         array $stripLocales = ['fr'],
+        bool $stripsIndexFilled = true,
     ): BookSitemapProvider {
         $configService = $this->createStub(ConfigServiceInterface::class);
         $configService->method('get')->willReturn($siteUrl);
@@ -61,6 +62,8 @@ class BookSitemapProviderTest extends TestCase
         $bookService->method('findAllOnline')->willReturn($books);
         $serieService = $this->createStub(SerieServiceInterface::class);
         $serieService->method('findAll')->willReturn($series);
+        // What the strips index lists (see StripController::index())
+        $serieService->method('findWithStrips')->willReturn($stripsIndexFilled ? [$this->serie()] : []);
         $stripService = $this->createStub(StripServiceInterface::class);
         $stripService->method('findAllPublished')->willReturn($strips);
         // Only the people a shown book or serie still credits, which is what the index lists too (see ContributorRepository::findCredited())
@@ -145,8 +148,8 @@ class BookSitemapProviderTest extends TestCase
         $this->assertSame('book', $this->createProvider()->getSitemapName());
     }
 
-    // The four listing pages open the sitemap, even with nothing published yet - each is a real page of the site
-    public function testGetUrlsAlwaysDeclaresTheFourIndexes(): void
+    // The four listing pages open the sitemap, the strips one as soon as it lists a serie
+    public function testGetUrlsDeclaresTheFourIndexes(): void
     {
         $urls = $this->createProvider()->getUrls();
 
@@ -155,6 +158,16 @@ class BookSitemapProviderTest extends TestCase
             array_column($urls, 'loc')
         );
         $this->assertSame(['label.books', 'label.series', 'label.strips_series', 'label.contributors'], array_column($urls, 'title'));
+    }
+
+    // A strips index listing no serie is an empty page: out of the sitemap in every language, a planche told by no serie keeping its own entry
+    public function testGetUrlsLeavesOutAStripsIndexListingNothing(): void
+    {
+        $locs = array_column($this->createProvider(strips: [$this->strip()], locales: ['fr', 'en'], stripsIndexFilled: false)->getUrls(), 'loc');
+
+        $this->assertNotContains('https://example.com/strips', $locs);
+        $this->assertNotContains('https://example.com/en/strips', $locs);
+        $this->assertContains('https://example.com/strip/planche-1', $locs);
     }
 
     // A published book is declared under its own route, with its modification date as lastmod

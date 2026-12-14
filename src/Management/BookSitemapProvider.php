@@ -164,8 +164,8 @@ class BookSitemapProvider implements SitemapProviderInterface
 
     private function getStripUrls(): array
     {
-        // The index lists the series telling the planches, the entries below being the planches themselves (see StripController::index())
-        $urls = $this->getIndexUrls('strip_index', 'label.strips_series');
+        // The index lists the series telling the planches, the entries below being the planches themselves (see StripController::index()) - left out while it lists none, an empty page having nothing to be indexed for
+        $urls = [] === $this->serieService->findWithStrips() ? [] : $this->getIndexUrls('strip_index', 'label.strips_series');
 
         foreach ($this->stripService->findAllPublished() as $strip) {
             $parameters = ['slug' => $strip->getSlug()];

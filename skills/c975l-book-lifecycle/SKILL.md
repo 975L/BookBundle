@@ -124,7 +124,7 @@ The back office writes them on a language screen, the row's own edit screen open
 | `BookCategoryRepository::findAll()` | the public listing of categories — trash and rows set aside both dropped |
 | `BookCategoryRepository::findWithBooks()`, `SerieRepository::findWithBooks()` | the ones holding at least one book the catalog actually lists, the publication date included — an empty one, or one holding only titles still to come, would head a page with nothing under it |
 | `BookRepository::findPublishedByCategory()` | the catalog cut down to one category, every rule of `findAllPublished()` kept, and nothing at all for a category set aside |
-| `SerieRepository::findWithStrips()` | the series holding at least one planche out today — one whose planches are all to come leads to an empty list |
+| `SerieRepository::findWithStrips()` | the series holding at least one planche out today — the strips index and the sitemap, which leaves that index out while it lists none; one whose planches are all to come leads to an empty list |
 | `SerieRepository::findOneBySlugWithSortedBooks()`, `ContributorRepository::findOneBySlugWithWorks()` | the row whatever its state, its collections joined **whole**: the page reads `Serie::getShownBooks()`, `Contributor::getBooks()` and `getSeries()`, which leave out the trash, what is set aside and what a newer version replaced — a join filtering a collection would leave it holding part of its rows for the rest of the request |
 | `ContributorRepository::findOneByName()` | never someone in the trash: an import would credit them on a book, their page would answer 410, and the foreign key would refuse to remove them for good |
 

@@ -1141,7 +1141,7 @@ carrying SMIL files is taken as read aloud and preferred. What cannot be matched
 
 ### Sitemap
 
-The urls are declared by `BookSitemapProvider` (ConfigBundle's `SitemapProviderInterface`): index pages plus individual entries for all published books, all series, all published strips and every person the catalog credits. Nothing to register — the provider is picked up automatically.
+The urls are declared by `BookSitemapProvider` (ConfigBundle's `SitemapProviderInterface`): index pages plus individual entries for all published books, all series, all published strips and every person the catalog credits. The strips index is declared only once a serie telling published strips is listed on it. Nothing to register — the provider is picked up automatically.
 
 A row [set aside](#setting-a-row-aside) is declared by none of them: the provider reads the same repository methods the front does, so the switch takes the url out of the file at the command's next run.
 

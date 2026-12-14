@@ -1,5 +1,11 @@
 # Changelog
 
+## v2.49.2
+
+Strips index left out of the sitemap while it lists no serie
+
+- `BookSitemapProvider` declares the strips index only once a serie telling published strips is listed on it (14/12/2026)
+
 ## v2.49.1
 
 Documents to print imported with their file
