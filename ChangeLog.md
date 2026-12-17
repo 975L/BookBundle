@@ -1,5 +1,11 @@
 # Changelog
 
+## v2.50.1
+
+Book index test comment no longer naming the replaced version
+
+- `BookIndexQueryTest` comment no longer says Doctrine reads the replaced version with the books (17/12/2026)
+
 ## v2.50.0
 
 Slug indexes, lazy replaced version, Apple Books delivery by Transporter

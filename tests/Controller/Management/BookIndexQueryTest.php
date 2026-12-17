@@ -26,7 +26,7 @@ use Symfony\Component\DependencyInjection\Container;
 use Symfony\Component\HttpFoundation\Request;
 use Symfony\Component\HttpFoundation\RequestStack;
 
-// The index draws each book's serie, translation, author and illustrator, and Doctrine reads the version it replaces: all come with the books, the trash still left out
+// The index draws each book's serie, translation, author and illustrator: all come with the books, the trash still left out
 class BookIndexQueryTest extends TestCase
 {
     public function testTheIndexReadsWhatItShowsWithTheBooks(): void
