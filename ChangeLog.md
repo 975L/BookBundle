@@ -1,5 +1,15 @@
 # Changelog
 
+## v2.51.0
+
+Previous version withdrawn everywhere on the new one's day, new version no longer rewriting the twin's editions
+
+- `"withdrawPrevious": true` in a book manifest sets the previous version aside out of print (`BookVersionPublisher::setAside()` `$withdraw`) (17/12/2026)
+- An edition out of print is no longer sold in the shop, stays in the ONIX feed as out of print once replaced, hands no file to Google Play and is taken off sale on Apple Books (`AppleBooksTransporter::withdrawalPackage()`) (17/12/2026)
+- Going out of print clears `appleDeliveredAt`, Apple Books being told once (17/12/2026)
+- A new version published from a manifest no longer rewrites the editions just moved to the twin (`setAside()` reads the book again, `Book::getEdition()` skips another book's edition) (17/12/2026)
+- Guided project *Take an edition off sale* telling the shop and Apple Books withdraw it too (17/12/2026)
+
 ## v2.50.1
 
 Book index test comment no longer naming the replaced version

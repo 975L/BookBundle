@@ -19,7 +19,7 @@ use Doctrine\ORM\EntityManagerInterface;
 use Symfony\Component\DependencyInjection\Attribute\Autowire;
 use Symfony\Component\Filesystem\Filesystem;
 
-// What Apple Books is sent (see AppleBooksDeliverCommand): the ebooks ticked "Apple", each again once one of its files changes. A book Apple has - found by its Apple Books link, or named by Apple when the ISBN is already taken - gets its files; one it has not is created from the ONIX's record, under its ISBN
+// What Apple Books is sent (see AppleBooksDeliverCommand): the ebooks ticked "Apple", each again once one of its files changes. A book Apple has - found by its Apple Books link, or named by Apple when the ISBN is already taken - gets its files; one it has not is created from the ONIX's record, under its ISBN. One gone out of print is taken off sale there, once
 class AppleBooksDelivery
 {
     // The files Apple takes, a change to another one sending nothing
@@ -57,12 +57,18 @@ class AppleBooksDelivery
         return $pending;
     }
 
-    // One of the editions pending() lists
+    // One of the editions pending() lists - one out of print only when Apple holds it, under a known vendor id, and has not been told yet
     private function isPending(BookEdition $edition, ?string $isbn, bool $force): bool
     {
-        return self::sent($edition) && null !== $this->package->path($edition, BookEditionFileKind::Epub)
-            && (null === $isbn || $isbn === preg_replace('/\D/', '', (string) $edition->getIsbn()))
-            && ($force || self::changed($edition));
+        if (!self::sent($edition) || (null !== $isbn && $isbn !== preg_replace('/\D/', '', (string) $edition->getIsbn()))) {
+            return false;
+        }
+
+        if ($edition->isOutOfPrint()) {
+            return null !== $edition->getAppleVendorId() && ($force || null === $edition->getAppleDeliveredAt());
+        }
+
+        return null !== $this->package->path($edition, BookEditionFileKind::Epub) && ($force || self::changed($edition));
     }
 
     // Ticked "Apple" and a digital book, Apple taking no other here
@@ -89,11 +95,14 @@ class AppleBooksDelivery
         return false;
     }
 
-    // Sends the edition - only has Apple check it with $verify - and tells what was done, "created" or "updated", and under which vendor id; throws what Apple refused. A read-aloud EPUB waits for its sample, Apple selling none without it
+    // Sends the edition - only has Apple check it with $verify - and tells what was done, "created", "updated" or "withdrawn", and under which vendor id; throws what Apple refused. A read-aloud EPUB waits for its sample, Apple selling none without it
     /** @return array{action: string, vendorId: string} */
     public function deliver(BookEdition $edition, bool $verify = false): array
     {
         $isbn = preg_replace('/\D/', '', (string) $edition->getIsbn()) ?? '';
+        if ($edition->isOutOfPrint()) {
+            return $this->withdraw($edition, $isbn, $verify);
+        }
         if (true === $edition->getFileOf(BookEditionFileKind::Epub)?->isReadAloud() && null === $this->package->path($edition, BookEditionFileKind::EpubSample)) {
             throw new \RuntimeException('The read-aloud EPUB of ' . $isbn . ' has no sample, which Apple requires.');
         }
@@ -123,6 +132,27 @@ class AppleBooksDelivery
             }
 
             return ['action' => $created ? 'created' : 'updated', 'vendorId' => $vendorId ?? $isbn];
+        } finally {
+            $filesystem->remove($directory);
+        }
+    }
+
+    // Takes an edition out of print off sale on Apple Books, in every country, under the vendor id it is filed under
+    /** @return array{action: string, vendorId: string} */
+    private function withdraw(BookEdition $edition, string $isbn, bool $verify): array
+    {
+        $vendorId = $edition->getAppleVendorId() ?? throw new \RuntimeException('The edition ' . $isbn . ' out of print has no Apple vendor id to take off sale.');
+        $directory = $this->cacheDir . '/book-apple/' . $isbn;
+        $filesystem = new Filesystem();
+        $filesystem->remove($directory);
+        try {
+            $this->transporter->send($this->transporter->withdrawalPackage($vendorId, $directory), $verify);
+            if (!$verify) {
+                $edition->setAppleDeliveredAt(new \DateTimeImmutable());
+                $this->em->flush();
+            }
+
+            return ['action' => 'withdrawn', 'vendorId' => $vendorId];
         } finally {
             $filesystem->remove($directory);
         }

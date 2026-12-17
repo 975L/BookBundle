@@ -95,6 +95,15 @@ class GooglePlayFeedTest extends TestCase
         $this->assertSame(['9782488750011.epub'], array_keys($this->feed()->ebooks()));
     }
 
+    // An edition out of print hands over no file, the ONIX alone telling Google to stop selling it
+    public function testAnEditionOutOfPrintHandsOverNoFile(): void
+    {
+        $book = $this->book();
+        $book->getEditions()->first()->setOutOfPrint(true);
+
+        $this->assertSame([], $this->feed([$book])->ebooks());
+    }
+
     // Google takes no PNG nor WebP: the cover is handed over as a JPEG made once in the cache directory
     public function testACoverInAnotherFormatIsServedAsAJpeg(): void
     {

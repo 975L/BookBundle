@@ -56,7 +56,8 @@ class BookShopPublisher
         for ($version = $latest; null !== $version; $version = $version->getPreviousVersion()) {
             $firstOut = $version->getPublished() ?? $firstOut;
             foreach ($version->getEditions() as $edition) {
-                if ($edition->hasChannel(BookChannel::Shop)) {
+                // An edition out of print is no longer sold, its items set aside by the shop
+                if ($edition->hasChannel(BookChannel::Shop) && !$edition->isOutOfPrint()) {
                     $sold = true;
                     $items = [...$items, ...$this->items($edition, $version !== $latest)];
                 }

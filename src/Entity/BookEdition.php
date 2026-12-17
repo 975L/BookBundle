@@ -72,7 +72,7 @@ class BookEdition implements \Stringable
     #[ORM\Column(type: Types::JSON, options: ['default' => '[]'])]
     private array $channels = [];
 
-    // An edition no longer sold, the publisher printing or producing it no more - what the ONIX feed tells the stores, which keep the record without selling it
+    // An edition no longer sold, the publisher printing or producing it no more - what the ONIX feed tells the stores, which keep the record without selling it, the shop sets its files aside and Apple Books takes it off sale
     #[ORM\Column(options: ['default' => false])]
     private bool $outOfPrint = false;
 
@@ -265,6 +265,10 @@ class BookEdition implements \Stringable
 
     public function setOutOfPrint(bool $outOfPrint): static
     {
+        // Going out of print is something Apple has to be told, the delivery taking it off sale there (see AppleBooksDelivery)
+        if ($outOfPrint && !$this->outOfPrint) {
+            $this->appleDeliveredAt = null;
+        }
         $this->outOfPrint = $outOfPrint;
 
         return $this;

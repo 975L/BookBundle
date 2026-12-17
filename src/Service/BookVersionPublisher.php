@@ -38,10 +38,10 @@ class BookVersionPublisher
     ) {
     }
 
-    // Sets aside what the book published so far, in one transaction: a twin is born under the book's title and the suffix given, takes the released editions and the pages of the text as it came out, and names the book as the version replacing it; the book keeps its address and starts again with editions to fill. Its title is returned
-    public function setAside(Book $book, string $suffix): string
+    // Sets aside what the book published so far, in one transaction: a twin is born under the book's title and the suffix given, takes the released editions and the pages of the text as it came out, and names the book as the version replacing it; the book keeps its address and starts again with editions to fill. With $withdraw the twin's editions go out of print, taken off sale everywhere the catalog sends them. Its title is returned
+    public function setAside(Book $book, string $suffix, bool $withdraw = false): string
     {
-        return $this->entityManager->wrapInTransaction(function () use ($book, $suffix): string {
+        return $this->entityManager->wrapInTransaction(function () use ($book, $suffix, $withdraw): string {
             // The version already set aside, read before the twin is born: the twin takes its place beside the book, and it hangs behind the twin - a third version chains onto the second (see Book::$newerVersion)
             $chained = $book->getPreviousVersion();
 
@@ -62,11 +62,17 @@ class BookVersionPublisher
             // Read first, moved after: moveEdition() detaches each edition from the book, and the collection would change under the loop
             foreach ($book->getEditions()->toArray() as $edition) {
                 $this->moveEdition($edition, $previous);
+                if ($withdraw) {
+                    $edition->setOutOfPrint(true);
+                }
             }
 
             // And the pages of the text as it came out, which go with it, their timecodes too - they name those pages: the one staying gets its own
             $this->moveMedias($book, $previous, ['page', 'flipbook', 'cues']);
             $this->entityManager->flush();
+
+            // Read again from the database: moved on the owning side only, the editions and pages still sit in the book's collections in memory, where the new version being written would take them for its own
+            $this->entityManager->refresh($book);
 
             return $title;
         });

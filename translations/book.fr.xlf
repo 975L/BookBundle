@@ -88,7 +88,7 @@
             </trans-unit>
             <trans-unit id="UE7K7rp">
                 <source>description.guided_project_book_edition_withdrawal</source>
-                <target>Une édition qui n'est plus vendue se coche épuisée : le flux ONIX l'annonce aux librairies, qui gardent sa fiche sans la proposer à l'achat.</target>
+                <target>Une édition qui n'est plus vendue se coche épuisée : la boutique la retire, le flux ONIX l'annonce aux librairies, qui gardent sa fiche sans la proposer à l'achat, et Apple Books la retire de la vente.</target>
             </trans-unit>
             <trans-unit id="jlCH.8q">
                 <source>description.guided_project_book_export</source>
@@ -420,7 +420,7 @@
             </trans-unit>
             <trans-unit id="ywSsFKr">
                 <source>description.guided_step_book_edition_withdrawal_done</source>
-                <target>Le flux ONIX l'annonce désormais épuisée ; les librairies gardent sa fiche sans la proposer à l'achat.</target>
+                <target>La boutique la retire, le flux ONIX l'annonce désormais épuisée et Apple Books la retire de la vente cette nuit ; les librairies gardent sa fiche sans la proposer à l'achat.</target>
             </trans-unit>
             <trans-unit id="xG0xtYi">
                 <source>description.guided_step_book_edition_withdrawal_edit</source>
@@ -1712,7 +1712,7 @@
             </trans-unit>
             <trans-unit id="CgtmpOn">
                 <source>label.edition_out_of_print-help</source>
-                <target>L’édition n’est plus vendue : le flux ONIX l’annonce épuisée, les librairies gardent sa fiche sans la proposer à l’achat.</target>
+                <target>L’édition n’est plus vendue : la boutique la retire, le flux ONIX l’annonce épuisée, les librairies gardent sa fiche sans la proposer à l’achat et Apple Books la retire de la vente.</target>
             </trans-unit>
             <trans-unit id="7FRsJeY">
                 <source>label.edition_pages-help</source>

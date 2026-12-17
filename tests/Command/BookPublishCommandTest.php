@@ -48,6 +48,8 @@ class BookPublishCommandTest extends TestCase
 
     private int $setAside = 0;
 
+    private bool $withdrawn = false;
+
     private bool $inTransaction = false;
 
     /** @var array<string, Book> */
@@ -107,7 +109,7 @@ class BookPublishCommandTest extends TestCase
         $this->assertNull($book->getEdition('audio')?->getFileOf(BookEditionFileKind::CoverFront)?->getPrice());
         // The sample Apple Books asks of a read-aloud EPUB is kept beside it, never sold
         $this->assertNotNull($digital->getFileOf(BookEditionFileKind::EpubSample));
-        $this->assertNull($digital->getFileOf(BookEditionFileKind::EpubSample)?->getPrice());
+        $this->assertNull($digital->getFileOf(BookEditionFileKind::EpubSample)->getPrice());
         $this->assertStringContainsString('item-9', $tester->getDisplay());
         $this->assertStringContainsString('BOOK', $tester->getDisplay());
     }
@@ -209,6 +211,18 @@ class BookPublishCommandTest extends TestCase
         $this->assertSame(0, $this->setAside);
     }
 
+    // A manifest asking for the previous version's withdrawal sets it aside out of print, one that does not keeps it on sale
+    public function testNewVersionWithdrawsThePreviousOneWhenAsked(): void
+    {
+        $this->books['item-1'] = new Book()->setSlug('item-1')->setPublished(new \DateTimeImmutable('2020-01-01'));
+        $this->publish(['newVersion' => true, 'withdrawPrevious' => true, 'published' => new \DateTimeImmutable('today')->format('Y-m-d')]);
+        $this->assertTrue($this->withdrawn);
+
+        $this->books['item-1'] = new Book()->setSlug('item-1')->setPublished(new \DateTimeImmutable('2020-01-01'));
+        $this->publish(['newVersion' => true, 'published' => new \DateTimeImmutable('today')->format('Y-m-d')]);
+        $this->assertFalse($this->withdrawn);
+    }
+
     // A new version due today sets aside what came out, then writes the book, both in one transaction; a book never out, or asked no new version, is only brought up to date
     public function testNewVersionDueSetsAsideWhatCameOut(): void
     {
@@ -280,8 +294,9 @@ class BookPublishCommandTest extends TestCase
             $this->shopped = true;
         });
         $versions = $this->createStub(BookVersionPublisher::class);
-        $versions->method('setAside')->willReturnCallback(function (): string {
+        $versions->method('setAside')->willReturnCallback(function (Book $book, string $suffix, bool $withdraw = false): string {
             $this->setAside += $this->inTransaction ? 1 : 100;
+            $this->withdrawn = $withdraw;
 
             return 'item-1 previous';
         });

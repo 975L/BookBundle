@@ -88,7 +88,7 @@
             </trans-unit>
             <trans-unit id="UE7K7rp">
                 <source>description.guided_project_book_edition_withdrawal</source>
-                <target>An edition no longer sold is ticked out of print: the ONIX feed announces it to the bookshops, which keep its record without offering it for sale.</target>
+                <target>An edition no longer sold is ticked out of print: the shop withdraws it, the ONIX feed announces it to the bookshops, which keep its record without offering it for sale, and Apple Books takes it off sale.</target>
             </trans-unit>
             <trans-unit id="jlCH.8q">
                 <source>description.guided_project_book_export</source>
@@ -420,7 +420,7 @@
             </trans-unit>
             <trans-unit id="ywSsFKr">
                 <source>description.guided_step_book_edition_withdrawal_done</source>
-                <target>The ONIX feed now announces it out of print; the bookshops keep its record without offering it for sale.</target>
+                <target>The shop withdraws it, the ONIX feed now announces it out of print and Apple Books takes it off sale tonight; the bookshops keep its record without offering it for sale.</target>
             </trans-unit>
             <trans-unit id="xG0xtYi">
                 <source>description.guided_step_book_edition_withdrawal_edit</source>
@@ -1712,7 +1712,7 @@
             </trans-unit>
             <trans-unit id="CgtmpOn">
                 <source>label.edition_out_of_print-help</source>
-                <target>The edition is no longer sold: the ONIX feed announces it out of print, the stores keep its record without offering it for sale.</target>
+                <target>The edition is no longer sold: the shop withdraws it, the ONIX feed announces it out of print, the stores keep its record without offering it for sale and Apple Books takes it off sale.</target>
             </trans-unit>
             <trans-unit id="7FRsJeY">
                 <source>label.edition_pages-help</source>

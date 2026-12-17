@@ -88,7 +88,7 @@
             </trans-unit>
             <trans-unit id="UE7K7rp">
                 <source>description.guided_project_book_edition_withdrawal</source>
-                <target>Una edición que ya no se vende se marca agotada: el flujo ONIX lo anuncia a las librerías, que conservan su ficha sin ofrecerla a la venta.</target>
+                <target>Una edición que ya no se vende se marca agotada: la tienda la retira, el flujo ONIX la anuncia a las librerías, que conservan su ficha sin ofrecerla a la venta, y Apple Books la retira de la venta.</target>
             </trans-unit>
             <trans-unit id="jlCH.8q">
                 <source>description.guided_project_book_export</source>
@@ -420,7 +420,7 @@
             </trans-unit>
             <trans-unit id="ywSsFKr">
                 <source>description.guided_step_book_edition_withdrawal_done</source>
-                <target>El flujo ONIX la anuncia ahora agotada; las librerías conservan su ficha sin ofrecerla a la venta.</target>
+                <target>La tienda la retira, el flujo ONIX la anuncia ahora agotada y Apple Books la retira de la venta esta noche; las librerías conservan su ficha sin ofrecerla a la venta.</target>
             </trans-unit>
             <trans-unit id="xG0xtYi">
                 <source>description.guided_step_book_edition_withdrawal_edit</source>
@@ -1712,7 +1712,7 @@
             </trans-unit>
             <trans-unit id="CgtmpOn">
                 <source>label.edition_out_of_print-help</source>
-                <target>La edición ya no se vende: el flujo ONIX la anuncia agotada, las librerías conservan su ficha sin ofrecerla a la venta.</target>
+                <target>La edición ya no se vende: la tienda la retira, el flujo ONIX la anuncia agotada, las librerías conservan su ficha sin ofrecerla a la venta y Apple Books la retira de la venta.</target>
             </trans-unit>
             <trans-unit id="7FRsJeY">
                 <source>label.edition_pages-help</source>

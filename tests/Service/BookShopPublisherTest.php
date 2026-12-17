@@ -129,6 +129,18 @@ class BookShopPublisherTest extends TestCase
         $this->assertSame([], $written[0]->items);
     }
 
+    // An edition out of print is no longer sold: the product is written without its items, which the shop sets aside
+    public function testAnEditionOutOfPrintIsNoLongerSold(): void
+    {
+        $written = [];
+        $book = $this->book(1, 'new.epub', ['shop']);
+        $book->getEditions()->first()->setOutOfPrint(true);
+
+        $this->publisher($written)->publish($book);
+
+        $this->assertSame([], $written[0]->items);
+    }
+
     // The product takes the digital edition's front cover, an audiobook's square one coming first in the list notwithstanding
     public function testTheCoverIsTheDigitalEditionsOne(): void
     {

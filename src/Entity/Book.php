@@ -536,7 +536,8 @@ class Book implements HasBlocksInterface, TrashableInterface, \Stringable
     public function getEdition(string $kind): ?BookEdition
     {
         foreach ($this->editions as $edition) {
-            if ($edition->getKind() === $kind) {
+            // One gone to another book still in the collection in memory, as a version set aside leaves it (see BookVersionPublisher::moveEdition()), is no longer this one's
+            if ($edition->getKind() === $kind && $this === $edition->getBook()) {
                 return $edition;
             }
         }

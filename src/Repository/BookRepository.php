@@ -319,7 +319,7 @@ class BookRepository extends ServiceEntityRepository
         ;
     }
 
-    // What the ONIX feed announces: every current book holding an edition with an ISBN, the dated ones still to come included - a store takes preorders - and those with no date left out, being announced for no day at all. Editions, categories and medias joined in one query, the feed reading them all
+    // What the ONIX feed announces: every current book holding an edition with an ISBN, the dated ones still to come included - a store takes preorders - and those with no date left out, being announced for no day at all. A version replaced is announced only by its editions out of print, for the stores to stop selling them. Editions, categories and medias joined in one query, the feed reading them all
     /** @return Book[] */
     public function findAllForOnix(): array
     {
@@ -338,7 +338,7 @@ class BookRepository extends ServiceEntityRepository
             ->andWhere('b.isDeleted = false')
             ->andWhere('b.hidden = false')
             ->andWhere('serie IS NULL OR serie.hidden = false')
-            ->andWhere('b.newerVersion IS NULL')
+            ->andWhere('b.newerVersion IS NULL OR edition.outOfPrint = true')
             ->andWhere('b.published IS NOT NULL')
             ->andWhere("edition.isbn IS NOT NULL AND edition.isbn <> ''")
             ->orderBy('b.published', \SortDirection::Descending)

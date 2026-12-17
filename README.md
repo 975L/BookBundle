@@ -531,7 +531,7 @@ A book can be written the same way, editions and files included, through `php bi
 
 The book of that slug is brought up to date, or created under it with its serie's author and illustrator. It is saved **visible**, shown from its `published` day on, linked both ways to the book it `translates` (`Book::translates()`). Its categories and contributors are replaced when the manifest names them, one the site does not hold left out with a warning. A media or an edition file is uploaded through Vich in place of those of its kind, the others kept; an edition is found by its kind or added, a file sold at the edition's price unless it names its own, a cover never sold. A file missing, out of the manifest's folder or in an extension its kind does not take, a kind, a channel or a role the bundle does not know, a file its edition does not hold, an ISBN, a format or a currency longer than its column, a price below zero, an age over 20 characters, a slug other than lower case words joined by hyphens, a language other than `fr`, `en` or `es`, a book to translate that is not there or is the book itself, a day not written `YYYY-MM-DD` or a book of that slug in the trash refuses the whole manifest, nothing written. The book is then written into the shop as saving it in the back-office does (`BookShopPublisher`, its product coming out the day the book's first version does, showing only that day before it), the ONIX and Google Play Books feeds reading its editions' channels. The last line printed is `BOOK <id> <address>`.
 
-With `"newVersion": true`, a book already out is **replaced by a new version on its day**: until then the manifest and the files it names are kept under `var/book/versions/<slug>/` and nothing is written, the book staying online as it came out; on its day `c975l:book:publish --pending` (run nightly at 00:00 by `BookMaintenanceTaskProvider`) sets aside what came out as the versions gesture does (`BookVersionPublisher::setAside()`, the twin titled with `label.previous_version_suffix`), then writes the manifest, the book keeping its address. A manifest due today sets aside at once; a book never out, or already replaced, is only brought up to date.
+With `"newVersion": true`, a book already out is **replaced by a new version on its day**: until then the manifest and the files it names are kept under `var/book/versions/<slug>/` and nothing is written, the book staying online as it came out; on its day `c975l:book:publish --pending` (run nightly at 00:00 by `BookMaintenanceTaskProvider`) sets aside what came out as the versions gesture does (`BookVersionPublisher::setAside()`, the twin titled with `label.previous_version_suffix`), then writes the manifest, the book keeping its address. A manifest due today sets aside at once; a book never out, or already replaced, is only brought up to date. With `"withdrawPrevious": true` beside it, what came out is **withdrawn everywhere** on that day: the twin's editions go out of print, so the shop sets their items aside, the ONIX and the Google Play feed announce them out of print (their files no longer handed over) and Apple Books takes them off sale; Kobo and the stores fed by hand are left to the editor.
 
 ### Duplicating a book, a serie or a strip
 
@@ -1054,7 +1054,7 @@ dated ahead is announced as forthcoming, for the stores to take preorders — an
 `var/book/versions` (`BookPendingVersions`): its editions whose ISBN the feed does not send yet go out as a book of their own, under the live
 book's serie, categories and credits, with the manifest's title, summary and day and the cover it keeps (served by `book_onix_forthcoming_cover`,
 none while the ONIX route is off), never saved nor tied to a saved row; an edition ticked "Out of print" is
-announced so (`PublishingStatus` 07, `ProductAvailability` 51), the stores keeping its record without selling it; an edition with no price is
+announced so (`PublishingStatus` 07, `ProductAvailability` 51), the stores keeping its record without selling it — a version replaced stays in the feed for its editions out of print alone; an edition with no price is
 announced as one still to come, or to be asked of the publisher once it is out. An ISBN-10 is left out rather
 than sent truncated. The guided project *Ouvrir le catalogue aux librairies* walks the two settings.
 
@@ -1113,6 +1113,10 @@ from the record the ONIX gives: title, author and illustrator, language, publish
 least), BISAC subjects and the readers' ages, which Apple requires of a children's book. A free book goes on sale
 everywhere at its publication date; a priced one is created not for sale, its price tier being chosen in iTunes
 Connect, Apple pricing by tiers rather than by amount.
+
+An edition ticked "Out of print" is taken off sale on Apple Books in every country, once, under its vendor id: its
+record is read back from Apple and sent again with no offer cleared for sale, nothing else of it changed. One with
+no vendor id is left alone; putting a book back on sale is done in iTunes Connect.
 
 Each package carries the EPUB, its sample and the edition's front cover as drawn (at least 1400 pixels on its
 shorter side, which a new book cannot go without). Apple sells no read-aloud EPUB without a sample of its own: such

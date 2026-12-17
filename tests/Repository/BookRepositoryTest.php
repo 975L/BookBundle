@@ -37,7 +37,7 @@ class BookRepositoryTest extends TestCase
         $this->assertStringContainsString('b.newerVersion IS NULL', $this->dql);
     }
 
-    // The ONIX feed announces the current books holding an ISBN, those still to come included, and none without a date
+    // The ONIX feed announces the current books holding an ISBN, those still to come included, and none without a date - a version replaced only by its editions out of print
     public function testTheOnixFeedReadsTheCurrentBooksHoldingAnIsbn(): void
     {
         $this->createRepository()->findAllForOnix();
@@ -45,7 +45,7 @@ class BookRepositoryTest extends TestCase
         $this->assertStringContainsString('b.isDeleted = false', $this->dql);
         $this->assertStringContainsString('b.hidden = false', $this->dql);
         $this->assertStringContainsString('serie.hidden = false', $this->dql);
-        $this->assertStringContainsString('b.newerVersion IS NULL', $this->dql);
+        $this->assertStringContainsString('(b.newerVersion IS NULL OR edition.outOfPrint = true)', $this->dql);
         $this->assertStringContainsString('b.published IS NOT NULL', $this->dql);
         $this->assertStringContainsString("edition.isbn <> ''", $this->dql);
         $this->assertStringNotContainsString('b.published <=', $this->dql);

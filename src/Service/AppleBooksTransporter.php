@@ -44,6 +44,20 @@ class AppleBooksTransporter
         return 1 === preg_match('#<vendor_id>([^<]+)</vendor_id>#', (string) file_get_contents($metadata[0] ?? '/dev/null'), $match) ? $match[1] : null;
     }
 
+    // The package taking a book off sale in every country: its record as Apple holds it, read under its vendor id, each offer no longer cleared for sale - nothing else of it changed
+    public function withdrawalPackage(string $vendorId, string $directory): string
+    {
+        new Filesystem()->mkdir($directory);
+        $this->run(['-m', 'lookupMetadata', '-vendor_id', $vendorId, '-destination', $directory]);
+        $metadata = glob($directory . '/*.itmsp/metadata.xml') ?: [];
+        if ([] === $metadata) {
+            throw new \RuntimeException('Apple holds no book under the vendor id ' . $vendorId . '.');
+        }
+        file_put_contents($metadata[0], str_replace('<cleared_for_sale>true</cleared_for_sale>', '<cleared_for_sale>false</cleared_for_sale>', (string) file_get_contents($metadata[0])));
+
+        return \dirname($metadata[0]);
+    }
+
     // Uploads a package, or only has Apple check it when $verify, throwing Apple's errors when it is refused
     public function send(string $package, bool $verify = false): string
     {

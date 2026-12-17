@@ -29,7 +29,7 @@ class AppleBooksTransporterTest extends TestCase
             #!/bin/sh
             echo "$@ pass=$BOOK_APPLE_PASSWORD" >> "$(dirname "$0")/calls"
             if [ "$2" = "lookupMetadata" ]; then
-                mkdir -p "$6/123.itmsp" && echo '<package><book><vendor_id>abc123</vendor_id></book></package>' > "$6/123.itmsp/metadata.xml"
+                mkdir -p "$6/123.itmsp" && if [ -f "$(dirname "$0")/record.xml" ]; then cp "$(dirname "$0")/record.xml" "$6/123.itmsp/metadata.xml"; else echo '<package><book><vendor_id>abc123</vendor_id></book></package>' > "$6/123.itmsp/metadata.xml"; fi
             fi
             case "$4" in
                 *refused*) echo 'ERROR ITMS-4113: "The ISBN already exists with vendor identifier 660e4f4deec24" at package/book/metadata'; exit 1 ;;
@@ -95,6 +95,18 @@ class AppleBooksTransporterTest extends TestCase
     public function testNoVendorIdIsReadFromAnotherError(): void
     {
         $this->assertNull(AppleBooksTransporter::existingVendorId('ITMS-5000: "Something else"'));
+    }
+
+    // The record Apple holds, read under its vendor id, comes back with every offer no longer cleared for sale
+    public function testAWithdrawalTakesEveryOfferOffSale(): void
+    {
+        file_put_contents($this->directory . '/record.xml', '<package><book><vendor_id>abc123</vendor_id><products><product><territory>FR</territory><cleared_for_sale>true</cleared_for_sale></product><product><territory>US</territory><cleared_for_sale>true</cleared_for_sale></product></products></book></package>');
+        $package = $this->transporter()->withdrawalPackage('abc123', $this->directory . '/withdraw');
+        $metadata = (string) file_get_contents($package . '/metadata.xml');
+
+        $this->assertStringStartsWith('-m lookupMetadata -vendor_id abc123 ', (string) file_get_contents($this->directory . '/calls'));
+        $this->assertSame(2, substr_count($metadata, '<cleared_for_sale>false</cleared_for_sale>'));
+        $this->assertStringNotContainsString('<cleared_for_sale>true', $metadata);
     }
 
     public function testTheVendorIdIsReadFromTheLookup(): void

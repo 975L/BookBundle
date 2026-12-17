@@ -112,7 +112,8 @@ class GooglePlayFeed
     {
         foreach ($book->getEditions() as $edition) {
             $isbn = preg_replace('/\D/', '', (string) $edition->getIsbn()) ?? '';
-            if (13 !== \strlen($isbn) || !self::sent($edition) || $audio !== BookOnixBuilder::isAudio($edition)) {
+            // An edition out of print hands over no file, the ONIX alone telling Google to stop selling it
+            if (13 !== \strlen($isbn) || !self::sent($edition) || $edition->isOutOfPrint() || $audio !== BookOnixBuilder::isAudio($edition)) {
                 continue;
             }
 

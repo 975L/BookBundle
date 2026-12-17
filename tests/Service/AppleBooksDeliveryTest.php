@@ -128,6 +128,31 @@ class AppleBooksDeliveryTest extends TestCase
         $this->assertNull($edition->getAppleDeliveredAt());
     }
 
+    // An edition out of print is listed once, whether its EPUB is on disk or not, only when Apple files it under a known vendor id
+    public function testAnEditionOutOfPrintIsListedOnceWhenAppleHoldsIt(): void
+    {
+        $book = new Book();
+        $book->addEdition($withdrawn = self::edition('9780000000001')->setFileOf(BookEditionFileKind::Epub, null)->setAppleVendorId('660e4f4deec24')->setOutOfPrint(true));
+        $book->addEdition(self::edition('9780000000002')->setOutOfPrint(true));
+        $book->addEdition(self::edition('9780000000003')->setAppleVendorId('680bcb662eea4')->setOutOfPrint(true)->setAppleDeliveredAt(new \DateTimeImmutable()));
+
+        $this->assertSame([$withdrawn], $this->delivery([$book])->pending());
+    }
+
+    // An edition out of print is taken off sale under its vendor id, from the record Apple holds, no package built
+    public function testAnEditionOutOfPrintIsTakenOffSale(): void
+    {
+        $edition = self::edition('9780000000001')->setAppleVendorId('660e4f4deec24')->setOutOfPrint(true);
+        new Book()->addEdition($edition);
+        $transporter = $this->createMock(AppleBooksTransporter::class);
+        $transporter->expects($this->once())->method('withdrawalPackage')->with('660e4f4deec24')->willReturn('/packages/660e4f4deec24.itmsp');
+        $transporter->expects($this->once())->method('send')->with('/packages/660e4f4deec24.itmsp', false);
+
+        $this->assertSame(['action' => 'withdrawn', 'vendorId' => '660e4f4deec24'], $this->delivery([], $transporter)->deliver($edition));
+        $this->assertSame([], $this->built);
+        $this->assertNotNull($edition->getAppleDeliveredAt());
+    }
+
     // Apple sells no read-aloud EPUB without a sample: such an edition waits for it, Transporter never run
     public function testAReadAloudEpubWithoutItsSampleIsHeldBack(): void
     {

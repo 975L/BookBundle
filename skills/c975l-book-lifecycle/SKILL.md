@@ -40,7 +40,9 @@ saved after `appleDeliveredAt`. `AppleBooksPackage` builds the `<vendor id>.itms
 its `appleVendorId` kept, else read from its Apple Books link, else named by Apple's ITMS-4113 refusal — gets
 its files only; one it has not is created under its ISBN from the ONIX's record, free on sale at its date, priced
 not for sale (Apple prices by tiers, chosen in iTunes Connect). A read-aloud EPUB without its sample is held
-back. A refusal is a warning, never a failing command, a console error raising an alert in prod; try one ISBN
+back. An edition out of print with an `appleVendorId` is listed once (`appleDeliveredAt` null) and taken off sale:
+`AppleBooksTransporter::withdrawalPackage()` reads its record back (`lookupMetadata -vendor_id`) and sends it with
+every `cleared_for_sale` false, action `withdrawn`. A refusal is a warning, never a failing command, a console error raising an alert in prod; try one ISBN
 with `--isbn=… --verify` first.
 
 ## Publishing a new version
@@ -284,7 +286,7 @@ and contributors replaced when named, its medias and its editions' files uploade
 kind; refused whole on a missing file or one in an extension its kind does not take, an unknown kind, channel or role, a file its edition
 does not hold, a value longer than its column, a negative price or a slug no address takes, a language outside `Book::LANGUAGES`, an absent book to translate or the
 book itself, a malformed day or a book in the trash;
-then written into the shop (`BookShopPublisher`), printing `BOOK <id> <address>` last. Its `"newVersion": true` replaces a book already out on its day: kept until then under `BookPublishCommand::VERSIONS_DIRECTORY` (`var/book/versions/<slug>/`), then `--pending` (nightly, `BookMaintenanceTaskProvider`) sets aside what came out through `BookVersionPublisher::setAside()` (the gesture the back office's `publishVersion` calls too) and writes the manifest. Until then `BookPendingVersions::forthcoming()` hands the ONIX and Google Play feeds the version as an unsaved book of its own, its new ISBNs only, for the stores to take pre-orders, its kept cover served by `book_onix_forthcoming_cover`; `BookPendingVersions::files()` hands `GooglePlayFeed` the files the manifest names at once (Google wanting a pre-order's content three days before its day), the file list being keyed by `BookPendingVersions::stamp()`.
+then written into the shop (`BookShopPublisher`), printing `BOOK <id> <address>` last. Its `"newVersion": true` replaces a book already out on its day: kept until then under `BookPublishCommand::VERSIONS_DIRECTORY` (`var/book/versions/<slug>/`), then `--pending` (nightly, `BookMaintenanceTaskProvider`) sets aside what came out through `BookVersionPublisher::setAside()` (the gesture the back office's `publishVersion` calls too) and writes the manifest; `"withdrawPrevious": true` passes `setAside(..., withdraw: true)`, the twin's editions going out of print — the shop sets their items aside (`BookShopPublisher` skips an edition out of print), `findAllForOnix()` keeps a replaced version for its editions out of print alone, `GooglePlayFeed` hands over none of their files and `AppleBooksDelivery` takes them off sale (`AppleBooksTransporter::withdrawalPackage()`, `setOutOfPrint(true)` clearing `appleDeliveredAt`). `setAside()` reads the book again (`refresh()`) once its editions moved, and `Book::getEdition()` skips one belonging to another book, so the new version never rewrites the twin's. Until then `BookPendingVersions::forthcoming()` hands the ONIX and Google Play feeds the version as an unsaved book of its own, its new ISBNs only, for the stores to take pre-orders, its kept cover served by `book_onix_forthcoming_cover`; `BookPendingVersions::files()` hands `GooglePlayFeed` the files the manifest names at once (Google wanting a pre-order's content three days before its day), the file list being keyed by `BookPendingVersions::stamp()`.
 
 ## Who peoples a serie
 

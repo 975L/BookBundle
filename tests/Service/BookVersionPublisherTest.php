@@ -144,6 +144,35 @@ class BookVersionPublisherTest extends TestCase
         $this->assertSame('item-1', $book->getSlug());
     }
 
+    // Set aside with withdrawal, the twin's editions go out of print; without, they stay on sale
+    public function testSetAsideWithdrawsTheTwinsEditionsWhenAsked(): void
+    {
+        $em = $this->createStub(EntityManagerInterface::class);
+        $em->method('wrapInTransaction')->willReturnCallback(static fn (callable $work): mixed => $work());
+        $book = new Book()->setTitle('item-1')->setSlug('item-1');
+        $book->addEdition($withdrawn = new BookEdition()->setKind('digital'));
+        $other = new Book()->setTitle('item-2')->setSlug('item-2');
+        $other->addEdition($kept = new BookEdition()->setKind('digital'));
+
+        $publisher = $this->publisher(entityManager: $em);
+        $publisher->setAside($book, ' — previous version', true);
+        $publisher->setAside($other, ' — previous version');
+
+        $this->assertTrue($withdrawn->isOutOfPrint());
+        $this->assertFalse($kept->isOutOfPrint());
+    }
+
+    // The book is read again once set aside, so that the new version written next does not find the editions and pages gone to the twin in its collections
+    public function testSetAsideReadsTheBookAgain(): void
+    {
+        $book = new Book()->setTitle('item-1')->setSlug('item-1');
+        $em = $this->createMock(EntityManagerInterface::class);
+        $em->method('wrapInTransaction')->willReturnCallback(static fn (callable $work): mixed => $work());
+        $em->expects($this->once())->method('refresh')->with($book);
+
+        $this->publisher(entityManager: $em)->setAside($book, ' — previous version');
+    }
+
     private function publisher(?Book $collides = null, ?TranslationCopier $translationCopier = null, ?EntityManagerInterface $entityManager = null): BookVersionPublisher
     {
         $repository = $this->createStub(BookRepository::class);

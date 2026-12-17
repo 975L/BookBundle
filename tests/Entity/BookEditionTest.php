@@ -41,6 +41,17 @@ class BookEditionTest extends TestCase
         $this->assertNull($book->getEdition('paper'));
     }
 
+    // An edition moved to the twin on its owning side only, still in the book's collection in memory, is no longer read as the book's
+    public function testAnEditionGoneToAnotherBookIsNotReadAsTheBooks(): void
+    {
+        $book = new Book();
+        $edition = new BookEdition()->setKind('digital');
+        $book->addEdition($edition);
+        $edition->setBook(new Book());
+
+        $this->assertNull($book->getEdition('digital'));
+    }
+
     public function testAnEditionRemovedLosesItsBook(): void
     {
         $book = new Book();
@@ -122,6 +133,17 @@ class BookEditionTest extends TestCase
 
         $this->assertFalse($edition->isOutOfPrint());
         $this->assertTrue($edition->setOutOfPrint(true)->isOutOfPrint());
+    }
+
+    // Going out of print is to be told to Apple again, coming back to print leaving the delivery as it was
+    public function testGoingOutOfPrintAsksAppleAgain(): void
+    {
+        $edition = new BookEdition()->setAppleDeliveredAt(new \DateTimeImmutable());
+        $edition->setOutOfPrint(false);
+        $this->assertNotNull($edition->getAppleDeliveredAt());
+
+        $edition->setOutOfPrint(true);
+        $this->assertNull($edition->getAppleDeliveredAt());
     }
 
     // Apple's vendor id is kept trimmed, an empty one clearing it
