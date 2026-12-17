@@ -19,7 +19,7 @@ enum BookChannel: string
     case Onix = 'onix';
     // Google Play Books, fetching the ebooks on its own (see GooglePlayFeedController)
     case Google = 'google';
-    // Apple Books, kept for the feed to come: ticking it sends nothing yet
+    // Apple Books, its ebooks delivered through Transporter (see AppleBooksDelivery)
     case Apple = 'apple';
 
     // The translation key of the channel's name, in the "book" domain

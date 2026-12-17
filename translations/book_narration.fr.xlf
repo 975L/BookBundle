@@ -22,6 +22,30 @@
                 <source>narration.contributors</source>
                 <target>« Auteurs et illustrateurs » tient les personnes créditées par le catalogue. Chacune a sa page, qui liste ce qu'elle a signé ; un livre ou une série les choisit dans cette liste plutôt que de retaper leur nom.</target>
             </trans-unit>
+            <trans-unit id="y2xnKPc">
+                <source>narration.guided_step_book_apple_delivery_account</source>
+                <target>Renseignez de même le fournisseur, l'identifiant Apple, puis un mot de passe pour app créé sur le site du compte Apple. Avec lui, aucun code par SMS ne sera demandé.</target>
+            </trans-unit>
+            <trans-unit id="4wV2nMR">
+                <source>narration.guided_step_book_apple_delivery_done</source>
+                <target>C'est en place. Chaque nuit, les éditions cochées dont un fichier a changé partent chez Apple. Un livre gratuit est mis en vente à sa date ; un livre payant attend que vous choisissiez son prix dans iTunes Connect.</target>
+            </trans-unit>
+            <trans-unit id="ILZ.nbz">
+                <source>narration.guided_step_book_apple_delivery_edit</source>
+                <target>Ouvrez d'abord le réglage de Transporter, vous reviendrez ensuite pour les autres.</target>
+            </trans-unit>
+            <trans-unit id="uJsJp2l">
+                <source>narration.guided_step_book_apple_delivery_editions</source>
+                <target>Sur chaque livre, cochez Apple Books dans l'édition numérique. Elle doit porter son EPUB, sa couverture de face en pleine définition et, si l'EPUB est lu à voix haute, son extrait.</target>
+            </trans-unit>
+            <trans-unit id="_PCg.gS">
+                <source>narration.guided_step_book_apple_delivery_open</source>
+                <target>Voici l'écran de configuration, réduit aux quatre réglages d'Apple Books : le programme Transporter, le fournisseur, l'identifiant Apple et son mot de passe pour app.</target>
+            </trans-unit>
+            <trans-unit id="A0o3Lmv">
+                <source>narration.guided_step_book_apple_delivery_transporter</source>
+                <target>Indiquez le chemin complet du programme iTMSTransporter installé sur le serveur. Tant qu'il est vide, rien n'est livré. Enregistrez.</target>
+            </trans-unit>
             <trans-unit id="N9kKVeh">
                 <source>narration.guided_step_book_category_creation_code</source>
                 <target>Si vous vendez sur les librairies en ligne, indiquez ici les codes du métier, un par classification. Sinon, laissez vide.</target>

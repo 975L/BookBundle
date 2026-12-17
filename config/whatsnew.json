@@ -1,5 +1,15 @@
 [
     {
+        "date": "2026-12-17",
+        "description": [
+            {
+                "en": "Books: the ebooks ticked \"Apple Books\" are now delivered to Apple every night through Transporter, again whenever a file changes, and a read-aloud EPUB takes its sample, which Apple requires. A book Apple lacks is created, free ones on sale at their date.",
+                "fr": "Livres : les livres numériques cochés « Apple Books » sont désormais livrés à Apple chaque nuit par Transporter, à nouveau dès qu'un fichier change, et un EPUB lu à voix haute reçoit son extrait, qu'Apple exige. Un livre qu'Apple n'a pas est créé, les gratuits en vente à leur date.",
+                "es": "Libros: los libros digitales marcados «Apple Books» se entregan ahora a Apple cada noche mediante Transporter, de nuevo en cuanto cambia un archivo, y un EPUB leído en voz alta recibe su extracto, que Apple exige. Un libro que Apple no tiene se crea, los gratuitos a la venta en su fecha."
+            }
+        ]
+    },
+    {
         "date": "2026-12-07",
         "description": [
             {

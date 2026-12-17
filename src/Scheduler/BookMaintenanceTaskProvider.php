@@ -23,6 +23,8 @@ class BookMaintenanceTaskProvider implements MaintenanceTaskProviderInterface
             new MaintenanceTask('# #(1-3) * * *', 'c975l:book:release-alerts:send'),
             // New versions waiting for their day, nightly and before the alerts: the book set aside and rewritten at 00:00 is the one the alerts announce
             new MaintenanceTask('# 0 * * *', 'c975l:book:publish --pending'),
+            // Ebooks ticked "Apple" whose files changed, nightly once the new versions are in: a site not set up for Apple Books sends nothing
+            new MaintenanceTask('# #(2-5) * * *', 'c975l:book:apple:deliver'),
         ];
     }
 }

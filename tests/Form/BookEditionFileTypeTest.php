@@ -50,6 +50,17 @@ class BookEditionFileTypeTest extends TestCase
         $this->assertSame('/management/book/edition-file?id=7', $added['file']['options']['image_uri']($this->file('cover.jpg')));
     }
 
+    // The sample Apple Books asks of a read-aloud EPUB is never sold: an EPUB file with no price, its help saying what it is for
+    public function testTheSampleHasNoPrice(): void
+    {
+        $added = $this->build(BookEditionFileKind::EpubSample);
+
+        $this->assertSame(['file'], array_keys($added));
+        $this->assertSame(VichFileType::class, $added['file']['type']);
+        $this->assertSame(['epub'], $added['file']['options']['constraints'][0]->extensions);
+        $this->assertSame('label.edition_file_epub_sample-help', $added['file']['options']['help']);
+    }
+
     public function testTheKindIsRequired(): void
     {
         $resolver = new OptionsResolver();

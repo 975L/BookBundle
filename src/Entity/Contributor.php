@@ -28,6 +28,8 @@ use Symfony\Component\Validator\Constraints as Assert;
 // The person a book or a serie credits, who used to be a name retyped on each of them along with the address of their site - a spelling apart made a fourth author out of the same one, and the site had nowhere to say who they are. One entity and not two: writing and illustrating are two roles, not two natures, and the same person often holds both. Which role is held is said by the relation - Book::$author and Book::$illustrator both point here, and every other part is a BookContributor row naming it - so a person exists once, with one page and one slug, however many hats they wear
 #[ORM\Entity(repositoryClass: ContributorRepository::class)]
 #[ORM\Table(name: 'book_contributor')]
+// The public page of each is found by its slug
+#[ORM\Index(columns: ['slug'], name: 'idx_book_contributor_slug')]
 #[UniqueEntity('slug')]
 class Contributor implements HasBlocksInterface, TrashableInterface, \Stringable
 {

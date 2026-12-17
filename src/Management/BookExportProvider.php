@@ -133,6 +133,9 @@ class BookExportProvider implements ExportProviderInterface
             'currency' => $edition->getCurrency(),
             'channels' => $edition->getChannels(),
             'outOfPrint' => $edition->isOutOfPrint(),
+            // What Apple Books files it under and when it last took its files, a restored site not sending them all again
+            'appleVendorId' => $edition->getAppleVendorId(),
+            'appleDeliveredAt' => $edition->getAppleDeliveredAt()?->format(\DateTimeInterface::ATOM),
             'position' => $edition->getPosition(),
             // The files it is sold as, each with the price the shop sells it at and whether it is read aloud - without them an edition ticked "Shop" would come back with nothing to sell
             'files' => $this->exportEditionFiles($edition, $files),

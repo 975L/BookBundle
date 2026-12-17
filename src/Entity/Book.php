@@ -30,6 +30,8 @@ use Symfony\Component\Validator\Constraints as Assert;
 
 #[ORM\Entity(repositoryClass: BookRepository::class)]
 #[ORM\Table(name: 'book_book')]
+// The public page of each is found by its slug
+#[ORM\Index(columns: ['slug'], name: 'idx_book_slug')]
 #[UniqueEntity('slug')]
 class Book implements HasBlocksInterface, TrashableInterface, \Stringable
 {
@@ -161,14 +163,15 @@ class Book implements HasBlocksInterface, TrashableInterface, \Stringable
     #[ORM\OneToMany(mappedBy: 'translationBook', targetEntity: self::class)]
     private Collection $translations;
 
-    // The book that replaces this one - a text newly illustrated, revised or reset comes out as a book of its own, with its own ISBN, its own release date and its own page, rather than as one more edition: an edition is a format (paper, digital, audio), and every format exists for both versions. A book pointing at a newer one is still sold and still read, it only stops being what the catalog lists (see BookRepository::publishedQueryBuilder()). A one-to-one link and not a collection: a version replaces one only and is replaced by one only, and both ends read - the old one's page names the one replacing it as much as the reverse (see BookVersionExtension). A third version chains onto the second, it is not added beside it
-    #[ORM\OneToOne(targetEntity: self::class, inversedBy: 'previousVersion')]
-    #[ORM\JoinColumn(name: 'version_id', referencedColumnName: 'id', nullable: true, onDelete: 'SET NULL')]
+    // The book that replaces this one - a text newly illustrated, revised or reset comes out as a book of its own, with its own ISBN, its own release date and its own page, rather than as one more edition: an edition is a format (paper, digital, audio), and every format exists for both versions. A book pointing at a newer one is still sold and still read, it only stops being what the catalog lists (see BookRepository::publishedQueryBuilder()). A one-to-one link in effect, its column unique: a version replaces one only and is replaced by one only, and both ends read - the old one's page names the one replacing it as much as the reverse (see BookVersionExtension). A third version chains onto the second, it is not added beside it
+    #[ORM\ManyToOne(targetEntity: self::class, inversedBy: 'previousVersions')]
+    #[ORM\JoinColumn(name: 'version_id', referencedColumnName: 'id', unique: true, nullable: true, onDelete: 'SET NULL')]
     private ?self $newerVersion = null;
 
-    // The book this one replaces, read from the row that names it - the inverse side carries no column of its own
-    #[ORM\OneToOne(mappedBy: 'newerVersion', targetEntity: self::class)]
-    private ?self $previousVersion = null;
+    // The book this one replaces, read from the row that names it: a collection holding one book at most, the unique column above seeing to it, because an inverse one-to-one cannot be lazy and would cost a query for every book hydrated - read through getPreviousVersion()
+    /** @var Collection<int, self> */
+    #[ORM\OneToMany(targetEntity: self::class, mappedBy: 'newerVersion')]
+    private Collection $previousVersions;
 
     #[ORM\Column(length: 100, nullable: true)]
     #[Assert\Length(max: 100)]
@@ -186,6 +189,7 @@ class Book implements HasBlocksInterface, TrashableInterface, \Stringable
     public function __construct()
     {
         $this->blocks = new ArrayCollection();
+        $this->previousVersions = new ArrayCollection();
         $this->categories = new ArrayCollection();
         $this->medias = new ArrayCollection();
         $this->links = new ArrayCollection();
@@ -1032,49 +1036,60 @@ class Book implements HasBlocksInterface, TrashableInterface, \Stringable
 
         // The book replaced until now is no longer replaced by this one
         if ($this->newerVersion instanceof self) {
-            $this->newerVersion->previousVersion = null;
+            $this->newerVersion->previousVersions->clear();
         }
 
         $this->newerVersion = $newerVersion;
 
         if ($newerVersion instanceof self) {
             // A book replaces one version only: the one it replaced before is freed
-            if ($newerVersion->previousVersion instanceof self) {
-                $newerVersion->previousVersion->newerVersion = null;
+            $replaced = $newerVersion->getPreviousVersion();
+            if ($replaced instanceof self) {
+                $replaced->newerVersion = null;
             }
 
-            $newerVersion->previousVersion = $this;
+            $newerVersion->holdPreviousVersion($this);
         }
 
         return $this;
     }
 
+    // The one book the collection holds, the replaced version being read only when asked for
     public function getPreviousVersion(): ?self
     {
-        return $this->previousVersion;
+        $previousVersion = $this->previousVersions->first();
+
+        return $previousVersion instanceof self ? $previousVersion : null;
     }
 
     public function setPreviousVersion(?self $previousVersion): self
     {
-        if ($previousVersion === $this->previousVersion) {
+        $current = $this->getPreviousVersion();
+        if ($previousVersion === $current) {
             return $this;
         }
 
-        if ($this->previousVersion instanceof self) {
-            $this->previousVersion->newerVersion = null;
+        if ($current instanceof self) {
+            $current->newerVersion = null;
         }
 
-        $this->previousVersion = $previousVersion;
+        $this->holdPreviousVersion($previousVersion);
 
         if ($previousVersion instanceof self) {
-            if ($previousVersion->newerVersion instanceof self) {
-                $previousVersion->newerVersion->previousVersion = null;
-            }
-
+            $previousVersion->newerVersion?->previousVersions->clear();
             $previousVersion->newerVersion = $this;
         }
 
         return $this;
+    }
+
+    // The inverse side holds the given book alone, or nothing
+    private function holdPreviousVersion(?self $previousVersion): void
+    {
+        $this->previousVersions->clear();
+        if ($previousVersion instanceof self) {
+            $this->previousVersions->add($previousVersion);
+        }
     }
 
     public function getCrowdfunding(): ?string

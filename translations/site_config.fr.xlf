@@ -2,6 +2,22 @@
 <xliff version="1.2" xmlns="urn:oasis:names:tc:xliff:document:1.2">
     <file source-language="en" target-language="fr" datatype="plaintext" original="site_config.fr.xlf">
         <body>
+            <trans-unit id="ns87f4F">
+                <source>description.book_apple_password</source>
+                <target>Mot de passe pour app de cet identifiant (account.apple.com, Connexion et sécurité), qui évite le code de double authentification</target>
+            </trans-unit>
+            <trans-unit id="E1Ag1vx">
+                <source>description.book_apple_provider</source>
+                <target>Nom court du fournisseur iTunes Connect de l'éditeur, tel que « iTMSTransporter -m provider » le liste</target>
+            </trans-unit>
+            <trans-unit id="806Ksia">
+                <source>description.book_apple_transporter</source>
+                <target>Chemin absolu de iTMSTransporter sur le serveur (par exemple /home/compte/itms/bin/iTMSTransporter, installé depuis iTunes Connect), qui livre à Apple Books les éditions cochées « Apple Books » ; vide, rien n'est livré</target>
+            </trans-unit>
+            <trans-unit id="Af2ueAE">
+                <source>description.book_apple_user</source>
+                <target>Identifiant Apple du compte iTunes Connect qui livre les livres</target>
+            </trans-unit>
             <trans-unit id="Q6bTgHt">
                 <source>description.book_catalog_title</source>
                 <target>Le mot sous lequel la page listant les livres se présente (« Les histoires », « Nos albums »). Vide, elle garde le mot du bundle.</target>
@@ -117,6 +133,22 @@
             <trans-unit id="97tKwDe">
                 <source>description.book_strip_rating_icon</source>
                 <target>L'icône avec laquelle une planche se note, quand elle doit se distinguer de celle du reste du site. Vide, la planche suit le réglage général.</target>
+            </trans-unit>
+            <trans-unit id="rqRLEqH">
+                <source>label.book_apple_password</source>
+                <target>Apple Books : mot de passe pour app</target>
+            </trans-unit>
+            <trans-unit id="YlDH4rN">
+                <source>label.book_apple_provider</source>
+                <target>Apple Books : fournisseur</target>
+            </trans-unit>
+            <trans-unit id="ZbWPSYt">
+                <source>label.book_apple_transporter</source>
+                <target>Apple Books : Transporter</target>
+            </trans-unit>
+            <trans-unit id="4ly76J2">
+                <source>label.book_apple_user</source>
+                <target>Apple Books : identifiant Apple</target>
             </trans-unit>
             <trans-unit id="71hczgd">
                 <source>label.book_catalog_title</source>

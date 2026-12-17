@@ -50,7 +50,7 @@ The full [installation](#installation) section below walks through the remaining
 ### Contents
 
 - **Setup** — [requirements](#requirements) · [installation](#installation) · [configuration](#load-the-configuration) · [routes](#enable-routes) · [assets](#install-assets)
-- **Using it** — [public routes](#routes) · [translating the catalog](#translating-the-catalog) · [display pages](#display-pages) · [categories](#categories) · [who peoples a serie](#who-peoples-a-serie) · [editions](#editions) · [publishing a strip from a manifest](#publishing-a-strip-from-a-manifest) · [publishing a book from a manifest](#publishing-a-book-from-a-manifest) · [duplicating](#duplicating-a-book-a-serie-or-a-strip) · [publishing a new version](#publishing-a-new-version-of-a-book) · [telling readers a book is out](#telling-readers-a-book-is-out) · [posting on social networks](#posting-the-catalog-on-social-networks) · [trash, redirects and 410](#trash-redirects-and-410) · [setting a row aside](#setting-a-row-aside) · [customizing the catalog](#customizing-the-catalog) · [links](#links) · [ISBN filter](#isbn-filter) · [blocks](#blocks) · [documents to print](#documents-to-print) · [drawings to colour on screen](#drawings-to-colour-on-screen) · [structured data](#structured-data) · [ONIX feed](#onix-feed) · [Google Play Books feed](#google-play-books-feed) · [edition files and channels](#edition-files-and-channels) · [sitemap](#sitemap) · [Atom feeds](#atom-feeds) · [health check](#health-check) · [export / import](#export--import-the-catalog) · [demo catalog](#seeding-a-demo-catalog) · [backup](#backup) · [MCP tools](#mcp-tools) · [AI agent skills](#ai-agent-skills)
+- **Using it** — [public routes](#routes) · [translating the catalog](#translating-the-catalog) · [display pages](#display-pages) · [categories](#categories) · [who peoples a serie](#who-peoples-a-serie) · [editions](#editions) · [publishing a strip from a manifest](#publishing-a-strip-from-a-manifest) · [publishing a book from a manifest](#publishing-a-book-from-a-manifest) · [duplicating](#duplicating-a-book-a-serie-or-a-strip) · [publishing a new version](#publishing-a-new-version-of-a-book) · [telling readers a book is out](#telling-readers-a-book-is-out) · [posting on social networks](#posting-the-catalog-on-social-networks) · [trash, redirects and 410](#trash-redirects-and-410) · [setting a row aside](#setting-a-row-aside) · [customizing the catalog](#customizing-the-catalog) · [links](#links) · [ISBN filter](#isbn-filter) · [blocks](#blocks) · [documents to print](#documents-to-print) · [drawings to colour on screen](#drawings-to-colour-on-screen) · [structured data](#structured-data) · [ONIX feed](#onix-feed) · [Google Play Books feed](#google-play-books-feed) · [Apple Books delivery](#apple-books-delivery) · [edition files and channels](#edition-files-and-channels) · [sitemap](#sitemap) · [Atom feeds](#atom-feeds) · [health check](#health-check) · [export / import](#export--import-the-catalog) · [demo catalog](#seeding-a-demo-catalog) · [backup](#backup) · [MCP tools](#mcp-tools) · [AI agent skills](#ai-agent-skills)
 
 ## Why BookBundle
 
@@ -526,7 +526,7 @@ The planche of that number in the serie is brought up to date, or created with t
 A book can be written the same way, editions and files included, through `php bin/console c975l:book:publish <manifest.json> [--dry-run]`, run where the catalog lives (`--env=prod` over ssh, the files sent beside the manifest first):
 
 ```json
-{"slug": "item-1", "serie": "catalog", "title": "item-1", "published": "2026-12-03", "language": "en", "summary": "<p>…</p>", "age": "4-8", "translates": "item-0", "categories": ["catalog"], "contributors": [{"contributor": "item-2", "role": "narrator"}], "medias": {"cover": "cover.jpg", "cover_back": "back.jpg", "page": ["page1.jpg", "page2.jpg"]}, "editions": [{"kind": "digital", "isbn": "9780000000001", "pages": 16, "format": "…", "price": 0, "currency": "EUR", "channels": ["shop", "onix", "google"], "files": {"pdf": "book.pdf", "booklet": "booklet.pdf", "epub": {"file": "book.epub", "readAloud": true}}}, {"kind": "audio", "isbn": "9780000000002", "files": {"audio": "book.mp3", "cover_front": "square.jpg"}}]}
+{"slug": "item-1", "serie": "catalog", "title": "item-1", "published": "2026-12-03", "language": "en", "summary": "<p>…</p>", "age": "4-8", "translates": "item-0", "categories": ["catalog"], "contributors": [{"contributor": "item-2", "role": "narrator"}], "medias": {"cover": "cover.jpg", "cover_back": "back.jpg", "page": ["page1.jpg", "page2.jpg"]}, "editions": [{"kind": "digital", "isbn": "9780000000001", "pages": 16, "format": "…", "price": 0, "currency": "EUR", "channels": ["shop", "onix", "google", "apple"], "files": {"pdf": "book.pdf", "booklet": "booklet.pdf", "epub": {"file": "book.epub", "readAloud": true}, "epub_sample": "sample.epub", "cover_front": "front.jpg"}}, {"kind": "audio", "isbn": "9780000000002", "files": {"audio": "book.mp3", "cover_front": "square.jpg"}}]}
 ```
 
 The book of that slug is brought up to date, or created under it with its serie's author and illustrator. It is saved **visible**, shown from its `published` day on, linked both ways to the book it `translates` (`Book::translates()`). Its categories and contributors are replaced when the manifest names them, one the site does not hold left out with a warning. A media or an edition file is uploaded through Vich in place of those of its kind, the others kept; an edition is found by its kind or added, a file sold at the edition's price unless it names its own, a cover never sold. A file missing, out of the manifest's folder or in an extension its kind does not take, a kind, a channel or a role the bundle does not know, a file its edition does not hold, an ISBN, a format or a currency longer than its column, a price below zero, an age over 20 characters, a slug other than lower case words joined by hyphens, a language other than `fr`, `en` or `es`, a book to translate that is not there or is the book itself, a day not written `YYYY-MM-DD` or a book of that slug in the trash refuses the whole manifest, nothing written. The book is then written into the shop as saving it in the back-office does (`BookShopPublisher`, its product coming out the day the book's first version does, showing only that day before it), the ONIX and Google Play Books feeds reading its editions' channels. The last line printed is `BOOK <id> <address>`.
@@ -1102,6 +1102,43 @@ form "Send your books to Google Play with automated content fetching", reached f
 
 Google answers within three working days, and setting the feed up takes two to three weeks.
 
+### Apple Books delivery
+
+Apple fetches nothing: the ebooks ticked "Apple" are delivered by `c975l:book:apple:deliver`, which hands each one to
+Apple's Transporter (`AppleBooksDelivery`). Run nightly by the bundle's maintenance task, it sends an edition the
+first time, then again whenever its EPUB, its sample or its front cover is saved anew (`appleDeliveredAt`).
+A book Apple already has, found through its Apple Books link or named by Apple when the ISBN is taken (ITMS-4113),
+gets its files only, under Apple's vendor id kept on the edition (`appleVendorId`). One Apple has not is created
+from the record the ONIX gives: title, author and illustrator, language, publisher, date, summary (50 characters at
+least), BISAC subjects and the readers' ages, which Apple requires of a children's book. A free book goes on sale
+everywhere at its publication date; a priced one is created not for sale, its price tier being chosen in iTunes
+Connect, Apple pricing by tiers rather than by amount.
+
+Each package carries the EPUB, its sample and the edition's front cover as drawn (at least 1400 pixels on its
+shorter side, which a new book cannot go without). Apple sells no read-aloud EPUB without a sample of its own: such
+an edition is held back, with a warning, until its "EPUB sample" is uploaded — a short EPUB of its first pages,
+read aloud too.
+
+Transporter runs on the server, where it is installed once without root (Apple's Linux installer, unpacked in the
+account's home directory). It signs in with an app-specific password made at account.apple.com, so no SMS code is
+asked for. The settings, in the *Book* group:
+
+| Setting | Value |
+|---|---|
+| `book-apple-transporter` | Absolute path to `iTMSTransporter` on the server, e.g. `/home/<account>/itms/bin/iTMSTransporter` |
+| `book-apple-provider` | Short name of the provider in iTunes Connect (`iTMSTransporter -m provider` lists it) |
+| `book-apple-user` | Apple account e-mail |
+| `book-apple-password` | App-specific password of that account |
+
+A site leaving them empty sends nothing and says nothing. A refusal is printed as a warning and the run goes on with
+the next edition, the command never failing. Try first with Apple's checks alone:
+
+```bash
+php bin/console c975l:book:apple:deliver --isbn=9781234567897 --verify
+php bin/console c975l:book:apple:deliver --isbn=9781234567897
+php bin/console c975l:book:apple:deliver --force   # every edition again, files unchanged
+```
+
 ### Edition files and channels
 
 An edition holds the files it is sold as, one per kind (`BookEditionFileKind`): the EPUB, the PDF and the printable
@@ -1111,15 +1148,16 @@ price typed with no file is dropped on save), kept under `private/medias/book/` 
 declared to the backups (`BookEditionFile`). The form links each stored file by its name, a cover shown as its
 preview, through the editor-only `management_book_edition_file` route, the web server never reaching them. The edition's own price is the one the ONIX announces. An EPUB
 whose pages are read aloud along their text is ticked "Lu à voix haute": the shop names its item so and tells the
-buyer the voice can be turned off.
+buyer the voice can be turned off. Its "EPUB sample", never sold, is what Apple Books requires of such a book (see
+[Apple Books delivery](#apple-books-delivery)).
 
 Beside them, a digital edition holds its front and back covers as drawn (JPEG, a recorded one its front cover
 only): never sold, they are what the stores receive under the ISBN, and the front one — a digital edition's
 before a recorded one's — becomes the picture of the shop's product, which the shop resizes itself. The front cover must be at least 1024 pixels on its shorter side,
-Apple's floor. Per edition and not per book: a printed back cover carries its own ISBN's barcode.
+Apple Books asking 1400 of an ebook's. Per edition and not per book: a printed back cover carries its own ISBN's barcode.
 
-Where the edition goes is ticked on it (`BookChannel`): the site's shop, the public ONIX feed, Google Play Books
-(Apple Books is offered too, for the feed to come: ticking it sends nothing yet). A book may be in the ONIX the bookshops read and not on Google, or sold in the shop alone.
+Where the edition goes is ticked on it (`BookChannel`): the site's shop, the public ONIX feed, Google Play Books,
+Apple Books. A book may be in the ONIX the bookshops read and not on Google, or sold in the shop alone.
 
 When ShopBundle is installed, a book saved in the back-office is written into the shop (`BookShopPublisher`,
 through UiBundle's `ProductCatalogWriterInterface`): one product per family of versions, created once and then
@@ -1275,7 +1313,7 @@ The catalog brings its tools to the site's MCP endpoint, `/api/mcp`, which c975l
 | `book_details_edit` | editor, admin for `previousVersion` | Only the `age`, `author`, `illustrator`, `crowdfunding`, `crowdfundingEnd` or `previousVersion` given changed (the older book then leaving the catalog), 0 or an empty text clearing it |
 | `book_credits` | editor | Every credit of a book replaced by the `credits` given, in their order, each a `contributor` and a `role` the site offers; a pair already credited kept as the same row |
 | `book_links` | editor | Every link of a book replaced by the `links` given, in their order, each a `kind` the site offers and its `url` |
-| `book_edition_save` | editor, admin for `price`, `channels`, `outOfPrint` | An edition added (its `kind` required) or the one named changed in what is given: ISBN, pages, format, and what the shop and the feeds sell — price in cents, channels, out of print |
+| `book_edition_save` | editor, admin for `price`, `channels`, `outOfPrint`, `appleVendorId` | An edition added (its `kind` required) or the one named changed in what is given: ISBN, pages, format, and what the shop and the stores sell — price in cents, channels, out of print, the Apple Books vendor id of a book created on Apple's site; read back with when Apple Books last took its files |
 | `book_video_save` | editor | A video added or the one named changed: the `url` of its player, its `title` and the day it went `online` |
 | `book_part_delete` | admin | An `edition` (its files with it) or a `video` of a book deleted |
 | `book_serie_list`, `book_serie_get` | editor | The series, hidden ones included, and one with its summary, people and how many books and planches it holds |

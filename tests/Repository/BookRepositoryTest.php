@@ -188,22 +188,15 @@ class BookRepositoryTest extends TestCase
         $this->assertStringContainsString('b.isDeleted = false', $this->dql);
     }
 
-    // An inverse one-to-one cannot be a lazy proxy - it has to be read to be known absent - so a listing built without it costs one query per book (see Book::$previousVersion). A to-one join, which multiplies no row and survives the setMaxResults() the catalog adds
-    public function testTheCatalogReadsTheBookItReplacesInTheSameQuery(): void
+    // The version a book replaces is a lazy collection (see Book::$previousVersions): joined, it would cut the rows the catalog's setMaxResults() counts rather than the books
+    public function testTheCatalogLeavesTheReplacedVersionUnjoined(): void
     {
         $this->createRepository()->findAllPublished(6);
-
-        $this->assertStringContainsString('LEFT JOIN b.previousVersion previousVersion', $this->dql);
-        $this->assertStringContainsString('SELECT b, previousVersion', $this->dql);
-    }
-
-    // The same on the block announcing what is coming, which lists books the same way
-    public function testTheBooksToComeReadTheBookTheyReplaceInTheSameQuery(): void
-    {
         $this->createRepository()->findAllToBePublished();
 
-        $this->assertStringContainsString('LEFT JOIN b.previousVersion previousVersion', $this->dqls[0]);
-        $this->assertStringContainsString('SELECT b, previousVersion', $this->dqls[0]);
+        foreach ([$this->dql, ...$this->dqls] as $dql) {
+            $this->assertStringNotContainsString('previousVersion', $dql);
+        }
     }
 
     // The covers a listing of cards reads, in one query for the whole list: the collection cannot be joined into the listing itself, whose setMaxResults() would then cut rows and not books

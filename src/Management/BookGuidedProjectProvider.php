@@ -75,6 +75,7 @@ class BookGuidedProjectProvider implements GuidedProjectProviderInterface
             $this->onixFeedProject(),
             $this->editionSaleProject(),
             $this->editionWithdrawalProject(),
+            $this->appleDeliveryProject(),
         ];
     }
 
@@ -1490,6 +1491,61 @@ class BookGuidedProjectProvider implements GuidedProjectProviderInterface
                     'label' => 'label.guided_step_book_edition_sale_done',
                     'description' => 'description.guided_step_book_edition_sale_done',
                     'narration' => 'narration.guided_step_book_edition_sale_done',
+                ],
+            ],
+        ];
+    }
+
+    // Apple Books set up by an administrator: Transporter's path on the server, the provider and the account with its app-specific password, then the editions ticked "Apple Books" - delivered nightly by c975l:book:apple:deliver (see AppleBooksDelivery)
+    private function appleDeliveryProject(): array
+    {
+        return [
+            'slug' => 'book-apple-delivery',
+            'label' => 'label.guided_project_book_apple_delivery',
+            'description' => 'description.guided_project_book_apple_delivery',
+            'translation_domain' => 'book',
+            'order' => 6095,
+            'role' => $this->adminRoleNeeded(),
+            'steps' => [
+                [
+                    // Scoped to the book group and searched on "Apple", the four settings carrying it in their translated label
+                    'label' => 'label.guided_step_book_apple_delivery_open',
+                    'description' => 'description.guided_step_book_apple_delivery_open',
+                    'narration' => 'narration.guided_step_book_apple_delivery_open',
+                    'url' => $this->adminUrlGenerator
+                        ->unsetAll()
+                        ->setController(ConfigCrudController::class)
+                        ->setAction(Action::INDEX)
+                        ->set('group', 'book')
+                        ->set(EA::QUERY, 'Apple')
+                        ->generateUrl(),
+                ],
+                [
+                    'label' => 'label.guided_step_book_apple_delivery_edit',
+                    'description' => 'description.guided_step_book_apple_delivery_edit',
+                    'narration' => 'narration.guided_step_book_apple_delivery_edit',
+                    'highlight' => '.action-edit',
+                ],
+                [
+                    'label' => 'label.guided_step_book_apple_delivery_transporter',
+                    'description' => 'description.guided_step_book_apple_delivery_transporter',
+                    'narration' => 'narration.guided_step_book_apple_delivery_transporter',
+                    'highlight' => '[data-guided-config-value]',
+                ],
+                [
+                    'label' => 'label.guided_step_book_apple_delivery_account',
+                    'description' => 'description.guided_step_book_apple_delivery_account',
+                    'narration' => 'narration.guided_step_book_apple_delivery_account',
+                ],
+                [
+                    'label' => 'label.guided_step_book_apple_delivery_editions',
+                    'description' => 'description.guided_step_book_apple_delivery_editions',
+                    'narration' => 'narration.guided_step_book_apple_delivery_editions',
+                ],
+                [
+                    'label' => 'label.guided_step_book_apple_delivery_done',
+                    'description' => 'description.guided_step_book_apple_delivery_done',
+                    'narration' => 'narration.guided_step_book_apple_delivery_done',
                 ],
             ],
         ];

@@ -537,16 +537,15 @@ class BookPublishCommand extends Command
         }
     }
 
-    // The files of an edition, each in place of its kind's, sold at the edition's price unless it names its own, a cover never sold
+    // The files of an edition, each in place of its kind's, sold at the edition's price unless it names its own, a cover or a sample never sold
     /** @param array<mixed> $files */
     private function editionFiles(BookEdition $edition, array $files, string $directory): void
     {
         foreach ($files as $kind => $named) {
             $kind = BookEditionFileKind::from((string) $kind);
             $relative = \is_array($named) ? $named['file'] : $named;
-            $cover = \in_array($kind, [BookEditionFileKind::CoverFront, BookEditionFileKind::CoverBack], true);
             $file = new BookEditionFile()
-                ->setPrice($cover ? null : (\is_array($named) && \is_int($named['price'] ?? null) ? $named['price'] : $edition->getPrice()))
+                ->setPrice(!$kind->isSold() ? null : (\is_array($named) && \is_int($named['price'] ?? null) ? $named['price'] : $edition->getPrice()))
                 ->setReadAloud(\is_array($named) && true === ($named['readAloud'] ?? false))
                 ->setFile(new ReplacingFile((string) ArchivePath::resolve($directory, $relative), true, false, false));
             $edition->setFileOf($kind, $file);

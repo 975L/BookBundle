@@ -2,6 +2,14 @@
 
 This document describes breaking changes and how to upgrade between major versions.
 
+## v2.50.0
+
+**Slug indexes** (**needs db update**, `doctrine:migrations:diff` on each site): `idx_book_slug`, `idx_book_serie_slug` and `idx_book_contributor_slug` on the `slug` column of `book_book`, `book_serie` and `book_contributor`. Nothing else to do.
+
+**Apple Books delivery** (**needs db update**, same migration): `book_edition` gets the nullable `apple_vendor_id` and `apple_delivered_at` columns. Nothing is sent until the `book-apple-*` settings are filled in and an edition is ticked "Apple" (see the README).
+
+**Replaced version** (same SQL columns, no migration): the inverse side of the version link is now the lazy collection `Book::$previousVersions`, read only when asked for. `getPreviousVersion()` and `setPreviousVersion()` keep their signature. A DQL query joining `b.previousVersion` joins `b.previousVersions` instead, and never under a `setMaxResults()`.
+
 ## v2.38.0
 
 **A release alert can wait on a strip.** `book_release_alert` gets a nullable `strip_id` column and its unique

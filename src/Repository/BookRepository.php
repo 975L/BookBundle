@@ -255,9 +255,6 @@ class BookRepository extends ServiceEntityRepository
     {
         $queryBuilder = $this->createQueryBuilder('b')
             ->leftJoin('b.serie', 'serie')
-            // The book this one replaces, joined rather than left to Doctrine: an inverse one-to-one cannot be a lazy proxy - it has to be read to be known absent - so a list built without it costs one query per book (see Book::$previousVersion). A to-one join multiplies no row, so it is safe under the setMaxResults() the callers add, and countPublished() resets the select it adds
-            ->leftJoin('b.previousVersion', 'previousVersion')
-            ->addSelect('previousVersion')
             ->andWhere('b.isDeleted = false')
             // A book set aside by its editor leaves every one of these lists, the sitemap included, until the box is unticked (see Entity\Trait\HideableTrait)
             ->andWhere('b.hidden = false')
@@ -291,9 +288,6 @@ class BookRepository extends ServiceEntityRepository
     {
         $books = $this->createQueryBuilder('b')
             ->leftJoin('b.serie', 'serie')
-            // Same as publishedQueryBuilder(): the inverse one-to-one is read at hydration whether it is asked for or not
-            ->leftJoin('b.previousVersion', 'previousVersion')
-            ->addSelect('previousVersion')
             ->andWhere('b.isDeleted = false')
             ->andWhere('b.newerVersion IS NULL')
             // The block announcing what is coming is a public one: a book set aside, or one of a serie set aside, is no more announced than it is listed
@@ -332,8 +326,6 @@ class BookRepository extends ServiceEntityRepository
         return $this->createQueryBuilder('b')
             ->leftJoin('b.serie', 'serie')
             ->addSelect('serie')
-            ->leftJoin('b.previousVersion', 'previousVersion')
-            ->addSelect('previousVersion')
             ->innerJoin('b.editions', 'edition')
             ->addSelect('edition')
             ->leftJoin('edition.files', 'editionFile')

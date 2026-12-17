@@ -107,19 +107,15 @@ class ContributorRepositoryTest extends TestCase
         }
     }
 
-    // A book filled without the version replacing it costs one more query, an inverse one-to-one having to be read to be known absent (see Book::$previousVersion)
-    public function testAListingBringsTheReplacedVersionOfEachBookAlong(): void
+    // The version a book replaces is a lazy collection (see Book::$previousVersions): nothing to join for it any more
+    public function testAListingLeavesTheReplacedVersionUnjoined(): void
     {
         $this->result = [new Contributor()];
 
         $this->createRepository()->findCredited();
 
-        foreach (['books.previousVersion booksPreviousVersion', 'creditedBook.previousVersion creditedBookPreviousVersion'] as $join) {
-            $this->assertTrue(
-                array_any($this->dqls, fn (string $dql): bool => str_contains($dql, 'LEFT JOIN ' . $join)),
-                $join . ' is left to Doctrine, which reads it book by book',
-            );
-        }
+        $this->assertNotSame([], $this->dqls);
+        $this->assertFalse(array_any($this->dqls, static fn (string $dql): bool => str_contains($dql, 'previousVersion')));
     }
 
     // The query the repository builds is read back through the DQL the entity manager is handed, the rest of it being Doctrine's own

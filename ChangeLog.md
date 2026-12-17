@@ -1,5 +1,20 @@
 # Changelog
 
+## v2.50.0
+
+Slug indexes, lazy replaced version, Apple Books delivery by Transporter
+
+- `slug` indexed on `book_book`, `book_serie` and `book_contributor`, for their public pages (17/12/2026)
+- Book index reading the serie, translation, author and illustrator with each book (17/12/2026)
+- [BC-Break] `Book::$previousVersion` replaced by a lazy `previousVersions` collection, `getPreviousVersion()` and `setPreviousVersion()` unchanged (17/12/2026)
+- Replaced version no longer joined in the catalog, contributor and version choice queries (17/12/2026)
+- `c975l:book:apple:deliver` delivers the ebooks ticked "Apple" to Apple Books through Transporter, nightly, again when a file changes (17/12/2026)
+- A book Apple lacks is created from the ONIX record, free on sale at its date, priced not for sale (17/12/2026)
+- `book-apple-transporter`, `book-apple-provider`, `book-apple-user` and `book-apple-password` settings (17/12/2026)
+- `BookEdition::$appleVendorId` and `$appleDeliveredAt`, shown on the edition form, exported, imported and in the MCP edition tool (17/12/2026)
+- `epub_sample` edition file kind, the sample of a read-aloud EPUB Apple Books requires, never sold (17/12/2026)
+- `symfony/process` required (17/12/2026)
+
 ## v2.49.2
 
 Strips index left out of the sitemap while it lists no serie

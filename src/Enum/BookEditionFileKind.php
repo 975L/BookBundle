@@ -10,10 +10,11 @@
 
 namespace c975L\BookBundle\Enum;
 
-// The files an edition is sold as, one of each at most (see BookEdition::getFileOf()): a digital edition's EPUB, PDF and printable booklet share its ISBN, a recorded one has its MP3 - a printed one has none. Beside them the covers, kept as drawn for the stores asking for their own size (see isSold())
+// The files an edition is sold as, one of each at most (see BookEdition::getFileOf()): a digital edition's EPUB, PDF and printable booklet share its ISBN, a recorded one has its MP3 - a printed one has none. Beside them the covers, kept as drawn for the stores asking for their own size, and the sample of an EPUB read aloud, which Apple Books requires of such a book (see isSold() and AppleBooksPackage)
 enum BookEditionFileKind: string
 {
     case Epub = 'epub';
+    case EpubSample = 'epub_sample';
     case Pdf = 'pdf';
     case Booklet = 'booklet';
     case Audio = 'audio';
@@ -26,10 +27,10 @@ enum BookEditionFileKind: string
         return 'label.edition_file_' . $this->value;
     }
 
-    // Whether the shop sells the file - the covers are handed to the stores and to the shop's pictures, never sold
+    // Whether the shop sells the file - the covers and the sample are handed to the stores and to the shop's pictures, never sold
     public function isSold(): bool
     {
-        return !\in_array($this, [self::CoverFront, self::CoverBack], true);
+        return !\in_array($this, [self::EpubSample, self::CoverFront, self::CoverBack], true);
     }
 
     // The files an edition of this kind holds, all of them while it has no kind yet
@@ -43,7 +44,7 @@ enum BookEditionFileKind: string
         return match (BookEditionKind::of($editionKind)) {
             BookEditionKind::Paper => [],
             BookEditionKind::Audio => [self::Audio, self::CoverFront],
-            BookEditionKind::Digital => [self::Epub, self::Pdf, self::Booklet, self::CoverFront, self::CoverBack],
+            BookEditionKind::Digital => [self::Epub, self::EpubSample, self::Pdf, self::Booklet, self::CoverFront, self::CoverBack],
         };
     }
 
@@ -51,7 +52,7 @@ enum BookEditionFileKind: string
     public function extensions(): array
     {
         return match ($this) {
-            self::Epub => ['epub'],
+            self::Epub, self::EpubSample => ['epub'],
             self::Pdf, self::Booklet => ['pdf'],
             self::Audio => ['mp3', 'm4a'],
             self::CoverFront, self::CoverBack => ['jpg', 'jpeg'],

@@ -46,7 +46,10 @@ use c975L\UiBundle\Form\BlockType;
 use c975L\UiBundle\Form\TrixEditorType;
 use c975L\UiBundle\Service\BlockMoveRowAttrBuilder;
 use Doctrine\Common\Collections\Collection;
+use Doctrine\ORM\QueryBuilder;
 use EasyCorp\Bundle\EasyAdminBundle\Attribute\AdminRoute;
+use EasyCorp\Bundle\EasyAdminBundle\Collection\FieldCollection;
+use EasyCorp\Bundle\EasyAdminBundle\Collection\FilterCollection;
 use EasyCorp\Bundle\EasyAdminBundle\Config\Action;
 use EasyCorp\Bundle\EasyAdminBundle\Config\Actions;
 use EasyCorp\Bundle\EasyAdminBundle\Config\Crud;
@@ -54,12 +57,15 @@ use EasyCorp\Bundle\EasyAdminBundle\Context\AdminContext;
 use EasyCorp\Bundle\EasyAdminBundle\Contracts\Field\FieldInterface;
 use EasyCorp\Bundle\EasyAdminBundle\Contracts\Provider\AdminContextProviderInterface;
 use EasyCorp\Bundle\EasyAdminBundle\Controller\AbstractCrudController;
+use EasyCorp\Bundle\EasyAdminBundle\Dto\EntityDto;
+use EasyCorp\Bundle\EasyAdminBundle\Dto\SearchDto;
 use EasyCorp\Bundle\EasyAdminBundle\Field\AssociationField;
 use EasyCorp\Bundle\EasyAdminBundle\Field\BooleanField;
 use EasyCorp\Bundle\EasyAdminBundle\Field\ChoiceField;
 use EasyCorp\Bundle\EasyAdminBundle\Field\CollectionField;
 use EasyCorp\Bundle\EasyAdminBundle\Field\DateField;
 use EasyCorp\Bundle\EasyAdminBundle\Field\DateTimeField;
+use EasyCorp\Bundle\EasyAdminBundle\Field\Field;
 use EasyCorp\Bundle\EasyAdminBundle\Field\FormField;
 use EasyCorp\Bundle\EasyAdminBundle\Field\IntegerField;
 use EasyCorp\Bundle\EasyAdminBundle\Field\SlugField;
@@ -67,6 +73,7 @@ use EasyCorp\Bundle\EasyAdminBundle\Field\TextareaField;
 use EasyCorp\Bundle\EasyAdminBundle\Field\TextField;
 use EasyCorp\Bundle\EasyAdminBundle\Field\UrlField;
 use EasyCorp\Bundle\EasyAdminBundle\Router\AdminUrlGenerator;
+use Symfony\Bridge\Doctrine\Form\Type\EntityType;
 use Symfony\Component\HttpFoundation\Request;
 use Symfony\Component\HttpFoundation\RequestStack;
 use Symfony\Component\HttpFoundation\Response;
@@ -84,6 +91,7 @@ class BookCrudController extends AbstractCrudController
     // configureActions() is widened below with an action of its own to books: only a book comes in versions
     use TrashableCrudTrait {
         configureActions as private trashableActions;
+        createIndexQueryBuilder as private trashableIndexQueryBuilder;
     }
 
     // The two actions of the trash are posted by their row button, their token travelling in the url it posts to (see trashActionUrl()) - a confirmation modal only holds a click back, never a request forged elsewhere
@@ -242,12 +250,13 @@ class BookCrudController extends AbstractCrudController
                 ->hideOnIndex()
                 ->setFormTypeOption('query_builder', $this->versionQueryBuilder())
                 ->formatValue(fn ($value) => $value instanceof Book ? $value->getTitle() : null),
-            // The two ends of the same link: it is unique and reads from either side, and filling it here saves opening the other book to say what this one replaces
-            AssociationField::new('previousVersion')
+            // The two ends of the same link: it is unique and reads from either side, and filling it here saves opening the other book to say what this one replaces - a single choice over the collection holding it, through the entity's getter and setter (see Book::$previousVersions)
+            Field::new('previousVersion')
                 ->setLabel(t('label.previous_version', [], 'book'))
                 ->setHelp(t('label.previous_version-help', [], 'book'))
                 ->hideOnIndex()
-                ->setFormTypeOption('query_builder', $this->versionQueryBuilder())
+                ->setFormType(EntityType::class)
+                ->setFormTypeOptions(['class' => Book::class, 'required' => false, 'query_builder' => $this->versionQueryBuilder()])
                 ->formatValue(fn ($value) => $value instanceof Book ? $value->getTitle() : null),
             ...$this->dataFields(),
             ...$this->creditFields(),
@@ -551,6 +560,21 @@ class BookCrudController extends AbstractCrudController
 
             return $queryBuilder;
         };
+    }
+
+    // What the index shows of each book read with it, rather than one query per row as each is drawn
+    #[\Override]
+    public function createIndexQueryBuilder(SearchDto $searchDto, EntityDto $entityDto, FieldCollection $fields, FilterCollection $filters): QueryBuilder
+    {
+        $queryBuilder = $this->trashableIndexQueryBuilder($searchDto, $entityDto, $fields, $filters);
+        $alias = $queryBuilder->getRootAliases()[0];
+
+        return $queryBuilder
+            ->leftJoin(sprintf('%s.serie', $alias), 'indexSerie')
+            ->leftJoin(sprintf('%s.translationBook', $alias), 'indexTranslation')
+            ->leftJoin(sprintf('%s.author', $alias), 'indexAuthor')
+            ->leftJoin(sprintf('%s.illustrator', $alias), 'indexIllustrator')
+            ->addSelect('indexSerie', 'indexTranslation', 'indexAuthor', 'indexIllustrator');
     }
 
     public function configureCrud(Crud $crud): Crud

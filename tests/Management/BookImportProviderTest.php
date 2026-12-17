@@ -128,7 +128,7 @@ class BookImportProviderTest extends TestCase
         $sourceDir = $this->createProjectDir([]);
         $this->write($sourceDir . '/private/medias/book/editions/tome-1-epub.epub', 'epub-bytes');
         $book = new Book()->setSlug('tome-1')->setTitle('Tome 1');
-        $book->addEdition(new BookEdition()->setKind('digital')->setChannels(['shop'])->setOutOfPrint(true)
+        $book->addEdition(new BookEdition()->setKind('digital')->setChannels(['shop'])->setOutOfPrint(true)->setAppleVendorId('680bcb662eea4')->setAppleDeliveredAt(new \DateTimeImmutable('2026-03-01T10:00:00+00:00'))
             ->setFileOf(BookEditionFileKind::Epub, new BookEditionFile()->setName('medias/book/editions/tome-1-epub.epub')->setPrice(499)->setReadAloud(true)));
         $export = $this->createExportProvider($sourceDir)->serialize([$book]);
 
@@ -141,6 +141,9 @@ class BookImportProviderTest extends TestCase
         $this->assertSame('medias/book/editions/tome-1-epub.epub', $file?->getName());
         $this->assertSame(499, $file?->getPrice());
         $this->assertTrue($this->firstOf($persisted, Book::class)->getEdition('digital')?->isOutOfPrint());
+        // What Apple Books files it under and when it took its files, a restored site not sending them all again
+        $this->assertSame('680bcb662eea4', $this->firstOf($persisted, Book::class)->getEdition('digital')?->getAppleVendorId());
+        $this->assertSame('2026-03-01T10:00:00+00:00', $this->firstOf($persisted, Book::class)->getEdition('digital')?->getAppleDeliveredAt()?->format(\DateTimeInterface::ATOM));
         $this->assertTrue($file?->isReadAloud());
         $this->assertSame('epub-bytes', file_get_contents($targetDir . '/private/medias/book/editions/tome-1-epub.epub'));
         $this->assertFileDoesNotExist($targetDir . '/public/medias/book/editions/tome-1-epub.epub');

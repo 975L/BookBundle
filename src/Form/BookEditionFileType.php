@@ -40,7 +40,7 @@ class BookEditionFileType extends AbstractType
         // The admin route serving the file, and its own name as the link's text: the stored one carries the edition's path
         $uri = fn (BookEditionFile $file): string => $this->urlGenerator->generate(BookEditionFileController::ROUTE, ['id' => $file->getId()]);
         $label = static fn (BookEditionFile $file): array => ['download_label' => basename((string) $file->getName()), 'download_label_translation_domain' => false];
-        $isCover = !$kind->isSold();
+        $isCover = \in_array($kind, [BookEditionFileKind::CoverFront, BookEditionFileKind::CoverBack], true);
 
         $builder
             ->add('file', $isCover ? VichImageType::class : VichFileType::class, [
@@ -50,7 +50,11 @@ class BookEditionFileType extends AbstractType
                 'download_uri' => $uri,
                 'download_label' => $label,
                 ...($isCover ? ['image_uri' => $uri] : []),
-                'help' => BookEditionFileKind::CoverFront === $kind ? 'label.edition_file_cover_front-help' : null,
+                'help' => match ($kind) {
+                    BookEditionFileKind::CoverFront => 'label.edition_file_cover_front-help',
+                    BookEditionFileKind::EpubSample => 'label.edition_file_epub_sample-help',
+                    default => null,
+                },
                 'constraints' => [
                     new File(maxSize: '500M', extensions: $kind->extensions()),
                     // Apple takes no front cover under 1024 pixels on its shorter side
@@ -59,7 +63,7 @@ class BookEditionFileType extends AbstractType
             ])
         ;
 
-        // A cover is not sold, it has no price
+        // A cover or a sample is not sold, it has no price
         if ($kind->isSold()) {
             $builder->add('price', MoneyType::class, [
                 'label' => 'label.edition_file_price',

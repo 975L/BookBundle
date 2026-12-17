@@ -180,35 +180,42 @@ class BookDetailTools
 
     // An edition of a book added, or the one named changed in what is given only; its price is an administrator's, its files uploaded on the back office
     /**
-     * @param int           $book       id of the book
-     * @param ?int          $edition    id of the edition changed, none to add one
-     * @param ?string       $kind       its kind, one of the editionKinds of book_details
-     * @param ?string       $isbn       its ISBN, 13 digits
-     * @param ?int          $pages      its number of pages
-     * @param ?string       $format     its format, as "14 x 21 cm"
-     * @param ?int          $price      its price in cents, an administrator's
-     * @param ?list<string> $channels   where it is distributed, among the channels of book_details
-     * @param ?bool         $outOfPrint whether it is out of print
+     * @param int           $book          id of the book
+     * @param ?int          $edition       id of the edition changed, none to add one
+     * @param ?string       $kind          its kind, one of the editionKinds of book_details
+     * @param ?string       $isbn          its ISBN, 13 digits
+     * @param ?int          $pages         its number of pages
+     * @param ?string       $format        its format, as "14 x 21 cm"
+     * @param ?int          $price         its price in cents, an administrator's
+     * @param ?list<string> $channels      where it is distributed, among the channels of book_details
+     * @param ?bool         $outOfPrint    whether it is out of print
+     * @param ?string       $appleVendorId the identifier Apple Books files it under, for a book created on Apple's own site
      *
      * @return array{id: ?int}
      */
-    public function saveEdition(int $book, ?int $edition = null, ?string $kind = null, ?string $isbn = null, ?int $pages = null, ?string $format = null, ?int $price = null, ?array $channels = null, ?bool $outOfPrint = null): array
+    public function saveEdition(int $book, ?int $edition = null, ?string $kind = null, ?string $isbn = null, ?int $pages = null, ?string $format = null, ?int $price = null, ?array $channels = null, ?bool $outOfPrint = null, ?string $appleVendorId = null): array
     {
-        $this->rows->editor();
-
-        // The price, the channels and being out of print decide what the shop and the feeds sell: an administrator's
-        if (null !== $price || null !== $channels || null !== $outOfPrint) {
-            $this->rows->admin();
-        }
+        $this->editionRights([$price, $channels, $outOfPrint, $appleVendorId]);
         $found = $this->rows->find(Book::class, $book);
         $row = null === $edition ? $this->newEdition($found, $kind) : $this->editionOf($found, $edition);
         $this->fillEdition($row, $kind, $isbn, $format, $channels);
         $row->setPages($pages ?? $row->getPages())
             ->setPrice($price ?? $row->getPrice())
-            ->setOutOfPrint($outOfPrint ?? $row->isOutOfPrint());
+            ->setOutOfPrint($outOfPrint ?? $row->isOutOfPrint())
+            ->setAppleVendorId($appleVendorId ?? $row->getAppleVendorId());
         $this->rows->save($found);
 
         return ['id' => $row->getId()];
+    }
+
+    // An editor's to change, the price, the channels, being out of print and Apple's identifier deciding what the shop and the stores sell: an administrator's
+    /** @param list<mixed> $selling */
+    private function editionRights(array $selling): void
+    {
+        $this->rows->editor();
+        if ([] !== array_filter($selling, static fn (mixed $value): bool => null !== $value)) {
+            $this->rows->admin();
+        }
     }
 
     // A video of a book added, or the one named changed in what is given only
@@ -385,9 +392,9 @@ class BookDetailTools
     }
 
     // An edition as the sheet gives it
-    /** @return array{id: ?int, kind: ?string, isbn: ?string, pages: ?int, format: ?string, price: ?int, currency: string, channels: list<string>, outOfPrint: bool} */
+    /** @return array{id: ?int, kind: ?string, isbn: ?string, pages: ?int, format: ?string, price: ?int, currency: string, channels: list<string>, outOfPrint: bool, appleVendorId: ?string, appleDeliveredAt: ?string} */
     private static function edition(BookEdition $edition): array
     {
-        return ['id' => $edition->getId(), 'kind' => $edition->getKind(), 'isbn' => $edition->getIsbn(), 'pages' => $edition->getPages(), 'format' => $edition->getFormat(), 'price' => $edition->getPrice(), 'currency' => $edition->getCurrency(), 'channels' => $edition->getChannels(), 'outOfPrint' => $edition->isOutOfPrint()];
+        return ['id' => $edition->getId(), 'kind' => $edition->getKind(), 'isbn' => $edition->getIsbn(), 'pages' => $edition->getPages(), 'format' => $edition->getFormat(), 'price' => $edition->getPrice(), 'currency' => $edition->getCurrency(), 'channels' => $edition->getChannels(), 'outOfPrint' => $edition->isOutOfPrint(), 'appleVendorId' => $edition->getAppleVendorId(), 'appleDeliveredAt' => $edition->getAppleDeliveredAt()?->format(\DateTimeInterface::ATOM)];
     }
 }

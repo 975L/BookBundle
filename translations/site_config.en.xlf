@@ -2,6 +2,22 @@
 <xliff version="1.2" xmlns="urn:oasis:names:tc:xliff:document:1.2">
     <file source-language="en" target-language="en" datatype="plaintext" original="site_config.en.xlf">
         <body>
+            <trans-unit id="ns87f4F">
+                <source>description.book_apple_password</source>
+                <target>App-specific password of that Apple ID (account.apple.com, Sign-In and Security), which avoids the two-factor code</target>
+            </trans-unit>
+            <trans-unit id="E1Ag1vx">
+                <source>description.book_apple_provider</source>
+                <target>Short name of the publisher's iTunes Connect provider, as « iTMSTransporter -m provider » lists it</target>
+            </trans-unit>
+            <trans-unit id="806Ksia">
+                <source>description.book_apple_transporter</source>
+                <target>Absolute path of iTMSTransporter on the server (for instance /home/account/itms/bin/iTMSTransporter, installed from iTunes Connect), which delivers the editions ticked « Apple Books » to Apple Books; empty, nothing is delivered</target>
+            </trans-unit>
+            <trans-unit id="Af2ueAE">
+                <source>description.book_apple_user</source>
+                <target>Apple ID of the iTunes Connect account delivering the books</target>
+            </trans-unit>
             <trans-unit id="Q6bTgHt">
                 <source>description.book_catalog_title</source>
                 <target>The word the page listing the books goes by ("Our stories", "Our albums"). Left empty, it keeps the bundle’s own.</target>
@@ -117,6 +133,22 @@
             <trans-unit id="97tKwDe">
                 <source>description.book_strip_rating_icon</source>
                 <target>The icon a strip is rated with, when it has to differ from the rest of the site's. Empty, the strip follows the general setting.</target>
+            </trans-unit>
+            <trans-unit id="rqRLEqH">
+                <source>label.book_apple_password</source>
+                <target>Apple Books: app-specific password</target>
+            </trans-unit>
+            <trans-unit id="YlDH4rN">
+                <source>label.book_apple_provider</source>
+                <target>Apple Books: provider</target>
+            </trans-unit>
+            <trans-unit id="ZbWPSYt">
+                <source>label.book_apple_transporter</source>
+                <target>Apple Books: Transporter</target>
+            </trans-unit>
+            <trans-unit id="4ly76J2">
+                <source>label.book_apple_user</source>
+                <target>Apple Books: Apple ID</target>
             </trans-unit>
             <trans-unit id="71hczgd">
                 <source>label.book_catalog_title</source>

@@ -84,7 +84,7 @@ class BookPublishCommandTest extends TestCase
             'contributors' => [['contributor' => 'item-2', 'role' => 'narrator']],
             'medias' => ['cover' => 'cover.jpg', 'page' => ['cover.jpg', 'page2.jpg']],
             'editions' => [
-                ['kind' => 'digital', 'isbn' => '9780000000001', 'pages' => 16, 'price' => 0, 'channels' => ['shop', 'onix'], 'files' => ['pdf' => 'book.pdf', 'epub' => ['file' => 'book.epub', 'readAloud' => true]]],
+                ['kind' => 'digital', 'isbn' => '9780000000001', 'pages' => 16, 'price' => 0, 'channels' => ['shop', 'onix'], 'files' => ['pdf' => 'book.pdf', 'epub' => ['file' => 'book.epub', 'readAloud' => true], 'epub_sample' => 'book.epub']],
                 ['kind' => 'audio', 'isbn' => '9780000000002', 'files' => ['audio' => 'book.mp3', 'cover_front' => 'cover.jpg']],
             ],
         ]);
@@ -105,6 +105,9 @@ class BookPublishCommandTest extends TestCase
         $this->assertTrue($digital->getFileOf(BookEditionFileKind::Epub)?->isReadAloud());
         $this->assertSame(0, $digital->getFileOf(BookEditionFileKind::Pdf)?->getPrice());
         $this->assertNull($book->getEdition('audio')?->getFileOf(BookEditionFileKind::CoverFront)?->getPrice());
+        // The sample Apple Books asks of a read-aloud EPUB is kept beside it, never sold
+        $this->assertNotNull($digital->getFileOf(BookEditionFileKind::EpubSample));
+        $this->assertNull($digital->getFileOf(BookEditionFileKind::EpubSample)?->getPrice());
         $this->assertStringContainsString('item-9', $tester->getDisplay());
         $this->assertStringContainsString('BOOK', $tester->getDisplay());
     }

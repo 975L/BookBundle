@@ -56,7 +56,7 @@ class BookEditionTypeTest extends TestCase
     {
         $added = $this->build();
 
-        $this->assertSame(['position', 'kind', 'isbn', 'pages', 'format', 'price', 'currency', 'channels', 'outOfPrint'], array_keys($added));
+        $this->assertSame(['position', 'kind', 'isbn', 'pages', 'format', 'price', 'currency', 'channels', 'outOfPrint', 'appleVendorId', 'appleDeliveredAt'], array_keys($added));
         $this->assertSame(100, $added['price']['options']['divisor']);
         $this->assertSame(HiddenType::class, $added['position']['type']);
         $this->assertSame(ChoiceType::class, $added['kind']['type']);
@@ -101,8 +101,8 @@ class BookEditionTypeTest extends TestCase
     {
         yield 'paper' => ['paper', []];
         yield 'audio' => ['audio', ['file_audio', 'file_cover_front']];
-        yield 'digital' => ['digital', ['file_epub', 'file_pdf', 'file_booklet', 'file_cover_front', 'file_cover_back']];
-        yield 'new edition' => [null, ['file_epub', 'file_pdf', 'file_booklet', 'file_audio', 'file_cover_front', 'file_cover_back']];
+        yield 'digital' => ['digital', ['file_epub', 'file_epub_sample', 'file_pdf', 'file_booklet', 'file_cover_front', 'file_cover_back']];
+        yield 'new edition' => [null, ['file_epub', 'file_epub_sample', 'file_pdf', 'file_booklet', 'file_audio', 'file_cover_front', 'file_cover_back']];
     }
 
     // A slot is edited by reference: a clone of the stored file would be a new row to Doctrine, inserted over the one it copies and refused by the unique name

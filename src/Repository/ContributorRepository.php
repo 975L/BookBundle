@@ -110,19 +110,17 @@ class ContributorRepository extends ServiceEntityRepository
             return;
         }
 
-        // The books they signed or illustrated, each one's replaced version joined: an inverse one-to-one cannot be a lazy proxy - it has to be read to be known absent - so a book filled without it costs one more query, the very reason BookRepository::publishedQueryBuilder() joins it too (see Book::$previousVersion)
+        // The books they signed or illustrated
         foreach (['authoredBooks', 'illustratedBooks'] as $association) {
             $this->preloadQueryBuilder($contributors)
                 ->leftJoin('c.' . $association, 'books')
                 ->addSelect('books')
-                ->leftJoin('books.previousVersion', 'booksPreviousVersion')
-                ->addSelect('booksPreviousVersion')
                 ->getQuery()
                 ->getResult()
             ;
         }
 
-        // The series, which carry no such link and are read as they are
+        // The series they signed or illustrated
         foreach (['authoredSeries', 'illustratedSeries'] as $association) {
             $this->preloadQueryBuilder($contributors)
                 ->leftJoin('c.' . $association, 'series')
@@ -138,8 +136,6 @@ class ContributorRepository extends ServiceEntityRepository
             ->addSelect('credit')
             ->leftJoin('credit.book', 'creditedBook')
             ->addSelect('creditedBook')
-            ->leftJoin('creditedBook.previousVersion', 'creditedBookPreviousVersion')
-            ->addSelect('creditedBookPreviousVersion')
             ->getQuery()
             ->getResult()
         ;
@@ -190,21 +186,19 @@ class ContributorRepository extends ServiceEntityRepository
             ->getResult()
         ;
 
-        // The books they signed or illustrated and the covers their cards print, each one's replaced version joined for the reason preloadRoles() joins it: an inverse one-to-one cannot be a lazy proxy, so a book filled without it costs one more query (see Book::$previousVersion)
+        // The books they signed or illustrated and the covers their cards print
         foreach (['authoredBooks', 'illustratedBooks'] as $association) {
             $this->preloadQueryBuilder([$contributor])
                 ->leftJoin('c.' . $association, 'books')
                 ->addSelect('books')
                 ->leftJoin('books.medias', 'booksMedias')
                 ->addSelect('booksMedias')
-                ->leftJoin('books.previousVersion', 'booksPreviousVersion')
-                ->addSelect('booksPreviousVersion')
                 ->getQuery()
                 ->getResult()
             ;
         }
 
-        // The series, which carry no such link and are read as they are
+        // The series they signed or illustrated
         foreach (['authoredSeries', 'illustratedSeries'] as $association) {
             $this->preloadQueryBuilder([$contributor])
                 ->leftJoin('c.' . $association, 'series')
@@ -224,8 +218,6 @@ class ContributorRepository extends ServiceEntityRepository
             ->addSelect('creditedBook')
             ->leftJoin('creditedBook.medias', 'creditedBookMedias')
             ->addSelect('creditedBookMedias')
-            ->leftJoin('creditedBook.previousVersion', 'creditedBookPreviousVersion')
-            ->addSelect('creditedBookPreviousVersion')
             ->getQuery()
             ->getResult()
         ;

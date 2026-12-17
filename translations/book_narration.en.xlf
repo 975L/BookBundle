@@ -22,6 +22,30 @@
                 <source>narration.contributors</source>
                 <target>"Authors and illustrators" holds the people the catalog credits. Each has their page, listing what they signed; a book or a serie picks them from this list rather than retyping their name.</target>
             </trans-unit>
+            <trans-unit id="y2xnKPc">
+                <source>narration.guided_step_book_apple_delivery_account</source>
+                <target>Fill in the provider and the Apple ID the same way, then an app-specific password made on the Apple account site. With it, no SMS code will be asked for.</target>
+            </trans-unit>
+            <trans-unit id="4wV2nMR">
+                <source>narration.guided_step_book_apple_delivery_done</source>
+                <target>It is set up. Every night, the ticked editions whose files changed go to Apple. A free book goes on sale at its date; a priced one waits for you to choose its price in iTunes Connect.</target>
+            </trans-unit>
+            <trans-unit id="ILZ.nbz">
+                <source>narration.guided_step_book_apple_delivery_edit</source>
+                <target>Open Transporter's setting first, you will come back for the others.</target>
+            </trans-unit>
+            <trans-unit id="uJsJp2l">
+                <source>narration.guided_step_book_apple_delivery_editions</source>
+                <target>On each book, tick Apple Books in the digital edition. It must hold its EPUB, its full-size front cover and, if the EPUB is read aloud, its sample.</target>
+            </trans-unit>
+            <trans-unit id="_PCg.gS">
+                <source>narration.guided_step_book_apple_delivery_open</source>
+                <target>Here is the configuration screen, narrowed to the four Apple Books settings: the Transporter program, the provider, the Apple ID and its app-specific password.</target>
+            </trans-unit>
+            <trans-unit id="A0o3Lmv">
+                <source>narration.guided_step_book_apple_delivery_transporter</source>
+                <target>Type the full path of the iTMSTransporter program installed on the server. While it is empty, nothing is delivered. Save.</target>
+            </trans-unit>
             <trans-unit id="N9kKVeh">
                 <source>narration.guided_step_book_category_creation_code</source>
                 <target>If you sell through online bookshops, put the trade codes here, one per classification. Otherwise leave them empty.</target>

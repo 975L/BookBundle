@@ -124,6 +124,15 @@ class BookEditionTest extends TestCase
         $this->assertTrue($edition->setOutOfPrint(true)->isOutOfPrint());
     }
 
+    // Apple's vendor id is kept trimmed, an empty one clearing it
+    public function testAnEmptyAppleVendorIdClearsIt(): void
+    {
+        $edition = new BookEdition()->setAppleVendorId(' item-1 ');
+
+        $this->assertSame('item-1', $edition->getAppleVendorId());
+        $this->assertNull($edition->setAppleVendorId('')->getAppleVendorId());
+    }
+
     // Free is a price of nothing on the digital edition: an empty price is no price, and a paperback at nothing says nothing of the ebook
     public function testABookIsFreeOnlyWhenItsDigitalEditionSellsForNothing(): void
     {

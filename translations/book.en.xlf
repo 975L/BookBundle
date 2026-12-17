@@ -50,6 +50,10 @@
                 <source>confirm.publish_new_version</source>
                 <target>Set aside what this book has published so far? A twin book is created and receives the released formats with their files and their platforms; this one keeps its address, its ratings and its translations, and starts again with formats to fill in. The twin stays on sale under its ISBN, it only leaves the catalog.</target>
             </trans-unit>
+            <trans-unit id="C1W6ukw">
+                <source>description.guided_project_book_apple_delivery</source>
+                <target>Apple Books fetches nothing: the catalog delivers it every night the ebooks ticked "Apple Books", through Transporter installed on the server. For the administrator: it is set in the configuration.</target>
+            </trans-unit>
             <trans-unit id="Q5BJ8Ui">
                 <source>description.guided_project_book_category_creation</source>
                 <target>Filing the catalog by subject: a category, the sentence introducing it, and the books filed under it afterwards from their own screen. Of no use to a catalog filed by serie alone.</target>
@@ -145,6 +149,30 @@
             <trans-unit id="V_kgLDK">
                 <source>description.guided_project_book_video</source>
                 <target>A trailer, a reading, an interview: a video hosted on YouTube or uploaded shows on the book's page and is announced to search engines.</target>
+            </trans-unit>
+            <trans-unit id="aGA6z6B">
+                <source>description.guided_step_book_apple_delivery_account</source>
+                <target>The provider as Transporter lists it, the Apple ID, and an app-specific password made at account.apple.com: no SMS code will be asked for.</target>
+            </trans-unit>
+            <trans-unit id="V5yCiMz">
+                <source>description.guided_step_book_apple_delivery_done</source>
+                <target>Every night, the ticked editions whose files changed go to Apple; a book Apple has not yet is created, free on sale at its date, priced out of sale until its price is chosen in iTunes Connect.</target>
+            </trans-unit>
+            <trans-unit id="8I_Y7hc">
+                <source>description.guided_step_book_apple_delivery_edit</source>
+                <target>Start with Transporter, the others after it.</target>
+            </trans-unit>
+            <trans-unit id="LUbahVj">
+                <source>description.guided_step_book_apple_delivery_editions</source>
+                <target>On each book, tick "Apple Books" in the digital edition, with its EPUB, its front cover of 1400 pixels at least and, for a read-aloud EPUB, its sample.</target>
+            </trans-unit>
+            <trans-unit id="Xon1aHX">
+                <source>description.guided_step_book_apple_delivery_open</source>
+                <target>The four Apple Books settings: Transporter, provider, Apple ID and app-specific password.</target>
+            </trans-unit>
+            <trans-unit id="UeW8pUN">
+                <source>description.guided_step_book_apple_delivery_transporter</source>
+                <target>The full path to iTMSTransporter on the server, e.g. /home/account/itms/bin/iTMSTransporter. Empty, nothing is delivered. Save.</target>
             </trans-unit>
             <trans-unit id="5kHBelb">
                 <source>description.guided_step_book_category_creation_code</source>
@@ -1566,6 +1594,18 @@
                 <source>label.edition</source>
                 <target>Format</target>
             </trans-unit>
+            <trans-unit id="gFCcRcr">
+                <source>label.edition_apple_delivered_at</source>
+                <target>Delivered to Apple Books on</target>
+            </trans-unit>
+            <trans-unit id="fkuJAKg">
+                <source>label.edition_apple_vendor_id</source>
+                <target>Apple Books vendor ID</target>
+            </trans-unit>
+            <trans-unit id="Q0IAhm2">
+                <source>label.edition_apple_vendor_id-help</source>
+                <target>Filled in by the Apple Books delivery; to type only for a book created on Apple's site whose Apple Books link is missing</target>
+            </trans-unit>
             <trans-unit id="fC_vJAg">
                 <source>label.edition_audio</source>
                 <target>Audio</target>
@@ -1604,7 +1644,7 @@
             </trans-unit>
             <trans-unit id="1zVyB1K">
                 <source>label.edition_file_cover_front-help</source>
-                <target>As drawn, at least 1024 pixels on its shorter side (Apple): the stores and the shop receive it and resize it themselves</target>
+                <target>As drawn, at least 1024 pixels on its shorter side, 1400 for an EPUB delivered to Apple Books: the stores and the shop receive it and resize it themselves</target>
             </trans-unit>
             <trans-unit id="5sApxF0">
                 <source>label.edition_file_earlier_version</source>
@@ -1617,6 +1657,14 @@
             <trans-unit id="_nDuLPZ">
                 <source>label.edition_file_epub_read_aloud</source>
                 <target>Read-aloud EPUB file</target>
+            </trans-unit>
+            <trans-unit id="d6syFiI">
+                <source>label.edition_file_epub_sample</source>
+                <target>EPUB sample</target>
+            </trans-unit>
+            <trans-unit id="rYPH10H">
+                <source>label.edition_file_epub_sample-help</source>
+                <target>The first pages of the read-aloud EPUB, with their audio: Apple Books refuses such a book without its sample. Never sold</target>
             </trans-unit>
             <trans-unit id="61LczxL">
                 <source>label.edition_file_pdf</source>
@@ -1794,6 +1842,10 @@
                 <source>label.get_free-intro</source>
                 <target>The digital edition of this book is free at the addresses below.</target>
             </trans-unit>
+            <trans-unit id="A0pNxaG">
+                <source>label.guided_project_book_apple_delivery</source>
+                <target>Deliver the ebooks to Apple Books</target>
+            </trans-unit>
             <trans-unit id="oPngwpd">
                 <source>label.guided_project_book_category_creation</source>
                 <target>Create a category</target>
@@ -1889,6 +1941,30 @@
             <trans-unit id="B1nyFL3">
                 <source>label.guided_project_book_video</source>
                 <target>Add a video to a book</target>
+            </trans-unit>
+            <trans-unit id="YYyofAp">
+                <source>label.guided_step_book_apple_delivery_account</source>
+                <target>The provider and the account</target>
+            </trans-unit>
+            <trans-unit id="OoYAjhu">
+                <source>label.guided_step_book_apple_delivery_done</source>
+                <target>Delivery is set up</target>
+            </trans-unit>
+            <trans-unit id="2Qk6ksm">
+                <source>label.guided_step_book_apple_delivery_edit</source>
+                <target>Edit a setting</target>
+            </trans-unit>
+            <trans-unit id="yrcDu3g">
+                <source>label.guided_step_book_apple_delivery_editions</source>
+                <target>The editions to deliver</target>
+            </trans-unit>
+            <trans-unit id="EYQUYwz">
+                <source>label.guided_step_book_apple_delivery_open</source>
+                <target>The Apple Books settings</target>
+            </trans-unit>
+            <trans-unit id="yQf.53Q">
+                <source>label.guided_step_book_apple_delivery_transporter</source>
+                <target>Transporter's path</target>
             </trans-unit>
             <trans-unit id="CsL_Bx8">
                 <source>label.guided_step_book_category_creation_code</source>

@@ -19,6 +19,7 @@ use Symfony\Component\Form\AbstractType;
 use Symfony\Component\Form\Extension\Core\Type\CheckboxType;
 use Symfony\Component\Form\Extension\Core\Type\ChoiceType;
 use Symfony\Component\Form\Extension\Core\Type\CurrencyType;
+use Symfony\Component\Form\Extension\Core\Type\DateTimeType;
 use Symfony\Component\Form\Extension\Core\Type\HiddenType;
 use Symfony\Component\Form\Extension\Core\Type\IntegerType;
 use Symfony\Component\Form\Extension\Core\Type\MoneyType;
@@ -87,6 +88,20 @@ class BookEditionType extends AbstractType
             ->add('outOfPrint', CheckboxType::class, [
                 'label' => 'label.edition_out_of_print',
                 'help' => 'label.edition_out_of_print-help',
+                'required' => false,
+            ])
+            // The identifier Apple Books files the edition under, filled in by the delivery - typed only for a book created on Apple's own site (see AppleBooksDelivery)
+            ->add('appleVendorId', TextType::class, [
+                'label' => 'label.edition_apple_vendor_id',
+                'help' => 'label.edition_apple_vendor_id-help',
+                'required' => false,
+            ])
+            // When Apple Books last took the files, shown and never typed
+            ->add('appleDeliveredAt', DateTimeType::class, [
+                'label' => 'label.edition_apple_delivered_at',
+                'widget' => 'single_text',
+                'input' => 'datetime_immutable',
+                'disabled' => true,
                 'required' => false,
             ])
         ;

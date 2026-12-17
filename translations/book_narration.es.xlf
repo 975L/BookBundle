@@ -22,6 +22,30 @@
                 <source>narration.contributors</source>
                 <target>«Autores e ilustradores» lleva las personas acreditadas por el catálogo. Cada una tiene su página, que enumera lo que ha firmado; un libro o una serie las elige en esta lista en vez de volver a teclear su nombre.</target>
             </trans-unit>
+            <trans-unit id="y2xnKPc">
+                <source>narration.guided_step_book_apple_delivery_account</source>
+                <target>Rellene igual el proveedor y el ID de Apple, y luego una contraseña de app creada en el sitio de la cuenta de Apple. Con ella, no se pedirá ningún código por SMS.</target>
+            </trans-unit>
+            <trans-unit id="4wV2nMR">
+                <source>narration.guided_step_book_apple_delivery_done</source>
+                <target>Está listo. Cada noche, las ediciones marcadas cuyos archivos cambiaron se envían a Apple. Un libro gratuito se pone a la venta en su fecha; uno de pago espera a que elija su precio en iTunes Connect.</target>
+            </trans-unit>
+            <trans-unit id="ILZ.nbz">
+                <source>narration.guided_step_book_apple_delivery_edit</source>
+                <target>Abra primero el ajuste de Transporter, volverá después para los demás.</target>
+            </trans-unit>
+            <trans-unit id="uJsJp2l">
+                <source>narration.guided_step_book_apple_delivery_editions</source>
+                <target>En cada libro, marque Apple Books en la edición digital. Debe llevar su EPUB, su portada a plena definición y, si el EPUB se lee en voz alta, su extracto.</target>
+            </trans-unit>
+            <trans-unit id="_PCg.gS">
+                <source>narration.guided_step_book_apple_delivery_open</source>
+                <target>Esta es la pantalla de configuración, reducida a los cuatro ajustes de Apple Books: el programa Transporter, el proveedor, el ID de Apple y su contraseña de app.</target>
+            </trans-unit>
+            <trans-unit id="A0o3Lmv">
+                <source>narration.guided_step_book_apple_delivery_transporter</source>
+                <target>Indique la ruta completa del programa iTMSTransporter instalado en el servidor. Mientras esté vacía, no se entrega nada. Guarde.</target>
+            </trans-unit>
             <trans-unit id="N9kKVeh">
                 <source>narration.guided_step_book_category_creation_code</source>
                 <target>Si vende en librerías en línea, indique aquí los códigos del sector, uno por clasificación. Si no, déjelos vacíos.</target>

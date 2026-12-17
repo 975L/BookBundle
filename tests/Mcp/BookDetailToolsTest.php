@@ -77,8 +77,10 @@ class BookDetailToolsTest extends TestCase
         $this->assertStringContainsString('administrator', $this->refusal(fn (): array => $this->tools(['site-role-editor'])->saveEdition(1, kind: 'paper', price: 1500)));
         $this->assertStringContainsString('administrator', $this->refusal(fn (): array => $this->tools(['site-role-editor'])->saveEdition(1, kind: 'paper', channels: ['shop'])));
         $this->assertStringContainsString('administrator', $this->refusal(fn (): array => $this->tools(['site-role-editor'])->saveEdition(1, kind: 'paper', outOfPrint: true)));
-        $this->tools()->saveEdition(1, kind: 'paper', price: 1500);
+        $this->assertStringContainsString('administrator', $this->refusal(fn (): array => $this->tools(['site-role-editor'])->saveEdition(1, kind: 'paper', appleVendorId: '680bcb662eea4')));
+        $this->tools()->saveEdition(1, kind: 'paper', price: 1500, appleVendorId: '680bcb662eea4');
         $this->assertSame(1500, $this->book->getEditions()->last()->getPrice());
+        $this->assertSame('680bcb662eea4', $this->book->getEditions()->last()->getAppleVendorId());
     }
 
     // A video added, then deleted by an administrator only

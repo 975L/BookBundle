@@ -187,6 +187,50 @@
         "description": "description.book_google_password"
     },
     {
+        "label": "label.book_apple_transporter",
+        "slug": "book-apple-transporter",
+        "sensitive": false,
+        "restricted": true,
+        "value": "",
+        "kind": "text",
+        "group": "book",
+        "severity": null,
+        "description": "description.book_apple_transporter"
+    },
+    {
+        "label": "label.book_apple_provider",
+        "slug": "book-apple-provider",
+        "sensitive": false,
+        "restricted": true,
+        "value": "",
+        "kind": "text",
+        "group": "book",
+        "severity": null,
+        "description": "description.book_apple_provider"
+    },
+    {
+        "label": "label.book_apple_user",
+        "slug": "book-apple-user",
+        "sensitive": true,
+        "restricted": true,
+        "value": "",
+        "kind": "text",
+        "group": "book",
+        "severity": null,
+        "description": "description.book_apple_user"
+    },
+    {
+        "label": "label.book_apple_password",
+        "slug": "book-apple-password",
+        "sensitive": true,
+        "restricted": true,
+        "value": "",
+        "kind": "text",
+        "group": "book",
+        "severity": null,
+        "description": "description.book_apple_password"
+    },
+    {
         "label": "label.book_serie_blocks",
         "slug": "book-serie-blocks",
         "sensitive": false,

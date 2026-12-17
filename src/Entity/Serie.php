@@ -28,6 +28,8 @@ use Symfony\Component\Validator\Constraints as Assert;
 
 #[ORM\Entity(repositoryClass: SerieRepository::class)]
 #[ORM\Table(name: 'book_serie')]
+// The public page of each is found by its slug
+#[ORM\Index(columns: ['slug'], name: 'idx_book_serie_slug')]
 #[UniqueEntity('slug')]
 class Serie implements HasBlocksInterface, TrashableInterface, \Stringable
 {

@@ -76,6 +76,15 @@ class BookEdition implements \Stringable
     #[ORM\Column(options: ['default' => false])]
     private bool $outOfPrint = false;
 
+    // The identifier Apple Books files the edition under, the ISBN for a book Transporter created, the one Apple drew for a book created on its own site (see AppleBooksDelivery)
+    #[ORM\Column(length: 100, nullable: true)]
+    #[Assert\Length(max: 100)]
+    private ?string $appleVendorId = null;
+
+    // When Apple Books last took the edition's files, a file saved after it sending them again
+    #[ORM\Column(type: Types::DATETIME_IMMUTABLE, nullable: true)]
+    private ?\DateTimeImmutable $appleDeliveredAt = null;
+
     public function __construct()
     {
         $this->files = new ArrayCollection();
@@ -257,6 +266,32 @@ class BookEdition implements \Stringable
     public function setOutOfPrint(bool $outOfPrint): static
     {
         $this->outOfPrint = $outOfPrint;
+
+        return $this;
+    }
+
+    public function getAppleVendorId(): ?string
+    {
+        return $this->appleVendorId;
+    }
+
+    // Stored trimmed, an empty one clearing it
+    public function setAppleVendorId(?string $appleVendorId): static
+    {
+        $appleVendorId = trim((string) $appleVendorId);
+        $this->appleVendorId = '' === $appleVendorId ? null : $appleVendorId;
+
+        return $this;
+    }
+
+    public function getAppleDeliveredAt(): ?\DateTimeImmutable
+    {
+        return $this->appleDeliveredAt;
+    }
+
+    public function setAppleDeliveredAt(?\DateTimeImmutable $appleDeliveredAt): static
+    {
+        $this->appleDeliveredAt = $appleDeliveredAt;
 
         return $this;
     }

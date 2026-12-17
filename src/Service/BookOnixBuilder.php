@@ -253,8 +253,7 @@ class BookOnixBuilder
     // The age the book says it is for - "3-8", "+16 ans", "18+" - as an interest age range in years
     private function audienceRange(\XMLWriter $xml, ?string $age): void
     {
-        preg_match_all('/\d+/', (string) $age, $matches);
-        $numbers = array_map(intval(...), $matches[0]);
+        $numbers = self::ages($age);
         if ([] === $numbers) {
             return;
         }
@@ -402,6 +401,15 @@ class BookOnixBuilder
             BookEditionKind::Audio => ['AJ', str_ends_with(strtolower((string) $edition->getFileOf(BookEditionFileKind::Audio)?->getName()), '.m4a') ? 'A107' : 'A103'],
             BookEditionKind::Digital => str_contains(strtolower((string) $edition->getFormat()), 'pdf') ? ['ED', 'E107'] : ['ED', 'E101'],
         };
+    }
+
+    // The ages a book says it is for - "3-8", "+16 ans", "18+" - in the order it gives them, the youngest first by custom
+    /** @return list<int> */
+    public static function ages(?string $age): array
+    {
+        preg_match_all('/\d+/', (string) $age, $matches);
+
+        return array_map(intval(...), $matches[0]);
     }
 
     // The publisher a feed speaks for, the "book-onix-publisher" entry or the site's name for want of one

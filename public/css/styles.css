@@ -729,7 +729,7 @@ main :is(.blocks, .block-animation, .block-editable) > .book-listing {
     max-height: var(--book-media-max-height-wide);
   }
   .book-page__hero {
-    grid-column: 1/-1;
+    grid-column: 1 / -1;
   }
 }
 .book-page > .book-page__hero:first-child {
