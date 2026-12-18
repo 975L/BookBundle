@@ -307,13 +307,23 @@ class BookCrudController extends AbstractCrudController
         ];
     }
 
-    // The "page" tab: the very sections a book's page lays out, in the order it prints them (see BookSectionsExtension) - the header it opens on, its videos, its versions, then what comes under them. The images and files the public page is built from, each collection carrying the book's id so its rows can be swapped by drag-and-drop: where a file or a platform is written is where it is read. A declaration of fields, one line per field: its length says how much the screen shows, not how much the method decides
+    // The "page" tab: the very sections a book's page lays out, in the order it prints them (see BookSectionsExtension) - the header it opens on, its videos, its versions, then what comes under them. The images and files the public page is built from, each collection carrying the book's id so its rows can be swapped by drag-and-drop: where a file or a platform is written is where it is read
     private function pageFields(?Book $book, ?int $bookId): array
     {
         return [
             FormField::addTab(t('label.page', [], 'book'))
                 ->setTabId(self::TAB_PAGE)
                 ->hideOnIndex(),
+            ...$this->heroFields($book, $bookId),
+            ...$this->gestureFields($book),
+            ...$this->editionFields(),
+        ];
+    }
+
+    // The top of the "page" tab: the header's three images, the flipbook and the pages the slider runs through
+    private function heroFields(?Book $book, ?int $bookId): array
+    {
+        return [
             // Header - three fields rather than one collection asking which of the three a file is: the field it is dropped on is what says so (see Book::addCover() and its two siblings). Each holds one image only, hence allowAdd() closed as soon as it is there (see isEmpty()): a book has one cover, and "Add an item" under the one already laid invited a second nothing would have shown
             FormField::addFieldset(t('label.hero', [], 'book'))
                 ->hideOnIndex(),
@@ -365,6 +375,13 @@ class BookCrudController extends AbstractCrudController
                 ->allowDelete()
                 ->setFormTypeOption('by_reference', false)
                 ->setFormTypeOption('row_attr', $this->mediaMoveRowAttrBuilder->build($bookId, BookMediaMoveRowAttrBuilder::TARGET_PAGE)),
+        ];
+    }
+
+    // The gestures of the "page" tab, in the page's order: listen, watch, buy, then the platforms none of them claims
+    private function gestureFields(?Book $book): array
+    {
+        return [
             // "Listen" - the book's recording and the apps it is followed on, in the page's order. The files themselves are the book's audio medias: they belong to the book and not to its audio edition, which only says the ISBN it comes out under
             FormField::addFieldset(t('label.podcasts', [], 'book'))
                 ->hideOnIndex(),
@@ -437,6 +454,13 @@ class BookCrudController extends AbstractCrudController
                     ->allowDelete()
                     ->setFormTypeOption('by_reference', false),
             ]),
+        ];
+    }
+
+    // The bottom of the "page" tab: the editions, then what the page adds under them, down to the crowdfunding block
+    private function editionFields(): array
+    {
+        return [
             // Editions - what the book comes out under and nothing more: the ISBN, the size, the pagination, the date. Its files and its platforms belong to the book, under the gesture they serve (see BookEditionType). Another version of the text is no edition: it is a book apart, named above by "Replaced by"
             FormField::addFieldset(t('label.editions', [], 'book'))
                 ->hideOnIndex(),

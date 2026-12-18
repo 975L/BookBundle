@@ -100,7 +100,7 @@ class SerieCrudController extends AbstractCrudController
         return Serie::class;
     }
 
-    // A declaration of fields, one line per field: its length says how much the screen shows, not how much the method decides
+    // The serie's fields, or only its translatable texts on a language screen
     public function configureFields(string $pageName): iterable
     {
         // The very same edit screen, opened on another language: what that language says of this row, and nothing else. A number, a slug, an ISBN, a date and a sales link are the same in every language and are written on the screen the row was written on (see ContentLocaleScreen)
@@ -150,7 +150,40 @@ class SerieCrudController extends AbstractCrudController
                     'es' => t('label.spanish', [], 'book'),
                 ]),
 
-            // Author and illustrator, picked among the people the site records - what every book of the serie inherits unless it names its own (see Entity\Contributor)
+            ...$this->creditFields(),
+            ...$this->mediaFields($serie),
+
+            // Blocks
+            FormField::addFieldset(t('label.blocks', [], 'book'))
+                ->hideOnIndex(),
+            CollectionField::new('blocks')
+                ->setLabel(t('label.blocks', [], 'book'))
+                ->setHelp(t('label.blocks-help', [], 'book'))
+                ->hideOnIndex()
+                // Same reasoning as StripCrudController: CollectionField's "col-md-8 col-xxl-7" default leaves a nested block editor working in 7/12 of the row
+                ->setColumns('col-12')
+                ->setEntryType(BlockType::class)
+                ->allowAdd()
+                ->allowDelete()
+                ->setFormTypeOption('by_reference', false)
+                ->setFormTypeOption('row_attr', $this->blockMoveRowAttrBuilder->build(BookBlockOwnerResolver::TYPE_SERIE, $entity instanceof Serie ? $entity->getId() : null)),
+
+            // Dates
+            DateTimeField::new('creation')
+                ->setLabel(t('label.creation', [], 'book'))
+                ->hideOnIndex()
+                ->setFormTypeOption('disabled', 'disabled'),
+            DateTimeField::new('modification')
+                ->setLabel(t('label.modification', [], 'book'))
+                ->hideOnIndex()
+                ->setFormTypeOption('disabled', 'disabled'),
+        ];
+    }
+
+    // Author and illustrator, picked among the people the site records - what every book of the serie inherits unless it names its own (see Entity\Contributor)
+    private function creditFields(): array
+    {
+        return [
             FormField::addFieldset(t('label.author', [], 'book'))
                 ->hideOnIndex(),
             AssociationField::new('author')
@@ -164,8 +197,13 @@ class SerieCrudController extends AbstractCrudController
                 ->setLabel(t('label.illustrator', [], 'book'))
                 ->hideOnIndex()
                 ->autocomplete(),
+        ];
+    }
 
-            // Media management
+    // The serie's images: one cover, one logo and one hero background
+    private function mediaFields(?Serie $serie): array
+    {
+        return [
             FormField::addFieldset(t('label.cover', [], 'book'))
                 ->hideOnIndex(),
             // The marker laid on the row is what BookGuidedProjectProvider's tour points at, a collection printing no field id of its own
@@ -201,31 +239,6 @@ class SerieCrudController extends AbstractCrudController
                 ->allowAdd(self::isEmpty($serie?->getBackgrounds()))
                 ->allowDelete()
                 ->setFormTypeOption('by_reference', false),
-
-            // Blocks
-            FormField::addFieldset(t('label.blocks', [], 'book'))
-                ->hideOnIndex(),
-            CollectionField::new('blocks')
-                ->setLabel(t('label.blocks', [], 'book'))
-                ->setHelp(t('label.blocks-help', [], 'book'))
-                ->hideOnIndex()
-                // Same reasoning as StripCrudController: CollectionField's "col-md-8 col-xxl-7" default leaves a nested block editor working in 7/12 of the row
-                ->setColumns('col-12')
-                ->setEntryType(BlockType::class)
-                ->allowAdd()
-                ->allowDelete()
-                ->setFormTypeOption('by_reference', false)
-                ->setFormTypeOption('row_attr', $this->blockMoveRowAttrBuilder->build(BookBlockOwnerResolver::TYPE_SERIE, $entity instanceof Serie ? $entity->getId() : null)),
-
-            // Dates
-            DateTimeField::new('creation')
-                ->setLabel(t('label.creation', [], 'book'))
-                ->hideOnIndex()
-                ->setFormTypeOption('disabled', 'disabled'),
-            DateTimeField::new('modification')
-                ->setLabel(t('label.modification', [], 'book'))
-                ->hideOnIndex()
-                ->setFormTypeOption('disabled', 'disabled'),
         ];
     }
 

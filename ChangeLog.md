@@ -1,5 +1,11 @@
 # Changelog
 
+## v2.52.1
+
+Long back-office field lists split into smaller methods
+
+- `BookCrudController` page tab and `SerieCrudController` fields split into private methods, fields and order unchanged (18/12/2026)
+
 ## v2.52.0
 
 Apple Books link added to the books on its own
