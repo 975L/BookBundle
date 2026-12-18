@@ -1143,6 +1143,15 @@ php bin/console c975l:book:apple:deliver --isbn=9781234567897
 php bin/console c975l:book:apple:deliver --force   # every edition again, files unchanged
 ```
 
+#### The Apple Books link
+
+`c975l:book:apple:link` (`AppleBooksLinker`), run nightly on every site, adds the Apple Books link to each book out
+that has none and whose ebook Apple sells, looked up by ISBN in Apple's public catalog: no account nor "Apple"
+channel needed, one lookup every three seconds, Apple answering about twenty a minute. A book Apple is still checking gets it on a later night, and an existing link is never changed.
+`book-apple-store` is the two-letter country of the store (`fr` by default). Setting a version aside takes the link
+off the book, since it names the previous edition. A site wanting no such link leaves `epub_apple` out of its own platforms
+(`getLinkKinds()`).
+
 ### Edition files and channels
 
 An edition holds the files it is sold as, one per kind (`BookEditionFileKind`): the EPUB, the PDF and the printable

@@ -1496,7 +1496,7 @@ class BookGuidedProjectProvider implements GuidedProjectProviderInterface
         ];
     }
 
-    // Apple Books set up by an administrator: Transporter's path on the server, the provider and the account with its app-specific password, then the editions ticked "Apple Books" - delivered nightly by c975l:book:apple:deliver (see AppleBooksDelivery)
+    // Apple Books set up by an administrator: Transporter's path on the server, the provider and the account with its app-specific password, then the editions ticked "Apple Books" - delivered nightly by c975l:book:apple:deliver (see AppleBooksDelivery), then linked by c975l:book:apple:link (see AppleBooksLinker)
     private function appleDeliveryProject(): array
     {
         return [
@@ -1508,7 +1508,7 @@ class BookGuidedProjectProvider implements GuidedProjectProviderInterface
             'role' => $this->adminRoleNeeded(),
             'steps' => [
                 [
-                    // Scoped to the book group and searched on "Apple", the four settings carrying it in their translated label
+                    // Scoped to the book group and searched on "Apple", the settings carrying it in their translated label
                     'label' => 'label.guided_step_book_apple_delivery_open',
                     'description' => 'description.guided_step_book_apple_delivery_open',
                     'narration' => 'narration.guided_step_book_apple_delivery_open',

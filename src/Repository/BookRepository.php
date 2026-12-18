@@ -12,6 +12,7 @@ namespace c975L\BookBundle\Repository;
 
 use c975L\BookBundle\Entity\Book;
 use c975L\BookBundle\Entity\BookEdition;
+use c975L\BookBundle\Entity\BookLink;
 use c975L\BookBundle\Entity\BookPrintable;
 use Doctrine\Bundle\DoctrineBundle\Repository\ServiceEntityRepository;
 use Doctrine\DBAL\Types\Types;
@@ -313,6 +314,31 @@ class BookRepository extends ServiceEntityRepository
             ->leftJoin('b.printables', 'printables')
             ->addSelect('printables')
             ->setParameter('today', new \DateTimeImmutable('today'), Types::DATE_IMMUTABLE)
+            ->addOrderBy('b.id', \SortDirection::Descending)
+            ->getQuery()
+            ->getResult()
+        ;
+    }
+
+    // The books out today holding an edition with an ISBN and no link of that kind yet, the latest first - a book set aside, in the trash or replaced left out. The ISBN and the links are read by an EXISTS, a filtered join leaving the collection holding part of its rows
+    /** @return Book[] */
+    public function findAllWithoutLink(string $kind): array
+    {
+        return $this->createQueryBuilder('b')
+            ->leftJoin('b.serie', 'serie')
+            ->addSelect('serie')
+            ->innerJoin('b.editions', 'edition')
+            ->addSelect('edition')
+            ->andWhere('b.isDeleted = false')
+            ->andWhere('b.hidden = false')
+            ->andWhere('serie IS NULL OR serie.hidden = false')
+            ->andWhere('b.newerVersion IS NULL')
+            ->andWhere('b.published <= :now')
+            ->andWhere('EXISTS (SELECT isbnEdition.id FROM ' . BookEdition::class . " isbnEdition WHERE isbnEdition.book = b AND isbnEdition.isbn IS NOT NULL AND isbnEdition.isbn <> '')")
+            ->andWhere('NOT EXISTS (SELECT link.id FROM ' . BookLink::class . ' link WHERE link.book = b AND link.kind = :kind)')
+            ->setParameter('now', new \DateTimeImmutable())
+            ->setParameter('kind', $kind)
+            ->orderBy('b.published', \SortDirection::Descending)
             ->addOrderBy('b.id', \SortDirection::Descending)
             ->getQuery()
             ->getResult()

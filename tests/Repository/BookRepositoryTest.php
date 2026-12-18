@@ -51,6 +51,22 @@ class BookRepositoryTest extends TestCase
         $this->assertStringNotContainsString('b.published <=', $this->dql);
     }
 
+    // The books waiting for a platform's link are out, current and shown, the ISBN and the links read by an EXISTS that leaves the collections whole
+    public function testTheBooksWithoutALinkAreTheCurrentOnesOut(): void
+    {
+        $this->createRepository()->findAllWithoutLink('epub_apple');
+
+        $this->assertStringContainsString('b.isDeleted = false', $this->dql);
+        $this->assertStringContainsString('b.hidden = false', $this->dql);
+        $this->assertStringContainsString('serie.hidden = false', $this->dql);
+        $this->assertStringContainsString('b.newerVersion IS NULL', $this->dql);
+        $this->assertStringContainsString('b.published <= :now', $this->dql);
+        $this->assertStringContainsString('isbnEdition WHERE isbnEdition.book = b AND isbnEdition.isbn IS NOT NULL', $this->dql);
+        $this->assertStringContainsString('link WHERE link.book = b AND link.kind = :kind)', $this->dql);
+        $this->assertStringNotContainsString('JOIN b.links', $this->dql);
+        $this->assertStringNotContainsString('edition.isbn', $this->dql);
+    }
+
     // A book set aside leaves the catalog, the search and the sitemap alike, and comes back to all three the moment the box is unticked (see Entity\Trait\HideableTrait)
     public function testTheCatalogLeavesOutABookSetAside(): void
     {

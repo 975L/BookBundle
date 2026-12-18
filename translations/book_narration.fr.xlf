@@ -28,7 +28,7 @@
             </trans-unit>
             <trans-unit id="4wV2nMR">
                 <source>narration.guided_step_book_apple_delivery_done</source>
-                <target>C'est en place. Chaque nuit, les éditions cochées dont un fichier a changé partent chez Apple. Un livre gratuit est mis en vente à sa date ; un livre payant attend que vous choisissiez son prix dans iTunes Connect.</target>
+                <target>C'est en place. Chaque nuit, les éditions cochées dont un fichier a changé partent chez Apple. Un livre gratuit est mis en vente à sa date ; un livre payant attend que vous choisissiez son prix dans iTunes Connect. Le lien Apple Books s'ajoute ensuite tout seul au livre, dès qu'Apple le vend.</target>
             </trans-unit>
             <trans-unit id="ILZ.nbz">
                 <source>narration.guided_step_book_apple_delivery_edit</source>

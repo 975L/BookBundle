@@ -1,5 +1,15 @@
 [
     {
+        "date": "2026-12-18",
+        "description": [
+            {
+                "en": "Books: the Apple Books link is now added to a book on its own, the night after Apple starts selling its ebook, even on a site that does not deliver to Apple itself. A new version no longer keeps the link of the previous one.",
+                "fr": "Livres : le lien Apple Books s'ajoute désormais tout seul à un livre, la nuit qui suit sa mise en vente par Apple, même sur un site qui ne livre pas lui-même à Apple. Une nouvelle version ne garde plus le lien de la précédente.",
+                "es": "Libros: el enlace de Apple Books se añade ahora solo a un libro, la noche siguiente a su puesta a la venta por Apple, incluso en un sitio que no entrega él mismo a Apple. Una nueva versión ya no conserva el enlace de la anterior."
+            }
+        ]
+    },
+    {
         "date": "2026-12-17",
         "description": [
             {

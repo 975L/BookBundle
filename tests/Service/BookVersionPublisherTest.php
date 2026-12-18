@@ -162,6 +162,20 @@ class BookVersionPublisherTest extends TestCase
         $this->assertFalse($kept->isOutOfPrint());
     }
 
+    // The Apple Books link names the edition gone to the twin: it leaves the book, the other platforms staying
+    public function testSetAsideTakesTheAppleBooksLinkOffTheBook(): void
+    {
+        $em = $this->createStub(EntityManagerInterface::class);
+        $em->method('wrapInTransaction')->willReturnCallback(static fn (callable $work): mixed => $work());
+        $book = new Book()->setTitle('item-1')->setSlug('item-1')
+            ->addLink(new BookLink()->setKind('epub_apple')->setUrl('https://books.apple.com/fr/book/id1'))
+            ->addLink($kept = new BookLink()->setKind('shop')->setUrl('https://example.org'));
+
+        $this->publisher(entityManager: $em)->setAside($book, ' — previous version');
+
+        $this->assertSame([$kept], array_values($book->getLinks()->toArray()));
+    }
+
     // The book is read again once set aside, so that the new version written next does not find the editions and pages gone to the twin in its collections
     public function testSetAsideReadsTheBookAgain(): void
     {

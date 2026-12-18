@@ -21,6 +21,6 @@ class BookMaintenanceTaskProviderTest extends TestCase
     {
         $commands = array_map(static fn (MaintenanceTask $task): string => $task->command, new BookMaintenanceTaskProvider()->getMaintenanceTasks());
 
-        $this->assertSame(['c975l:book:release-alerts:send', 'c975l:book:publish --pending', 'c975l:book:apple:deliver'], $commands);
+        $this->assertSame(['c975l:book:release-alerts:send', 'c975l:book:publish --pending', 'c975l:book:apple:deliver', 'c975l:book:apple:link'], $commands);
     }
 }

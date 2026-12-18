@@ -28,7 +28,7 @@
             </trans-unit>
             <trans-unit id="4wV2nMR">
                 <source>narration.guided_step_book_apple_delivery_done</source>
-                <target>Está listo. Cada noche, las ediciones marcadas cuyos archivos cambiaron se envían a Apple. Un libro gratuito se pone a la venta en su fecha; uno de pago espera a que elija su precio en iTunes Connect.</target>
+                <target>Está listo. Cada noche, las ediciones marcadas cuyos archivos cambiaron se envían a Apple. Un libro gratuito se pone a la venta en su fecha; uno de pago espera a que elija su precio en iTunes Connect. El enlace de Apple Books se añade después solo al libro, en cuanto Apple lo vende.</target>
             </trans-unit>
             <trans-unit id="ILZ.nbz">
                 <source>narration.guided_step_book_apple_delivery_edit</source>

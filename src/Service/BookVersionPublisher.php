@@ -13,6 +13,8 @@ namespace c975L\BookBundle\Service;
 use c975L\BookBundle\Entity\Book;
 use c975L\BookBundle\Entity\BookContributor;
 use c975L\BookBundle\Entity\BookEdition;
+use c975L\BookBundle\Entity\BookLink;
+use c975L\BookBundle\Enum\BookLinkKind;
 use c975L\BookBundle\Repository\BookRepository;
 use c975L\UiBundle\Service\TranslationCopier;
 use c975L\UiBundle\Service\UniqueSlug;
@@ -65,6 +67,12 @@ class BookVersionPublisher
                 if ($withdraw) {
                     $edition->setOutOfPrint(true);
                 }
+            }
+
+            // Apple Books files one book per ISBN: its link names the edition gone to the twin, and kept here it would have the new one delivered over the old (see AppleBooksDelivery). AppleBooksLinker puts the new one's
+            $appleLink = $book->getLink(BookLinkKind::EpubApple->value);
+            if ($appleLink instanceof BookLink) {
+                $book->removeLink($appleLink);
             }
 
             // And the pages of the text as it came out, which go with it, their timecodes too - they name those pages: the one staying gets its own

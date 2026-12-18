@@ -28,7 +28,7 @@
             </trans-unit>
             <trans-unit id="4wV2nMR">
                 <source>narration.guided_step_book_apple_delivery_done</source>
-                <target>It is set up. Every night, the ticked editions whose files changed go to Apple. A free book goes on sale at its date; a priced one waits for you to choose its price in iTunes Connect.</target>
+                <target>It is set up. Every night, the ticked editions whose files changed go to Apple. A free book goes on sale at its date; a priced one waits for you to choose its price in iTunes Connect. The Apple Books link is then added to the book on its own, once Apple sells it.</target>
             </trans-unit>
             <trans-unit id="ILZ.nbz">
                 <source>narration.guided_step_book_apple_delivery_edit</source>

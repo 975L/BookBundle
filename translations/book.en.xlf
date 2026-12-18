@@ -156,7 +156,7 @@
             </trans-unit>
             <trans-unit id="V5yCiMz">
                 <source>description.guided_step_book_apple_delivery_done</source>
-                <target>Every night, the ticked editions whose files changed go to Apple; a book Apple has not yet is created, free on sale at its date, priced out of sale until its price is chosen in iTunes Connect.</target>
+                <target>Every night, the ticked editions whose files changed go to Apple; a book Apple has not yet is created, free on sale at its date, priced out of sale until its price is chosen in iTunes Connect. The Apple Books link is then added to the book on its own, once Apple sells it.</target>
             </trans-unit>
             <trans-unit id="8I_Y7hc">
                 <source>description.guided_step_book_apple_delivery_edit</source>

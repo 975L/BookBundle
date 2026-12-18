@@ -1,5 +1,14 @@
 # Changelog
 
+## v2.52.0
+
+Apple Books link added to the books on its own
+
+- `c975l:book:apple:link` adds nightly the Apple Books link of the books out whose ebook Apple sells, looked up by ISBN one every three seconds, no Apple account needed (18/12/2026)
+- `book-apple-store` setting, the country of the Apple Books store (18/12/2026)
+- Setting a version aside takes the Apple Books link of the previous edition off the book (`BookVersionPublisher::setAside()`) (18/12/2026)
+- `symfony/http-client` required (18/12/2026)
+
 ## v2.51.0
 
 Previous version withdrawn everywhere on the new one's day, new version no longer rewriting the twin's editions

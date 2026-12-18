@@ -10,6 +10,10 @@
                 <source>description.book_apple_provider</source>
                 <target>Nombre corto del proveedor de iTunes Connect del editor, tal como lo lista « iTMSTransporter -m provider »</target>
             </trans-unit>
+            <trans-unit id="mpxXzGR">
+                <source>description.book_apple_store</source>
+                <target>Código de dos letras del país cuya tienda Apple Books se consulta cada noche y a la que llevan los enlaces añadidos a los libros, « fr » por defecto</target>
+            </trans-unit>
             <trans-unit id="806Ksia">
                 <source>description.book_apple_transporter</source>
                 <target>Ruta absoluta de iTMSTransporter en el servidor (por ejemplo /home/cuenta/itms/bin/iTMSTransporter, instalado desde iTunes Connect), que entrega a Apple Books las ediciones marcadas « Apple Books »; vacío, no se entrega nada</target>
@@ -141,6 +145,10 @@
             <trans-unit id="YlDH4rN">
                 <source>label.book_apple_provider</source>
                 <target>Apple Books: proveedor</target>
+            </trans-unit>
+            <trans-unit id="cWsWYsN">
+                <source>label.book_apple_store</source>
+                <target>Apple Books: país de la tienda</target>
             </trans-unit>
             <trans-unit id="ZbWPSYt">
                 <source>label.book_apple_transporter</source>

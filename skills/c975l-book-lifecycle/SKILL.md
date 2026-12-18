@@ -45,6 +45,11 @@ back. An edition out of print with an `appleVendorId` is listed once (`appleDeli
 every `cleared_for_sale` false, action `withdrawn`. A refusal is a warning, never a failing command, a console error raising an alert in prod; try one ISBN
 with `--isbn=… --verify` first.
 
+`c975l:book:apple:link` (nightly too, on every site, no Apple account needed) adds the missing `epub_apple` link of
+each book out: `AppleBooksLinker` looks the ISBN of its ebook up in Apple's public catalog, in the store of the
+`book-apple-store` country (`BookRepository::findAllWithoutLink()`), never changing a link already there.
+`BookVersionPublisher::setAside()` takes that link off the book, as it names the edition gone to the twin. Never write the link by hand.
+
 ## Publishing a new version
 
 The **Publier une nouvelle version** action of a book's screen (`site-role-editor`) calls

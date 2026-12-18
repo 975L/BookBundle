@@ -156,7 +156,7 @@
             </trans-unit>
             <trans-unit id="V5yCiMz">
                 <source>description.guided_step_book_apple_delivery_done</source>
-                <target>Chaque nuit, les éditions cochées dont un fichier a changé partent chez Apple ; un livre qu'Apple n'a pas encore est créé, gratuit en vente à sa date, payant hors vente le temps de choisir son prix dans iTunes Connect.</target>
+                <target>Chaque nuit, les éditions cochées dont un fichier a changé partent chez Apple ; un livre qu'Apple n'a pas encore est créé, gratuit en vente à sa date, payant hors vente le temps de choisir son prix dans iTunes Connect. Le lien Apple Books s'ajoute ensuite tout seul au livre, dès qu'Apple le vend.</target>
             </trans-unit>
             <trans-unit id="8I_Y7hc">
                 <source>description.guided_step_book_apple_delivery_edit</source>

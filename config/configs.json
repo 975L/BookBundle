@@ -231,6 +231,17 @@
         "description": "description.book_apple_password"
     },
     {
+        "label": "label.book_apple_store",
+        "slug": "book-apple-store",
+        "sensitive": false,
+        "restricted": true,
+        "value": "fr",
+        "kind": "text",
+        "group": "book",
+        "severity": null,
+        "description": "description.book_apple_store"
+    },
+    {
         "label": "label.book_serie_blocks",
         "slug": "book-serie-blocks",
         "sensitive": false,
