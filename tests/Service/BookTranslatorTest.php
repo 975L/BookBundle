@@ -19,6 +19,7 @@ use c975L\BookBundle\Entity\Serie;
 use c975L\BookBundle\Entity\Strip;
 use c975L\BookBundle\Service\BookTranslator;
 use c975L\ConfigBundle\Service\SiteLocales;
+use c975L\UiBundle\Contract\TranslatedRowInterface;
 use c975L\UiBundle\Service\ContentTranslator;
 use PHPUnit\Framework\TestCase;
 
@@ -95,5 +96,25 @@ class BookTranslatorTest extends TestCase
 
         // What the row itself carries, whatever is laid over it - what a language screen offers as the thing to translate
         $this->assertSame('La maison du quai', $book->getUntranslated('title'));
+    }
+
+    // A row of another bundle is refused rather than filed under a name that is not its own, where its translations would mix with a person's
+    public function testARowOfAnotherBundleIsRefused(): void
+    {
+        $row = $this->createStub(TranslatedRowInterface::class);
+
+        $this->expectException(\InvalidArgumentException::class);
+
+        $this->createTranslator()->owner($row);
+    }
+
+    // The same refusal for the texts a translation may cover
+    public function testTheFieldsOfARowOfAnotherBundleAreRefused(): void
+    {
+        $row = $this->createStub(TranslatedRowInterface::class);
+
+        $this->expectException(\InvalidArgumentException::class);
+
+        $this->createTranslator()->fields($row);
     }
 }

@@ -1,5 +1,15 @@
 [
     {
+        "date": "2026-12-19",
+        "description": [
+            {
+                "en": "Books: on a site in several languages, the sections of a book's and a serie's page (Read, Buy, Press...) are now named in the language of the page, even when the book is written in another.",
+                "fr": "Livres : sur un site en plusieurs langues, les rubriques de la page d'un livre et d'une série (Lire, Acheter, Presse...) portent désormais leur nom dans la langue de la page, même quand le livre est écrit dans une autre.",
+                "es": "Libros: en un sitio en varios idiomas, las secciones de la página de un libro y de una serie (Leer, Comprar, Prensa...) llevan ahora su nombre en el idioma de la página, aunque el libro esté escrito en otro."
+            }
+        ]
+    },
+    {
         "date": "2026-12-18",
         "description": [
             {

@@ -10,7 +10,7 @@
 
 {% block content %}
     {# Read once, used twice: the summary offers exactly the sections rendered below it #}
-    {% set sections = serie_sections(serie) %}
+    {% set sections = serie_sections(serie, book_ui_locale(serie.language)) %}
     {% set anchors = sections|column('anchor') %}
 
     {# Editor-only: the pencil UiBundle floats over anything carrying "data-block-edit-url" (see its assets/js/block-edit-overlay.js), leading to the very field the section is written in. Gated on the very role the edit screen asks for (see configureCrud()), the same one the blocks below go by: a pencil leading to a 403 would be worse than no pencil #}

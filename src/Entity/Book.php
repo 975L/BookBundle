@@ -17,10 +17,13 @@ use c975L\BookBundle\Enum\BookEditionKind;
 use c975L\BookBundle\Enum\BookLinkGroup;
 use c975L\BookBundle\Enum\BookLinkKind;
 use c975L\BookBundle\Repository\BookRepository;
-use c975L\ConfigBundle\Contract\UserInterface;
 use c975L\UiBundle\Contract\HasBlocksInterface;
+use c975L\UiBundle\Contract\TranslatedRowInterface;
 use c975L\UiBundle\Entity\Block;
+use c975L\UiBundle\Entity\Trait\CreationTrait;
 use c975L\UiBundle\Entity\Trait\HasBlocksTrait;
+use c975L\UiBundle\Entity\Trait\ModificationTrait;
+use c975L\UiBundle\Entity\Trait\UserTrait;
 use Doctrine\Common\Collections\ArrayCollection;
 use Doctrine\Common\Collections\Collection;
 use Doctrine\DBAL\Types\Types;
@@ -33,11 +36,14 @@ use Symfony\Component\Validator\Constraints as Assert;
 // The public page of each is found by its slug
 #[ORM\Index(columns: ['slug'], name: 'idx_book_slug')]
 #[UniqueEntity('slug')]
-class Book implements HasBlocksInterface, TrashableInterface, \Stringable
+class Book implements HasBlocksInterface, TrashableInterface, \Stringable, TranslatedRowInterface
 {
     use HasBlocksTrait;
     use HideableTrait;
     use TrashableTrait;
+    use CreationTrait;
+    use ModificationTrait;
+    use UserTrait;
 
     // Languages a book is written in, those the back office offers
     public const array LANGUAGES = ['fr', 'en', 'es'];
@@ -67,12 +73,6 @@ class Book implements HasBlocksInterface, TrashableInterface, \Stringable
 
     #[ORM\ManyToOne(targetEntity: Contributor::class, inversedBy: 'illustratedBooks')]
     private ?Contributor $illustrator = null;
-
-    #[ORM\Column(type: Types::DATETIME_IMMUTABLE)]
-    private ?\DateTimeImmutable $creation = null;
-
-    #[ORM\Column(type: Types::DATETIME_IMMUTABLE)]
-    private ?\DateTimeImmutable $modification = null;
 
     #[ORM\ManyToOne(targetEntity: Serie::class, inversedBy: 'books')]
     #[ORM\JoinColumn(nullable: true)]
@@ -180,11 +180,6 @@ class Book implements HasBlocksInterface, TrashableInterface, \Stringable
 
     #[ORM\Column(type: Types::DATE_IMMUTABLE, nullable: true)]
     private ?\DateTimeImmutable $crowdfundingEndDate = null;
-
-    // "SET NULL" and not the default: this only records who created the book, and deleting that account must not be blocked by it
-    #[ORM\ManyToOne]
-    #[ORM\JoinColumn(onDelete: 'SET NULL')]
-    private ?UserInterface $user = null;
 
     public function __construct()
     {
@@ -300,30 +295,6 @@ class Book implements HasBlocksInterface, TrashableInterface, \Stringable
     public function setIllustrator(?Contributor $illustrator): static
     {
         $this->illustrator = $illustrator;
-
-        return $this;
-    }
-
-    public function getCreation(): ?\DateTimeImmutable
-    {
-        return $this->creation;
-    }
-
-    public function setCreation(\DateTimeInterface $creation): static
-    {
-        $this->creation = \DateTimeImmutable::createFromInterface($creation);
-
-        return $this;
-    }
-
-    public function getModification(): ?\DateTimeImmutable
-    {
-        return $this->modification;
-    }
-
-    public function setModification(\DateTimeInterface $modification): static
-    {
-        $this->modification = \DateTimeImmutable::createFromInterface($modification);
 
         return $this;
     }
@@ -1113,18 +1084,6 @@ class Book implements HasBlocksInterface, TrashableInterface, \Stringable
     public function setCrowdfundingEndDate(?\DateTimeInterface $crowdfundingEndDate): static
     {
         $this->crowdfundingEndDate = null === $crowdfundingEndDate ? null : \DateTimeImmutable::createFromInterface($crowdfundingEndDate);
-
-        return $this;
-    }
-
-    public function getUser(): ?UserInterface
-    {
-        return $this->user;
-    }
-
-    public function setUser(?UserInterface $user): static
-    {
-        $this->user = $user;
 
         return $this;
     }

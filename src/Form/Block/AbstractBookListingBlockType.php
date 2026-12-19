@@ -10,23 +10,24 @@
 
 namespace c975L\BookBundle\Form\Block;
 
+use c975L\UiBundle\Form\Block\AbstractBlockType;
 use c975L\UiBundle\Form\Block\HasAnchorFieldTrait;
 use c975L\UiBundle\Form\Block\HasBackgroundFieldTrait;
 use c975L\UiBundle\Form\TrixEditorType;
 use c975L\UiBundle\Service\BlockAnchorSlugger;
 use c975L\UiBundle\Validator\SafeUrl;
-use Symfony\Component\Form\AbstractType;
 use Symfony\Component\Form\Extension\Core\Type\CheckboxType;
 use Symfony\Component\Form\Extension\Core\Type\IntegerType;
 use Symfony\Component\Form\Extension\Core\Type\TextType;
 use Symfony\Component\Form\FormBuilderInterface;
-use Symfony\Component\OptionsResolver\OptionsResolver;
 
 // The head every listing kind of this bundle carries - anchor, eyebrow, title, paragraph and colored flat, the very fields a "text_section" offers. Written here rather than left to a text block placed above each listing: the two were one section on the page and two rows in the back office, and the pair had to be moved, hidden and translated together (see templates/components/Listing/Section.html.twig)
-abstract class AbstractBookListingBlockType extends AbstractType
+abstract class AbstractBookListingBlockType extends AbstractBlockType
 {
     use HasAnchorFieldTrait;
     use HasBackgroundFieldTrait;
+
+    protected const string TRANSLATION_DOMAIN = 'book';
 
     public function __construct(
         private readonly BlockAnchorSlugger $anchorSlugger,
@@ -91,15 +92,6 @@ abstract class AbstractBookListingBlockType extends AbstractType
         $builder->add('displayMore', CheckboxType::class, [
             'label' => $label,
             'required' => false,
-        ]);
-    }
-
-    // BlockType translates the embedded data form in the "ui" domain: without this, every label above would be looked up there and rendered raw
-    public function configureOptions(OptionsResolver $resolver): void
-    {
-        $resolver->setDefaults([
-            'data_class' => null,
-            'translation_domain' => 'book',
         ]);
     }
 }

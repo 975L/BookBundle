@@ -84,7 +84,7 @@ class SectionAnchorsTest extends TestCase
     public function testTheDisplayPagesRenderTheirSectionsFromTheListTheyOffer(): void
     {
         // Neither page carries a summary of anchors any more: the hero is handed the very list the sections are rendered from, a bar of chips overflowing a phone where a row of buttons wraps
-        foreach (['book' => ['book_sections(book)', 'sections="{{ sections }}"'], 'serie' => ['serie_sections(serie)', 'sections="{{ sections }}"']] as $page => [$call, $handedOver]) {
+        foreach (['book' => ['book_sections(book, book_ui_locale(book.language))', 'sections="{{ sections }}"'], 'serie' => ['serie_sections(serie, book_ui_locale(serie.language))', 'sections="{{ sections }}"']] as $page => [$call, $handedOver]) {
             $twig = (string) file_get_contents(\dirname(__DIR__, 2) . '/templates/' . $page . '/display.html.twig');
 
             $this->assertStringContainsString('{% set sections = ' . $call . ' %}', $twig, sprintf('The %s page no longer reads its sections from the extension.', $page));

@@ -22,6 +22,7 @@ use c975L\BookBundle\Entity\BookVideo;
 use c975L\BookBundle\Entity\Character;
 use c975L\BookBundle\Entity\CharacterMedia;
 use c975L\BookBundle\Entity\Serie;
+use c975L\BookBundle\Entity\Strip;
 use c975L\BookBundle\Service\BookCustomizationRegistry;
 use c975L\BookBundle\Twig\BookSectionsExtension;
 use c975L\UiBundle\Contract\PageSectionProviderInterface;
@@ -239,7 +240,7 @@ class BookSectionsExtensionTest extends TestCase
         $this->assertSame(['pages', 'apercu', 'informations'], $this->anchors($book));
     }
 
-    // A book is read in its own language, whatever the language the visitor reached it in
+    // With no language handed, which is every page read in none, a book's sections are named in its own
     public function testTheLabelsAreTranslatedInTheBooksOwnLanguage(): void
     {
         $translator = $this->createStub(TranslatorInterface::class);
@@ -250,6 +251,21 @@ class BookSectionsExtensionTest extends TestCase
         $sections = $this->extension($translator)->book(new Book()->setLanguage('en'));
 
         $this->assertSame('label.informations@book/en', $sections[0]['label']);
+    }
+
+    // A French book read at its English address has its sections named in English, as its other labels are
+    public function testTheLabelsAreTranslatedInTheLanguageThePageIsReadIn(): void
+    {
+        $translator = $this->createStub(TranslatorInterface::class);
+        $translator->method('trans')->willReturnCallback(
+            static fn (string $key, array $parameters, ?string $domain, ?string $locale): string => $key . '@' . $domain . '/' . $locale
+        );
+        $extension = $this->extension($translator);
+        $serie = new Serie()->setLanguage('fr')->addStrip(new Strip());
+
+        $this->assertSame('label.informations@book/en', $extension->book(new Book()->setLanguage('fr'), 'en')[0]['label']);
+        $this->assertSame('label.strips@book/en', $extension->serie($serie, 'en')[0]['label']);
+        $this->assertSame('label.strips@book/fr', $extension->serie($serie)[0]['label']);
     }
 
     // A serie with nothing to list yet offers no section at all: its summary is not one - it is the sentence the page opens on, laid under the hero as a book's is - and an anchor to an empty shelf points at nothing

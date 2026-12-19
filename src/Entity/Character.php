@@ -11,7 +11,8 @@
 namespace c975L\BookBundle\Entity;
 
 use c975L\BookBundle\Repository\CharacterRepository;
-use c975L\ConfigBundle\Contract\UserInterface;
+use c975L\UiBundle\Contract\TranslatedRowInterface;
+use c975L\UiBundle\Entity\Trait\UserTrait;
 use Doctrine\Common\Collections\ArrayCollection;
 use Doctrine\Common\Collections\Collection;
 use Doctrine\DBAL\Types\Types;
@@ -25,8 +26,10 @@ use Symfony\Component\Validator\Constraints as Assert;
 #[ORM\Table(name: 'book_character')]
 #[ORM\UniqueConstraint(name: 'uniq_character_serie_slug', columns: ['serie_id', 'slug'])]
 #[UniqueEntity(fields: ['serie', 'slug'], message: 'label.character_slug-unique')]
-class Character implements \Stringable
+class Character implements \Stringable, TranslatedRowInterface
 {
+    use UserTrait;
+
     #[ORM\Id]
     #[ORM\GeneratedValue]
     #[ORM\Column]
@@ -56,11 +59,6 @@ class Character implements \Stringable
     #[ORM\ManyToOne(targetEntity: Serie::class, inversedBy: 'characters')]
     #[ORM\JoinColumn(nullable: false)]
     private ?Serie $serie = null;
-
-    // "SET NULL" and not the default: this only records who created the character, and deleting that account must not be blocked by it
-    #[ORM\ManyToOne]
-    #[ORM\JoinColumn(onDelete: 'SET NULL')]
-    private ?UserInterface $user = null;
 
     #[Assert\Valid]
     #[ORM\OneToMany(targetEntity: CharacterMedia::class, mappedBy: 'character', orphanRemoval: true, cascade: ['persist', 'remove'])]
@@ -158,18 +156,6 @@ class Character implements \Stringable
     public function setSerie(?Serie $serie): static
     {
         $this->serie = $serie;
-
-        return $this;
-    }
-
-    public function getUser(): ?UserInterface
-    {
-        return $this->user;
-    }
-
-    public function setUser(?UserInterface $user): static
-    {
-        $this->user = $user;
 
         return $this;
     }

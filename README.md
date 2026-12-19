@@ -337,8 +337,8 @@ the listing opening its page, as the three index pages do.
 The summary is not one of those sections: it is the sentence a book opens on, printed by `Book:Resume` under
 the hero and outside the grid, with no title and no anchor — a summary is not a destination anyone jumps to.
 
-A book's and a serie's sections are named once, by `book_sections(book)` and `serie_sections(serie)`
-(`Twig\BookSectionsExtension`), and the page reads that list twice: once by the hero, which offers the
+A book's and a serie's sections are named once, by `book_sections(book, locale)` and `serie_sections(serie, locale)`
+(`Twig\BookSectionsExtension`), in the language handed — the row's own without one — and the page reads that list twice: once by the hero, which offers the
 sections a reader comes for, once to decide what to render. A section is therefore never offered by a
 button without being on the page, nor rendered without an anchor pointing at it — `pages`,
 `podcasts`, `apercu`, `crowdfunding`, `shops`, `presse`, `marketing`, `printables`, `informations` for a book,

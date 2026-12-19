@@ -12,6 +12,7 @@ namespace c975L\BookBundle\Entity;
 
 use c975L\BookBundle\Repository\BookSettingsRepository;
 use c975L\UiBundle\Contract\HasBlocksInterface;
+use c975L\UiBundle\Contract\TranslatedRowInterface;
 use c975L\UiBundle\Entity\Block;
 use c975L\UiBundle\Entity\Trait\HasBlocksTrait;
 use Doctrine\Common\Collections\ArrayCollection;
@@ -22,7 +23,7 @@ use Doctrine\ORM\Mapping as ORM;
 // The catalog's index has no entity of its own to hang its blocks on, the way a book, a serie and a category page have - this is that entity, and nothing else: a single row, holding what the editor composed above the listing (see ShopBundle's ShopSettings, which the shop's index is composed with)
 #[ORM\Entity(repositoryClass: BookSettingsRepository::class)]
 #[ORM\Table(name: 'book_settings')]
-class BookSettings implements \Stringable, HasBlocksInterface
+class BookSettings implements \Stringable, HasBlocksInterface, TranslatedRowInterface
 {
     use HasBlocksTrait;
 

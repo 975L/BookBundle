@@ -10,17 +10,18 @@
 
 namespace c975L\BookBundle\Form\Block;
 
-use Symfony\Component\Form\AbstractType;
+use c975L\UiBundle\Form\Block\AbstractBlockType;
 use Symfony\Component\Form\Extension\Core\Type\IntegerType;
 use Symfony\Component\Form\Extension\Core\Type\NumberType;
 use Symfony\Component\Form\FormBuilderInterface;
-use Symfony\Component\OptionsResolver\OptionsResolver;
 use Symfony\Component\Validator\Constraints\NotBlank;
 use Symfony\Component\Validator\Constraints\PositiveOrZero;
 
 // One page of the album and the second of the recording it is turned at
-class ReaderCueType extends AbstractType
+class ReaderCueType extends AbstractBlockType
 {
+    protected const string TRANSLATION_DOMAIN = 'book';
+
     public function buildForm(FormBuilderInterface $builder, array $options): void
     {
         $builder
@@ -38,13 +39,5 @@ class ReaderCueType extends AbstractType
                 'constraints' => [new NotBlank(), new PositiveOrZero()],
             ])
         ;
-    }
-
-    public function configureOptions(OptionsResolver $resolver): void
-    {
-        $resolver->setDefaults([
-            'data_class' => null,
-            'translation_domain' => 'book',
-        ]);
     }
 }

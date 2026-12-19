@@ -15,10 +15,13 @@ use c975L\BookBundle\Entity\Trait\HideableTrait;
 use c975L\BookBundle\Entity\Trait\TrashableTrait;
 use c975L\BookBundle\Enum\BookSubjectScheme;
 use c975L\BookBundle\Repository\BookCategoryRepository;
-use c975L\ConfigBundle\Contract\UserInterface;
 use c975L\UiBundle\Contract\HasBlocksInterface;
+use c975L\UiBundle\Contract\TranslatedRowInterface;
 use c975L\UiBundle\Entity\Block;
+use c975L\UiBundle\Entity\Trait\CreationTrait;
 use c975L\UiBundle\Entity\Trait\HasBlocksTrait;
+use c975L\UiBundle\Entity\Trait\ModificationTrait;
+use c975L\UiBundle\Entity\Trait\UserTrait;
 use Doctrine\Common\Collections\ArrayCollection;
 use Doctrine\Common\Collections\Collection;
 use Doctrine\DBAL\Types\Types;
@@ -30,11 +33,14 @@ use Symfony\Component\Validator\Constraints as Assert;
 #[ORM\Entity(repositoryClass: BookCategoryRepository::class)]
 #[ORM\Table(name: 'book_category')]
 #[UniqueEntity('slug')]
-class BookCategory implements HasBlocksInterface, TrashableInterface, \Stringable
+class BookCategory implements HasBlocksInterface, TrashableInterface, \Stringable, TranslatedRowInterface
 {
     use HasBlocksTrait;
     use HideableTrait;
     use TrashableTrait;
+    use CreationTrait;
+    use ModificationTrait;
+    use UserTrait;
 
     #[ORM\Id]
     #[ORM\GeneratedValue]
@@ -62,12 +68,6 @@ class BookCategory implements HasBlocksInterface, TrashableInterface, \Stringabl
     #[ORM\Column(type: Types::JSON, nullable: true)]
     private ?array $codes = null;
 
-    #[ORM\Column(type: Types::DATETIME_IMMUTABLE)]
-    private ?\DateTimeImmutable $creation = null;
-
-    #[ORM\Column(type: Types::DATETIME_IMMUTABLE)]
-    private ?\DateTimeImmutable $modification = null;
-
     // The id breaks the ties on every collection below: a position is typed in the back-office and a date is shared by two rows, so nothing here is unique on its own and the database was free to order the rows sharing one as it liked
 
     // What the category page says beyond the books it lists - composed in the back office with UiBundle's kinds, the same way a serie's page is
@@ -78,11 +78,6 @@ class BookCategory implements HasBlocksInterface, TrashableInterface, \Stringabl
 
     #[ORM\ManyToMany(targetEntity: Book::class, mappedBy: 'categories')]
     private Collection $books;
-
-    // "SET NULL" and not the default: this only records who created the category, and deleting that account must not be blocked by it
-    #[ORM\ManyToOne]
-    #[ORM\JoinColumn(onDelete: 'SET NULL')]
-    private ?UserInterface $user = null;
 
     public function __construct()
     {
@@ -175,30 +170,6 @@ class BookCategory implements HasBlocksInterface, TrashableInterface, \Stringabl
         return array_values(array_filter(preg_split('/[\s,;]+/', $this->getCodes()[$scheme->value] ?? '') ?: []));
     }
 
-    public function getCreation(): ?\DateTimeImmutable
-    {
-        return $this->creation;
-    }
-
-    public function setCreation(\DateTimeInterface $creation): static
-    {
-        $this->creation = \DateTimeImmutable::createFromInterface($creation);
-
-        return $this;
-    }
-
-    public function getModification(): ?\DateTimeImmutable
-    {
-        return $this->modification;
-    }
-
-    public function setModification(\DateTimeInterface $modification): static
-    {
-        $this->modification = \DateTimeImmutable::createFromInterface($modification);
-
-        return $this;
-    }
-
     /**
      * @return Collection<int, Book>
      */
@@ -223,18 +194,6 @@ class BookCategory implements HasBlocksInterface, TrashableInterface, \Stringabl
         if ($this->books->removeElement($book)) {
             $book->removeCategory($this);
         }
-
-        return $this;
-    }
-
-    public function getUser(): ?UserInterface
-    {
-        return $this->user;
-    }
-
-    public function setUser(?UserInterface $user): static
-    {
-        $this->user = $user;
 
         return $this;
     }

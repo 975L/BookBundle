@@ -12,8 +12,9 @@ namespace c975L\BookBundle\Entity;
 
 use c975L\BookBundle\Enum\BookMediaKind;
 use c975L\BookBundle\Repository\MediaRepository;
-use c975L\ConfigBundle\Contract\UserInterface;
+use c975L\UiBundle\Contract\TranslatedRowInterface;
 use c975L\UiBundle\Contract\VichMultiSizeImageInterface;
+use c975L\UiBundle\Entity\Trait\UserTrait;
 use Doctrine\DBAL\Types\Types;
 use Doctrine\ORM\Mapping as ORM;
 use Symfony\Component\HttpFoundation\File\File;
@@ -38,8 +39,10 @@ use Vich\UploaderBundle\Mapping\Attribute as Vich;
     'book_printable' => BookPrintable::class,
     'book_coloring' => BookColoring::class,
 ])]
-abstract class Media implements \Stringable
+abstract class Media implements \Stringable, TranslatedRowInterface
 {
+    use UserTrait;
+
     // What each subclass still repeats - its $book/$serie/$strip and its getVichMediaPath() - stays there on purpose: the inversedBy differs on each, and Doctrine's AssociationOverride, which would redeclare them per subclass, is not supported under SINGLE_TABLE, only under a MappedSuperclass. Raising the relation here would mean dropping the inversedBy and checking at doctrine:schema:validate what the owning collections make of it
 
     // The root every subclass writes under (see their getVichMediaPath), and what BookBackupPathProvider declares to ConfigBundle
@@ -134,11 +137,6 @@ abstract class Media implements \Stringable
 
     #[ORM\Column]
     private ?\DateTimeImmutable $updatedAt = null;
-
-    // "SET NULL" and not the default: this only records who created the media, and deleting that account must not be blocked by it
-    #[ORM\ManyToOne()]
-    #[ORM\JoinColumn(onDelete: 'SET NULL')]
-    private ?UserInterface $user = null;
 
     // What this row says in the language being rendered, laid over its title and stored nowhere on the row: unmapped on purpose, Doctrine computing its changeset from the mapped properties and never from these getters, so a screen rendered in English cannot write English over the title the file was given (see BookTranslator, the only thing that sets it)
     /** @var array<string, string|null>|null */
@@ -299,18 +297,6 @@ abstract class Media implements \Stringable
     public function setUpdatedAt(\DateTimeImmutable $updatedAt): static
     {
         $this->updatedAt = $updatedAt;
-
-        return $this;
-    }
-
-    public function getUser(): ?UserInterface
-    {
-        return $this->user;
-    }
-
-    public function setUser(?UserInterface $user): static
-    {
-        $this->user = $user;
 
         return $this;
     }

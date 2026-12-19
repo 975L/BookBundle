@@ -14,7 +14,7 @@
 
 {% block content %}
     {# Read once, used twice: the hero offers exactly the sections rendered below it, and no section is rendered without one of the page's own names #}
-    {% set sections = book_sections(book) %}
+    {% set sections = book_sections(book, book_ui_locale(book.language)) %}
 
     {# Editor-only: each section then hovers the pencil UiBundle floats over anything carrying "data-block-edit-url" (see its assets/js/block-edit-overlay.js), and lands on the very field it is written in. Gated on the very role the edit screen asks for (see BookCrudController::configureCrud()), the same one the blocks below go by: a pencil leading to a 403 would be worse than no pencil #}
     {% set editUrls = is_granted(config('site-role-editor')) ? book_edit_urls(book) : {} %}

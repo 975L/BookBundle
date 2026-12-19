@@ -309,6 +309,12 @@ class SkillsTest extends TestCase
                     continue;
                 }
 
+                // A method inherited from a base class or a trait of another bundle is not in the file, and is held all the same
+                $fqcn = 'c975L\\BookBundle\\' . strtr(substr($file, \strlen($this->root() . '/src/'), -4), '/', '\\');
+                if (str_ends_with($member, '()') && method_exists($fqcn, substr($member, 0, -2))) {
+                    continue;
+                }
+
                 $source = (string) file_get_contents($file);
 
                 // A constant is matched through a pattern rather than a literal needle: this bundle types them ("const string CACHE_TAG_CATALOG"), and "const CACHE_TAG_CATALOG" is then nowhere in the file

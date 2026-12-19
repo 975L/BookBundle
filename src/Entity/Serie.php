@@ -15,10 +15,13 @@ use c975L\BookBundle\Entity\Trait\HideableTrait;
 use c975L\BookBundle\Entity\Trait\TrashableTrait;
 use c975L\BookBundle\Enum\SerieKind;
 use c975L\BookBundle\Repository\SerieRepository;
-use c975L\ConfigBundle\Contract\UserInterface;
 use c975L\UiBundle\Contract\HasBlocksInterface;
+use c975L\UiBundle\Contract\TranslatedRowInterface;
 use c975L\UiBundle\Entity\Block;
+use c975L\UiBundle\Entity\Trait\CreationTrait;
 use c975L\UiBundle\Entity\Trait\HasBlocksTrait;
+use c975L\UiBundle\Entity\Trait\ModificationTrait;
+use c975L\UiBundle\Entity\Trait\UserTrait;
 use Doctrine\Common\Collections\ArrayCollection;
 use Doctrine\Common\Collections\Collection;
 use Doctrine\DBAL\Types\Types;
@@ -31,11 +34,14 @@ use Symfony\Component\Validator\Constraints as Assert;
 // The public page of each is found by its slug
 #[ORM\Index(columns: ['slug'], name: 'idx_book_serie_slug')]
 #[UniqueEntity('slug')]
-class Serie implements HasBlocksInterface, TrashableInterface, \Stringable
+class Serie implements HasBlocksInterface, TrashableInterface, \Stringable, TranslatedRowInterface
 {
     use HasBlocksTrait;
     use HideableTrait;
     use TrashableTrait;
+    use CreationTrait;
+    use ModificationTrait;
+    use UserTrait;
 
     #[ORM\Id]
     #[ORM\GeneratedValue]
@@ -72,12 +78,6 @@ class Serie implements HasBlocksInterface, TrashableInterface, \Stringable
     #[ORM\ManyToOne(targetEntity: Contributor::class, inversedBy: 'illustratedSeries')]
     private ?Contributor $illustrator = null;
 
-    #[ORM\Column(type: Types::DATETIME_IMMUTABLE)]
-    private ?\DateTimeImmutable $creation = null;
-
-    #[ORM\Column(type: Types::DATETIME_IMMUTABLE)]
-    private ?\DateTimeImmutable $modification = null;
-
     // The id breaks the ties on every collection below: a position is typed in the back-office and a date is shared by two rows, so nothing here is unique on its own and the database was free to order the rows sharing one as it liked
     #[ORM\ManyToMany(targetEntity: Block::class, cascade: ['persist', 'remove'])]
     #[ORM\JoinTable(name: 'book_serie_block')]
@@ -101,11 +101,6 @@ class Serie implements HasBlocksInterface, TrashableInterface, \Stringable
     #[ORM\OneToMany(targetEntity: SerieMedia::class, mappedBy: 'serie', orphanRemoval: true, cascade: ['persist', 'remove'])]
     #[ORM\OrderBy(['position' => \SortDirection::Ascending, 'id' => \SortDirection::Ascending])]
     private Collection $medias;
-
-    // "SET NULL" and not the default: this only records who created the series, and deleting that account must not be blocked by it
-    #[ORM\ManyToOne]
-    #[ORM\JoinColumn(onDelete: 'SET NULL')]
-    private ?UserInterface $user = null;
 
     public function __construct()
     {
@@ -226,30 +221,6 @@ class Serie implements HasBlocksInterface, TrashableInterface, \Stringable
         return $this;
     }
 
-    public function getCreation(): ?\DateTimeImmutable
-    {
-        return $this->creation;
-    }
-
-    public function setCreation(\DateTimeInterface $creation): static
-    {
-        $this->creation = \DateTimeImmutable::createFromInterface($creation);
-
-        return $this;
-    }
-
-    public function getModification(): ?\DateTimeImmutable
-    {
-        return $this->modification;
-    }
-
-    public function setModification(\DateTimeInterface $modification): static
-    {
-        $this->modification = \DateTimeImmutable::createFromInterface($modification);
-
-        return $this;
-    }
-
     /**
      * @return Collection<int, Book>
      */
@@ -363,18 +334,6 @@ class Serie implements HasBlocksInterface, TrashableInterface, \Stringable
                 $media->setSerie(null);
             }
         }
-
-        return $this;
-    }
-
-    public function getUser(): ?UserInterface
-    {
-        return $this->user;
-    }
-
-    public function setUser(?UserInterface $user): static
-    {
-        $this->user = $user;
 
         return $this;
     }

@@ -1,5 +1,18 @@
 # Changelog
 
+## v2.52.2
+
+Guided projects and shared code moved onto CoreBundle's bases
+
+- Fixed a book's and a serie's sections named in the row's language instead of the one the page is read in (19/12/2026)
+- Moved the guided projects onto CoreBundle's `AbstractGuidedProjectProvider` (19/12/2026)
+- Moved the narration test onto CoreBundle's `NarrationCatalogueTestCase` (19/12/2026)
+- Moved the block forms onto CoreBundle's `AbstractBlockType` (19/12/2026)
+- Moved `BookTranslator` onto CoreBundle's `AbstractRowTranslator` (19/12/2026)
+- `BookTranslator` refuses a row of another bundle rather than filing it under the people (19/12/2026)
+- Moved the creation, modification and user fields of the entities onto CoreBundle's traits (19/12/2026)
+- Required `c975l/core-bundle` ^1.123 (19/12/2026)
+
 ## v2.52.1
 
 Long back-office field lists split into smaller methods

@@ -14,10 +14,13 @@ use c975L\BookBundle\Contract\TrashableInterface;
 use c975L\BookBundle\Entity\Trait\HideableTrait;
 use c975L\BookBundle\Entity\Trait\TrashableTrait;
 use c975L\BookBundle\Repository\ContributorRepository;
-use c975L\ConfigBundle\Contract\UserInterface;
 use c975L\UiBundle\Contract\HasBlocksInterface;
+use c975L\UiBundle\Contract\TranslatedRowInterface;
 use c975L\UiBundle\Entity\Block;
+use c975L\UiBundle\Entity\Trait\CreationTrait;
 use c975L\UiBundle\Entity\Trait\HasBlocksTrait;
+use c975L\UiBundle\Entity\Trait\ModificationTrait;
+use c975L\UiBundle\Entity\Trait\UserTrait;
 use Doctrine\Common\Collections\ArrayCollection;
 use Doctrine\Common\Collections\Collection;
 use Doctrine\DBAL\Types\Types;
@@ -31,11 +34,14 @@ use Symfony\Component\Validator\Constraints as Assert;
 // The public page of each is found by its slug
 #[ORM\Index(columns: ['slug'], name: 'idx_book_contributor_slug')]
 #[UniqueEntity('slug')]
-class Contributor implements HasBlocksInterface, TrashableInterface, \Stringable
+class Contributor implements HasBlocksInterface, TrashableInterface, \Stringable, TranslatedRowInterface
 {
     use HasBlocksTrait;
     use HideableTrait;
     use TrashableTrait;
+    use CreationTrait;
+    use ModificationTrait;
+    use UserTrait;
 
     #[ORM\Id]
     #[ORM\GeneratedValue]
@@ -64,12 +70,6 @@ class Contributor implements HasBlocksInterface, TrashableInterface, \Stringable
     #[Assert\Length(max: 100)]
     #[Assert\Url(protocols: ['http', 'https'])]
     private ?string $website = null;
-
-    #[ORM\Column(type: Types::DATETIME_IMMUTABLE)]
-    private ?\DateTimeImmutable $creation = null;
-
-    #[ORM\Column(type: Types::DATETIME_IMMUTABLE)]
-    private ?\DateTimeImmutable $modification = null;
 
     // The id breaks the ties on every collection below: a position is typed in the back-office and a date is shared by two rows, so nothing here is unique on its own and the database was free to order the rows sharing one as it liked
     #[ORM\ManyToMany(targetEntity: Block::class, cascade: ['persist', 'remove'])]
@@ -107,11 +107,6 @@ class Contributor implements HasBlocksInterface, TrashableInterface, \Stringable
     #[ORM\OneToMany(targetEntity: ContributorLink::class, mappedBy: 'contributor', orphanRemoval: true, cascade: ['persist', 'remove'])]
     #[ORM\OrderBy(['position' => \SortDirection::Ascending, 'id' => \SortDirection::Ascending])]
     private Collection $links;
-
-    // "SET NULL" and not the default: this only records who created the contributor, and deleting that account must not be blocked by it
-    #[ORM\ManyToOne]
-    #[ORM\JoinColumn(onDelete: 'SET NULL')]
-    private ?UserInterface $user = null;
 
     public function __construct()
     {
@@ -196,30 +191,6 @@ class Contributor implements HasBlocksInterface, TrashableInterface, \Stringable
     public function setWebsite(?string $website): static
     {
         $this->website = $website;
-
-        return $this;
-    }
-
-    public function getCreation(): ?\DateTimeImmutable
-    {
-        return $this->creation;
-    }
-
-    public function setCreation(\DateTimeInterface $creation): static
-    {
-        $this->creation = \DateTimeImmutable::createFromInterface($creation);
-
-        return $this;
-    }
-
-    public function getModification(): ?\DateTimeImmutable
-    {
-        return $this->modification;
-    }
-
-    public function setModification(\DateTimeInterface $modification): static
-    {
-        $this->modification = \DateTimeImmutable::createFromInterface($modification);
 
         return $this;
     }
@@ -332,18 +303,6 @@ class Contributor implements HasBlocksInterface, TrashableInterface, \Stringable
         if ($this->links->removeElement($link) && $link->getContributor() === $this) {
             $link->setContributor(null);
         }
-
-        return $this;
-    }
-
-    public function getUser(): ?UserInterface
-    {
-        return $this->user;
-    }
-
-    public function setUser(?UserInterface $user): static
-    {
-        $this->user = $user;
 
         return $this;
     }

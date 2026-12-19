@@ -86,7 +86,7 @@ sits under, and one asked under the other segment answers a 301 to its own.
 
 ```twig
 {# what the page holds, answered once #}
-{% set sections = book_sections(book) %}
+{% set sections = book_sections(book, book_ui_locale(book.language)) %}
 
 <twig:c975LBook:Breadcrumb .../>     {# where the page sits, and the way back out #}
 <twig:c975LBook:Book:Hero book="{{ book }}" .../>   {# the page's only h1 #}
@@ -354,7 +354,7 @@ The same tag rides on the menu entries `Management\LinkableRouteProvider` expose
 and on each card of the `book.collection.books` sources (`BookCollectionSourceProvider`, no tag while a book is
 dated ahead); a `book-route-*` setting saved drops it too, a family of pages turned on or off changing those entries.
 
-`book_printables` lists the published books holding a document to print, through `book_block_printables()` and under that same tag; each leads to the section at `book_section_anchor('printables', book.language)`, the anchor as the site named it.
+`book_printables` lists the published books holding a document to print, through `book_block_printables()` and under that same tag; each leads to the section at `book_section_anchor('printables', book_ui_locale(book.language))`, the anchor as the site named it.
 
 `book_books`, `book_printables` and `book_to_be_published` read `published <= now`, and `book_serie_strips` the same on a planche.
 Their resolver therefore answers `null` — render live, store nothing — for as long as

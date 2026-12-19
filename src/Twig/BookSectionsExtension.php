@@ -49,14 +49,14 @@ class BookSectionsExtension
     ) {
     }
 
+    // Named in the language the page is read in, handed by the template (see book_ui_locale()), the book's own for want of one
     /**
      * @return array<int, array<string, mixed>>
      */
     #[AsTwigFunction('book_sections')]
-    public function book(Book $book): array
+    public function book(Book $book, ?string $locale = null): array
     {
-        // A book is read in its own language, whatever the language the visitor reached it in
-        $locale = $book->getLanguage();
+        $locale ??= $book->getLanguage();
         $shops = $book->getPublished() instanceof \DateTimeInterface && $book->getPublished()->format('Ymd') <= date('Ymd');
 
         // The gestures the page offers follow the order the hero offers them in: read, listen, watch, then buy - a reader tastes the book before paying for it, so the hero's blue button leads lower than the other three
@@ -221,8 +221,9 @@ class BookSectionsExtension
     // A book's documents to print out today, one group per level in the order the site names them, then those filed under no level the site still names: a level taken out of the vocabulary must not hide what was uploaded under it. A site naming none gets one group, under no label, each document then captioned by its own title
     /** @return list<array{label: string, printables: list<BookPrintable>}> */
     #[AsTwigFunction('book_printables_by_kind')]
-    public function printablesByKind(Book $book): array
+    public function printablesByKind(Book $book, ?string $locale = null): array
     {
+        $locale ??= $book->getLanguage();
         $kinds = $this->customizationRegistry->getPrintableKinds();
         $groups = array_fill_keys(array_keys($kinds), []);
         $unfiled = [];
@@ -238,7 +239,7 @@ class BookSectionsExtension
         $printed = [];
         foreach ($groups as $kind => $printables) {
             if ([] !== $printables) {
-                $printed[] = ['label' => $this->translator->trans($kinds[$kind], [], 'book', $book->getLanguage()), 'printables' => $printables];
+                $printed[] = ['label' => $this->translator->trans($kinds[$kind], [], 'book', $locale), 'printables' => $printables];
             }
         }
 
@@ -352,11 +353,12 @@ class BookSectionsExtension
         );
     }
 
+    // Named in the language the page is read in, as a book's are
     /**
      * @return array<int, array{anchor: string, label: string}>
      */
     #[AsTwigFunction('serie_sections')]
-    public function serie(Serie $serie): array
+    public function serie(Serie $serie, ?string $locale = null): array
     {
         // The planches are a section of their own, listed whole: a serie holding hundreds of them grows its list as the visitor scrolls rather than being cut to a handful (see serie/display.html.twig). The "book_serie_strips" block stays what shows a few of them on any other page
         // The summary is no section either, exactly as a book's is none: it is the sentence the serie opens on, laid under the hero without a title or an anchor (see Serie:Resume)
@@ -365,7 +367,7 @@ class BookSectionsExtension
             'characters' => ['label.characters_section', $this->hasPresentedCharacters($serie)],
             'books' => ['label.serie_books', [] !== $serie->getShownBooks()],
             'strips' => ['label.strips', !$serie->getStrips()->isEmpty()],
-        ], $serie->getLanguage());
+        ], $locale ?? $serie->getLanguage());
     }
 
     /**
