@@ -1,5 +1,11 @@
 # Changelog
 
+## v2.53.1
+
+Composer stability settings removed
+
+- Removed `minimum-stability: dev` and `prefer-stable` from `composer.json` (21/12/2026)
+
 ## v2.53.0
 
 Slugs cut short reach their row, the demo catalog tells planches

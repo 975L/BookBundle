@@ -46,8 +46,6 @@
         "phpunit/phpunit": "^13.2",
         "symfony/property-info": "^8.0"
     },
-    "minimum-stability": "dev",
-    "prefer-stable": true,
     "autoload": {
         "psr-4": {
             "c975L\\BookBundle\\": "src/"
