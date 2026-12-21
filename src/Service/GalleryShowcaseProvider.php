@@ -158,21 +158,22 @@ class GalleryShowcaseProvider implements GalleryShowcaseProviderInterface
         ]);
     }
 
-    // A planche is read for its drawing: Strip/Card.html.twig prints no image when a strip has no media, so each sample carries one the app declares (PlaceholderMediaProviderInterface), an app declaring none keeping the bare cards
+    // A planche is read for its drawing: Strip/Card.html.twig prints no image when a strip has no media, so each sample carries the page the site declares for it (keyed "strip/<slug>", the one the seeded demo files first), failing which one of the generic pool dealt by rank, an app declaring none keeping the bare cards
     private function serieStripsVariant(): string
     {
-        $images = $this->placeholderMediaRegistry->getImages();
-
         $strips = [];
-        for ($i = 1; $i <= 3; ++$i) {
-            $strip = new Strip()
-                ->setTitle("Planche {$i}")
-                ->setSlug("planche-{$i}")
-                ->setPublished(new \DateTimeImmutable("-{$i} week"));
 
-            // Rotated so the three planches don't share one photo, as the placeholder pool is rotated everywhere else
-            if ([] !== $images) {
-                $strip->addMedia(new StripMedia()->setName($images[($i - 1) % \count($images)]));
+        foreach ($this->catalog->getStrips() as $rank => $spec) {
+            $strip = new Strip()
+                ->setTitle($this->translator->trans(BookSampleCatalog::STRIP_TITLE_KEY, ['%number%' => $spec['number']], 'book'))
+                ->setSlug($spec['slug'])
+                ->setNumber($spec['number'])
+                ->setPublished(new \DateTimeImmutable($spec['published']));
+
+            $picture = $this->picture('strip', $spec['slug'], $rank);
+
+            if (null !== $picture) {
+                $strip->addMedia(new StripMedia()->setName($picture));
             }
 
             $strips[] = $strip;
@@ -195,7 +196,7 @@ class GalleryShowcaseProvider implements GalleryShowcaseProviderInterface
         return $book;
     }
 
-    // The picture a sample card shows: the one the site declares for that row, keyed "book/<slug>" or "serie/<slug>" - the keys the seeded demo reads, so showcase and demo show the same cover - failing which one of the generic pool, dealt by rank, two cards of a rail sharing a photograph reading as a bug (where BookDemoFixtureProvider deals off the slug, a stored row standing in no rail)
+    // The picture a sample card shows: the one the site declares for that row, keyed "book/<slug>", "serie/<slug>" or "strip/<slug>" - the keys the seeded demo reads, so showcase and demo show the same cover - failing which one of the generic pool, dealt by rank, two cards of a rail sharing a photograph reading as a bug (where BookDemoFixtureProvider deals off the slug, a stored row standing in no rail)
     private function picture(string $owner, string $slug, int $rank): ?string
     {
         $declared = $this->placeholderMediaRegistry->getImagesFor($owner . '/' . $slug);

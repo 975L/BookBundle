@@ -10,6 +10,7 @@
 
 namespace c975L\BookBundle\Controller;
 
+use c975L\BookBundle\Entity\Book;
 use c975L\BookBundle\Repository\BookSettingsRepository;
 use c975L\BookBundle\Routing\BookRoutePrefix;
 use c975L\BookBundle\Service\BookServiceInterface;
@@ -85,7 +86,7 @@ class BookController extends AbstractController
     }
 
     // DISPLAY
-    // The slug is resolved here rather than by the router's own converter: an url naming no book falls back on the number it may carry instead of stopping at a 404 (see numberedRedirect())
+    // The slug is resolved here rather than by the router's own converter: an url naming no book falls back on the number it may carry, or on the slug it begins, instead of stopping at a 404 (see fallbackRedirect())
     #[Route(
         '/{_locale}/{book_prefix}/{slug}',
         name: 'book_display_localized',
@@ -109,9 +110,9 @@ class BookController extends AbstractController
     {
         $book = $this->bookService->findOneBySlug($slug);
 
-        // No book carries that slug: it may be a numbered url of the site's former life, or one a reader was handed - the slug is tried first, so a book actually named "003-something" is served rather than redirected
+        // No book carries that slug: it may be a numbered url of the site's former life, one a reader was handed, or a link cut short - the slug is tried first, so a book actually named "003-something" is served rather than redirected
         if (null === $book) {
-            return $this->numberedRedirect($slug);
+            return $this->fallbackRedirect($slug);
         }
 
         // A book in the trash is off the site, and says so: 410 rather than the 404 an url that never existed gets, which is what a search engine drops an indexed page on. It only lasts as long as the book can still be restored - removed for good, a "gone" Redirect takes over (see BookTrashManager::deletePermanently())
@@ -161,26 +162,23 @@ class BookController extends AbstractController
     )]
     public function shortcut(int $number): Response
     {
-        return $this->toNumber($number);
+        return $this->toBook($this->bookService->findOneByNumber($number));
     }
 
-    // What an url naming no book is answered: the number it opens on leads to the book carrying it ("/livre/003", "/livre/003-le-tracteur", the forms a site served before it read its books by their slug alone), and anything else is a 404 as it always was
-    private function numberedRedirect(string $slug): Response
+    // What an url naming no book is answered: the number it opens on leads to the book carrying it ("/livre/003", "/livre/003-le-tracteur", the forms a site served before it read its books by their slug alone), failing that the one book whose slug it begins ("/livre/le-tract", cut short by whoever copied it), and anything else is a 404 as it always was
+    private function fallbackRedirect(string $slug): Response
     {
         $number = preg_match('/^([0-9]{1,4})(-|$)/', $slug, $matches) ? (int) $matches[1] : null;
 
-        if (null === $number) {
-            throw $this->createNotFoundException();
-        }
+        $numbered = null === $number ? null : $this->bookService->findOneByNumber($number);
 
-        return $this->toNumber($number);
+        // A slug opening on digits ("2026-la-rentree") no number leads to may still be one cut short
+        return $this->toBook($numbered ?? $this->bookService->findOneBySlugPrefix($slug));
     }
 
-    // 301 and not 302: the numbered url is the one indexed and shared, and a permanent answer is what hands its standing over to the slug it leads to
-    private function toNumber(int $number): Response
+    // 301 and not 302: the numbered or shortened url is the one indexed and shared, and a permanent answer is what hands its standing over to the slug it leads to
+    private function toBook(?Book $book): Response
     {
-        $book = $this->bookService->findOneByNumber($number);
-
         if (null === $book) {
             throw $this->createNotFoundException();
         }

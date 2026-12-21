@@ -1310,6 +1310,14 @@
                 <source>label.book_sample_language</source>
                 <target>es</target>
             </trans-unit>
+            <trans-unit id="9TgzrBS">
+                <source>label.book_sample_serie_strips_summary</source>
+                <target>Láminas breves, cada una con su remate al final.</target>
+            </trans-unit>
+            <trans-unit id="8TBl25o">
+                <source>label.book_sample_serie_strips_title</source>
+                <target>Viñetas pequeñas</target>
+            </trans-unit>
             <trans-unit id="H0it.SZ">
                 <source>label.book_sample_serie_thread_summary</source>
                 <target>Dos tomos en torno a un mismo taller, donde se repara lo que los demás tiran.</target>
@@ -1325,6 +1333,10 @@
             <trans-unit id="jGzZzdP">
                 <source>label.book_sample_serie_workshop_title</source>
                 <target>Cuadernos de taller</target>
+            </trans-unit>
+            <trans-unit id="8mwJdHJ">
+                <source>label.book_sample_strip_title</source>
+                <target>Lámina %number%</target>
             </trans-unit>
             <trans-unit id="l.w15Mh">
                 <source>label.book_search</source>

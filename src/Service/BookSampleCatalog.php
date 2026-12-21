@@ -20,6 +20,9 @@ class BookSampleCatalog
     // The locale the made-up books are written in, keyed like the rest so a Spanish demo holds Spanish books
     public const string LANGUAGE_KEY = 'label.book_sample_language';
 
+    // The title every sample planche takes, its number filled in as "%number%"
+    public const string STRIP_TITLE_KEY = 'label.book_sample_strip_title';
+
     // Two series, which is what the "series" block prints - one alone draws a single card and says nothing of what a rail looks like
     /** @return list<array{slug: string, title: string, summary: string}> */
     public function getSeries(): array
@@ -35,6 +38,28 @@ class BookSampleCatalog
                 'title' => 'label.book_sample_serie_workshop_title',
                 'summary' => 'label.book_sample_serie_workshop_summary',
             ],
+        ];
+    }
+
+    // The serie telling planches, apart from the two above: a rail of series is read for books, while this one is what the strips index lists and its page tells
+    /** @return array{slug: string, title: string, summary: string} */
+    public function getStripSerie(): array
+    {
+        return [
+            'slug' => 'petites-cases',
+            'title' => 'label.book_sample_serie_strips_title',
+            'summary' => 'label.book_sample_serie_strips_summary',
+        ];
+    }
+
+    // Three planches, which is what the "serie strips" block prints, numbered rather than titled: what a planche says is in its drawing, declared by the site under "strip/<slug>", and a made-up title would contradict it
+    /** @return list<array{slug: string, number: int, published: string}> */
+    public function getStrips(): array
+    {
+        return [
+            ['slug' => 'planche-1', 'number' => 1, 'published' => '2026-03-05'],
+            ['slug' => 'planche-2', 'number' => 2, 'published' => '2026-04-02'],
+            ['slug' => 'planche-3', 'number' => 3, 'published' => '2026-05-07'],
         ];
     }
 

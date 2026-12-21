@@ -133,6 +133,28 @@ class StripRepositoryTest extends TestCase
         $this->assertStringContainsString('s.hidden = false', $this->dql);
     }
 
+    // A link cut short leads to the one planche its slug begins, with the filters a number has
+    public function testASlugCutShortLeadsToTheOnePlancheItBegins(): void
+    {
+        $repository = $this->createRepository();
+        $strip = $this->strip(1);
+        $this->results = [[$strip]];
+
+        $this->assertSame($strip, $repository->findOneBySlugPrefix('replique-15'));
+        $this->assertStringContainsString('s.slug LIKE :prefix', $this->dql);
+        $this->assertStringContainsString('s.hidden = false', $this->dql);
+        $this->assertStringContainsString('s.published <= :now', $this->dql);
+    }
+
+    // Two planches opening alike leave no answer rather than a guess
+    public function testASlugCutShortSharedByTwoPlanchesLeadsNowhere(): void
+    {
+        $repository = $this->createRepository();
+        $this->results = [[$this->strip(1), $this->strip(2)]];
+
+        $this->assertNull($repository->findOneBySlugPrefix('replique-09'));
+    }
+
     // The newest first, as everywhere else the planches are listed - and two of the same day on their id, the very tie the navigation from one planche to the next is settled on
     public function testSearchOrdersByPublicationDateDescendingThenById(): void
     {

@@ -1,5 +1,14 @@
 # Changelog
 
+## v2.53.0
+
+Slugs cut short reach their row, the demo catalog tells planches
+
+- Added a 301 from a book's or a strip's slug cut short to the one row it begins, under ten characters or when two rows share it a 404 (21/12/2026)
+- Added `findOneBySlugPrefix()` to `BookServiceInterface` and `StripServiceInterface` (21/12/2026)
+- Added a serie of three planches to the demo catalog, their page and panels read off `strip/<slug>` (21/12/2026)
+- Fixed the block showcase's planches linking to rows no site held (21/12/2026)
+
 ## v2.52.2
 
 Guided projects and shared code moved onto CoreBundle's bases

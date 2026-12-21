@@ -1,5 +1,15 @@
 [
     {
+        "date": "2026-12-21",
+        "description": [
+            {
+                "en": "Books: a link to a book or a planche cut short along the way (by a mail client or a forum) now leads to its page, as long as it keeps at least ten characters and no other book or planche begins alike.",
+                "fr": "Livres : un lien vers un livre ou une planche coupé en route (par une messagerie ou un forum) mène désormais à sa page, tant qu'il garde au moins dix caractères et qu'aucun autre livre ou planche ne commence de même.",
+                "es": "Libros: un enlace a un libro o a una lámina cortado por el camino (por un cliente de correo o un foro) lleva ahora a su página, siempre que conserve al menos diez caracteres y ningún otro libro o lámina empiece igual."
+            }
+        ]
+    },
+    {
         "date": "2026-12-19",
         "description": [
             {

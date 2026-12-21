@@ -28,6 +28,9 @@ use Doctrine\Persistence\ManagerRegistry;
  */
 class BookRepository extends ServiceEntityRepository
 {
+    // The fewest characters a slug cut short must keep to be read as the start of one: below it, too many slugs open alike for the guess to mean anything (see findOneBySlugPrefix())
+    public const int SLUG_PREFIX_MIN_LENGTH = 10;
+
     public function __construct(ManagerRegistry $registry)
     {
         parent::__construct($registry, Book::class);
@@ -249,6 +252,29 @@ class BookRepository extends ServiceEntityRepository
             ->getQuery()
             ->getOneOrNullResult()
         ;
+    }
+
+    // The one book whose slug opens on what was asked, a link cut short along the way ("/livre/la-neige-et-les-canard"): null when it is too short to tell or when two books open alike, a guess between them being no answer. A version replaced is left aside, as findOneByNumber() does: its slug opens on the book's own (see BookVersionPublisher::previousSlug()), and looked for, it would make every book holding a new version ambiguous
+    public function findOneBySlugPrefix(string $prefix): ?Book
+    {
+        if (\strlen($prefix) < self::SLUG_PREFIX_MIN_LENGTH) {
+            return null;
+        }
+
+        $books = $this->createQueryBuilder('b')
+            ->leftJoin('b.serie', 'serie')
+            ->andWhere('b.slug LIKE :prefix')
+            ->andWhere('b.newerVersion IS NULL')
+            ->andWhere('b.isDeleted = false')
+            ->andWhere('b.hidden = false')
+            ->andWhere('serie IS NULL OR serie.hidden = false')
+            ->setParameter('prefix', addcslashes($prefix, '%_\\') . '%')
+            ->setMaxResults(2)
+            ->getQuery()
+            ->getResult()
+        ;
+
+        return 1 === \count($books) ? $books[0] : null;
     }
 
     // The catalog: every book a reader can open, the most recently published first. A book is out when its date has come - the only one it carries, its editions having none (see BookEdition). A book replaced by a newer version is not listed: it keeps its page, its ISBN and its place in the sitemap, and is reached from the version that replaces it (see Book::$newerVersion)

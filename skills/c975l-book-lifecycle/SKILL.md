@@ -114,6 +114,7 @@ ConfigBundle's `TrashBatchDeleteTrait` refusing an editor before the first row a
 | moved to the trash | 410, for as long as it can be restored |
 | removed for good | a `gone` Redirect answering 410 there permanently |
 | renamed | a 301 from the old path (`redirectSlugChange()`) |
+| linked cut short | a 301 from any start of its slug, 10 characters or more, that no other row shares, a version replaced left aside (`findOneBySlugPrefix()`) |
 
 `deletePermanently()` also drops what hangs off `owner type + id` and is cascaded by nothing: a row's
 ratings, and a book's reviews. Its translations go with any removal, through
@@ -309,7 +310,8 @@ character is deleted outright, its planches simply losing the link, so there is 
 ## A catalog to browse before there is one
 
 `BookDemoFixtureProvider` (UiBundle's `DemoFixtureProviderInterface`) seeds a demo site with the made-up
-catalog `BookSampleCatalog` holds — two series of two books, three out and one still to come, each holding
+catalog `BookSampleCatalog` holds — two series of two books, three out and one still to come, plus a serie of
+three planches (`planche-1` to `planche-3`, the slugs the showcase links to), each book holding
 one digital `BookEdition` to unfold in its form. Every title
 and summary is a key of the `book` domain, so a site seeded in Spanish reads as a Spanish catalog; the two
 credited names are literal, and so is the age each book is read at, digits carrying no language. A site
@@ -319,8 +321,9 @@ hands over the translations of the series and the books, the same keys read once
 
 The series are yielded first and the books after: `Serie::$books` is the inverse side and nothing cascades
 off it, so each book is recorded on its own. Pictures come from `PlaceholderMediaRegistry`, keyed
-**`book/<slug>`** and **`serie/<slug>`** — a book reads its cover, its fourth cover and its backdrop off
-them, a serie its cover, its emblem and its backdrop, in that order. Failing a declared key, one of the
+**`book/<slug>`**, **`serie/<slug>`** and **`strip/<slug>`** — a book reads its cover, its fourth cover and its backdrop off
+them, a serie its cover, its emblem and its backdrop, a planche its page then its panels, in that order. The
+planches get no translation: what they say is in the drawing, so they answer in the site's language alone. Failing a declared key, one of the
 generic pool is read off the slug. A site declaring none still gets a catalog: the card falls back on the
 bundle's `no-cover.webp`.
 

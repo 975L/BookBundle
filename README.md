@@ -257,6 +257,10 @@ A book and a strip also answer to their **number**, wherever their slug is expec
 named `003-something` is served rather than redirected — the number is a fallback, never a route that
 preempts. That is what carries over the numbered urls a site served before it read its catalog by slug.
 
+A slug **cut short** — by a mail client, a forum or whoever copied the link — 301s to the one book or strip
+it begins: `/livre/le-tracteur-ro` leads to `/livre/le-tracteur-rouge`. Under ten characters, or when two
+slugs open alike, it stays a 404, a guess being no answer.
+
 The **short link** is the same thing said shorter, for a social network where an address is read out and
 typed: one letter and the number, `/b3` for a book, `/s3` for a strip. The letter is the site's own —
 `h` where the books are stories, `r` where the strips are replies — and left empty, no such url is
@@ -1288,7 +1292,7 @@ siblings a book page or a planche was cut into travel beside its file, only an u
 
 `BookDemoFixtureProvider` implements UiBundle's `DemoFixtureProviderInterface`, so a demo site loading its
 fixtures gets a catalog to browse straight away: **two series of two books**, three of them out and one still
-to come, held once in `BookSampleCatalog`, each book holding a digital edition priced 4.99. Nothing to register — implementing the interface is what tags it.
+to come, and **a serie of three planches** (`planche-1` to `planche-3`), held once in `BookSampleCatalog`, each book holding a digital edition priced 4.99. Nothing to register — implementing the interface is what tags it.
 
 Titles and summaries are translation keys of the `book` domain, so a site seeded in Spanish reads as a
 Spanish catalog, and a site declaring several languages is seeded with each of them, the same keys read once
@@ -1296,9 +1300,10 @@ per language (UiBundle's `DemoFixtureTranslator`). The same `BookSampleCatalog` 
 showcase off entities it never writes: one dataset, two readings.
 
 Pictures come from CoreBundle's `PlaceholderMediaRegistry`. A site declaring `keyed_images` under
-**`book/<slug>`** or **`serie/<slug>`** has them read in the order the kinds come in — a book's cover, its
+**`book/<slug>`**, **`serie/<slug>`** or **`strip/<slug>`** has them read in the order the kinds come in — a book's cover, its
 fourth cover and the backdrop its page opens on; a serie's cover, the emblem printed above its title and its
-own backdrop. Failing a declared key, one of the generic pool is used, picked off the slug so a book keeps
+own backdrop; a planche's whole page, then its panels in reading order. A planche is titled by its number and
+seeded in the site's language alone, what it says being in the drawing the site declares. Failing a declared key, one of the generic pool is used, picked off the slug so a book keeps
 the same picture whatever else is loaded beside it. A site declaring no image at all still gets a catalog:
 a card falls back on the bundle's own `no-cover.webp`.
 

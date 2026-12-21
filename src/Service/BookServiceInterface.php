@@ -63,6 +63,9 @@ interface BookServiceInterface
     // Returns the book a number leads to, the one the catalog still lists, null when none does.
     public function findOneByNumber(int $number): ?Book;
 
+    // Returns the one book whose slug opens on that prefix, null when too short to tell or shared by two.
+    public function findOneBySlugPrefix(string $prefix): ?Book;
+
     /**
      * @return Book[] the books not out yet - a publication date still ahead, or none set at all
      */

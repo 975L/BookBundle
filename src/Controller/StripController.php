@@ -10,6 +10,7 @@
 
 namespace c975L\BookBundle\Controller;
 
+use c975L\BookBundle\Entity\Strip;
 use c975L\BookBundle\Routing\BookRoutePrefix;
 use c975L\BookBundle\Service\BookTranslatedLocales;
 use c975L\BookBundle\Service\BookTranslator;
@@ -74,7 +75,7 @@ class StripController extends AbstractController
         ));
     }
 
-    // The slug is resolved here rather than by the router's own converter: an url naming no planche falls back on the number it may carry instead of stopping at a 404 (see numberedRedirect())
+    // The slug is resolved here rather than by the router's own converter: an url naming no planche falls back on the number it may carry, or on the slug it begins, instead of stopping at a 404 (see fallbackRedirect())
     #[Route(
         '/{_locale}/{strip_prefix}/{slug}',
         name: 'strip_display_localized',
@@ -96,9 +97,9 @@ class StripController extends AbstractController
     {
         $strip = $this->stripService->findOneBySlug($slug);
 
-        // No planche carries that slug: it may be a numbered url of the site's former life ("/replique/003"), or one a reader was handed - the slug is tried first, so a planche actually named "003" is served rather than redirected
+        // No planche carries that slug: it may be a numbered url of the site's former life ("/replique/003"), one a reader was handed, or a link cut short - the slug is tried first, so a planche actually named "003" is served rather than redirected
         if (null === $strip) {
-            return $this->numberedRedirect($slug);
+            return $this->fallbackRedirect($slug);
         }
 
         // A strip in the trash is off the site, and says so (see BookController::display() for why 410 and not 404)
@@ -156,26 +157,23 @@ class StripController extends AbstractController
     )]
     public function shortcut(int $number): Response
     {
-        return $this->toNumber($number);
+        return $this->toStrip($this->stripService->findOneByNumber($number));
     }
 
-    // What an url naming no planche is answered: the number it opens on leads to the planche carrying it, and anything else is a 404 as it always was (see BookController::numberedRedirect())
-    private function numberedRedirect(string $slug): Response
+    // What an url naming no planche is answered: the number it opens on, failing that the one planche whose slug it begins, and anything else is a 404 (see BookController::fallbackRedirect())
+    private function fallbackRedirect(string $slug): Response
     {
         $number = preg_match('/^([0-9]{1,4})(-|$)/', $slug, $matches) ? (int) $matches[1] : null;
 
-        if (null === $number) {
-            throw $this->createNotFoundException();
-        }
+        $numbered = null === $number ? null : $this->stripService->findOneByNumber($number);
 
-        return $this->toNumber($number);
+        // A slug opening on digits ("2026-la-rentree") no number leads to may still be one cut short
+        return $this->toStrip($numbered ?? $this->stripService->findOneBySlugPrefix($slug));
     }
 
-    // 301 and not 302: the numbered url is the one indexed and shared (see BookController::toNumber())
-    private function toNumber(int $number): Response
+    // 301 and not 302: the numbered or shortened url is the one indexed and shared (see BookController::toBook())
+    private function toStrip(?Strip $strip): Response
     {
-        $strip = $this->stripService->findOneByNumber($number);
-
         if (null === $strip) {
             throw $this->createNotFoundException();
         }

@@ -13,7 +13,10 @@ namespace c975L\BookBundle\Tests\Service;
 use c975L\BookBundle\Entity\Book;
 use c975L\BookBundle\Entity\Contributor;
 use c975L\BookBundle\Entity\Serie;
+use c975L\BookBundle\Entity\Strip;
 use c975L\BookBundle\Enum\BookEditionKind;
+use c975L\BookBundle\Enum\SerieKind;
+use c975L\BookBundle\Enum\StripMediaKind;
 use c975L\BookBundle\Service\BookDemoFixtureProvider;
 use c975L\BookBundle\Service\BookSampleCatalog;
 use c975L\BookBundle\Service\BookTranslator;
@@ -71,7 +74,7 @@ class BookDemoFixtureProviderTest extends TestCase
         $fixtures = iterator_to_array($provider->getDemoFixtures(), false);
 
         foreach ($fixtures as $entity) {
-            if ($entity instanceof Book) {
+            if ($entity instanceof Book || $entity instanceof Strip) {
                 foreach ($entity->getMedias() as $media) {
                     $this->temporaryCopies[] = (string) $media->getFile()?->getPathname();
                 }
@@ -98,7 +101,8 @@ class BookDemoFixtureProviderTest extends TestCase
             }
         }
 
-        $this->assertCount(2, $seen);
+        // The two series of books, then the one telling planches
+        $this->assertCount(3, $seen);
     }
 
     // The relation is the owning side and nothing cascades off it, so a book or a serie yielded before the person it credits would name a row nothing has persisted yet
@@ -236,7 +240,64 @@ class BookDemoFixtureProviderTest extends TestCase
         }
     }
 
-    // The dataset says itself in every language the site declares, its catalogue keys read a second time - the series and the books filed under them
+    // The strips index lists a serie of its own kind, and a planche naming a serie not yet persisted would name nothing - the very slugs the block showcase links its cards to
+    public function testThePlanchesComeAfterASerieOfTheirOwnKind(): void
+    {
+        $stripSerie = null;
+        $slugs = [];
+
+        foreach ($this->fixtures($this->createProvider()) as $entity) {
+            if ($entity instanceof Serie && SerieKind::Strip->value === $entity->getKind()) {
+                $stripSerie = $entity;
+            }
+
+            if ($entity instanceof Strip) {
+                $this->assertSame($stripSerie, $entity->getSerie(), (string) $entity->getSlug());
+                $this->assertLessThan(new \DateTimeImmutable(), $entity->getPublished(), (string) $entity->getSlug());
+                $slugs[] = $entity->getSlug();
+            }
+        }
+
+        $this->assertSame(['planche-1', 'planche-2', 'planche-3'], $slugs);
+    }
+
+    // A site declaring the drawing of a planche gets its whole page first, then its panels in reading order
+    public function testTheDeclaredPicturesOfAPlancheAreItsPageThenItsPanels(): void
+    {
+        $declared = [];
+
+        foreach ([1, 2, 3] as $rank) {
+            $path = 'showcase/book/planche-1-' . $rank . '.webp';
+            file_put_contents($this->projectDir . '/public/' . $path, 'image');
+            $declared[] = $path;
+        }
+
+        foreach ($this->fixtures($this->createProvider([self::IMAGE], ['strip/planche-1' => $declared])) as $entity) {
+            if ($entity instanceof Strip && 'planche-1' === $entity->getSlug()) {
+                $kinds = array_map(static fn (\c975L\BookBundle\Entity\Media $media): ?string => $media->getKind(), $entity->getMedias()->toArray());
+
+                $this->assertSame([StripMediaKind::Page->value, StripMediaKind::Panel->value, StripMediaKind::Panel->value], array_values($kinds));
+
+                return;
+            }
+        }
+
+        $this->fail('no planche "planche-1"');
+    }
+
+    // A site declaring no picture still gets its three planches, bare, rather than none
+    public function testWithoutAPlaceholderThePlanchesAreStillYielded(): void
+    {
+        $strips = array_filter($this->fixtures($this->createProvider([])), static fn (object $e): bool => $e instanceof Strip);
+
+        $this->assertCount(3, $strips);
+
+        foreach ($strips as $strip) {
+            $this->assertCount(0, $strip->getMedias(), (string) $strip->getSlug());
+        }
+    }
+
+    // The dataset says itself in every language the site declares, its catalogue keys read a second time - the series and the books filed under them, a planche left out, what it says being in its drawing, written in one language alone
     public function testTheSecondPassWritesEveryLanguageOfTheCatalog(): void
     {
         $translator = $this->createStub(TranslatorInterface::class);

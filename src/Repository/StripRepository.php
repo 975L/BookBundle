@@ -190,6 +190,31 @@ class StripRepository extends ServiceEntityRepository
         ;
     }
 
+    // The one planche whose slug opens on what was asked, with the filters of findOneByNumber(): null when too short to tell or when two planches open alike (see BookRepository::findOneBySlugPrefix())
+    public function findOneBySlugPrefix(string $prefix): ?Strip
+    {
+        if (\strlen($prefix) < BookRepository::SLUG_PREFIX_MIN_LENGTH) {
+            return null;
+        }
+
+        $strips = $this->createQueryBuilder('s')
+            ->leftJoin('s.serie', 'serie')
+            ->andWhere('s.slug LIKE :prefix')
+            ->andWhere('s.isDeleted = false')
+            ->andWhere('s.hidden = false')
+            ->andWhere('serie IS NULL OR serie.hidden = false')
+            ->andWhere('s.published IS NOT NULL')
+            ->andWhere('s.published <= :now')
+            ->setParameter('prefix', addcslashes($prefix, '%_\\') . '%')
+            ->setParameter('now', new \DateTimeImmutable())
+            ->setMaxResults(2)
+            ->getQuery()
+            ->getResult()
+        ;
+
+        return 1 === \count($strips) ? $strips[0] : null;
+    }
+
     public function findPreviousNext(Strip $strip): array
     {
         $previous = $this->createQueryBuilder('s')

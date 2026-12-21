@@ -265,6 +265,36 @@ class BookRepositoryTest extends TestCase
         $this->assertStringContainsString('LEFT JOIN b.colorings colorings', $this->dqls[0]);
     }
 
+    // A link cut short leads to the one book its slug begins, among those the site still serves
+    public function testASlugCutShortLeadsToTheOneBookItBegins(): void
+    {
+        $repository = $this->createRepository();
+        $book = $this->book(1);
+        $this->results = [[$book]];
+
+        $this->assertSame($book, $repository->findOneBySlugPrefix('la-neige-le-taureau-et-les-canard'));
+        $this->assertStringContainsString('b.slug LIKE :prefix', $this->dql);
+        $this->assertStringContainsString('b.newerVersion IS NULL', $this->dql);
+        $this->assertStringContainsString('b.isDeleted = false', $this->dql);
+        $this->assertStringContainsString('b.hidden = false', $this->dql);
+    }
+
+    // Two books opening alike leave no answer rather than a guess
+    public function testASlugCutShortSharedByTwoBooksLeadsNowhere(): void
+    {
+        $repository = $this->createRepository();
+        $this->results = [[$this->book(1), $this->book(2)]];
+
+        $this->assertNull($repository->findOneBySlugPrefix('le-tracteur-'));
+    }
+
+    // Too short to tell, the slug is not even looked for
+    public function testASlugTooShortIsNotLookedFor(): void
+    {
+        $this->assertNull($this->createRepository()->findOneBySlugPrefix('le-trac'));
+        $this->assertSame('', $this->dql);
+    }
+
     // A book as the listing hands it over: only its id is read, the covers query being built on that alone
     private function book(int $id): Book
     {

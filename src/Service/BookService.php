@@ -89,6 +89,12 @@ class BookService implements BookServiceInterface
         return $this->bookRepository->findOneByNumber($number);
     }
 
+    // The one book a slug cut short leads to
+    public function findOneBySlugPrefix(string $prefix): ?Book
+    {
+        return $this->bookRepository->findOneBySlugPrefix($prefix);
+    }
+
     // Finds all to be published
     public function findAllToBePublished(): array
     {

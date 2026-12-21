@@ -19,7 +19,7 @@ description: "Use this skill when working on the public pages of a catalog built
 | Route | URL | Answers |
 | --- | --- | --- |
 | `book_index` | `/livres` | the catalog, growing on scroll, under the line and the blocks composed on the *Books page* screen (`BookSettings`, a single row) |
-| `book_display` | `/livre/{slug}` | one book — 410 for a trashed one, 301 from its number |
+| `book_display` | `/livre/{slug}` | one book — 410 for a trashed one, 301 from its number or from its slug cut short |
 | `serie_index` | `/series` | the series telling books, growing on scroll |
 | `serie_display` | `/series/{slug}` or `/strips/{slug}` | one serie, under the index listing it |
 | `book_category_index` | *unset by default* | the categories holding a shown book, growing on scroll |
@@ -27,7 +27,7 @@ description: "Use this skill when working on the public pages of a catalog built
 | `contributor_index` | `/auteurs` | the people the catalog credits, growing on scroll |
 | `contributor_display` | `/auteur/{slug}` | one person — what they signed, books then series |
 | `strip_index` | `/strips` | the series telling planches, not the planches, growing on scroll |
-| `strip_display` | `/strip/{slug}` | one planche |
+| `strip_display` | `/strip/{slug}` | one planche — 301 from its number or from its slug cut short |
 | `book_shortcut` / `strip_shortcut` | `/b3`, `/s3` | 301 to the slug |
 | `book_listen_index` | *unset by default* | the books holding a recording, in the language being read |
 | `book_listen` | *unset by default* | one book played — its pages turning along the voice when it carries a `cues` file |

@@ -26,7 +26,7 @@ class GalleryShowcaseProviderTest extends TestCase
 
     /**
      * @param list<string>                $placeholderImages
-     * @param array<string, list<string>> $declaredImages    the pictures the app declares for a given row, keyed "book/<slug>" or "serie/<slug>"
+     * @param array<string, list<string>> $declaredImages    the pictures the app declares for a given row, keyed "book/<slug>", "serie/<slug>" or "strip/<slug>"
      */
     private function createProvider(array $placeholderImages = ['showcase/photo-1.webp', 'showcase/photo-2.webp'], array $declaredImages = []): GalleryShowcaseProvider
     {
@@ -148,6 +148,18 @@ class GalleryShowcaseProviderTest extends TestCase
 
         $names = array_map(static fn ($strip) => $strip->getMedias()->first()->getName(), $this->renderedStrips());
         $this->assertSame(['showcase/photo-1.webp', 'showcase/photo-2.webp', 'showcase/photo-1.webp'], $names);
+    }
+
+    // A site declaring the drawing of a planche shows its page on the card, under the slug the seeded demo stores it at, so the card's link leads to a planche that exists
+    public function testADeclaredPlancheWinsOverThePool(): void
+    {
+        $this->createProvider(declaredImages: ['strip/planche-1' => ['showcase/strip/planche-1-1.webp', 'showcase/strip/planche-1-2.webp']])->getShowcases();
+
+        $strips = $this->renderedStrips();
+
+        $this->assertSame(['planche-1', 'planche-2', 'planche-3'], array_map(static fn ($strip) => $strip->getSlug(), $strips));
+        $this->assertSame('showcase/strip/planche-1-1.webp', $strips[0]->getMedias()->first()->getName());
+        $this->assertSame('showcase/photo-2.webp', $strips[1]->getMedias()->first()->getName());
     }
 
     // An app declaring no placeholder image gets the bare cards it got before, rather than three broken frames

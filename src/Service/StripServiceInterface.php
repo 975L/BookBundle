@@ -63,6 +63,11 @@ interface StripServiceInterface
      */
     public function findOneByNumber(int $number): ?Strip;
 
+    /**
+     * Returns the one planche whose slug opens on that prefix, null when too short to tell or shared by two.
+     */
+    public function findOneBySlugPrefix(string $prefix): ?Strip;
+
     public function findPreviousNext(Strip $strip): array;
 
     /**

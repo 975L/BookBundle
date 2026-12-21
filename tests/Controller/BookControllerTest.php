@@ -99,6 +99,61 @@ class BookControllerTest extends TestCase
         return $negotiator;
     }
 
+    // A link cut short answers 301 to the one book its slug begins, and 404 when none does
+    public function testASlugCutShortRedirectsToTheBookItBegins(): void
+    {
+        $bookService = $this->createStub(BookServiceInterface::class);
+        $bookService->method('findOneBySlugPrefix')->willReturnMap([
+            ['la-neige-le-taureau-et-les-canard', new Book()->setSlug('la-neige-le-taureau-et-les-canards')],
+            ['rien-de-tel-ici', null],
+        ]);
+        $urlGenerator = $this->createStub(LocalizedUrlGenerator::class);
+        $urlGenerator->method('path')->willReturnCallback(static fn (string $route, array $parameters): string => '/histoire/' . $parameters['slug']);
+
+        $controller = new BookController(
+            $bookService,
+            $this->createStub(BookSettingsRepository::class),
+            $this->createStub(BookTranslatedLocales::class),
+            $this->createStub(BookTranslator::class),
+            $this->createNegotiator(),
+            $urlGenerator,
+        );
+        $controller->setContainer(new Container());
+
+        $response = $controller->display('la-neige-le-taureau-et-les-canard', new Request());
+
+        $this->assertSame(Response::HTTP_MOVED_PERMANENTLY, $response->getStatusCode());
+        $this->assertSame('/histoire/la-neige-le-taureau-et-les-canards', $response->headers->get('Location'));
+
+        $this->expectException(NotFoundHttpException::class);
+        $controller->display('rien-de-tel-ici', new Request());
+    }
+
+    // A slug opening on digits no number leads to is still read as one cut short
+    public function testASlugOpeningOnDigitsFallsBackOnTheBookItBegins(): void
+    {
+        $bookService = $this->createStub(BookServiceInterface::class);
+        $bookService->method('findOneByNumber')->willReturn(null);
+        $bookService->method('findOneBySlugPrefix')->willReturn(new Book()->setSlug('2026-la-rentree-des-classes'));
+        $urlGenerator = $this->createStub(LocalizedUrlGenerator::class);
+        $urlGenerator->method('path')->willReturnCallback(static fn (string $route, array $parameters): string => '/histoire/' . $parameters['slug']);
+
+        $controller = new BookController(
+            $bookService,
+            $this->createStub(BookSettingsRepository::class),
+            $this->createStub(BookTranslatedLocales::class),
+            $this->createStub(BookTranslator::class),
+            $this->createNegotiator(),
+            $urlGenerator,
+        );
+        $controller->setContainer(new Container());
+
+        $response = $controller->display('2026-la-rentree-des', new Request());
+
+        $this->assertSame(Response::HTTP_MOVED_PERMANENTLY, $response->getStatusCode());
+        $this->assertSame('/histoire/2026-la-rentree-des-classes', $response->headers->get('Location'));
+    }
+
     // A book told in a serie set aside is off the site as its serie is, by slug as by number
     public function testABookOfASerieSetAsideIsNotFound(): void
     {

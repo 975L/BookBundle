@@ -1310,6 +1310,14 @@
                 <source>label.book_sample_language</source>
                 <target>fr</target>
             </trans-unit>
+            <trans-unit id="9TgzrBS">
+                <source>label.book_sample_serie_strips_summary</source>
+                <target>Des planches courtes, une chute au bas de chacune.</target>
+            </trans-unit>
+            <trans-unit id="8TBl25o">
+                <source>label.book_sample_serie_strips_title</source>
+                <target>Petites cases</target>
+            </trans-unit>
             <trans-unit id="H0it.SZ">
                 <source>label.book_sample_serie_thread_summary</source>
                 <target>Deux tomes autour d'un même atelier, où l'on répare ce que les autres jettent.</target>
@@ -1325,6 +1333,10 @@
             <trans-unit id="jGzZzdP">
                 <source>label.book_sample_serie_workshop_title</source>
                 <target>Carnets d'atelier</target>
+            </trans-unit>
+            <trans-unit id="8mwJdHJ">
+                <source>label.book_sample_strip_title</source>
+                <target>Planche %number%</target>
             </trans-unit>
             <trans-unit id="l.w15Mh">
                 <source>label.book_search</source>

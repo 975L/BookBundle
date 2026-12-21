@@ -66,6 +66,12 @@ class StripService implements StripServiceInterface
         return $this->stripRepository->findOneByNumber($number);
     }
 
+    // The one planche a slug cut short leads to
+    public function findOneBySlugPrefix(string $prefix): ?Strip
+    {
+        return $this->stripRepository->findOneBySlugPrefix($prefix);
+    }
+
     public function findPreviousNext(Strip $strip): array
     {
         return $this->stripRepository->findPreviousNext($strip);

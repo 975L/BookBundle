@@ -16,8 +16,11 @@ use c975L\BookBundle\Entity\BookMedia;
 use c975L\BookBundle\Entity\Contributor;
 use c975L\BookBundle\Entity\Serie;
 use c975L\BookBundle\Entity\SerieMedia;
+use c975L\BookBundle\Entity\Strip;
+use c975L\BookBundle\Entity\StripMedia;
 use c975L\BookBundle\Enum\BookEditionKind;
 use c975L\BookBundle\Enum\SerieKind;
+use c975L\BookBundle\Enum\StripMediaKind;
 use c975L\UiBundle\Contract\DemoFixtureLinkerInterface;
 use c975L\UiBundle\Contract\DemoFixtureProviderInterface;
 use c975L\UiBundle\Registry\PlaceholderMediaRegistry;
@@ -65,40 +68,22 @@ class BookDemoFixtureProvider implements DemoFixtureLinkerInterface, DemoFixture
         $series = [];
 
         foreach ($this->catalog->getSeries() as $position => $spec) {
-            $serie = new Serie()
-                ->setSlug($spec['slug'])
-                ->setTitle($this->trans($spec['title']))
-                ->setSummary($this->trans($spec['summary']))
-                ->setKind(SerieKind::Book->value)
-                ->setLanguage($this->language())
-                ->setAuthor($author)
-                ->setPosition($position + 1)
-                ->setCreation(new \DateTimeImmutable(self::CREATION))
-                ->setModification(new \DateTimeImmutable(self::CREATION));
+            $series[$spec['slug']] = $this->serie($spec, SerieKind::Book, $author, $position + 1);
 
-            foreach ($this->pictures('serie', $spec['slug']) as $index => $image) {
-                // Past the three kinds there is nothing left for a picture to be, so it is left aside rather than filed as a second backdrop
-                if (!isset(self::SERIE_KINDS[$index])) {
-                    break;
-                }
-
-                $media = $this->serieMedia($image, self::SERIE_KINDS[$index], $index + 1);
-
-                // A picture the site declares and no longer has on disk: the serie is seeded without it rather than not at all
-                if (null !== $media) {
-                    $serie->addMedia($media);
-                }
-            }
-
-            $series[$spec['slug']] = $serie;
-
-            $this->demoFixtureTranslator->stage($serie, BookTranslator::OWNER_SERIE, self::DOMAIN, ['title' => $spec['title'], 'summary' => $spec['summary']]);
-
-            yield $serie;
+            yield $series[$spec['slug']];
         }
 
         foreach ($this->catalog->getBooks() as $spec) {
             yield $this->book($spec, $series[$spec['serie']], $author, $illustrator);
+        }
+
+        // The serie telling planches, yielded before the planches naming it, which carry their own pictures along by cascade
+        $stripSerie = $this->serie($this->catalog->getStripSerie(), SerieKind::Strip, $author, \count($series) + 1);
+
+        yield $stripSerie;
+
+        foreach ($this->catalog->getStrips() as $spec) {
+            yield $this->strip($spec, $stripSerie);
         }
     }
 
@@ -107,6 +92,78 @@ class BookDemoFixtureProvider implements DemoFixtureLinkerInterface, DemoFixture
     public function getLinkedDemoFixtures(): iterable
     {
         return $this->demoFixtureTranslator->translations();
+    }
+
+    // A serie of the given kind, its pictures read off "serie/<slug>" and its title and summary staged for the other languages
+    /**
+     * @param array{slug: string, title: string, summary: string} $spec
+     */
+    private function serie(array $spec, SerieKind $kind, Contributor $author, int $position): Serie
+    {
+        $serie = new Serie()
+            ->setSlug($spec['slug'])
+            ->setTitle($this->trans($spec['title']))
+            ->setSummary($this->trans($spec['summary']))
+            ->setKind($kind->value)
+            ->setLanguage($this->language())
+            ->setAuthor($author)
+            ->setPosition($position)
+            ->setCreation(new \DateTimeImmutable(self::CREATION))
+            ->setModification(new \DateTimeImmutable(self::CREATION));
+
+        foreach ($this->pictures('serie', $spec['slug']) as $index => $image) {
+            // Past the three kinds there is nothing left for a picture to be, so it is left aside rather than filed as a second backdrop
+            if (!isset(self::SERIE_KINDS[$index])) {
+                break;
+            }
+
+            $media = $this->serieMedia($image, self::SERIE_KINDS[$index], $index + 1);
+
+            // A picture the site declares and no longer has on disk: the serie is seeded without it rather than not at all
+            if (null !== $media) {
+                $serie->addMedia($media);
+            }
+        }
+
+        $this->demoFixtureTranslator->stage($serie, BookTranslator::OWNER_SERIE, self::DOMAIN, ['title' => $spec['title'], 'summary' => $spec['summary']]);
+
+        return $serie;
+    }
+
+    // A planche staged for no other language: what it says is in its drawing, written in one language, and BookTranslatedLocales answers it in that one alone. The first declared picture is the whole page, the next ones its panels in reading order, the generic pool standing in with a page alone
+    /**
+     * @param array{slug: string, number: int, published: string} $spec
+     */
+    private function strip(array $spec, Serie $serie): Strip
+    {
+        $date = new \DateTimeImmutable($spec['published']);
+
+        $strip = new Strip()
+            ->setSlug($spec['slug'])
+            ->setTitle($this->translator->trans(BookSampleCatalog::STRIP_TITLE_KEY, ['%number%' => $spec['number']], self::DOMAIN))
+            ->setNumber($spec['number'])
+            ->setSerie($serie)
+            ->setPublished($date)
+            ->setCreation($date)
+            ->setModification($date);
+
+        foreach ($this->pictures('strip', $spec['slug']) as $index => $image) {
+            $file = $this->demoFixtureMediaCopier->copy($image);
+
+            // A picture the site declares and no longer has on disk: the planche is seeded without it rather than not at all
+            if (null === $file) {
+                continue;
+            }
+
+            // The kind is set before the media joins its planche, both naming the stored path (see StripMedia::getVichMediaPath())
+            $media = new StripMedia();
+            $media->setKind(0 === $index ? StripMediaKind::Page->value : StripMediaKind::Panel->value);
+            $media->setPosition($index + 1);
+            $media->setFile($file);
+            $strip->addMedia($media);
+        }
+
+        return $strip;
     }
 
     // A made-up person, dated like the rest of the dataset rather than from the clock. No portrait: a demo catalog reads whole without one, and the card falls back on the bundle's "no-portrait.webp", the silhouette standing where a book falls back on its "no-cover.webp"
@@ -196,7 +253,7 @@ class BookDemoFixtureProvider implements DemoFixtureLinkerInterface, DemoFixture
         return [$pool[$first], $pool[($first + 1) % \count($pool)]];
     }
 
-    // The row's own pictures where the site declares them, keyed "book/<slug>" or "serie/<slug>" (see PlaceholderMediaProviderInterface), failing which one of the generic pool, rotated: a shelf of identical covers says less than a shelf of different ones
+    // The row's own pictures where the site declares them, keyed "book/<slug>", "serie/<slug>" or "strip/<slug>" (see PlaceholderMediaProviderInterface), failing which one of the generic pool, rotated: a shelf of identical covers says less than a shelf of different ones
     /** @return list<string> */
     private function pictures(string $owner, string $slug): array
     {
