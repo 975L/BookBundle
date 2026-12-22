@@ -34,6 +34,8 @@ class SerieMediaType extends AbstractType
                 'required' => false,
                 'allow_delete' => true,
                 'download_uri' => true,
+                // The flyer's link reads its file's name: Vich's own label would go untranslated, the form speaking the "book" domain
+                ...($options['pdf'] ? ['download_label' => static fn (SerieMedia $media): array => ['download_label' => basename((string) $media->getName()), 'download_label_translation_domain' => false]] : []),
                 'asset_helper' => true,
                 'constraints' => [
                     $options['pdf']

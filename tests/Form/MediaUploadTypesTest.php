@@ -10,6 +10,7 @@
 
 namespace c975L\BookBundle\Tests\Form;
 
+use c975L\BookBundle\Entity\SerieMedia;
 use c975L\BookBundle\Form\BookCoverType;
 use c975L\BookBundle\Form\BookFlipbookType;
 use c975L\BookBundle\Form\BookMarketingType;
@@ -68,6 +69,16 @@ class MediaUploadTypesTest extends TestCase
         foreach ($this->scripts() + ['image.png' => (string) base64_decode(self::PNG, true)] as $name => $content) {
             $this->assertSame(1, $this->violations(new SerieMediaType(), $name, $content, ['pdf' => true]), $name);
         }
+    }
+
+    // The flyer's download link reads its file's name, untranslated, rather than Vich's own key
+    public function testASerieFlyerLinkReadsItsFileName(): void
+    {
+        $media = new SerieMedia();
+        $media->setName('medias/book/series/flyer-catalog.pdf');
+
+        $this->assertSame(['download_label' => 'flyer-catalog.pdf', 'download_label_translation_domain' => false], $this->fileOptions(new SerieMediaType(), ['pdf' => true])['download_label']($media));
+        $this->assertArrayNotHasKey('download_label', $this->fileOptions(new SerieMediaType(), []));
     }
 
     // A row holding anything takes a document or the timecodes too, and a script no more than an image field does
@@ -131,10 +142,21 @@ class MediaUploadTypesTest extends TestCase
      */
     private function constraints(AbstractType $type, array $options): array
     {
-        $constraints = [];
+        return $this->fileOptions($type, $options)['constraints'];
+    }
+
+    // The options the type gives its "file" field
+    /**
+     * @param array<string, mixed> $options
+     *
+     * @return array<string, mixed>
+     */
+    private function fileOptions(AbstractType $type, array $options): array
+    {
+        $fileOptions = [];
         $builder = $this->createStub(FormBuilderInterface::class);
-        $builder->method('add')->willReturnCallback(function (string $name, ?string $formType = null, array $options = []) use (&$builder, &$constraints) {
-            $constraints = 'file' === $name ? $options['constraints'] : $constraints;
+        $builder->method('add')->willReturnCallback(function (string $name, ?string $formType = null, array $options = []) use (&$builder, &$fileOptions) {
+            $fileOptions = 'file' === $name ? $options : $fileOptions;
 
             return $builder;
         });
@@ -142,6 +164,6 @@ class MediaUploadTypesTest extends TestCase
 
         $type->buildForm($builder, $options + ['kind_editable' => false, 'translation_locale' => null, 'pdf' => false]);
 
-        return $constraints;
+        return $fileOptions;
     }
 }

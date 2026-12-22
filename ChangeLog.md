@@ -1,5 +1,11 @@
 # Changelog
 
+## v2.54.1
+
+Serie flyer download link named after its file
+
+- `SerieMediaType`: the flyer's download link reads its file's name instead of the untranslated `vich_uploader.link.download` (22/12/2026)
+
 ## v2.54.0
 
 Serie flyer at the foot of its page, block display dates kept on copies
