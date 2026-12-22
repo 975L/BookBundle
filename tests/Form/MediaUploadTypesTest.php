@@ -60,6 +60,16 @@ class MediaUploadTypesTest extends TestCase
         }
     }
 
+    // A serie's flyer is a PDF and nothing else: an image, a script or an SVG stays out
+    public function testASerieFlyerTakesAPdfAndNothingElse(): void
+    {
+        $this->assertSame(0, $this->violations(new SerieMediaType(), 'file.pdf', "%PDF-1.4\n", ['pdf' => true]));
+
+        foreach ($this->scripts() + ['image.png' => (string) base64_decode(self::PNG, true)] as $name => $content) {
+            $this->assertSame(1, $this->violations(new SerieMediaType(), $name, $content, ['pdf' => true]), $name);
+        }
+    }
+
     // A row holding anything takes a document or the timecodes too, and a script no more than an image field does
     public function testAFileFieldTakesWhatABookHoldsAndRefusesAScript(): void
     {
@@ -105,16 +115,21 @@ class MediaUploadTypesTest extends TestCase
         ];
     }
 
-    private function violations(AbstractType $type, string $name, string $content): int
+    /** @param array<string, mixed> $options */
+    private function violations(AbstractType $type, string $name, string $content, array $options = []): int
     {
         $this->path ??= (string) tempnam(sys_get_temp_dir(), 'book');
         file_put_contents($this->path, $content);
 
-        return Validation::createValidator()->validate(new UploadedFile($this->path, $name, null, null, true), $this->constraints($type))->count();
+        return Validation::createValidator()->validate(new UploadedFile($this->path, $name, null, null, true), $this->constraints($type, $options))->count();
     }
 
-    /** @return list<Constraint> */
-    private function constraints(AbstractType $type): array
+    /**
+     * @param array<string, mixed> $options
+     *
+     * @return list<Constraint>
+     */
+    private function constraints(AbstractType $type, array $options): array
     {
         $constraints = [];
         $builder = $this->createStub(FormBuilderInterface::class);
@@ -125,7 +140,7 @@ class MediaUploadTypesTest extends TestCase
         });
         $builder->method('addEventListener')->willReturnSelf();
 
-        $type->buildForm($builder, ['kind_editable' => false, 'translation_locale' => null]);
+        $type->buildForm($builder, $options + ['kind_editable' => false, 'translation_locale' => null, 'pdf' => false]);
 
         return $constraints;
     }

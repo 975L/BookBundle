@@ -13,6 +13,7 @@ namespace c975L\BookBundle\Tests\Entity;
 use c975L\BookBundle\Entity\Book;
 use c975L\BookBundle\Entity\Character;
 use c975L\BookBundle\Entity\Serie;
+use c975L\BookBundle\Entity\SerieMedia;
 use c975L\BookBundle\Entity\Strip;
 use c975L\BookBundle\Enum\SerieKind;
 use PHPUnit\Framework\TestCase;
@@ -112,5 +113,21 @@ class SerieTest extends TestCase
         $serie->addBook($last = new Book()->setTitle('item-5'));
 
         $this->assertSame([$first, $last], $serie->getShownBooks());
+    }
+
+    // The flyer is a media of its own kind, apart from the images, and a row saved without a file stands for no flyer
+    public function testTheFlyerIsTheFirstFlyerRowHoldingAFile(): void
+    {
+        $serie = new Serie();
+        $serie->addCover(new SerieMedia()->setName('medias/book/series/cover-catalog.webp'));
+        $this->assertNull($serie->getFlyer());
+
+        $serie->addFlyer(new SerieMedia());
+        $serie->addFlyer($flyer = new SerieMedia()->setName('medias/book/series/flyer-catalog.pdf'));
+
+        $this->assertSame('flyer', $flyer->getKind());
+        $this->assertCount(2, $serie->getFlyers());
+        $this->assertCount(1, $serie->getCovers());
+        $this->assertSame($flyer, $serie->getFlyer());
     }
 }

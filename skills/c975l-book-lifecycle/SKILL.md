@@ -85,7 +85,7 @@ Three rules `BookVersionPublisher` exists to enforce, to be honoured by anything
 `BookDuplicator::duplicateBook()`, `duplicateSerie()`, `duplicateStrip()`, `duplicateContributor()` and
 `duplicateCategory()` sit
 behind the **Dupliquer** action of each index and edit screen. A book brings its editions, its files, its
-platform links, its press, its videos, its marketing, its documents to print and its blocks; a serie brings its covers, its logos
+platform links, its press, its videos, its marketing, its documents to print and its blocks; a serie brings its covers, its logos, its flyer
 and its blocks and **leaves its books and its planches with the original**; a planche brings its plates and
 its blocks; a person brings their portrait, their backdrop and their blocks and **leaves what they signed
 credited to the original** — a copy is a new person the editor then names, never a second author of the

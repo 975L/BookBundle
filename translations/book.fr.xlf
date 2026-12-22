@@ -662,6 +662,10 @@
                 <source>description.guided_step_book_serie_creation_done</source>
                 <target>Elle peut maintenant recevoir des livres, et être posée comme cible d'un menu du site.</target>
             </trans-unit>
+            <trans-unit id="DTcVNVp">
+                <source>description.guided_step_book_serie_creation_flyer</source>
+                <target>Facultatif : un PDF présentant la série, que les visiteurs téléchargent en bas de sa page.</target>
+            </trans-unit>
             <trans-unit id="CxMs4Xs">
                 <source>description.guided_step_book_serie_creation_kind</source>
                 <target>Une série regroupe soit des livres, soit des planches de bande dessinée, ce qui décide de la page qui la liste.</target>
@@ -1798,6 +1802,22 @@
                 <source>label.flipbook-help</source>
                 <target>La vidéo qui tourne les pages du livre. Un mp4. Le feuilletage d'un album appartient à l'édition qui l'a publié et s'ajoute sur celle-ci.</target>
             </trans-unit>
+            <trans-unit id="3W1V4Dv">
+                <source>label.flyer</source>
+                <target>Flyer</target>
+            </trans-unit>
+            <trans-unit id="LGIQaI0">
+                <source>label.flyer-help</source>
+                <target>Le flyer de la série, en PDF, proposé au téléchargement en bas de sa page (nommé automatiquement flyer-{slug}.pdf)</target>
+            </trans-unit>
+            <trans-unit id="T_NhlJ6">
+                <source>label.flyer_download</source>
+                <target>Télécharger le flyer</target>
+            </trans-unit>
+            <trans-unit id="9MH_2LN">
+                <source>label.flyer_intro</source>
+                <target>Toute la série en un coup d'œil, à imprimer ou à partager.</target>
+            </trans-unit>
             <trans-unit id="gv8hrJY">
                 <source>label.format</source>
                 <target>Présentation</target>
@@ -2493,6 +2513,10 @@
             <trans-unit id="wm4.DVG">
                 <source>label.guided_step_book_serie_creation_done</source>
                 <target>La série est créée</target>
+            </trans-unit>
+            <trans-unit id="LYxNJbH">
+                <source>label.guided_step_book_serie_creation_flyer</source>
+                <target>Déposer le flyer</target>
             </trans-unit>
             <trans-unit id="cS2j7Cd">
                 <source>label.guided_step_book_serie_creation_kind</source>

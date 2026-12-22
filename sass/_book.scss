@@ -199,6 +199,37 @@ $book-bp-row-3: 1025px;
     text-align: center;
 }
 
+// SERIE FLYER - the PDF's first page beside the button opening it, stacked on a phone
+.serie-flyer__body {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: var(--card-grid-gap, 12px);
+}
+
+.serie-flyer__thumb {
+    width: min(100%, var(--book-printable-min-catalog));
+    height: auto;
+    background: var(--book-printable-paper);
+    border-radius: var(--book-printable-radius);
+    box-shadow: var(--book-printable-shadow);
+}
+
+.serie-flyer__text {
+    text-align: center;
+}
+
+@media (min-width: $book-bp-wide) {
+    .serie-flyer__body {
+        flex-direction: row;
+        justify-content: center;
+    }
+
+    .serie-flyer__text {
+        text-align: start;
+    }
+}
+
 // The people a catalog credits are the exception: they are a handful and not a shelf, so three portraits laid in the columns of a wide grid read as a listing that failed to fill (see Contributor:Contributors). They keep the flex row, which centers what it holds
 .book-cards--centered {
     display: flex;

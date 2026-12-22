@@ -16,6 +16,7 @@ use c975L\BookBundle\Entity\BookSettings;
 use c975L\BookBundle\Entity\Character;
 use c975L\BookBundle\Entity\Contributor;
 use c975L\BookBundle\Entity\Serie;
+use c975L\BookBundle\Entity\SerieMedia;
 use c975L\BookBundle\Entity\Strip;
 use c975L\BookBundle\Mcp\CategoryTools;
 use c975L\BookBundle\Mcp\CharacterTools;
@@ -62,6 +63,17 @@ class CatalogFamilyToolsTest extends TestCase
         $this->assertNull($serie->getAuthor());
         $this->assertSame(4, $serie->getPosition());
         $this->assertStringContainsString('No serie 2', $this->refusal(static fn (): array => $tools->edit(2)));
+    }
+
+    // A serie names the path of its flyer, null when it holds none
+    public function testSerieGetNamesItsFlyer(): void
+    {
+        $serie = new Serie()->setTitle('item-1');
+        $tools = new SerieTools($this->rows([Serie::class => [1 => $serie]]));
+        $this->assertNull($tools->get(1)['flyer']);
+
+        $serie->addFlyer(new SerieMedia()->setName('medias/book/series/flyer-item-1.pdf'));
+        $this->assertSame('medias/book/series/flyer-item-1.pdf', $tools->get(1)['flyer']);
     }
 
     // A serie in the trash answers as unknown

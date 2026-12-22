@@ -574,6 +574,10 @@
                 <source>narration.guided_step_book_serie_creation_done</source>
                 <target>The serie exists. It can now hold books, and be set as the target of a site menu.</target>
             </trans-unit>
+            <trans-unit id="e_GlPQZ">
+                <source>narration.guided_step_book_serie_creation_flyer</source>
+                <target>If you have a flyer for the serie, drop it here as a PDF: visitors will download it at the foot of its page.</target>
+            </trans-unit>
             <trans-unit id="GKxWRk5">
                 <source>narration.guided_step_book_serie_creation_kind</source>
                 <target>Choose the kind: a serie gathers either books or comic strips, which is what decides the page listing it.</target>

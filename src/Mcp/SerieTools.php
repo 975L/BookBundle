@@ -41,14 +41,14 @@ class SerieTools
     /**
      * @param int $serie id of the serie
      *
-     * @return array{id: ?int, title: ?string, kind: ?string, language: ?string, hidden: bool, slug: ?string, position: int, summary: ?string, author: ?int, illustrator: ?int, books: int, strips: int}
+     * @return array{id: ?int, title: ?string, kind: ?string, language: ?string, hidden: bool, slug: ?string, position: int, summary: ?string, author: ?int, illustrator: ?int, books: int, strips: int, flyer: ?string}
      */
     public function get(int $serie): array
     {
         $this->rows->editor();
         $found = $this->rows->find(Serie::class, $serie);
 
-        return [...self::summary($found), 'slug' => $found->getSlug(), 'position' => $found->getPosition(), 'summary' => $found->getSummary(), 'author' => $found->getAuthor()?->getId(), 'illustrator' => $found->getIllustrator()?->getId(), 'books' => \count($found->getBooks()), 'strips' => \count($found->getStrips())];
+        return [...self::summary($found), 'slug' => $found->getSlug(), 'position' => $found->getPosition(), 'summary' => $found->getSummary(), 'author' => $found->getAuthor()?->getId(), 'illustrator' => $found->getIllustrator()?->getId(), 'books' => \count($found->getBooks()), 'strips' => \count($found->getStrips()), 'flyer' => $found->getFlyer()?->getName()];
     }
 
     // A serie added hidden, its slug made from its title and kept unique

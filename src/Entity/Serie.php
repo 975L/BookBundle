@@ -455,6 +455,37 @@ class Serie implements HasBlocksInterface, TrashableInterface, \Stringable, Tran
         return $this->removeMedia($media);
     }
 
+    // The PDF presenting the serie, offered for download at the foot of its page (see Serie:Flyer)
+    /** @return Collection<int, SerieMedia> */
+    public function getFlyers(): Collection
+    {
+        return $this->medias->filter(fn (SerieMedia $m) => 'flyer' === $m->getKind());
+    }
+
+    public function addFlyer(SerieMedia $media): static
+    {
+        $media->setKind('flyer');
+
+        return $this->addMedia($media);
+    }
+
+    public function removeFlyer(SerieMedia $media): static
+    {
+        return $this->removeMedia($media);
+    }
+
+    // The flyer the page offers: the first row actually holding a file, a row saved without one standing for nothing
+    public function getFlyer(): ?SerieMedia
+    {
+        foreach ($this->getFlyers() as $flyer) {
+            if (null !== $flyer->getName()) {
+                return $flyer;
+            }
+        }
+
+        return null;
+    }
+
     // Lays what a language says over the texts this row was written with, for the render being built and no longer than that - only BookTranslator calls it, and only on the front, a form screen having to go on reading the row
     /** @param array<string, string|null> $values field => value */
     public function setTranslated(array $values): void

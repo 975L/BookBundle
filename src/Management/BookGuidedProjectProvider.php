@@ -114,6 +114,8 @@ class BookGuidedProjectProvider extends AbstractGuidedProjectProvider
             // The TomSelect widget of the autocompleted association, whose select CrudAutocompleteType names after its own inner field (see the "_autocomplete" suffix)
             ['key' => 'author', 'highlight' => '#Serie_author_autocomplete + .ts-wrapper'],
             ['key' => 'covers', 'highlight' => '[data-serie-covers]'],
+            // Optional, the PDF offered at the foot of the serie's page (see Serie:Flyer)
+            ['key' => 'flyer', 'highlight' => '[data-serie-flyers]'],
             ['key' => 'save', 'description' => null, 'highlight' => '.action-saveAndReturn'],
             ['key' => 'done'],
         ]);

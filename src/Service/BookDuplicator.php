@@ -314,6 +314,8 @@ class BookDuplicator
             ->setPosition($source->getPosition())
             ->setData($source->getData())
             ->setAnimation($source->getAnimation())
+            ->setShowFrom($source->getShowFrom())
+            ->setShowUntil($source->getShowUntil())
             ->setUser($this->currentUser());
 
         foreach ($source->getMedias() as $media) {

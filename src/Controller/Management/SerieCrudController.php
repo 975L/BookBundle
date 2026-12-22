@@ -200,7 +200,7 @@ class SerieCrudController extends AbstractCrudController
         ];
     }
 
-    // The serie's images: one cover, one logo and one hero background
+    // The serie's files: one cover, one logo, one hero background and one flyer
     private function mediaFields(?Serie $serie): array
     {
         return [
@@ -239,6 +239,20 @@ class SerieCrudController extends AbstractCrudController
                 ->allowAdd(self::isEmpty($serie?->getBackgrounds()))
                 ->allowDelete()
                 ->setFormTypeOption('by_reference', false),
+
+            // The PDF offered for download at the foot of the serie's page, one only (see Serie:Flyer)
+            FormField::addFieldset(t('label.flyer', [], 'book'))
+                ->hideOnIndex(),
+            CollectionField::new('flyers')
+                ->setLabel(t('label.flyer', [], 'book'))
+                ->setHelp(t('label.flyer-help', [], 'book'))
+                ->hideOnIndex()
+                ->setEntryType(SerieMediaType::class)
+                ->setFormTypeOption('entry_options', ['pdf' => true])
+                ->allowAdd(self::isEmpty($serie?->getFlyers()))
+                ->allowDelete()
+                ->setFormTypeOption('by_reference', false)
+                ->setFormTypeOption('row_attr', ['data-serie-flyers' => '1']),
         ];
     }
 

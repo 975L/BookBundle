@@ -78,6 +78,8 @@
             {% if not blocksFirst %}
                 <twig:c975LUi:Blocks:Blocks blocks="{{ serie.blocks }}"/>
             {% endif %}
+            {# Last of the page, wherever the blocks read: the flyer sums up what the visitor has just gone through #}
+            <twig:c975LBook:Serie:Flyer serie="{{ serie }}"/>
         </div>
     </div>
 

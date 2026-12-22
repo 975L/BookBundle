@@ -574,6 +574,10 @@
                 <source>narration.guided_step_book_serie_creation_done</source>
                 <target>La série est créée. Elle peut maintenant recevoir des livres, et être posée comme cible d'un menu du site.</target>
             </trans-unit>
+            <trans-unit id="e_GlPQZ">
+                <source>narration.guided_step_book_serie_creation_flyer</source>
+                <target>Si vous avez un flyer de la série, déposez-le ici en PDF : les visiteurs le téléchargeront en bas de sa page.</target>
+            </trans-unit>
             <trans-unit id="GKxWRk5">
                 <source>narration.guided_step_book_serie_creation_kind</source>
                 <target>Choisissez le type : une série regroupe soit des livres, soit des planches de bande dessinée, ce qui décide de la page qui la liste.</target>

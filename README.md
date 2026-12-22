@@ -349,6 +349,10 @@ button without being on the page, nor rendered without an anchor pointing at it 
 `characters`, `books` and `strips` for a serie. Each section wears UiBundle's `toc-target`, which leaves the room a resting
 summary bar would cover, so a jump doesn't land a title under it.
 
+A serie's page closes on its flyer (`Serie:Flyer`), after its blocks wherever `book-serie-blocks` lays them: the PDF
+laid in the « Flyer » field of the serie's screen, its first page (cut by UiBundle) beside a button opening it, and
+nothing at all for a serie holding none. `book_serie_get` names its path.
+
 No page of this bundle carries a summary of anchors: the hero's own row of buttons opens what a reader
 looks for — `pages`, `podcasts`, `apercu`, `shops`, `presse`, `marketing` and `printables`, in the order the page
 lays them out and only those it actually holds — and the bar overflowed on a phone where that row wraps.
@@ -544,7 +548,7 @@ role as editing): it copies the row with everything hanging off it, saves it and
 straight away. A book brings along its editions, its files, its platform links, its press, its videos, its
 marketing, its documents to print and its blocks — each file and each link copied exactly once. It **leaves the versions behind**:
 a duplicate is a new book the editor then qualifies, where chaining one book behind another is the
-versions gesture's own doing. A serie brings its covers, its logos and its blocks, and **leaves its books and its
+versions gesture's own doing. A serie brings its covers, its logos, its flyer and its blocks, and **leaves its books and its
 strips with the original**: they belong to the serie they were published in, and duplicating one is its own
 decision, taken book by book. A strip brings its plates and its blocks. Each row copied brings its translations
 too, blocks and pictures included (UiBundle's `TranslationCopier`), written once the copy is saved.

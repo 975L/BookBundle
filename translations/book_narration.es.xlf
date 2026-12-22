@@ -574,6 +574,10 @@
                 <source>narration.guided_step_book_serie_creation_done</source>
                 <target>La serie está creada. Ya puede recibir libros y ser el destino de un menú del sitio.</target>
             </trans-unit>
+            <trans-unit id="e_GlPQZ">
+                <source>narration.guided_step_book_serie_creation_flyer</source>
+                <target>Si tiene un folleto de la serie, deposítelo aquí en PDF: los visitantes lo descargarán al pie de su página.</target>
+            </trans-unit>
             <trans-unit id="GKxWRk5">
                 <source>narration.guided_step_book_serie_creation_kind</source>
                 <target>Elija el tipo: una serie agrupa libros o páginas de cómic, lo que decide la página que la muestra.</target>

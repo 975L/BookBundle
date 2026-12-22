@@ -1,0 +1,22 @@
+{# <twig:c975LBook:Serie:Flyer serie="{{ serie }}"/> #}
+{# The serie's flyer at the foot of its page: the first page UiBundle cut from the PDF beside the button opening it, and nothing at all for a serie holding none #}
+{% props serie %}
+{% set flyer = serie.flyer %}
+{% if flyer %}
+    {% set language = book_ui_locale(serie.language) %}
+    {% set imageSrc = flyer.name|replace({'.pdf': '.webp'}) %}
+    <section id="flyer" class="toc-target serie-flyer" lang="{{ serie.language }}">
+        <h2>{{ 'label.flyer'|trans({}, 'book', language) }}</h2>
+        <div class="serie-flyer__body">
+            {# Decorative, the button beside it naming the document; aria-hidden doubles the empty alt so checkers don't read it as missing #}
+            {% if asset_exists(imageSrc) %}
+                <img class="serie-flyer__thumb" src="{{ asset(imageSrc) }}" alt="" aria-hidden="true" width="210" height="297" loading="lazy">
+            {% endif %}
+            <div class="serie-flyer__text">
+                <p>{{ 'label.flyer_intro'|trans({}, 'book', language) }}</p>
+                {# No "download" attribute: it would deny the browser its own PDF preview #}
+                <a class="btn btn-primary" href="{{ asset(flyer.name) }}" target="_blank" rel="noopener">{{ 'label.flyer_download'|trans({}, 'book', language) }}</a>
+            </div>
+        </div>
+    </section>
+{% endif %}

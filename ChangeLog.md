@@ -1,5 +1,14 @@
 # Changelog
 
+## v2.54.0
+
+Serie flyer at the foot of its page, block display dates kept on copies
+
+- `Serie`: a « Flyer » PDF field, its first page and a download button closing the serie's page (`Serie:Flyer`) (22/12/2026)
+- `book_serie_get` names the serie's flyer, the serie creation guided project offers it (22/12/2026)
+- `c975l/core-bundle` required at `^1.124` (22/12/2026)
+- `BookDuplicator`: a copied block keeps its display dates (22/12/2026)
+
 ## v2.53.2
 
 Colorings preview header on EasyAdmin 5.12 components

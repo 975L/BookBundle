@@ -662,6 +662,10 @@
                 <source>description.guided_step_book_serie_creation_done</source>
                 <target>It can now hold books, and be set as the target of a site menu.</target>
             </trans-unit>
+            <trans-unit id="DTcVNVp">
+                <source>description.guided_step_book_serie_creation_flyer</source>
+                <target>Optional: a PDF presenting the serie, which visitors download at the foot of its page.</target>
+            </trans-unit>
             <trans-unit id="CxMs4Xs">
                 <source>description.guided_step_book_serie_creation_kind</source>
                 <target>A serie gathers either books or comic strips, which is what decides the page listing it.</target>
@@ -1798,6 +1802,22 @@
                 <source>label.flipbook-help</source>
                 <target>The video turning the pages of the book. An mp4. An album's own flipbook belongs to the edition that published it, and is added on that edition.</target>
             </trans-unit>
+            <trans-unit id="3W1V4Dv">
+                <source>label.flyer</source>
+                <target>Flyer</target>
+            </trans-unit>
+            <trans-unit id="LGIQaI0">
+                <source>label.flyer-help</source>
+                <target>The serie's flyer, as a PDF, offered for download at the foot of its page (named automatically flyer-{slug}.pdf)</target>
+            </trans-unit>
+            <trans-unit id="T_NhlJ6">
+                <source>label.flyer_download</source>
+                <target>Download the flyer</target>
+            </trans-unit>
+            <trans-unit id="9MH_2LN">
+                <source>label.flyer_intro</source>
+                <target>The whole serie at a glance, to print or to share.</target>
+            </trans-unit>
             <trans-unit id="gv8hrJY">
                 <source>label.format</source>
                 <target>Presentation</target>
@@ -2493,6 +2513,10 @@
             <trans-unit id="wm4.DVG">
                 <source>label.guided_step_book_serie_creation_done</source>
                 <target>The serie exists</target>
+            </trans-unit>
+            <trans-unit id="LYxNJbH">
+                <source>label.guided_step_book_serie_creation_flyer</source>
+                <target>Drop the flyer in</target>
             </trans-unit>
             <trans-unit id="cS2j7Cd">
                 <source>label.guided_step_book_serie_creation_kind</source>

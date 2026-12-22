@@ -89,7 +89,7 @@ class BookDuplicatorTest extends TestCase
             ->setAuthor(new Contributor()->setName('Tim Loval')->setSlug('tim-loval'));
         $serie->addCover(new SerieMedia()->setName('medias/book/series/cover-compagnie.webp'));
         $serie->addLogo(new SerieMedia()->setName('medias/book/series/logo-compagnie.webp'));
-        $serie->addBlock(new Block()->setKind('article')->setData(['text' => 'Un texte']));
+        $serie->addBlock(new Block()->setKind('article')->setData(['text' => 'Un texte'])->setShowFrom(new \DateTimeImmutable('2026-12-24 00:00'))->setShowUntil(new \DateTimeImmutable('2027-01-06 00:00')));
         $serie->addBook(new Book()->setTitle('Tome 1'));
 
         $copy = $this->duplicator->duplicateSerie($serie);
@@ -103,7 +103,11 @@ class BookDuplicatorTest extends TestCase
         $this->assertCount(1, $copy->getLogos());
         $this->assertCount(1, $copy->getBlocks());
         $this->assertCount(0, $copy->getBooks());
-        $this->assertSame(['text' => 'Un texte'], $copy->getBlocks()->first()->getData());
+        $block = $copy->getBlocks()->first();
+        $this->assertInstanceOf(Block::class, $block);
+        $this->assertSame(['text' => 'Un texte'], $block->getData());
+        $this->assertEquals(new \DateTimeImmutable('2026-12-24 00:00'), $block->getShowFrom());
+        $this->assertEquals(new \DateTimeImmutable('2027-01-06 00:00'), $block->getShowUntil());
         $this->assertTrue($copy->isHidden());
     }
 

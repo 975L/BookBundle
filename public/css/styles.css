@@ -339,6 +339,34 @@
   text-align: center;
 }
 
+.serie-flyer__body {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: var(--card-grid-gap, 12px);
+}
+
+.serie-flyer__thumb {
+  width: min(100%, var(--book-printable-min-catalog));
+  height: auto;
+  background: var(--book-printable-paper);
+  border-radius: var(--book-printable-radius);
+  box-shadow: var(--book-printable-shadow);
+}
+
+.serie-flyer__text {
+  text-align: center;
+}
+
+@media (min-width: 768px) {
+  .serie-flyer__body {
+    flex-direction: row;
+    justify-content: center;
+  }
+  .serie-flyer__text {
+    text-align: start;
+  }
+}
 .book-cards--centered {
   display: flex;
   justify-content: center;

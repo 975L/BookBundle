@@ -16,6 +16,7 @@ use Symfony\Component\Form\Extension\Core\Type\HiddenType;
 use Symfony\Component\Form\FormBuilderInterface;
 use Symfony\Component\OptionsResolver\OptionsResolver;
 use Symfony\Component\Validator\Constraints\File;
+use Vich\UploaderBundle\Form\Type\VichFileType;
 use Vich\UploaderBundle\Form\Type\VichImageType;
 
 class SerieMediaType extends AbstractType
@@ -27,14 +28,17 @@ class SerieMediaType extends AbstractType
                 'attr' => ['class' => 'ui-sort-position'],
             ])
 
-            ->add('file', VichImageType::class, [
+            // A PDF for the flyer, an image for every other kind: a plain file field then, VichImageType having no thumbnail to show for it
+            ->add('file', $options['pdf'] ? VichFileType::class : VichImageType::class, [
                 'label' => 'label.media',
                 'required' => false,
                 'allow_delete' => true,
                 'download_uri' => true,
                 'asset_helper' => true,
                 'constraints' => [
-                    new File(maxSize: '100M', mimeTypes: SerieMedia::IMAGE_UPLOAD_TYPES),
+                    $options['pdf']
+                        ? new File(maxSize: '100M', extensions: ['pdf' => 'application/pdf'])
+                        : new File(maxSize: '100M', mimeTypes: SerieMedia::IMAGE_UPLOAD_TYPES),
                 ],
             ])
         ;
@@ -45,6 +49,8 @@ class SerieMediaType extends AbstractType
         $resolver->setDefaults([
             'data_class' => SerieMedia::class,
             'translation_domain' => 'book',
+            'pdf' => false,
         ]);
+        $resolver->setAllowedTypes('pdf', 'bool');
     }
 }
