@@ -53,6 +53,14 @@ class ColoringsPreviewTest extends TestCase
         $this->assertStringContainsString('label.coloring_out_now', $html);
     }
 
+    public function testThePageHeaderCarriesTheTitleAndTheHelp(): void
+    {
+        $html = $this->render([]);
+
+        $this->assertStringContainsString('<twig:ea:PageHeader title="label.colorings_preview"', $html);
+        $this->assertStringContainsString('description="label.colorings_preview-help"', $html);
+    }
+
     public function testABookWithoutDrawingsSaysSo(): void
     {
         $this->assertStringContainsString('label.colorings_preview_none', $this->render([]));

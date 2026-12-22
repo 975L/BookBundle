@@ -1,5 +1,12 @@
 # Changelog
 
+## v2.53.2
+
+Colorings preview header on EasyAdmin 5.12 components
+
+- `easycorp/easyadmin-bundle` required at `^5.12` (22/12/2026)
+- Colorings preview: title and help rendered by `<twig:ea:PageHeader>` (22/12/2026)
+
 ## v2.53.1
 
 Composer stability settings removed

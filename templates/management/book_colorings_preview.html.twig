@@ -3,8 +3,7 @@
 {% block page_title %}{{ ('label.colorings_preview'|trans({'%title%': book.title}, 'book')) }}{% endblock %}
 
 {% block main %}
-    <h1>{{ ('label.colorings_preview'|trans({'%title%': book.title}, 'book')) }}</h1>
-    <p>{{ ('label.colorings_preview-help'|trans({}, 'book')) }}</p>
+    <twig:ea:PageHeader title="{{ 'label.colorings_preview'|trans({'%title%': book.title}, 'book') }}" description="{{ 'label.colorings_preview-help'|trans({}, 'book') }}" />
 
     {% for group in groups %}
         {# One level after the other, in the order the site names them, so each reads apart #}
