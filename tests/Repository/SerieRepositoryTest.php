@@ -11,6 +11,7 @@
 namespace c975L\BookBundle\Tests\Repository;
 
 use c975L\BookBundle\Entity\Serie;
+use c975L\BookBundle\Entity\Strip;
 use c975L\BookBundle\Repository\SerieRepository;
 use Doctrine\ORM\EntityManagerInterface;
 use Doctrine\ORM\Mapping\ClassMetadata;
@@ -34,7 +35,7 @@ class SerieRepositoryTest extends TestCase
     {
         $this->createRepository()->findOneBySlugWithSortedBooks('histoires-de-contes-du-soir');
 
-        $this->assertStringContainsString('LEFT JOIN s.books b LEFT JOIN', $this->dql);
+        $this->assertStringContainsString('LEFT JOIN s.books b WHERE s.slug = :slug', $this->dql);
     }
 
     // The list of series holds those a reader can open a book from: one whose books are all replaced offers nothing to browse
@@ -60,12 +61,12 @@ class SerieRepositoryTest extends TestCase
         $this->assertStringContainsString('(s.kind IS NULL OR s.kind = :kind)', $this->dql);
     }
 
-    // The listing of planches holds series, not planches: what it joins on is only there to leave out a serie holding none
+    // The listing of planches holds series, not planches: what it tests is only there to leave out a serie holding none
     public function testThePlanchesListingHoldsSeriesTellingAtLeastOne(): void
     {
         $this->createRepository()->findWithStrips();
 
-        $this->assertStringContainsString('INNER JOIN s.strips st WITH st.isDeleted = false', $this->dql);
+        $this->assertStringContainsString('EXISTS (SELECT st.id FROM ' . Strip::class . ' st WHERE st.serie = s AND st.isDeleted = false', $this->dql);
     }
 
     // A serie whose planches are all to come leads to an empty list: it waits for its first one to be out
@@ -84,7 +85,7 @@ class SerieRepositoryTest extends TestCase
         $this->assertStringContainsString('s.hidden = false', $this->dql);
     }
 
-    // On the join as well as on the serie: one whose every book is set aside heads a section with nothing under it
+    // On the books as well as on the serie: one whose every book is set aside heads a section with nothing under it
     public function testASerieHoldingOnlyBooksSetAsideIsNotListed(): void
     {
         $this->createRepository()->findWithBooks();

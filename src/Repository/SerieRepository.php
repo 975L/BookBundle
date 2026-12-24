@@ -10,7 +10,9 @@
 
 namespace c975L\BookBundle\Repository;
 
+use c975L\BookBundle\Entity\Book;
 use c975L\BookBundle\Entity\Serie;
+use c975L\BookBundle\Entity\Strip;
 use c975L\BookBundle\Enum\SerieKind;
 use Doctrine\Bundle\DoctrineBundle\Repository\ServiceEntityRepository;
 use Doctrine\Persistence\ManagerRegistry;
@@ -101,8 +103,8 @@ class SerieRepository extends ServiceEntityRepository
     public function findWithBooks(): array
     {
         return $this->createQueryBuilder('s')
-            // On the join too: a serie whose every book is set aside, or whose every book is still to come out, holds none the index could list, and would head a section with nothing under it - the same conditions the catalog reads a book by (see BookRepository::publishedQueryBuilder())
-            ->innerJoin('s.books', 'b', 'WITH', 'b.isDeleted = false AND b.hidden = false AND b.newerVersion IS NULL AND b.published IS NOT NULL AND b.published <= :now')
+            // An EXISTS and not a join, which would read the serie and its medias once per book: a serie whose every book is set aside, or whose every book is still to come out, holds none the index could list, and would head a section with nothing under it - the same conditions the catalog reads a book by (see BookRepository::publishedQueryBuilder())
+            ->andWhere('EXISTS (SELECT b.id FROM ' . Book::class . ' b WHERE b.serie = s AND b.isDeleted = false AND b.hidden = false AND b.newerVersion IS NULL AND b.published IS NOT NULL AND b.published <= :now)')
             ->leftJoin('s.medias', 'm')
             ->addSelect('m')
             ->andWhere('s.isDeleted = false')
@@ -123,7 +125,7 @@ class SerieRepository extends ServiceEntityRepository
     public function findWithStrips(): array
     {
         return $this->createQueryBuilder('s')
-            ->innerJoin('s.strips', 'st', 'WITH', 'st.isDeleted = false AND st.hidden = false AND st.published IS NOT NULL AND st.published <= :now')
+            ->andWhere('EXISTS (SELECT st.id FROM ' . Strip::class . ' st WHERE st.serie = s AND st.isDeleted = false AND st.hidden = false AND st.published IS NOT NULL AND st.published <= :now)')
             ->leftJoin('s.medias', 'm')
             ->addSelect('m')
             ->andWhere('s.isDeleted = false')
@@ -141,10 +143,9 @@ class SerieRepository extends ServiceEntityRepository
     // A serie with all its books sorted, the unpublished ones first. The serie itself is looked up whatever its state - a serie in the trash has to be found for its page to answer 410 rather than a plain 404 (see SerieController::display()). Its books are joined whole and the page lists Serie::getShownBooks(): a join filtering them would leave the collection holding part of its rows for the rest of the request
     public function findOneBySlugWithSortedBooks(string $slug): ?Serie
     {
-        return $this->createQueryBuilder('s')
-            ->select('s', 'b', 'bm')
+        $serie = $this->createQueryBuilder('s')
+            ->select('s', 'b')
             ->leftJoin('s.books', 'b')
-            ->leftJoin('b.medias', 'bm')
             ->where('s.slug = :slug')
             ->setParameter('slug', $slug)
             ->addSelect('CASE WHEN b.published IS NULL THEN 1 ELSE 0 END AS HIDDEN sortNull')
@@ -152,6 +153,36 @@ class SerieRepository extends ServiceEntityRepository
             ->addOrderBy('b.published', \SortDirection::Descending) // Newest next
             ->getQuery()
             ->getOneOrNullResult()
+        ;
+
+        if (null !== $serie) {
+            $this->preloadMedias($serie);
+        }
+
+        return $serie;
+    }
+
+    // The images of a serie's books and the faces of its characters, one query each: joined to the books, every image would repeat the whole book and serie. The results are dropped, hydrating them fills the collections of the rows already held
+    private function preloadMedias(Serie $serie): void
+    {
+        $this->getEntityManager()->createQueryBuilder()
+            ->select('b', 'bm')
+            ->from(Book::class, 'b')
+            ->leftJoin('b.medias', 'bm')
+            ->where('b.serie = :serie')
+            ->setParameter('serie', $serie)
+            ->getQuery()
+            ->getResult()
+        ;
+
+        $this->createQueryBuilder('s')
+            ->select('s', 'c', 'cm')
+            ->leftJoin('s.characters', 'c')
+            ->leftJoin('c.medias', 'cm')
+            ->where('s = :serie')
+            ->setParameter('serie', $serie)
+            ->getQuery()
+            ->getResult()
         ;
     }
 }

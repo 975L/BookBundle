@@ -51,6 +51,9 @@ interface SerieServiceInterface
     // What the planches' index lists: the series telling them, paginated.
     public function findWithStripsPaginated(InputBag $query): Pagination;
 
+    // The serie carrying that slug, on its own, null when none does.
+    public function findOneBySlug(string $slug): ?Serie;
+
     // The serie and its books, ordered by publication date with the undated ones first.
     public function findOneBySlugWithSortedBooks(string $slug): ?Serie;
 }

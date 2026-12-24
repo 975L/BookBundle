@@ -95,15 +95,17 @@ class BookBlockExtension
         $strips = [];
 
         foreach ($this->slugs($serieSlug) as $slug) {
-            $serie = $this->serieService->findOneBySlugWithSortedBooks($slug);
+            $serie = $this->serieService->findOneBySlug($slug);
 
             if (!$serie) {
                 continue;
             }
 
-            $strips = [...$strips, ...($random
-                ? $this->draw($this->stripService->findAllPublishedBySerie($serie), $max)
-                : $this->stripService->findAllPublishedBySerie($serie, $max))];
+            $strips = [...$strips, ...match (true) {
+                !$random => $this->stripService->findAllPublishedBySerie($serie, $max),
+                null === $max => $this->draw($this->stripService->findAllPublishedBySerie($serie), null),
+                default => $this->stripService->findRandomPublishedBySerie($serie, $max),
+            }];
         }
 
         return $this->translated($strips);

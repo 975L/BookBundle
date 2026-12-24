@@ -69,6 +69,12 @@ class SerieService implements SerieServiceInterface
         return $this->paginate($this->findWithStrips(), $query);
     }
 
+    // The serie carrying that slug, on its own: what a block needs to list its planches
+    public function findOneBySlug(string $slug): ?Serie
+    {
+        return $this->serieRepository->findOneBy(['slug' => $slug]);
+    }
+
     // Finds all with sorted books by published date, null first
     public function findOneBySlugWithSortedBooks(string $slug): ?Serie
     {

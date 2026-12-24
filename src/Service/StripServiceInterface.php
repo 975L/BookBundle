@@ -32,6 +32,10 @@ interface StripServiceInterface
      */
     public function findAllPublishedBySerie(Serie $serie, ?int $number = null, ?string $character = null): array;
 
+    // At most $number published strips of the serie, drawn at random
+    /** @return list<Strip> */
+    public function findRandomPublishedBySerie(Serie $serie, int $number): array;
+
     // The characters speaking in one serie, each named once and sorted by name - the chips a serie's own listing offers to filter on, handed over as entities so the language being read can be laid over them
     /** @return list<Character> */
     public function findCharactersBySerie(Serie $serie): array;

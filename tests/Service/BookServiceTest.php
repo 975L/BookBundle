@@ -41,7 +41,8 @@ class BookServiceTest extends TestCase
     private function repository(array $published = []): BookRepository
     {
         $repository = $this->createStub(BookRepository::class);
-        $repository->method('findAllPublished')->willReturn($published);
+        $repository->method('findPagePublished')->willReturnCallback(static fn (int $offset, int $limit): array => \array_slice($published, $offset, $limit));
+        $repository->method('countPublished')->willReturn(\count($published));
 
         return $repository;
     }
@@ -93,6 +94,17 @@ class BookServiceTest extends TestCase
 
         $this->assertCount(3, iterator_to_array($pagination));
         $this->assertSame(3, $pagination->getCurrentPageNumber());
+    }
+
+    // A page far past the end stops at the one after the last, empty, instead of overflowing the offset
+    public function testAPageFarPastTheEndIsEmpty(): void
+    {
+        $pagination = $this->createService($this->repository($this->books(23)))
+            ->findAllPaginated(new InputBag([Paginator::PAGE_PARAMETER => (string) \PHP_INT_MAX]))
+        ;
+
+        $this->assertCount(0, iterator_to_array($pagination));
+        $this->assertSame(4, $pagination->getCurrentPageNumber());
     }
 
     // The slug is what a book's page asks for before falling back on the number

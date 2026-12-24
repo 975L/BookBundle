@@ -191,6 +191,9 @@ class ContributorRepository extends ServiceEntityRepository
             $this->preloadQueryBuilder([$contributor])
                 ->leftJoin('c.' . $association, 'books')
                 ->addSelect('books')
+                // The serie, read by Book::isShownInCatalog() for each of them
+                ->leftJoin('books.serie', 'booksSerie')
+                ->addSelect('booksSerie')
                 ->leftJoin('books.medias', 'booksMedias')
                 ->addSelect('booksMedias')
                 ->getQuery()
@@ -216,6 +219,8 @@ class ContributorRepository extends ServiceEntityRepository
             ->addSelect('credit')
             ->leftJoin('credit.book', 'creditedBook')
             ->addSelect('creditedBook')
+            ->leftJoin('creditedBook.serie', 'creditedBookSerie')
+            ->addSelect('creditedBookSerie')
             ->leftJoin('creditedBook.medias', 'creditedBookMedias')
             ->addSelect('creditedBookMedias')
             ->getQuery()

@@ -104,6 +104,54 @@ class StripRepository extends ServiceEntityRepository
     // "$character": the same listing, narrowed down to who speaks - the filter the chips of a serie's page lay (see Strip:Characters)
     public function findAllPublishedBySerie(Serie $serie, ?int $number = null, ?string $character = null): array
     {
+        // The thumbnails each card shows, read in one query for the whole list rather than one per card
+        return $this->withMedias($this->serieQueryBuilder($serie, $character)->setMaxResults($number)->getQuery()->getResult());
+    }
+
+    // One page of that listing, cut in SQL rather than out of every planche of the serie
+    /** @return Strip[] */
+    public function findPagePublishedBySerie(Serie $serie, int $offset, int $limit, ?string $character = null): array
+    {
+        return $this->withMedias($this->serieQueryBuilder($serie, $character)
+            ->setFirstResult($offset)
+            ->setMaxResults($limit)
+            ->getQuery()
+            ->getResult());
+    }
+
+    // How many planches that listing holds
+    public function countPublishedBySerie(Serie $serie, ?string $character = null): int
+    {
+        return (int) $this->serieQueryBuilder($serie, $character)
+            ->select('COUNT(s.id)')
+            ->resetDQLPart('orderBy')
+            ->getQuery()
+            ->getSingleScalarResult()
+        ;
+    }
+
+    // A few planches of a serie drawn at random: the ids drawn first, then those planches alone, in the order drawn
+    /** @return list<Strip> */
+    public function findRandomPublishedBySerie(Serie $serie, int $number): array
+    {
+        $ids = $this->serieQueryBuilder($serie)->select('s.id')->getQuery()->getSingleColumnResult();
+        shuffle($ids);
+        $ids = \array_slice($ids, 0, $number);
+
+        if ([] === $ids) {
+            return [];
+        }
+
+        $strips = $this->withMedias($this->findBy(['id' => $ids]));
+        $drawn = array_flip($ids);
+        usort($strips, static fn (Strip $a, Strip $b): int => $drawn[$a->getId()] <=> $drawn[$b->getId()]);
+
+        return $strips;
+    }
+
+    // The planches of a serie a reader can open, those a character speaks in when one is named
+    private function serieQueryBuilder(Serie $serie, ?string $character = null): QueryBuilder
+    {
         $query = $this->createQueryBuilder('s')
             ->andWhere('s.serie = :serie')
             ->andWhere('s.isDeleted = false')
@@ -119,20 +167,14 @@ class StripRepository extends ServiceEntityRepository
         ;
 
         if (null !== $character && '' !== $character) {
-            // A join and no longer a LIKE over a comma-separated field: who speaks is a relation, so the slug is matched against a column rather than found inside a string
+            // An EXISTS and not a join: a slug is unique within its serie only, and two characters sharing one would list the planche twice, the count and the pages with it
             $query
-                ->innerJoin('s.characters', 'c')
-                ->andWhere('c.slug = :character')
+                ->andWhere('EXISTS (SELECT c.id FROM ' . Character::class . ' c INNER JOIN c.strips cs WHERE cs = s AND c.slug = :character)')
                 ->setParameter('character', $character)
             ;
         }
 
-        if (null !== $number) {
-            $query->setMaxResults($number);
-        }
-
-        // The thumbnails each card shows, read in one query for the whole list rather than one per card
-        return $this->withMedias($query->getQuery()->getResult());
+        return $query;
     }
 
     public function findAllByCharacter(string $character): array

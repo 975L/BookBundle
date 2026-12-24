@@ -18,6 +18,9 @@ use Symfony\Component\HttpFoundation\InputBag;
 
 class BookService implements BookServiceInterface
 {
+    // How many books a page of the catalog lists
+    private const int PER_PAGE = 10;
+
     public function __construct(
         private readonly Paginator $paginator,
         private readonly BookRepository $bookRepository,
@@ -31,14 +34,20 @@ class BookService implements BookServiceInterface
         return $this->bookRepository->findAll();
     }
 
-    // The site's own list when it declares one, the bundle's otherwise: a catalog published in editions does not say "out" the way a book with a single date does (see BookCatalogProviderInterface)
+    // The site's own list when it declares one, the bundle's otherwise, its page then cut in SQL: a catalog published in editions does not say "out" the way a book with a single date does (see BookCatalogProviderInterface)
     public function findAllPaginated(InputBag $query): Pagination
     {
-        return $this->paginator->paginate(
-            $this->catalogRegistry->getBooks() ?? $this->findAllPublished(),
-            $this->paginator->getPage($query),
-            10
-        );
+        $page = $this->paginator->getPage($query);
+        $books = $this->catalogRegistry->getBooks();
+        if (null !== $books) {
+            return $this->paginator->paginate($books, $page, self::PER_PAGE);
+        }
+
+        // Never past the page after the last one, as Paginator::paginate(): a huge "?p=" would overflow the offset
+        $total = $this->countPublished();
+        $page = min($page, intdiv($total + self::PER_PAGE - 1, self::PER_PAGE) + 1);
+
+        return $this->paginator->paginateSlice($this->bookRepository->findPagePublished(($page - 1) * self::PER_PAGE, self::PER_PAGE), $page, self::PER_PAGE, $total);
     }
 
     // Finds all published

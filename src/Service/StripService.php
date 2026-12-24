@@ -19,6 +19,9 @@ use Symfony\Component\HttpFoundation\InputBag;
 
 class StripService implements StripServiceInterface
 {
+    // How many planches a page of a serie lists
+    private const int PER_PAGE = 24;
+
     public function __construct(
         private readonly Paginator $paginator,
         private readonly StripRepository $stripRepository,
@@ -35,13 +38,20 @@ class StripService implements StripServiceInterface
         return $this->stripRepository->findAllPublishedBySerie($serie, $number, $character);
     }
 
+    // The planches of a serie page by page, each page and the total read in SQL
     public function findAllBySeriePaginated(Serie $serie, InputBag $query, ?string $character = null): Pagination
     {
-        return $this->paginator->paginate(
-            $this->findAllPublishedBySerie($serie, null, $character),
-            $this->paginator->getPage($query),
-            24
-        );
+        // Never past the page after the last one, as Paginator::paginate(): a huge "?p=" would overflow the offset
+        $total = $this->stripRepository->countPublishedBySerie($serie, $character);
+        $page = min($this->paginator->getPage($query), intdiv($total + self::PER_PAGE - 1, self::PER_PAGE) + 1);
+
+        return $this->paginator->paginateSlice($this->stripRepository->findPagePublishedBySerie($serie, ($page - 1) * self::PER_PAGE, self::PER_PAGE, $character), $page, self::PER_PAGE, $total);
+    }
+
+    // A few planches of a serie drawn at random
+    public function findRandomPublishedBySerie(Serie $serie, int $number): array
+    {
+        return $this->stripRepository->findRandomPublishedBySerie($serie, $number);
     }
 
     public function findCharactersBySerie(Serie $serie): array

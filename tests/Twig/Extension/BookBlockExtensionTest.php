@@ -14,6 +14,7 @@ use c975L\BookBundle\Entity\Book;
 use c975L\BookBundle\Entity\BookCategory;
 use c975L\BookBundle\Entity\Contributor;
 use c975L\BookBundle\Entity\Serie;
+use c975L\BookBundle\Entity\Strip;
 use c975L\BookBundle\Service\BookCategoryServiceInterface;
 use c975L\BookBundle\Service\BookServiceInterface;
 use c975L\BookBundle\Service\BookTranslator;
@@ -46,6 +47,7 @@ class BookBlockExtensionTest extends TestCase
         ?BookCategoryServiceInterface $categoryService = null,
         ?ContributorServiceInterface $contributorService = null,
         ?string $locale = null,
+        ?StripServiceInterface $stripService = null,
     ): BookBlockExtension {
         $requestStack = new RequestStack();
         if (null !== $locale) {
@@ -60,7 +62,7 @@ class BookBlockExtensionTest extends TestCase
             $this->createStub(BookTranslator::class),
             $contributorService ?? $this->createStub(ContributorServiceInterface::class),
             $serieService ?? $this->createStub(SerieServiceInterface::class),
-            $this->createStub(StripServiceInterface::class),
+            $stripService ?? $this->createStub(StripServiceInterface::class),
             $requestStack,
         );
     }
@@ -173,9 +175,24 @@ class BookBlockExtensionTest extends TestCase
     public function testABlockNamingNoExistingSerieDrawsNothing(): void
     {
         $serieService = $this->createStub(SerieServiceInterface::class);
-        $serieService->method('findOneBySlugWithSortedBooks')->willReturn(null);
+        $serieService->method('findOneBySlug')->willReturn(null);
 
         $this->assertSame([], $this->extension(serieService: $serieService)->getSerieStrips('inconnue'));
+    }
+
+    // A draw with a maximum is left to the query, for each serie named; without one, the serie is read whole and shuffled
+    public function testADrawOfPlanchesReadsOnlyTheOnesDrawn(): void
+    {
+        $serieService = $this->createStub(SerieServiceInterface::class);
+        $serieService->method('findOneBySlug')->willReturn(new Serie());
+        $strips = [new Strip()->setTitle('item-1'), new Strip()->setTitle('item-2')];
+        $stripService = $this->createMock(StripServiceInterface::class);
+        $stripService->expects($this->exactly(2))->method('findRandomPublishedBySerie')->with($this->isInstanceOf(Serie::class), 1)->willReturn([$strips[0]]);
+        $stripService->expects($this->once())->method('findAllPublishedBySerie')->willReturn($strips);
+        $extension = $this->extension(serieService: $serieService, stripService: $stripService);
+
+        $this->assertCount(2, $extension->getSerieStrips('serie-1, serie-2', 1, true));
+        $this->assertCount(2, $extension->getSerieStrips('serie-1', null, true));
     }
 
     /** @return list<Book> */

@@ -1,5 +1,16 @@
 # Changelog
 
+## v2.54.2
+
+Book and planche listings read in fewer rows and queries
+
+- Books index and planches of a serie: the page and the total read in SQL, no longer cut out of every row (24/12/2026)
+- Books published the same day ordered by id, the last added first (24/12/2026)
+- Page of a serie: books' images and characters' faces read in one query each, planches counted instead of loaded (24/12/2026)
+- Indexes of the series: books and planches tested by an `EXISTS` instead of joined (24/12/2026)
+- `book_serie_strips` at random: only the planches drawn are read (`StripServiceInterface::findRandomPublishedBySerie()`, `SerieServiceInterface::findOneBySlug()`) (24/12/2026)
+- Page of a contributor: the serie of their books read with them (24/12/2026)
+
 ## v2.54.1
 
 Serie flyer download link named after its file

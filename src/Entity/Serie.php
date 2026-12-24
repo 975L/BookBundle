@@ -88,7 +88,8 @@ class Serie implements HasBlocksInterface, TrashableInterface, \Stringable, Tran
     #[ORM\OrderBy(['number' => \SortDirection::Ascending, 'published' => \SortDirection::Ascending, 'id' => \SortDirection::Ascending])]
     private Collection $books;
 
-    #[ORM\OneToMany(targetEntity: Strip::class, mappedBy: 'serie')]
+    // Asked whether it is empty by every page of the serie: a count, where a serie can hold hundreds of planches
+    #[ORM\OneToMany(targetEntity: Strip::class, mappedBy: 'serie', fetch: 'EXTRA_LAZY')]
     #[ORM\OrderBy(['number' => \SortDirection::Ascending, 'published' => \SortDirection::Ascending, 'id' => \SortDirection::Ascending])]
     private Collection $strips;
 

@@ -86,6 +86,17 @@ class BookRepository extends ServiceEntityRepository
         return $this->withCovers($query->getQuery()->getResult());
     }
 
+    // One page of the catalog, cut in SQL rather than out of every book
+    /** @return Book[] */
+    public function findPagePublished(int $offset, int $limit): array
+    {
+        return $this->withCovers($this->publishedQueryBuilder()
+            ->setFirstResult($offset)
+            ->setMaxResults($limit)
+            ->getQuery()
+            ->getResult());
+    }
+
     // The catalog's books not posted yet, the most recently published first - what a post's content is chosen among, in the series given, every one when none is
     /**
      * @param list<string> $excludedIds
@@ -95,10 +106,7 @@ class BookRepository extends ServiceEntityRepository
      */
     public function findPostableLatest(array $excludedIds, int $limit, array $serieIds = []): array
     {
-        $query = $this->publishedQueryBuilder()
-            ->addOrderBy('b.id', \SortDirection::Descending)
-            ->setMaxResults($limit)
-        ;
+        $query = $this->publishedQueryBuilder()->setMaxResults($limit);
 
         if ([] !== $excludedIds) {
             $query->andWhere('b.id NOT IN (:excluded)')->setParameter('excluded', array_map(intval(...), $excludedIds));
@@ -289,6 +297,8 @@ class BookRepository extends ServiceEntityRepository
             ->andWhere('serie IS NULL OR serie.hidden = false')
             ->andWhere('b.published IS NOT NULL AND b.published <= :now')
             ->orderBy('b.published', \SortDirection::Descending)
+            // Two books published the same day keep one order from a page to the next, the last added first
+            ->addOrderBy('b.id', \SortDirection::Descending)
             ->setParameter('now', new \DateTimeImmutable())
         ;
 
@@ -340,7 +350,6 @@ class BookRepository extends ServiceEntityRepository
             ->leftJoin('b.printables', 'printables')
             ->addSelect('printables')
             ->setParameter('today', new \DateTimeImmutable('today'), Types::DATE_IMMUTABLE)
-            ->addOrderBy('b.id', \SortDirection::Descending)
             ->getQuery()
             ->getResult()
         ;
