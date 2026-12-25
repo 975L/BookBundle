@@ -330,18 +330,10 @@ class BookSectionsExtension
     // What the book carries itself, borrowing nothing from anyone
     private static function ownCover(Book $book): ?Media
     {
-        $cover = self::media($book, 'cover');
-        if ($cover instanceof Media) {
-            return $cover;
-        }
+        $candidates = $book->getCoverCandidates();
 
-        foreach ($book->getMedias() as $media) {
-            if (str_starts_with($media->getMimeType(), 'image/') && !\in_array((string) $media->getKind(), self::NOT_A_COVER, true)) {
-                return $media;
-            }
-        }
-
-        return null;
+        return array_find($candidates, static fn (Media $media): bool => 'cover' === $media->getKind())
+            ?? array_find($candidates, static fn (Media $media): bool => str_starts_with($media->getMimeType(), 'image/') && !\in_array((string) $media->getKind(), self::NOT_A_COVER, true));
     }
 
     // Whether presenting the characters says anything the row of chips under the planches does not: the section is written for the serie whose people carry a face or a presentation of their own, a bare list of names being that row already

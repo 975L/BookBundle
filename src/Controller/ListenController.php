@@ -10,6 +10,7 @@
 
 namespace c975L\BookBundle\Controller;
 
+use c975L\BookBundle\Repository\BookRepository;
 use c975L\BookBundle\Routing\BookRoutePrefix;
 use c975L\BookBundle\Service\BookServiceInterface;
 use c975L\BookBundle\Service\BookTranslatedLocales;
@@ -30,6 +31,7 @@ class ListenController extends AbstractController
         private readonly BookTranslatedLocales $translatedLocales,
         private readonly BookTranslator $bookTranslator,
         private readonly LocalizedRouteNegotiator $negotiator,
+        private readonly BookRepository $bookRepository,
     ) {
     }
 
@@ -54,7 +56,9 @@ class ListenController extends AbstractController
             return $this->negotiator->vary($request, $askedLanguage);
         }
 
-        $books = BookSectionsExtension::withAudio($this->bookService->findAllPublished(null, $request->getLocale()));
+        $published = $this->bookService->findAllPublished(null, $request->getLocale());
+        $this->bookRepository->withMedias($published);
+        $books = BookSectionsExtension::withAudio($published);
 
         return $this->negotiator->vary($request, $this->render(
             '@c975LBook/listen/index.html.twig',

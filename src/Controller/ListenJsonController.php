@@ -86,9 +86,12 @@ class ListenJsonController extends AbstractController
             throw $this->createNotFoundException();
         }
 
+        $published = $this->bookService->findAllPublished(null, $request->getLocale());
+        $this->bookRepository->withMedias($published);
+
         // The rule of BookSectionsExtension::withAudio(), each book's recordings being read once: to tell whether it is listed, then to name the one played
         $listed = [];
-        foreach ($this->bookService->findAllPublished(null, $request->getLocale()) as $book) {
+        foreach ($published as $book) {
             $audios = BookSectionsExtension::audioMedias($book);
             if ([] !== $audios) {
                 $listed[] = [$book, $audios];

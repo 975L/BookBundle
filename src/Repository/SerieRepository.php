@@ -22,6 +22,8 @@ use Doctrine\Persistence\ManagerRegistry;
  */
 class SerieRepository extends ServiceEntityRepository
 {
+    use BookCoversTrait;
+
     public function __construct(ManagerRegistry $registry)
     {
         parent::__construct($registry, Serie::class);
@@ -69,7 +71,7 @@ class SerieRepository extends ServiceEntityRepository
         return $this->withCovers($query->getQuery()->getResult());
     }
 
-    // The covers the cards of this listing read, loaded in one query for the whole list rather than one per serie. Kept out of the query above for the same reason as BookRepository::withCovers(): a to-many join multiplies the rows its setMaxResults() cuts
+    // The covers the cards of this listing read, loaded in one query for the whole list rather than one per serie. Kept out of the query above for the same reason as the covers of the books (see BookCoversTrait): a to-many join multiplies the rows its setMaxResults() cuts
     /**
      * @param Serie[] $series
      *
@@ -162,19 +164,12 @@ class SerieRepository extends ServiceEntityRepository
         return $serie;
     }
 
-    // The images of a serie's books and the faces of its characters, one query each: joined to the books, every image would repeat the whole book and serie. The results are dropped, hydrating them fills the collections of the rows already held
+    // The covers of the books the page lists and the faces of its characters, one query each: joined to the books, every image would repeat the whole book and serie
     private function preloadMedias(Serie $serie): void
     {
-        $this->getEntityManager()->createQueryBuilder()
-            ->select('b', 'bm')
-            ->from(Book::class, 'b')
-            ->leftJoin('b.medias', 'bm')
-            ->where('b.serie = :serie')
-            ->setParameter('serie', $serie)
-            ->getQuery()
-            ->getResult()
-        ;
+        $this->withBookCovers($serie->getShownBooks());
 
+        // The result is dropped, hydrating it fills the collections of the rows already held
         $this->createQueryBuilder('s')
             ->select('s', 'c', 'cm')
             ->leftJoin('s.characters', 'c')

@@ -23,6 +23,8 @@ use Doctrine\Persistence\ManagerRegistry;
  */
 class ContributorRepository extends ServiceEntityRepository
 {
+    use BookCoversTrait;
+
     public function __construct(ManagerRegistry $registry)
     {
         parent::__construct($registry, Contributor::class);
@@ -186,7 +188,7 @@ class ContributorRepository extends ServiceEntityRepository
             ->getResult()
         ;
 
-        // The books they signed or illustrated and the covers their cards print
+        // The books they signed or illustrated
         foreach (['authoredBooks', 'illustratedBooks'] as $association) {
             $this->preloadQueryBuilder([$contributor])
                 ->leftJoin('c.' . $association, 'books')
@@ -194,8 +196,6 @@ class ContributorRepository extends ServiceEntityRepository
                 // The serie, read by Book::isShownInCatalog() for each of them
                 ->leftJoin('books.serie', 'booksSerie')
                 ->addSelect('booksSerie')
-                ->leftJoin('books.medias', 'booksMedias')
-                ->addSelect('booksMedias')
                 ->getQuery()
                 ->getResult()
             ;
@@ -221,11 +221,12 @@ class ContributorRepository extends ServiceEntityRepository
             ->addSelect('creditedBook')
             ->leftJoin('creditedBook.serie', 'creditedBookSerie')
             ->addSelect('creditedBookSerie')
-            ->leftJoin('creditedBook.medias', 'creditedBookMedias')
-            ->addSelect('creditedBookMedias')
             ->getQuery()
             ->getResult()
         ;
+
+        // The covers of all those books, whichever part credits them
+        $this->withBookCovers($contributor->getBooks());
     }
 
     // The person a name stands for, which is what the migration off the four string columns matches on, and what an import falls back to when the archive predates this entity (see ContributorImportProvider). Never someone in the trash: an import would credit them on a book, their page would answer 410, and the foreign key would then refuse to delete them for good

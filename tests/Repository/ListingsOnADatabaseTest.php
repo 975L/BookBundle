@@ -21,6 +21,7 @@ use c975L\BookBundle\Repository\BookRepository;
 use c975L\BookBundle\Repository\ContributorRepository;
 use c975L\BookBundle\Repository\SerieRepository;
 use c975L\BookBundle\Repository\StripRepository;
+use c975L\BookBundle\Twig\BookSectionsExtension;
 use c975L\ConfigBundle\Contract\UserInterface;
 use c975L\UiBundle\Entity\Block;
 use Doctrine\Common\EventManager;
@@ -86,7 +87,7 @@ class ListingsOnADatabaseTest extends TestCase
         $this->fill();
     }
 
-    // A serie of five books out the same day and one undated, two images each, five planches bearing one number, and a character of another serie sharing the slug of one of its own
+    // A serie of five books out the same day and one undated, two pages each and a cover but for the undated one, five planches bearing one number, and a character of another serie sharing the slug of one of its own
     private function fill(): void
     {
         $now = new \DateTimeImmutable('2026-01-01');
@@ -106,7 +107,10 @@ class ListingsOnADatabaseTest extends TestCase
         foreach (range(1, 6) as $number) {
             $book = new Book()->setTitle('book-' . $number)->setSlug('book-' . $number)->setPublished(6 === $number ? null : $now)->setSerie($serie)->setAuthor($author)->setCreation($now)->setModification($now);
             foreach ([2, 1] as $position) {
-                $book->addMedia(new BookMedia()->setName('book-' . $number . '-media-' . $position)->setPosition($position)->setUpdatedAt($now));
+                $book->addMedia(new BookMedia()->setKind('page')->setName('book-' . $number . '-page-' . $position . '.webp')->setPosition($position)->setUpdatedAt($now));
+            }
+            if (6 !== $number) {
+                $book->addCover(new BookMedia()->setName('book-' . $number . '-cover.webp')->setPosition(3)->setUpdatedAt($now));
             }
             $this->entityManager->persist($book);
         }
@@ -161,17 +165,15 @@ class ListingsOnADatabaseTest extends TestCase
         $this->assertSame([], $repository->findRandomPublishedBySerie(new SerieRepository($this->registry)->findOneBy(['slug' => 'serie-2']), 2));
     }
 
-    // The page of a serie holds its books in order with every image, its characters with their face, in three queries, and counts its planches without loading them
-    public function testASeriePageReadsItsBooksAndCharactersWhole(): void
+    // The page of a serie holds its books in order with their cover, its characters with their face, in three queries, and counts its planches without loading them
+    public function testASeriePageReadsItsCoversAndCharacters(): void
     {
         $serie = new SerieRepository($this->registry)->findOneBySlugWithSortedBooks('serie-1');
 
         $this->assertCount(3, $this->queries);
         $this->assertSame('book-6', $serie->getBooks()->first()->getSlug());
         $this->assertCount(6, $serie->getBooks());
-        foreach ($serie->getBooks() as $book) {
-            $this->assertSame([$book->getSlug() . '-media-1', $book->getSlug() . '-media-2'], array_values($book->getMedias()->map(static fn (BookMedia $media): ?string => $media->getName())->toArray()));
-        }
+        $this->assertOnlyCoversAreRead($serie->getShownBooks());
         $this->assertCount(2, $serie->getCharacters());
         foreach ($serie->getCharacters() as $character) {
             $this->assertStringStartsWith('face-', (string) $character->getMedia()?->getName());
@@ -183,6 +185,60 @@ class ListingsOnADatabaseTest extends TestCase
         $this->assertFalse($strips->isEmpty());
         $this->assertFalse($strips->isInitialized());
         $this->assertCount(4, $this->queries);
+    }
+
+    // A listing of cards reads the covers and no page, in the one query following its own
+    public function testAListingOfCardsReadsOnlyTheCovers(): void
+    {
+        $repository = new BookRepository($this->registry);
+
+        foreach ([$repository->findAllPublished(...), static fn (): array => $repository->findPagePublished(0, 6), static fn (): array => $repository->search('book')] as $listing) {
+            $this->start();
+            $books = $listing();
+
+            $this->assertCount(5, $books);
+            $this->assertCount(2, $this->queries);
+            $this->assertOnlyCoversAreRead($books);
+        }
+    }
+
+    // A book holding no cover shows its first page, and the medias of a book read for its cover are whole once asked for
+    public function testTheMediasStayWholeBehindTheCover(): void
+    {
+        $serie = $this->serie();
+        foreach ($serie->getBooks() as $book) {
+            $book->setPublished(new \DateTimeImmutable('2026-01-01'));
+        }
+        $this->entityManager->flush();
+        $this->start();
+
+        $books = [];
+        foreach (new BookRepository($this->registry)->findAllPublished() as $book) {
+            $books[$book->getSlug()] = $book;
+        }
+
+        $this->assertSame('book-6-page-1.webp', BookSectionsExtension::cover($books['book-6'])?->getName());
+        $this->assertSame(['book-1-page-1.webp', 'book-1-page-2.webp', 'book-1-cover.webp'], $this->mediaNames($books['book-1']));
+
+        // The loaded medias answer from then on, a cover changed since the listing included
+        $cover = BookSectionsExtension::cover($books['book-1']);
+        $this->assertInstanceOf(BookMedia::class, $cover);
+        $books['book-1']->removeMedia($cover);
+        $this->assertSame('book-1-page-1.webp', BookSectionsExtension::cover($books['book-1'])?->getName());
+    }
+
+    // The listening pages read every file of the books listed for their covers, in one query
+    public function testTheMediasOfAListAreReadWhole(): void
+    {
+        $repository = new BookRepository($this->registry);
+        $books = $repository->findAllPublished();
+        $repository->withMedias($books);
+
+        $this->assertCount(3, $this->queries);
+        foreach ($books as $book) {
+            $this->assertCount(3, $this->mediaNames($book));
+        }
+        $this->assertCount(3, $this->queries);
     }
 
     // Each index lists a serie once, however many books or planches it holds, and none holding nothing
@@ -203,6 +259,7 @@ class ListingsOnADatabaseTest extends TestCase
 
         $this->assertCount(6, $contributor->getBooks());
         $this->assertCount($count, $this->queries);
+        $this->assertOnlyCoversAreRead($contributor->getBooks());
 
         $this->start();
         $contributor = $repository->findCredited()[0];
@@ -210,6 +267,29 @@ class ListingsOnADatabaseTest extends TestCase
 
         $this->assertSame(['author'], $contributor->getRoles());
         $this->assertCount($count, $this->queries);
+    }
+
+    // Every book shows its cover, or its first page for want of one, without a query, and none has loaded its medias for it
+    /** @param Book[] $books */
+    private function assertOnlyCoversAreRead(array $books): void
+    {
+        $count = \count($this->queries);
+
+        $this->assertNotEmpty($books);
+        foreach ($books as $book) {
+            $medias = $book->getMedias();
+            $this->assertSame($book->getSlug() . ('book-6' === $book->getSlug() ? '-page-1' : '-cover') . '.webp', BookSectionsExtension::cover($book)?->getName());
+            $this->assertInstanceOf(PersistentCollection::class, $medias);
+            $this->assertFalse($medias->isInitialized());
+        }
+        $this->assertCount($count, $this->queries);
+    }
+
+    // The files of a book, in their order
+    /** @return list<?string> */
+    private function mediaNames(Book $book): array
+    {
+        return array_values($book->getMedias()->map(static fn (BookMedia $media): ?string => $media->getName())->toArray());
     }
 
     // Empties the entity manager and counts the queries from here

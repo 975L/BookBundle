@@ -28,6 +28,8 @@ use Doctrine\Persistence\ManagerRegistry;
  */
 class BookRepository extends ServiceEntityRepository
 {
+    use BookCoversTrait;
+
     // The fewest characters a slug cut short must keep to be read as the start of one: below it, too many slugs open alike for the guess to mean anything (see findOneBySlugPrefix())
     public const int SLUG_PREFIX_MIN_LENGTH = 10;
 
@@ -83,14 +85,14 @@ class BookRepository extends ServiceEntityRepository
             $query->setMaxResults($number);
         }
 
-        return $this->withCovers($query->getQuery()->getResult());
+        return $this->withBookCovers($query->getQuery()->getResult());
     }
 
     // One page of the catalog, cut in SQL rather than out of every book
     /** @return Book[] */
     public function findPagePublished(int $offset, int $limit): array
     {
-        return $this->withCovers($this->publishedQueryBuilder()
+        return $this->withBookCovers($this->publishedQueryBuilder()
             ->setFirstResult($offset)
             ->setMaxResults($limit)
             ->getQuery()
@@ -116,7 +118,7 @@ class BookRepository extends ServiceEntityRepository
             $query->andWhere('IDENTITY(b.serie) IN (:series)')->setParameter('series', $serieIds);
         }
 
-        return array_values($this->withCovers($query->getQuery()->getResult()));
+        return array_values($this->withBookCovers($query->getQuery()->getResult()));
     }
 
     // The catalog cut down to one category, in the very order the whole catalog reads (see findAllPublished()) - what a "books" block narrowed down to a category prints, and nothing when the slug names no category
@@ -137,7 +139,7 @@ class BookRepository extends ServiceEntityRepository
             $query->setMaxResults($number);
         }
 
-        return $this->withCovers($query->getQuery()->getResult());
+        return $this->withBookCovers($query->getQuery()->getResult());
     }
 
     // Every book whose page answers, the ones a newer version replaces included: what a sitemap lists and what a link checker walks, where the catalog above lists only what a reader browses (see Book::$newerVersion)
@@ -338,7 +340,7 @@ class BookRepository extends ServiceEntityRepository
             ->getResult()
         ;
 
-        return $this->withCovers($books);
+        return $this->withBookCovers($books);
     }
 
     // What the "book_printables" block lists: the books a reader can print something from today, a row saved without its file not counting, each with all its documents joined so that the block reads the first one out (Book::getPublishedPrintables()) without a query per book - the filter an EXISTS rather than a join, which would cross the documents with themselves or leave the collection holding part of its rows
@@ -409,18 +411,14 @@ class BookRepository extends ServiceEntityRepository
         ;
     }
 
-    // The images the cards of a listing read, loaded in one query for the whole list rather than one per book (see BookSectionsExtension::cover(), which asks each book for its own). Kept out of the listing queries themselves: a to-many join multiplies the rows their setMaxResults() then cuts, and a page of six books would come back short
-    /**
-     * @param Book[] $books
-     *
-     * @return Book[] The same books, in the same order, their medias already loaded
-     */
-    private function withCovers(array $books): array
+    // Every file of the books the caller already holds, read in one query rather than one per book: what the listening pages need, where a listing of cards reads the covers alone (see BookCoversTrait)
+    /** @param Book[] $books */
+    public function withMedias(array $books): void
     {
         $ids = array_values(array_filter(array_map(static fn (Book $book): ?int => $book->getId(), $books)));
 
         if ([] === $ids) {
-            return $books;
+            return;
         }
 
         // The result is dropped on purpose: hydrating it fills the medias collection of the very books the caller already holds
@@ -432,8 +430,6 @@ class BookRepository extends ServiceEntityRepository
             ->getQuery()
             ->getResult()
         ;
-
-        return $books;
     }
 
     // Who made each book and its videos, loaded for the whole list rather than one book at a time (see ListenJsonController::credits()). Two queries rather than one: joining both collections at once would multiply the rows by one another
@@ -531,7 +527,7 @@ class BookRepository extends ServiceEntityRepository
             ;
         }
 
-        return $builder
+        return $this->withBookCovers($builder
             ->andWhere('b.title LIKE :query')
             ->andWhere('b.isDeleted = false')
             ->andWhere('b.hidden = false')
@@ -542,7 +538,6 @@ class BookRepository extends ServiceEntityRepository
             ->setParameter('query', '%' . $query . '%')
             ->orderBy('b.published', \SortDirection::Descending)
             ->getQuery()
-            ->getResult()
-        ;
+            ->getResult());
     }
 }

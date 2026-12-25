@@ -224,6 +224,19 @@ class BookRepositoryTest extends TestCase
         $repository->findAllPublished(6);
 
         $this->assertCount(2, $this->dqls);
+        $this->assertStringContainsString('m.book IN (:ids)', $this->dql);
+        $this->assertStringContainsString('m.kind = :kind', $this->dql);
+    }
+
+    // What the listening pages read, every file of the list in one query and none for an empty list
+    public function testTheMediasOfAListAreReadInOneQuery(): void
+    {
+        $repository = $this->createRepository();
+        $repository->withMedias([]);
+        $this->assertCount(0, $this->dqls);
+
+        $repository->withMedias([$this->book(1), $this->book(2)]);
+        $this->assertCount(1, $this->dqls);
         $this->assertStringContainsString('LEFT JOIN b.medias medias', $this->dql);
         $this->assertStringContainsString('b.id IN (:ids)', $this->dql);
     }

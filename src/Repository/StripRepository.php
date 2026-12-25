@@ -323,7 +323,7 @@ class StripRepository extends ServiceEntityRepository
         return $end === $strip ? null : $end;
     }
 
-    // The images a feed or a post reads, loaded in one query for the whole list rather than one per planche (see Strip::getRepresentativeMedia()). Kept out of the listing queries themselves, as BookRepository::withCovers() is: a to-many join multiplies the rows their setMaxResults() then cuts
+    // The images a feed or a post reads, loaded in one query for the whole list rather than one per planche (see Strip::getRepresentativeMedia()). Kept out of the listing queries themselves, as the covers of the books are (see BookCoversTrait): a to-many join multiplies the rows their setMaxResults() then cuts
     /**
      * @param Strip[] $strips
      *

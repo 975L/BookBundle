@@ -24,6 +24,7 @@ use c975L\UiBundle\Entity\Trait\CreationTrait;
 use c975L\UiBundle\Entity\Trait\HasBlocksTrait;
 use c975L\UiBundle\Entity\Trait\ModificationTrait;
 use c975L\UiBundle\Entity\Trait\UserTrait;
+use Doctrine\Common\Collections\AbstractLazyCollection;
 use Doctrine\Common\Collections\ArrayCollection;
 use Doctrine\Common\Collections\Collection;
 use Doctrine\DBAL\Types\Types;
@@ -104,6 +105,10 @@ class Book implements HasBlocksInterface, TrashableInterface, \Stringable, Trans
     #[ORM\OneToMany(targetEntity: BookMedia::class, mappedBy: 'book', orphanRemoval: true, cascade: ['persist', 'remove'])]
     #[ORM\OrderBy(['position' => \SortDirection::Ascending, 'id' => \SortDirection::Ascending])]
     private Collection $medias;
+
+    // What a listing read to print the cover without loading the medias (see BookCoversTrait), unmapped on purpose
+    /** @var list<BookMedia>|null */
+    private ?array $coverCandidates = null;
 
     #[Assert\Valid]
     #[ORM\OneToMany(targetEntity: BookLink::class, mappedBy: 'book', orphanRemoval: true, cascade: ['persist', 'remove'])]
@@ -616,6 +621,26 @@ class Book implements HasBlocksInterface, TrashableInterface, \Stringable, Trans
     public function getMedias(): Collection
     {
         return $this->medias;
+    }
+
+    // The files the cover is picked among: those a listing read for it, until the medias themselves are loaded and answer in their place
+    /** @return list<BookMedia> */
+    public function getCoverCandidates(): array
+    {
+        if (null !== $this->coverCandidates && $this->medias instanceof AbstractLazyCollection && !$this->medias->isInitialized()) {
+            return $this->coverCandidates;
+        }
+
+        return array_values($this->medias->toArray());
+    }
+
+    // Handed by the listing, never written to the database
+    /** @param list<BookMedia> $medias */
+    public function setCoverCandidates(array $medias): static
+    {
+        $this->coverCandidates = $medias;
+
+        return $this;
     }
 
     public function addMedia(BookMedia $media): static

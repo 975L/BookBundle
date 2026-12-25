@@ -14,6 +14,7 @@ use c975L\BookBundle\Controller\ListenController;
 use c975L\BookBundle\Entity\Book;
 use c975L\BookBundle\Entity\BookMedia;
 use c975L\BookBundle\Entity\Serie;
+use c975L\BookBundle\Repository\BookRepository;
 use c975L\BookBundle\Service\BookServiceInterface;
 use c975L\BookBundle\Service\BookTranslatedLocales;
 use c975L\BookBundle\Service\BookTranslator;
@@ -33,13 +34,13 @@ class ListenControllerTest extends TestCase
     /** @var array<string, mixed> what the last render was handed */
     private array $rendered = [];
 
-    private function createController(?Book $book = null, array $published = []): ListenController
+    private function createController(?Book $book = null, array $published = [], ?BookRepository $bookRepository = null): ListenController
     {
         $bookService = $this->createStub(BookServiceInterface::class);
         $bookService->method('findOneBySlug')->willReturn($book);
         $bookService->method('findAllPublished')->willReturn($published);
 
-        $controller = new ListenController($bookService, $this->createStub(BookTranslatedLocales::class), $this->createStub(BookTranslator::class), $this->createNegotiator());
+        $controller = new ListenController($bookService, $this->createStub(BookTranslatedLocales::class), $this->createStub(BookTranslator::class), $this->createNegotiator(), $bookRepository ?? $this->createStub(BookRepository::class));
 
         $twig = $this->createStub(Environment::class);
         $twig->method('render')->willReturnCallback(function (string $template, array $context): string {
@@ -79,6 +80,16 @@ class ListenControllerTest extends TestCase
 
         $this->assertSame(200, $response->getStatusCode());
         $this->assertSame([$withAudio], $this->rendered['books']);
+    }
+
+    // The listing reads the covers alone: the files of every book are asked for at once, or each would cost a query
+    public function testTheIndexReadsTheFilesOfTheWholeListAtOnce(): void
+    {
+        $published = [$this->book(), $this->book(audio: false)];
+        $repository = $this->createMock(BookRepository::class);
+        $repository->expects($this->once())->method('withMedias')->with($published);
+
+        $this->createController(published: $published, bookRepository: $repository)->index(new Request());
     }
 
     public function testABookHoldingARecordingIsPlayed(): void
@@ -144,7 +155,7 @@ class ListenControllerTest extends TestCase
         $this->createController($this->book()->setPublished($published))->display('la-moto-et-la-biche', new Request());
     }
 
-    /** @return iterable<string, array{?\DateTime}> */
+    /** @return iterable<string, array{?\DateTimeImmutable}> */
     public static function unreleasedDates(): iterable
     {
         yield 'undated' => [null];

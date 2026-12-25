@@ -1,5 +1,12 @@
 # Changelog
 
+## v2.54.4
+
+Covers of the listings read without the pages of the books
+
+- Catalog, search, serie and contributor pages reading the covers alone, no longer every file of the books they list (25/12/2026)
+- `BookRepository::withMedias()` reading every file of a list of books, for the listening pages (25/12/2026)
+
 ## v2.54.3
 
 Contact address of the 975L Community

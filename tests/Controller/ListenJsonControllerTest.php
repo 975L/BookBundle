@@ -51,6 +51,9 @@ use Vich\UploaderBundle\Templating\Helper\UploaderHelperInterface;
 // The listening pages as data hand out what the listening page plays, under absolute urls, and nothing a book does not carry
 class ListenJsonControllerTest extends TestCase
 {
+    /** @var list<Book[]> the lists whose files were asked for at once */
+    private array $filesRead = [];
+
     /**
      * @param Book[]    $published
      * @param UiMedia[] $openings
@@ -59,6 +62,11 @@ class ListenJsonControllerTest extends TestCase
     {
         $bookService = $this->createStub(BookServiceInterface::class);
         $bookService->method('findAllPublished')->willReturn($published);
+
+        $bookRepository = $this->createStub(BookRepository::class);
+        $bookRepository->method('withMedias')->willReturnCallback(function (array $books): void {
+            $this->filesRead[] = $books;
+        });
 
         $negotiator = $this->createStub(LocalizedRouteNegotiator::class);
         $negotiator->method('isTranslated')->willReturn($translated);
@@ -102,7 +110,7 @@ class ListenJsonControllerTest extends TestCase
         $translator = $this->createStub(TranslatorInterface::class);
         $translator->method('trans')->willReturnCallback(static fn (string $key, array $parameters, ?string $domain, ?string $locale): string => 'fr' === $locale ? $key : $locale . ':' . $key);
 
-        $controller = new ListenJsonController($bookService, $this->createStub(BookTranslatedLocales::class), $negotiator, $configService, $packages, new UrlHelper($requestStack), $uploaderHelper, $playService, $registry, $translator, $bookTranslator ?? $this->createStub(BookTranslator::class), new BookTranslationExtension($requestStack), $this->createStub(BookRepository::class), new BookPlaysExtension($playService, $configService), $publicUrlResolver, new BookHighresExtension(new ParameterBag(['kernel.project_dir' => $projectDir]), new ImageDimensionsReader()), $mediaRepository);
+        $controller = new ListenJsonController($bookService, $this->createStub(BookTranslatedLocales::class), $negotiator, $configService, $packages, new UrlHelper($requestStack), $uploaderHelper, $playService, $registry, $translator, $bookTranslator ?? $this->createStub(BookTranslator::class), new BookTranslationExtension($requestStack), $bookRepository, new BookPlaysExtension($playService, $configService), $publicUrlResolver, new BookHighresExtension(new ParameterBag(['kernel.project_dir' => $projectDir]), new ImageDimensionsReader()), $mediaRepository);
         // The play routes under their full address, as UiBundle declares them
         $router = $this->createStub(UrlGeneratorInterface::class);
         $router->method('generate')->willReturnCallback(static fn (string $route, array $parameters): string => 'https://example.com/' . ('ui_play_start' === $route ? 'play-start' : 'play') . '/' . $parameters['ownerType'] . '/' . $parameters['ownerId']);
@@ -158,6 +166,15 @@ class ListenJsonControllerTest extends TestCase
 
         $this->assertSame(200, $response->getStatusCode());
         $this->assertCount(1, $this->data($response)['books']);
+    }
+
+    // The listing reads the covers alone: the files of every book are asked for at once, or each would cost a query
+    public function testReadsTheFilesOfTheWholeListAtOnce(): void
+    {
+        $published = [$this->book(), $this->book(audio: false)];
+        $this->createController($published)->index($this->request());
+
+        $this->assertSame([$published], $this->filesRead);
     }
 
     // The reader is no page of the site: every file comes under its full address
