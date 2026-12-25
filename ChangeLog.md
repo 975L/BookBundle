@@ -1,5 +1,11 @@
 # Changelog
 
+## v2.54.3
+
+Contact address of the 975L Community
+
+- Contact address of the 975L Community author given in `composer.json` (25/12/2026)
+
 ## v2.54.2
 
 Book and planche listings read in fewer rows and queries
