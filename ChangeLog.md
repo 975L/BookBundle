@@ -1,5 +1,11 @@
 # Changelog
 
+## v2.54.5
+
+CI no longer failing on an outage of Codacy
+
+- CI: upload of the coverage to Codacy no longer blocking (26/12/2026)
+
 ## v2.54.4
 
 Covers of the listings read without the pages of the books
