@@ -83,15 +83,15 @@ class BookDetailToolsTest extends TestCase
         $this->assertSame('680bcb662eea4', $this->book->getEditions()->last()->getAppleVendorId());
     }
 
-    // A video added, then deleted by an administrator only
+    // A video read with its file, given its address on the row holding that file, then deleted by an administrator only
     public function testVideo(): void
     {
-        $video = new BookVideo();
+        $video = new BookVideo()->setName('medias/film.mp4');
         new \ReflectionProperty(Media::class, 'id')->setValue($video, 7);
         $this->book->addVideo($video);
         $tools = $this->tools();
-        $tools->saveVideo(1, 7, title: 'title-1');
-        $this->assertSame('title-1', $video->getTitle());
+        $tools->saveVideo(1, 7, url: 'https://example.com/embed/abc', title: 'title-1');
+        $this->assertSame([['id' => 7, 'url' => 'https://example.com/embed/abc', 'file' => 'medias/film.mp4', 'title' => 'title-1', 'online' => null]], $tools->get(1)['videos']);
 
         $this->assertStringContainsString('administrator', $this->refusal(fn (): array => $this->tools(['site-role-editor'])->delete(1, 'video', 7)));
         $tools->delete(1, 'video', 7);

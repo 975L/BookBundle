@@ -34,12 +34,13 @@ class MediaTest extends TestCase
         $this->assertSame('application/epub+zip', new BookMedia()->setName('medias/book/book.epub')->getMimeType());
     }
 
-    // A hero's background and a reader's page are brought down to the hero's width, every other picture to a block image's - through UiBundle's resize pipeline, which the image subclasses opt into
+    // A hero's background, a reader's page and a video's cover are brought down to the hero's width, every other picture to a block image's - through UiBundle's resize pipeline, which the image subclasses opt into
     public function testAnImageIsResizedToTheWidthItsKindCallsFor(): void
     {
         $this->assertInstanceOf(VichImageResizableInterface::class, new BookMedia());
         $this->assertSame(1200, new BookMedia()->setKind('background')->getImageWidth());
         $this->assertSame(1200, new BookMedia()->setKind('page')->getImageWidth());
+        $this->assertSame(1200, new BookMedia()->setKind('video_cover')->getImageWidth());
         $this->assertSame(800, new BookMedia()->setKind('cover')->getImageWidth());
     }
 

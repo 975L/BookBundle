@@ -61,6 +61,25 @@ class MediaArchiverTest extends TestCase
         $this->assertCount(1, $files);
     }
 
+    // A video held on a platform as well as a file outlives that file, its address being enough to play it
+    public function testExportKeepsAHostedVideoWhoseFileIsGone(): void
+    {
+        $files = [];
+        $url = 'https://www.youtube-nocookie.com/embed/abc123';
+        $data = $this->archiver()->export(new BookVideo()->setName('medias/book/books/item-1/film.mp4')->setSize(12)->setYoutubeUrl($url), $files);
+
+        $this->assertSame([null, null, null, $url], [$data['name'], $data['size'], $data['file'], $data['youtubeUrl']]);
+        $this->assertSame([], $files);
+    }
+
+    // A video held as a file alone has nothing left to show without it
+    public function testExportDropsAVideoWhoseOnlyFileIsGone(): void
+    {
+        $files = [];
+
+        $this->assertNull($this->archiver()->export(new BookVideo()->setName('medias/book/books/item-1/film.mp4'), $files));
+    }
+
     public function testRestoreFilesLaysTheDerivativesBackBesideTheFile(): void
     {
         $filesDir = $this->projectDir . '/archive';

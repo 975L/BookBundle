@@ -180,6 +180,7 @@ class ListenJsonController extends AbstractController
             'serie' => null === $book->getSerie() ? null : ['title' => $book->getSerie()->getTitle(), 'number' => $book->getNumber()],
             'credits' => $this->credits($book, $locale),
             'videos' => $this->videos($book),
+            'videoCover' => $this->url($book->getVideoCovers()->first() ?: null),
             'colorings' => $this->colorings($book),
             'plays' => $plays,
             'playStart' => $this->generateUrl('ui_play_start', $playOwner, UrlGeneratorInterface::ABSOLUTE_URL),
@@ -219,14 +220,14 @@ class ListenJsonController extends AbstractController
         return $credits;
     }
 
-    // The book's videos, wherever each is held: the YouTube player's address as stored (already its privacy-respecting form, see BookVideoNoCookieListener), or the uploaded file's
+    // The book's videos, wherever each is held: the player's address as stored (already its privacy-respecting form, see BookVideoNoCookieListener) and the uploaded file's, both when the row holds both, for a reader to play the file and the site its player
     /** @return list<array{title: ?string, youtube: ?string, url: ?string}> */
     private function videos(Book $book): array
     {
         $videos = [];
         foreach ($book->getVideos() as $video) {
             $youtube = $video->getYoutubeUrl();
-            $url = null === $youtube ? $this->url($video) : null;
+            $url = $this->url($video);
             if (null !== $youtube || null !== $url) {
                 $videos[] = ['title' => $video->getTitle(), 'youtube' => $youtube, 'url' => $url];
             }

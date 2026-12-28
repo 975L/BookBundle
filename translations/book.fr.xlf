@@ -832,7 +832,7 @@
             </trans-unit>
             <trans-unit id="FXS4Ghj">
                 <source>description.guided_step_book_video_url</source>
-                <target>L'adresse de la vidéo hébergée, ou laissez-la vide et déposez le fichier en dessous.</target>
+                <target>L'adresse de la vidéo hébergée, ou laissez-la vide et déposez le fichier en dessous. La vignette que montrent les applis se dépose sous les vidéos.</target>
             </trans-unit>
             <trans-unit id="YKVN37A">
                 <source>flash.book_deleted_permanently</source>
@@ -2918,6 +2918,10 @@
                 <source>label.media_page</source>
                 <target>Page</target>
             </trans-unit>
+            <trans-unit id="ePhkkFg">
+                <source>label.media_video_cover</source>
+                <target>Vignette de la vidéo</target>
+            </trans-unit>
             <trans-unit id="baXk6pr">
                 <source>label.modification</source>
                 <target>Modifié le</target>
@@ -3334,6 +3338,10 @@
                 <source>label.video</source>
                 <target>Vidéo</target>
             </trans-unit>
+            <trans-unit id="WFlu1B4">
+                <source>label.video_cover-help</source>
+                <target>Image en 16:9 que les applis montrent avant de lire la vidéo du livre ; la page du site ne l'affiche pas.</target>
+            </trans-unit>
             <trans-unit id="J3JiqWF">
                 <source>label.video_upload_date</source>
                 <target>Date de mise en ligne</target>
@@ -3348,7 +3356,7 @@
             </trans-unit>
             <trans-unit id="bihMliu">
                 <source>label.videos-help</source>
-                <target>Les vidéos du livre : un fichier téléversé, ou l'identifiant d'une vidéo YouTube.</target>
+                <target>Les vidéos du livre : un fichier téléversé, l'adresse d'une vidéo hébergée, ou les deux, la page montrant alors la vidéo hébergée.</target>
             </trans-unit>
             <trans-unit id="m7mVNh_">
                 <source>label.watch</source>

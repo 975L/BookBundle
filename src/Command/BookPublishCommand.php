@@ -16,6 +16,7 @@ use c975L\BookBundle\Entity\BookContributor;
 use c975L\BookBundle\Entity\BookEdition;
 use c975L\BookBundle\Entity\BookEditionFile;
 use c975L\BookBundle\Entity\BookMedia;
+use c975L\BookBundle\Entity\BookVideo;
 use c975L\BookBundle\Entity\Contributor;
 use c975L\BookBundle\Entity\Media;
 use c975L\BookBundle\Entity\Serie;
@@ -45,7 +46,7 @@ use Symfony\Component\Filesystem\Filesystem;
 use Symfony\Contracts\Translation\TranslatorInterface;
 use Vich\UploaderBundle\FileAbstraction\ReplacingFile;
 
-// One book written from a manifest, the way the back-office would: found by its slug or created, its texts, day, serie, translation, categories and contributors set, its medias and its editions with their files uploaded, visible from its day on, then written into the shop as saving it there does. Run again, it brings the same book up to date, a media or a file replaced only when the manifest names one of its kind. Manifest: {"slug": "item-1", "serie": "catalog", "title": "item-1", "published": "2026-12-03", "language": "en", "summary": "<p>…</p>", "age": "4-8", "number": 1, "translates": "item-0", "categories": ["catalog"], "contributors": [{"contributor": "item-2", "role": "narrator"}], "medias": {"cover": "cover.jpg", "page": ["page2.jpg"]}, "editions": [{"kind": "digital", "isbn": "…", "pages": 16, "format": "…", "price": 0, "currency": "EUR", "channels": ["shop", "onix"], "files": {"pdf": "book.pdf", "epub": {"file": "book.epub", "readAloud": true}}}]}, file paths relative to it, all but "slug", "serie", "title" and "published" optional; the last line printed is "BOOK <id> <address>". With "newVersion": true, a book already out is replaced by a new version on its day: what came out is set aside as BookVersionPublisher does, out of print everywhere with "withdrawPrevious": true, the manifest kept until then under var/book/versions and published by --pending, which the nightly maintenance runs
+// One book written from a manifest, the way the back-office would: found by its slug or created, its texts, day, serie, translation, categories and contributors set, its medias and its editions with their files uploaded, visible from its day on, then written into the shop as saving it there does. Run again, it brings the same book up to date, a media or a file replaced only when the manifest names one of its kind. Manifest: {"slug": "item-1", "serie": "catalog", "title": "item-1", "published": "2026-12-03", "language": "en", "summary": "<p>…</p>", "age": "4-8", "number": 1, "translates": "item-0", "categories": ["catalog"], "contributors": [{"contributor": "item-2", "role": "narrator"}], "medias": {"cover": "cover.jpg", "page": ["page2.jpg"]}, "video": "film.mp4", "editions": [{"kind": "digital", "isbn": "…", "pages": 16, "format": "…", "price": 0, "currency": "EUR", "channels": ["shop", "onix"], "files": {"pdf": "book.pdf", "epub": {"file": "book.epub", "readAloud": true}}}]}, file paths relative to it, all but "slug", "serie", "title" and "published" optional; the last line printed is "BOOK <id> <address>". With "newVersion": true, a book already out is replaced by a new version on its day, unless every ISBN stays the same: what came out is set aside as BookVersionPublisher does, out of print everywhere with "withdrawPrevious": true, the manifest kept until then under var/book/versions and published by --pending, which the nightly maintenance runs
 #[AsCommand(name: 'c975l:book:publish', description: 'Creates or updates the book a JSON manifest describes, with its medias and editions, visible from its day on, writes it into the shop and prints its address. A new version of a book already out waits for its day, published by --pending. Shows it without writing with --dry-run.')]
 class BookPublishCommand extends Command
 {
@@ -139,6 +140,12 @@ class BookPublishCommand extends Command
             return Command::FAILURE;
         }
         $version = $this->isNewVersion($manifest, $book);
+
+        // Asked as a new version under the ISBNs it came out under: the same book brought up to date, which keeps its day
+        if ($version && $this->keepsIsbns($manifest, $book)) {
+            $io->text('Mêmes ISBN que le livre déjà paru : mis à jour, pas de nouvelle version');
+            [$version, $published] = [false, $book?->getPublished() ?? $published];
+        }
         $io->text(\sprintf('%s %s « %s », %s, %d édition(s)%s', null === $book ? '+' : '=', $manifest['slug'], trim($manifest['title']), $published->format('d/m/Y'), \count($this->list($manifest['editions'] ?? null)), $version ? ', nouvelle version' : ''));
         if ($dryRun) {
             return Command::SUCCESS;
@@ -180,7 +187,9 @@ class BookPublishCommand extends Command
         }
         $this->fill($book, $manifest, $placed['serie'], $placed['published'], $placed['source']);
         $left = [...$this->categories($book, $manifest), ...$this->contributors($book, $manifest)];
-        $this->lay($book, $this->files($directory, $manifest)['medias']);
+        $files = $this->files($directory, $manifest);
+        $this->lay($book, $files['medias']);
+        $this->film($book, $files['film']);
         $this->editions($book, $manifest, $directory);
         $this->em->flush();
 
@@ -194,6 +203,26 @@ class BookPublishCommand extends Command
         $out = $book?->getPublished();
 
         return true === ($manifest['newVersion'] ?? false) && null !== $out && $out <= new \DateTimeImmutable('today') && null === $book->getNewerVersion();
+    }
+
+    // Whether the manifest changes no ISBN of the editions the book already holds, one at least being named by both: an edition of a kind it had not is an addition, not a new version
+    /** @param array<mixed> $manifest */
+    private function keepsIsbns(array $manifest, ?Book $book): bool
+    {
+        $kept = false;
+        foreach ($this->list($manifest['editions'] ?? null) as $edition) {
+            $held = (string) $book?->getEdition((string) ($edition['kind'] ?? ''))?->getIsbn();
+            $named = (string) new BookEdition()->setIsbn((string) ($edition['isbn'] ?? ''))->getIsbn();
+            if ('' === $held || '' === $named) {
+                continue;
+            }
+            if ($held !== $named) {
+                return false;
+            }
+            $kept = true;
+        }
+
+        return $kept;
     }
 
     // The manifest and the files it names kept for the night of its day, under the paths it gives them, nothing else of its folder copied; a version kept before for the same book replaced
@@ -339,17 +368,18 @@ class BookPublishCommand extends Command
         return \is_string($manifest['age'] ?? null) && mb_strlen($manifest['age']) > 20 ? [...$refused, 'âge ' . json_encode($manifest['age'], \JSON_UNESCAPED_UNICODE)] : $refused;
     }
 
-    // Every file the manifest names, read beside it only (see ArchivePath) and in an extension its kind takes: the book's medias with their kind, every file found by the path the manifest gives it, those not found listed
+    // Every file the manifest names, read beside it only (see ArchivePath) and in an extension its kind takes: the book's medias with their kind, its film, every file found by the path the manifest gives it, those not found listed
     /**
      * @param array<mixed> $manifest
      *
-     * @return array{medias: list<array{kind: string, file: string}>, found: array<string, string>, missing: list<string>}
+     * @return array{medias: list<array{kind: string, file: string}>, film: ?string, found: array<string, string>, missing: list<string>}
      */
     private function files(string $directory, array $manifest): array
     {
         $medias = [];
-        $found = [];
         $missing = [];
+        $film = isset($manifest['video']) ? $this->resolve($directory, $manifest['video'], ['mp4'], $missing) : null;
+        $found = null === $film ? [] : [(string) $manifest['video'] => $film];
         foreach (\is_array($manifest['medias'] ?? null) ? $manifest['medias'] : [] as $kind => $named) {
             foreach (\is_array($named) ? $named : [$named] as $relative) {
                 $file = $this->resolve($directory, $relative, Media::FILE_UPLOAD_EXTENSIONS, $missing);
@@ -369,7 +399,7 @@ class BookPublishCommand extends Command
             }
         }
 
-        return ['medias' => $medias, 'found' => $found, 'missing' => $missing];
+        return ['medias' => $medias, 'film' => $film, 'found' => $found, 'missing' => $missing];
     }
 
     // A file beside the manifest in one of the extensions given, its absence or another extension added to the missing ones
@@ -516,6 +546,18 @@ class BookPublishCommand extends Command
             $book->addMedia($media);
             $this->em->persist($media);
         }
+    }
+
+    // The film the manifest names, laid on the video the book already shows from a platform, else on its first one, else on a new one: a second row would be a second player
+    private function film(Book $book, ?string $file): void
+    {
+        if (null === $file) {
+            return;
+        }
+        $videos = $book->getVideos()->toArray();
+        $video = array_find($videos, static fn (BookVideo $video): bool => null !== $video->getYoutubeUrl()) ?? array_values($videos)[0] ?? new BookVideo();
+        $book->addVideo($video->setFile(new ReplacingFile($file, true, false, false)));
+        $this->em->persist($video);
     }
 
     // Each edition the manifest names, found by its kind or added, its identifiers, price and channels set and the files it names put in place of those of their kind

@@ -10,6 +10,7 @@
 
 namespace c975L\BookBundle\Service;
 
+use c975L\BookBundle\Entity\Book;
 use c975L\BookBundle\Entity\BookEdition;
 use c975L\BookBundle\Enum\BookChannel;
 use c975L\BookBundle\Enum\BookEditionFileKind;
@@ -45,16 +46,11 @@ class AppleBooksDelivery
     public function pending(?string $isbn = null, bool $force = false): array
     {
         $isbn = null === $isbn ? null : preg_replace('/\D/', '', $isbn);
-        $pending = [];
-        foreach ($this->bookRepository->findAllForOnix() as $book) {
-            foreach ($book->getEditions() as $edition) {
-                if ($this->isPending($edition, $isbn, $force)) {
-                    $pending[] = $edition;
-                }
-            }
-        }
+        $editions = array_merge(...array_map(static fn (Book $book): array => array_values($book->getEditions()->toArray()), $this->bookRepository->findAllForOnix()));
+        $onSale = array_map(static fn (BookEdition $edition): ?string => $edition->isOutOfPrint() || !self::sent($edition) ? null : $edition->getIsbn(), $editions);
 
-        return $pending;
+        // One out of print whose ISBN another ticked "Apple" still sells is no withdrawal: Apple files one book per ISBN, and would take the one on sale off
+        return array_values(array_filter($editions, fn (BookEdition $edition): bool => $this->isPending($edition, $isbn, $force) && !($edition->isOutOfPrint() && \in_array($edition->getIsbn(), $onSale, true))));
     }
 
     // One of the editions pending() lists - one out of print only when Apple holds it, under a known vendor id, and has not been told yet

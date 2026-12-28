@@ -25,6 +25,8 @@ enum BookMediaKind: string
     case Flipbook = 'flipbook';
     case AudioMp3 = 'audio_mp3';
     case AudioOgg = 'audio_ogg';
+    // The picture standing for the book's video before it is played, 16:9: no page prints it, the listening JSON hands it to an app
+    case VideoCover = 'video_cover';
     // When each page starts in the recording, as WebVTT - one cue per page, its identifier the page's number - the file the Reader turns the pages by
     case Cues = 'cues';
 

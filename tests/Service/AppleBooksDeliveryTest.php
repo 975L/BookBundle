@@ -139,6 +139,20 @@ class AppleBooksDeliveryTest extends TestCase
         $this->assertSame([$withdrawn], $this->delivery([$book])->pending());
     }
 
+    // An ISBN a new version keeps is still on sale: the edition it replaces is never withdrawn, even with force, unless the new version no longer goes to Apple
+    public function testAnEditionOutOfPrintIsNotWithdrawnWhileItsIsbnIsOnSale(): void
+    {
+        $previous = new Book();
+        $previous->addEdition($withdrawn = self::edition('9780000000001')->setAppleVendorId('660e4f4deec24')->setOutOfPrint(true));
+        $book = new Book();
+        $book->addEdition($sold = self::edition('9780000000001'));
+
+        $this->assertSame([$sold], $this->delivery([$previous, $book])->pending(force: true));
+
+        $sold->setChannels(['onix']);
+        $this->assertSame([$withdrawn], $this->delivery([$previous, $book])->pending(force: true));
+    }
+
     // An edition out of print is taken off sale under its vendor id, from the record Apple holds, no package built
     public function testAnEditionOutOfPrintIsTakenOffSale(): void
     {

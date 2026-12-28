@@ -422,6 +422,15 @@ class BookCrudController extends AbstractCrudController
                 ->hideOnIndex()
                 ->setEntryType(BookVideoType::class)
                 ->setFormTypeOption('row_attr', ['data-book-videos' => '1']),
+            // The picture an app shows before the video is played: one, like the header's three
+            CollectionField::new('videoCovers')
+                ->setLabel(t('label.media_video_cover', [], 'book'))
+                ->setHelp(t('label.video_cover-help', [], 'book'))
+                ->hideOnIndex()
+                ->setEntryType(BookCoverType::class)
+                ->allowAdd(self::isEmpty($book?->getVideoCovers()))
+                ->allowDelete()
+                ->setFormTypeOption('by_reference', false),
             CollectionField::new('watchLinks')
                 ->setLabel(t('label.links', [], 'book'))
                 ->setHelp(t('label.watch_links-help', [], 'book'))

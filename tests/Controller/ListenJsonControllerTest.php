@@ -363,6 +363,7 @@ class ListenJsonControllerTest extends TestCase
             ->addContributor(new BookContributor()->setRole('idea')->setContributor(new Contributor()->setName('Mattéo')))
             ->addVideo(new BookVideo()->setYoutubeUrl('https://www.youtube-nocookie.com/embed/abc'))
             ->addVideo(new BookVideo()->setName('medias/film.mp4'))
+            ->addVideo(new BookVideo()->setYoutubeUrl('https://www.youtube-nocookie.com/embed/def')->setName('medias/both.mp4'))
             ->addVideo(new BookVideo())
         ;
 
@@ -373,8 +374,21 @@ class ListenJsonControllerTest extends TestCase
         $this->assertSame([
             ['title' => null, 'youtube' => 'https://www.youtube-nocookie.com/embed/abc', 'url' => null],
             ['title' => null, 'youtube' => null, 'url' => 'https://example.com/medias/film.mp4'],
+            ['title' => null, 'youtube' => 'https://www.youtube-nocookie.com/embed/def', 'url' => 'https://example.com/medias/both.mp4'],
         ], $data['videos']);
+        $this->assertNull($data['videoCover']);
         $this->assertSame(3, $data['plays']);
+    }
+
+    // The picture shown before the video travels beside the videos, standing in for no cover
+    public function testGivesTheVideosCover(): void
+    {
+        $book = $this->book()->addVideoCover(new BookMedia()->setName('medias/vignette.webp'));
+
+        $data = $this->data($this->createController([$book])->index($this->request()))['books'][0];
+
+        $this->assertSame('https://example.com/medias/vignette.webp', $data['videoCover']);
+        $this->assertNull($data['cover']);
     }
 
     // The drawings out today, each with its crayons, its fingerprint and its level, as stored: one dated ahead or holding no file stays out

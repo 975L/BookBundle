@@ -58,9 +58,11 @@ class BookOnixBuilder
         $xml->writeElement('SentDateTime', gmdate('Ymd\THis\Z'));
         $xml->endElement();
 
+        $onSale = $this->isbnsOnSale($books, $keep);
         foreach ($books as $book) {
             foreach ($book->getEditions() as $edition) {
-                if ('' !== $this->isbn($edition) && (null === $keep || $keep($edition))) {
+                $isbn = $this->isbn($edition);
+                if ('' !== $isbn && (null === $keep || $keep($edition)) && !($edition->isOutOfPrint() && isset($onSale[$isbn]))) {
                     $this->product($xml, $book, $edition, $sender, rtrim($baseUrl, '/'), $freeAsZeroPrice);
                 }
             }
@@ -70,6 +72,27 @@ class BookOnixBuilder
         $xml->endDocument();
 
         return $xml->outputMemory();
+    }
+
+    // The ISBNs the feed sells: a new version may keep those of the one it replaces, which a store would otherwise read as both on sale and out of print
+    /**
+     * @param Book[]                             $books
+     * @param (\Closure(BookEdition): bool)|null $keep
+     *
+     * @return array<int|string, true>
+     */
+    private function isbnsOnSale(array $books, ?\Closure $keep): array
+    {
+        $isbns = [];
+        foreach ($books as $book) {
+            foreach ($book->getEditions() as $edition) {
+                if (!$edition->isOutOfPrint() && (null === $keep || $keep($edition))) {
+                    $isbns[$this->isbn($edition)] = true;
+                }
+            }
+        }
+
+        return $isbns;
     }
 
     // One edition, in the order the ONIX schema sets its blocks

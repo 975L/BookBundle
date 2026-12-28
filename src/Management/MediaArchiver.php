@@ -37,23 +37,24 @@ class MediaArchiver
         $this->filesystem = new Filesystem();
     }
 
-    // Serializes one media and registers its physical file for the zip archive (&$files: archive-relative path => disk path). Returns null for a media whose file has left the disk, the caller dropping it rather than exporting a broken reference - a media standing for a YouTube url holds no file at all and travels all the same, that url being everything it is
+    // Serializes one media and registers its physical file for the zip archive (&$files: archive-relative path => disk path). Returns null for a media whose file has left the disk, the caller dropping it rather than exporting a broken reference - a media standing for a YouTube url holds no file at all and travels all the same, that url being everything it is, or all that is left of a video whose file is gone
     public function export(Media $media, array &$files): ?array
     {
         $name = $media->getName();
         $holdsFile = null !== $name && str_starts_with($name, Media::MEDIA_DIRECTORY . '/');
 
         $file = $holdsFile ? $this->registerFile($media, $name, $files) : null;
-        if ($holdsFile && null === $file) {
+        $fileLost = $holdsFile && null === $file;
+        if ($fileLost && null === $media->getYoutubeUrl()) {
             return null;
         }
 
         $data = [
-            'name' => $name,
+            'name' => $fileLost ? null : $name,
             'kind' => $media->getKind(),
             'title' => $media->getTitle(),
             'position' => $media->getPosition(),
-            'size' => $media->getSize(),
+            'size' => $fileLost ? null : $media->getSize(),
             'youtubeUrl' => $media->getYoutubeUrl(),
             'uploadDate' => $media->getUploadDate()?->format('Y-m-d'),
             // Vich never stamping an imported media, this is the only thing left to date it by

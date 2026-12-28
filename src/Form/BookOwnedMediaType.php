@@ -55,7 +55,7 @@ abstract class BookOwnedMediaType extends AbstractType
             ])
         ;
 
-        // Between the title and the file, a row being one or the other: the address of a video hosted as well as uploaded
+        // Between the title and the file, a row being one, the other or both: the address of a video hosted as well as uploaded
         if ($this->hasHostedVideo()) {
             $this->addHostedVideoFields($builder);
         }

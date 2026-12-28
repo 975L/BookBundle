@@ -290,8 +290,8 @@ class BookSectionsExtension
         return $book->mediasOfKind($kind)->first() ?: null;
     }
 
-    // The images a book carries that stand for something other than itself: the backdrop its page opens on, its fourth cover. Neither is what a rail prints, so neither stands in for a cover a catalog has not uploaded yet
-    private const array NOT_A_COVER = ['cover_back', 'background'];
+    // The images a book carries that stand for something other than itself: the backdrop its page opens on, its fourth cover, its video's. None is what a rail prints, so none stands in for a cover a catalog has not uploaded yet
+    private const array NOT_A_COVER = ['cover_back', 'background', 'video_cover'];
 
     // What stands for the book wherever it is named - its page, its card, a rail listing it, the social card a shared link is drawn with. The cover uploaded on the field of its own first; then, for a book given none, the first image and not the first file: a catalog storing a recording or a flipbook before its cover would otherwise print an mp4 in an <img>
     // For want of an image of its own, the one of another version of the same text: it is the same book, and a newly illustrated version whose pages are not uploaded yet has nothing to show of itself (see BookVersionExtension). Without this last resort it showed everywhere under the "no cover" image

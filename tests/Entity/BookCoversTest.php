@@ -15,7 +15,7 @@ use c975L\BookBundle\Entity\BookMedia;
 use c975L\BookBundle\Twig\BookSectionsExtension;
 use PHPUnit\Framework\TestCase;
 
-// The three images a book carries as a whole, each uploaded on a field of its own (see BookCrudController): the field is what says which of the three a file is, so a site never has to name any of them in its own vocabulary
+// The images a book carries as a whole, each uploaded on a field of its own (see BookCrudController): the field is what says which of them a file is, so a site never has to name any of them in its own vocabulary
 class BookCoversTest extends TestCase
 {
     public function testTheFieldAFileIsDroppedOnSaysWhatItIs(): void
@@ -24,7 +24,9 @@ class BookCoversTest extends TestCase
         $book->addCover(new BookMedia()->setName('cover.webp'));
         $book->addBackCover(new BookMedia()->setName('back.webp'));
         $book->addBackground(new BookMedia()->setName('bg.webp'));
+        $book->addVideoCover(new BookMedia()->setName('video.webp'));
 
+        $this->assertSame('video.webp', (string) $book->getVideoCovers()->first());
         $this->assertSame('cover.webp', (string) $book->getCovers()->first());
         $this->assertSame('back.webp', (string) $book->getBackCovers()->first());
         $this->assertSame('bg.webp', (string) $book->getBackgrounds()->first());
@@ -38,6 +40,17 @@ class BookCoversTest extends TestCase
         $book->addCover(new BookMedia()->setName('cover.webp'));
 
         $this->assertSame('cover.webp', (string) BookSectionsExtension::cover($book));
+    }
+
+    // The picture of its video names the video, not the book: it stands in for no cover
+    public function testTheVideosCoverIsNoCoverOfTheBook(): void
+    {
+        $book = new Book()->addVideoCover(new BookMedia()->setName('video.webp'));
+
+        $this->assertNull(BookSectionsExtension::cover($book));
+
+        $book->removeVideoCover($book->getVideoCovers()->first());
+        $this->assertCount(0, $book->getMedias());
     }
 
     // For want of an image of its own, the book shows the one of another version of the same text: a newly illustrated version whose pages are not uploaded yet has nothing to show of itself

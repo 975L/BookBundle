@@ -832,7 +832,7 @@
             </trans-unit>
             <trans-unit id="FXS4Ghj">
                 <source>description.guided_step_book_video_url</source>
-                <target>The address of the hosted video, or leave it empty and drop the file below.</target>
+                <target>The address of the hosted video, or leave it empty and drop the file below. The thumbnail the apps show is dropped under the videos.</target>
             </trans-unit>
             <trans-unit id="YKVN37A">
                 <source>flash.book_deleted_permanently</source>
@@ -2918,6 +2918,10 @@
                 <source>label.media_page</source>
                 <target>Page</target>
             </trans-unit>
+            <trans-unit id="ePhkkFg">
+                <source>label.media_video_cover</source>
+                <target>Video thumbnail</target>
+            </trans-unit>
             <trans-unit id="baXk6pr">
                 <source>label.modification</source>
                 <target>Modified on</target>
@@ -3334,6 +3338,10 @@
                 <source>label.video</source>
                 <target>Video</target>
             </trans-unit>
+            <trans-unit id="WFlu1B4">
+                <source>label.video_cover-help</source>
+                <target>16:9 picture the apps show before playing the book's video; the page of the site does not print it.</target>
+            </trans-unit>
             <trans-unit id="J3JiqWF">
                 <source>label.video_upload_date</source>
                 <target>Upload date</target>
@@ -3348,7 +3356,7 @@
             </trans-unit>
             <trans-unit id="bihMliu">
                 <source>label.videos-help</source>
-                <target>The book’s videos: an uploaded file, or the identifier of a YouTube video.</target>
+                <target>The book’s videos: an uploaded file, the address of a hosted video, or both, the page then showing the hosted one.</target>
             </trans-unit>
             <trans-unit id="m7mVNh_">
                 <source>label.watch</source>

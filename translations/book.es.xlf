@@ -832,7 +832,7 @@
             </trans-unit>
             <trans-unit id="FXS4Ghj">
                 <source>description.guided_step_book_video_url</source>
-                <target>La dirección del vídeo alojado, o déjela vacía y suba el archivo debajo.</target>
+                <target>La dirección del vídeo alojado, o déjela vacía y suba el archivo debajo. La miniatura que muestran las aplicaciones se sube bajo los vídeos.</target>
             </trans-unit>
             <trans-unit id="YKVN37A">
                 <source>flash.book_deleted_permanently</source>
@@ -2918,6 +2918,10 @@
                 <source>label.media_page</source>
                 <target>Página</target>
             </trans-unit>
+            <trans-unit id="ePhkkFg">
+                <source>label.media_video_cover</source>
+                <target>Miniatura del vídeo</target>
+            </trans-unit>
             <trans-unit id="baXk6pr">
                 <source>label.modification</source>
                 <target>Modificado el</target>
@@ -3334,6 +3338,10 @@
                 <source>label.video</source>
                 <target>Vídeo</target>
             </trans-unit>
+            <trans-unit id="WFlu1B4">
+                <source>label.video_cover-help</source>
+                <target>Imagen en 16:9 que las aplicaciones muestran antes de reproducir el vídeo del libro; la página del sitio no la muestra.</target>
+            </trans-unit>
             <trans-unit id="J3JiqWF">
                 <source>label.video_upload_date</source>
                 <target>Fecha de publicación</target>
@@ -3348,7 +3356,7 @@
             </trans-unit>
             <trans-unit id="bihMliu">
                 <source>label.videos-help</source>
-                <target>Los vídeos del libro: un archivo subido o el identificador de un vídeo de YouTube.</target>
+                <target>Los vídeos del libro: un archivo subido, la dirección de un vídeo alojado, o ambos, y entonces la página muestra el alojado.</target>
             </trans-unit>
             <trans-unit id="m7mVNh_">
                 <source>label.watch</source>

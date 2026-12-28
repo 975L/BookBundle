@@ -53,7 +53,7 @@ class BookDetailTools
             'credits' => array_values(array_map(static fn (BookContributor $credit): array => ['contributor' => $credit->getContributor()?->getId(), 'role' => $credit->getRole()], $found->getContributors()->toArray())),
             'links' => array_values(array_map(static fn (BookLink $link): array => ['kind' => $link->getKind(), 'url' => $link->getUrl()], $found->getLinks()->toArray())),
             'editions' => array_values(array_map(self::edition(...), $found->getEditions()->toArray())),
-            'videos' => array_values(array_map(static fn (BookVideo $video): array => ['id' => $video->getId(), 'url' => $video->getYoutubeUrl(), 'title' => $video->getTitle(), 'online' => $video->getUploadDate()?->format('Y-m-d')], $found->getVideos()->toArray())),
+            'videos' => array_values(array_map(static fn (BookVideo $video): array => ['id' => $video->getId(), 'url' => $video->getYoutubeUrl(), 'file' => $video->getName(), 'title' => $video->getTitle(), 'online' => $video->getUploadDate()?->format('Y-m-d')], $found->getVideos()->toArray())),
             'roles' => array_keys($this->customization->getContributorRoles()),
             'linkKinds' => array_keys($this->customization->getLinkKinds()),
             'editionKinds' => array_keys($this->customization->getEditionKinds()),

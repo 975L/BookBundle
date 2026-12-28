@@ -193,6 +193,20 @@ class BookOnixBuilderTest extends TestCase
         $this->assertSame('02', $xpath->evaluate('string(//o:Product[2]/o:PublishingDetail/o:PublishingStatus)'));
     }
 
+    // A new version keeping the ISBN of the one it replaces is the only product of that ISBN, on sale
+    public function testAnIsbnStillOnSaleIsNotAnnouncedOutOfPrint(): void
+    {
+        $previous = $this->book()->setTitle('Le Loup (previous)');
+        foreach ($previous->getEditions() as $edition) {
+            $edition->setOutOfPrint(true);
+        }
+        $previous->getEditions()->last()->setIsbn('9782488750035');
+        $xpath = $this->read([$previous, $this->book()]);
+
+        $this->assertSame(['9782488750035', '9782488750011', '9782488750028'], $this->values($xpath, '//o:Product/o:ProductIdentifier/o:IDValue'));
+        $this->assertSame(['51', '20', '20'], $this->values($xpath, '//o:ProductAvailability'));
+    }
+
     // A store reads the rights before offering the book at all, and whether the file is locked before adding a lock of its own
     public function testAProductCarriesItsRightsAndNoDrm(): void
     {

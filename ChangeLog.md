@@ -1,5 +1,19 @@
 # Changelog
 
+## v2.54.6
+
+ISBN kept by a new version still on sale, film of a book for the apps
+
+- ONIX feeds: an edition out of print left out when its ISBN is still on sale, a new version keeping the ISBN of the one it replaces (28/12/2026)
+- `c975l:book:publish`: a `newVersion` manifest keeping every ISBN of the book already out brings it up to date under its own day, no longer set aside nor withdrawn (28/12/2026)
+- Apple Books: an edition out of print no longer taken off sale when another one still sells its ISBN there (28/12/2026)
+- Listening JSON: a video held both on a platform and as a file given with both addresses (28/12/2026)
+- Media kind `video_cover`: picture shown before the video of a book is played, uploaded beside its videos, laid by `c975l:book:publish` and given by the listening JSON as `videoCover` (28/12/2026)
+- `c975l:book:publish`: `video` key laying an MP4 on the video of the book (28/12/2026)
+- MCP: file of each video given by the sheet of a book (28/12/2026)
+- Export of the books: a video held on a platform kept when its file has left the disk (28/12/2026)
+- Help of the videos of a book: a row takes a file, an address or both (28/12/2026)
+
 ## v2.54.5
 
 CI no longer failing on an outage of Codacy

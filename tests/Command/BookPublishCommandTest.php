@@ -16,6 +16,7 @@ use c975L\BookBundle\Entity\BookCategory;
 use c975L\BookBundle\Entity\BookContributor;
 use c975L\BookBundle\Entity\BookEdition;
 use c975L\BookBundle\Entity\BookMedia;
+use c975L\BookBundle\Entity\BookVideo;
 use c975L\BookBundle\Entity\Contributor;
 use c975L\BookBundle\Entity\Serie;
 use c975L\BookBundle\Enum\BookEditionFileKind;
@@ -61,7 +62,7 @@ class BookPublishCommandTest extends TestCase
     protected function setUp(): void
     {
         $this->directory = sys_get_temp_dir() . '/book-publish-' . uniqid();
-        foreach (['cover.jpg', 'page2.jpg', 'book.pdf', 'book.epub', 'book.mp3'] as $file) {
+        foreach (['cover.jpg', 'page2.jpg', 'book.pdf', 'book.epub', 'book.mp3', 'film.mp4'] as $file) {
             new Filesystem()->dumpFile($this->directory . '/' . $file, $file);
         }
         $this->narrator = new Contributor()->setSlug('item-2');
@@ -124,6 +125,38 @@ class BookPublishCommandTest extends TestCase
         $this->assertSame(Command::SUCCESS, $this->publish([])->getStatusCode());
         $this->assertSame(['item-1', 'summary-0', false], [$book->getTitle(), $book->getSummary(), $book->isHidden()]);
         $this->assertCount(1, $book->getMedias());
+    }
+
+    // The film is laid on the video the book shows from a platform, its address kept, on its only row otherwise, a book without any given one; left out of the manifest, nothing changes, and anything but an mp4 is refused
+    public function testTheFilmIsLaidOnTheVideoOfTheBook(): void
+    {
+        $file = new BookVideo()->setName('medias/film-0.mp4');
+        $hosted = new BookVideo()->setYoutubeUrl('https://example.com/embed/abc');
+        $book = new Book()->setSlug('item-1')->addVideo($file)->addVideo($hosted);
+        $this->books['item-1'] = $book;
+
+        $this->publish([]);
+        $this->assertSame([null, null], array_map(static fn (BookVideo $video) => $video->getFile(), $book->getVideos()->toArray()));
+        $this->assertSame(Command::SUCCESS, $this->publish(['video' => 'film.mp4'])->getStatusCode());
+        $this->assertSame('film.mp4', $hosted->getFile()?->getFilename());
+        $this->assertSame(['https://example.com/embed/abc', null, 2], [$hosted->getYoutubeUrl(), $file->getFile(), $book->getVideos()->count()]);
+
+        $book->removeVideo($hosted);
+        $this->publish(['video' => 'film.mp4']);
+        $this->assertNotNull($file->getFile());
+
+        $book->removeVideo($file);
+        $this->publish(['video' => 'film.mp4', 'medias' => ['video_cover' => 'cover.jpg']]);
+        $this->assertCount(1, $book->getVideos());
+        $this->assertSame(['video_cover'], array_map(static fn (BookMedia $media): ?string => $media->getKind(), $book->getMedias()->toArray()));
+
+        // The other medias of a book already online stay as they are
+        $book->addMedia(new BookMedia()->setKind('cover'));
+        $this->publish(['medias' => ['video_cover' => 'cover.jpg']]);
+        $this->assertSame(['cover', 'video_cover'], array_values(array_map(static fn (BookMedia $media): ?string => $media->getKind(), $book->getMedias()->toArray())));
+
+        $this->assertSame(Command::FAILURE, $this->publish(['video' => 'book.mp3'])->getStatusCode());
+        $this->assertSame(Command::FAILURE, $this->publish(['video' => 'item-9.mp4'])->getStatusCode());
     }
 
     // A credit the book already holds is kept, not added again, a credit the manifest no longer names removed
@@ -200,12 +233,13 @@ class BookPublishCommandTest extends TestCase
     {
         $this->books['item-1'] = new Book()->setSlug('item-1')->setPublished(new \DateTimeImmutable('2020-01-01'));
 
-        $tester = $this->publish(['newVersion' => true, 'published' => '2099-01-01', 'medias' => ['cover' => 'cover.jpg']]);
+        $tester = $this->publish(['newVersion' => true, 'published' => '2099-01-01', 'medias' => ['cover' => 'cover.jpg'], 'video' => 'film.mp4']);
 
         $this->assertSame(Command::SUCCESS, $tester->getStatusCode());
         $this->assertStringContainsString('Nouvelle version gardée', $tester->getDisplay());
         $this->assertFileExists($this->directory . '/project/' . BookPublishCommand::VERSIONS_DIRECTORY . '/item-1/manifest.json');
         $this->assertFileExists($this->directory . '/project/' . BookPublishCommand::VERSIONS_DIRECTORY . '/item-1/cover.jpg');
+        $this->assertFileExists($this->directory . '/project/' . BookPublishCommand::VERSIONS_DIRECTORY . '/item-1/film.mp4');
         $this->assertFileDoesNotExist($this->directory . '/project/' . BookPublishCommand::VERSIONS_DIRECTORY . '/item-1/page2.jpg');
         $this->assertFalse($this->flushed);
         $this->assertSame(0, $this->setAside);
@@ -235,6 +269,30 @@ class BookPublishCommandTest extends TestCase
         $this->publish(['newVersion' => true, 'published' => '2099-02-01']);
         $this->publish(['published' => new \DateTimeImmutable('today')->format('Y-m-d')]);
         $this->assertSame(1, $this->setAside);
+    }
+
+    // Under the ISBNs it came out under the book is the same one: brought up to date under its own day, an edition of a new kind changing nothing to it, while one ISBN changed makes a new version even when another is kept
+    public function testNewVersionKeepingEveryIsbnOnlyBringsTheBookUpToDate(): void
+    {
+        $day = new \DateTimeImmutable('today')->format('Y-m-d');
+        $this->books['item-1'] = $this->bookOut();
+        $this->publish(['newVersion' => true, 'withdrawPrevious' => true, 'published' => $day, 'editions' => [['kind' => 'digital', 'isbn' => '9780000000001'], ['kind' => 'audio', 'isbn' => '9780000000002'], ['kind' => 'paper', 'isbn' => '9780000000003']]]);
+        $this->assertSame(0, $this->setAside);
+        $this->assertTrue($this->flushed);
+        $this->assertSame('2020-01-01', $this->books['item-1']->getPublished()?->format('Y-m-d'));
+
+        $this->books['item-1'] = $this->bookOut();
+        $this->publish(['newVersion' => true, 'published' => $day, 'editions' => [['kind' => 'digital', 'isbn' => '9780000000009'], ['kind' => 'audio', 'isbn' => '9780000000002']]]);
+        $this->assertSame(1, $this->setAside);
+        $this->assertSame($day, $this->books['item-1']->getPublished()?->format('Y-m-d'));
+    }
+
+    // A book out since 2020 in a digital and an audio edition
+    private function bookOut(): Book
+    {
+        return new Book()->setSlug('item-1')->setPublished(new \DateTimeImmutable('2020-01-01'))
+            ->addEdition(new BookEdition()->setKind('digital')->setIsbn('9780000000001'))
+            ->addEdition(new BookEdition()->setKind('audio')->setIsbn('9780000000002'));
     }
 
     // The nightly run publishes the kept versions whose day has come and removes their folder, those still to come staying

@@ -718,6 +718,24 @@ class Book implements HasBlocksInterface, TrashableInterface, \Stringable, Trans
         return $this->removeMedia($media);
     }
 
+    // The picture standing for the video before it is played (BookMediaKind::VideoCover), one for the whole book
+    public function getVideoCovers(): Collection
+    {
+        return $this->mediasOfKind('video_cover');
+    }
+
+    public function addVideoCover(BookMedia $media): static
+    {
+        $media->setKind('video_cover');
+
+        return $this->addMedia($media);
+    }
+
+    public function removeVideoCover(BookMedia $media): static
+    {
+        return $this->removeMedia($media);
+    }
+
     // When each page starts in the recording (BookMediaKind::Cues): one file per book, the recording being one per language and a translation a book of its own
     public function getCues(): ?BookMedia
     {
