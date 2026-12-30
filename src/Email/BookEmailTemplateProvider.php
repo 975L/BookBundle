@@ -10,6 +10,7 @@
 
 namespace c975L\BookBundle\Email;
 
+use c975L\ConfigBundle\Service\CatalogueLocalesInterface;
 use c975L\UiBundle\Contract\EmailTemplateProviderInterface;
 use Symfony\Contracts\Translation\TranslatorInterface;
 
@@ -27,18 +28,16 @@ class BookEmailTemplateProvider implements EmailTemplateProviderInterface
 
     public const string STRIP_RELEASED = 'strip_released';
 
-    // Listed rather than read from kernel.enabled_locales, since the translator's fallback would seed untranslated sentences
-    private const array LOCALES = ['fr', 'en', 'es'];
-
     public function __construct(
         private readonly TranslatorInterface $translator,
+        private readonly CatalogueLocalesInterface $catalogueLocales,
     ) {
     }
 
     public function getEmailTemplates(): array
     {
         $templates = [];
-        foreach (self::LOCALES as $locale) {
+        foreach ($this->catalogueLocales->shipping('book') as $locale) {
             foreach ($this->structure($locale) as $name => $blocks) {
                 $templates[$name][$locale] = $blocks;
             }

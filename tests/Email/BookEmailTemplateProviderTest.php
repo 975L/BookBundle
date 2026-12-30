@@ -11,6 +11,8 @@
 namespace c975L\BookBundle\Tests\Email;
 
 use c975L\BookBundle\Email\BookEmailTemplateProvider;
+use c975L\ConfigBundle\Service\CatalogueLocales;
+use c975L\ConfigBundle\Service\SiteLocales;
 use PHPUnit\Framework\TestCase;
 use Symfony\Component\Translation\Loader\XliffFileLoader;
 use Symfony\Component\Translation\Translator;
@@ -35,6 +37,14 @@ class BookEmailTemplateProviderTest extends TestCase
 
         foreach ($templates as $blocksByLocale) {
             $this->assertSame(['fr', 'en', 'es'], array_keys($blocksByLocale));
+        }
+    }
+
+    // German is offered but not shipped, French and Spanish are shipped but not offered
+    public function testAnEmailIsDeclaredInTheLanguagesBothOfferedAndShippedOnly(): void
+    {
+        foreach ($this->provider(['en', 'de'])->getEmailTemplates() as $blocksByLocale) {
+            $this->assertSame(['en'], array_keys($blocksByLocale));
         }
     }
 
@@ -104,7 +114,8 @@ class BookEmailTemplateProviderTest extends TestCase
     }
 
     // Read from translations/, so a catalogue and a declaration cannot drift
-    private function provider(): BookEmailTemplateProvider
+    /** @param non-empty-list<string> $siteLocales */
+    private function provider(array $siteLocales = ['fr', 'en', 'es']): BookEmailTemplateProvider
     {
         $translator = new Translator('fr');
         $translator->addLoader('xlf', new XliffFileLoader());
@@ -112,6 +123,6 @@ class BookEmailTemplateProviderTest extends TestCase
             $translator->addResource('xlf', __DIR__ . '/../../translations/book.' . $locale . '.xlf', $locale, 'book');
         }
 
-        return new BookEmailTemplateProvider($translator);
+        return new BookEmailTemplateProvider($translator, new CatalogueLocales($translator, new SiteLocales($siteLocales, $siteLocales[0])));
     }
 }

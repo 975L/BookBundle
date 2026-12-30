@@ -1,5 +1,12 @@
 # Changelog
 
+## v2.54.9
+
+Seeded e-mails follow the languages of the site
+
+- E-mails: seeded in the languages the site offers and the bundle ships, no longer always in French, English and Spanish (30/12/2026)
+- Requires `c975l/core-bundle` ^1.129.14 (30/12/2026)
+
 ## v2.54.8
 
 No rating on an upcoming book
