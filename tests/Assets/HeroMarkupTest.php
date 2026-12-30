@@ -57,6 +57,15 @@ class HeroMarkupTest extends TestCase
         $this->assertStringContainsString("'shops' == key ? 'primary' : 'secondary'", $this->hero());
     }
 
+    // The vote on a book not out yet answers a 404, so its page offers no stars
+    public function testAnUpcomingBookOffersNoRating(): void
+    {
+        $this->assertMatchesRegularExpression(
+            "/{% if config\('book-rating'\)\|to_bool and not book\.isToBePublished %}\s+<twig:c975LUi:Rating:Rating /",
+            $this->hero()
+        );
+    }
+
     private function hero(): string
     {
         return (string) file_get_contents(\dirname(__DIR__, 2) . '/templates/components/Book/Hero.html.twig');

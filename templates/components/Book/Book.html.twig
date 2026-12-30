@@ -21,8 +21,8 @@
         {% endif %}
     </p>
 
-    {# The score the catalog shows and lets the visitor set, without how many voted - a card is read at a glance, the book's own page is where the tally is spelled out (see Book:Hero) #}
-    {% if rating|default(false) %}
+    {# The score alone, without how many voted, the book's own page spelling out the tally (see Book:Hero); none before the book is out #}
+    {% if rating|default(false) and not book.isToBePublished %}
         <twig:c975LUi:Rating:Rating ownerType="book" ownerId="{{ book.id }}" compact="true" :aggregate="aggregate|default(null)" locale="{{ book.language }}"/>
     {% endif %}
 </article>

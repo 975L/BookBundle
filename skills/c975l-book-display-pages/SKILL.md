@@ -303,7 +303,8 @@ own ground and ink, read through UiBundle's `--background` / `--text` / `--prima
 
 The pages are mobile first: one column, then two from `1200px`. Four settings change the look without
 touching CSS: `book-strip-card` (the card alone or the drawing), `book-strip-card-icon`, `book-strip-rating-icon`
-and `book-confetti`; `book-rating` turns the reader score off for all three families.
+and `book-confetti`; `book-rating` turns the reader score off for all three families,
+and an upcoming book shows none, on its page, its card or its JSON-LD, until it is out.
 
 `book-strip-card` on `text` decides more than an order: the planche shows its card and **not** its medias,
 which are the same reply set in an image — read twice on one page otherwise, the second time in a picture no
@@ -329,7 +330,7 @@ provider, rather than every site carrying it on every page for the one that has 
 
 | Page | Function | Graph |
 | --- | --- | --- |
-| a book, a serie, a planche | `book_json_ld()`, `serie_json_ld()`, `strip_json_ld()` | `Book`, `BookSeries`, `ComicStory` — a book carrying one `VideoObject` per platform video (`buildVideos()`, the same ones its sitemap entry declares, its `uploadDate` read from `Media::$uploadDate` as filled by `c975l:book:video-upload-dates`, the book's publication standing in, never later than today), naming its `translator`, the one part schema.org holds on a `CreativeWork`, and its `aggregateRating` only when `withRating` (the `book-rating` switch) is passed |
+| a book, a serie, a planche | `book_json_ld()`, `serie_json_ld()`, `strip_json_ld()` | `Book`, `BookSeries`, `ComicStory` — a book carrying one `VideoObject` per platform video (`buildVideos()`, the same ones its sitemap entry declares, its `uploadDate` read from `Media::$uploadDate` as filled by `c975l:book:video-upload-dates`, the book's publication standing in, never later than today), naming its `translator`, the one part schema.org holds on a `CreativeWork`, and its `aggregateRating` only when `withRating` (the `book-rating` switch, on a book already out) is passed |
 | a person the catalog credits | `contributor_json_ld()` | `ProfilePage` whose `mainEntity` is a `Person` — name, portrait, summary, their own site as `sameAs` |
 | any page carrying the trail | `book_breadcrumb_json_ld()` | `BreadcrumbList`, emitted by `Breadcrumb.html.twig` itself |
 | the four listings | `book_item_list_json_ld()` | `ItemList`, numbered from the offset the page starts at |

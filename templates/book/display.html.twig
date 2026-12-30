@@ -76,7 +76,7 @@
     </div>
 
     {# The book's structured data, built by BookSnippetBuilder; captured rather than set, which keeps the function's is_safe marking - the builder escaping what could close the tag #}
-    {% set jsonLd %}{{ book_json_ld(book, ogImage, url('book_display', {'slug': book.slug}), config('book-rating')|to_bool) }}{% endset %}
+    {% set jsonLd %}{{ book_json_ld(book, ogImage, url('book_display', {'slug': book.slug}), config('book-rating')|to_bool and not book.isToBePublished) }}{% endset %}
     {% if jsonLd %}
         <script type="application/ld+json">{{ jsonLd }}</script>
     {% endif %}

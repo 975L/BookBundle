@@ -1036,7 +1036,7 @@ The four listings — the catalog, the series, the planches and the people — p
 Overriding a display template keeps the markup, which is a Twig function rather than a template of its own:
 
 ```twig
-{% set jsonLd = book_json_ld(book, ogImage, url('book_display', {'slug': book.slug}), config('book-rating')|to_bool) %}
+{% set jsonLd = book_json_ld(book, ogImage, url('book_display', {'slug': book.slug}), config('book-rating')|to_bool and not book.isToBePublished) %}
 {% if jsonLd %}
     <script type="application/ld+json">{{ jsonLd }}</script>
 {% endif %}

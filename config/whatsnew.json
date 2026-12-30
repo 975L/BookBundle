@@ -6,6 +6,11 @@
                 "en": "Books: a planche whose serie is hidden can no longer be opened from its address, as the serie itself.",
                 "fr": "Livres : une planche dont la série est masquée ne s'ouvre plus par son adresse, comme la série elle-même.",
                 "es": "Libros: una lámina cuya serie está oculta ya no se abre desde su dirección, como la propia serie."
+            },
+            {
+                "en": "Books: the page and the card of an upcoming book no longer show the rating stars, they appear on its release day.",
+                "fr": "Livres : la page et la vignette d'un livre à paraître n'affichent plus les étoiles de notation, elles apparaissent le jour de sa parution.",
+                "es": "Libros: la página y la tarjeta de un libro de próxima aparición ya no muestran las estrellas de valoración, aparecen el día de su publicación."
             }
         ]
     },

@@ -68,7 +68,7 @@
             </trans-unit>
             <trans-unit id="DXvp5yF">
                 <source>description.book_rating</source>
-                <target>Shows the readers' score on the page of a book, of a serie and of a strip, and on every card of the book and strip listings. The icon and the scale are UiBundle's own settings.</target>
+                <target>Shows the readers' score on the page of a book, of a serie and of a strip, and on every card of the book and strip listings. An upcoming book shows none until its release day. The icon and the scale are UiBundle's own settings.</target>
             </trans-unit>
             <trans-unit id="FVHF9Tx">
                 <source>description.book_route_book</source>

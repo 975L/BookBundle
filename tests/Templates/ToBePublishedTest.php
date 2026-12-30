@@ -30,4 +30,13 @@ class ToBePublishedTest extends TestCase
     {
         $this->assertStringContainsString($line, (string) file_get_contents(__DIR__ . '/../../templates/components/Book/' . $component . '.html.twig'));
     }
+
+    // The score waits too, on the card and in the structured data as on the page: Google penalizes a rating the visitor cannot see
+    public function testTheRatingWaitsForTheBookToBeOut(): void
+    {
+        $templates = __DIR__ . '/../../templates/';
+
+        $this->assertStringContainsString('{% if rating|default(false) and not book.isToBePublished %}', (string) file_get_contents($templates . 'components/Book/Book.html.twig'));
+        $this->assertStringContainsString("config('book-rating')|to_bool and not book.isToBePublished) }}", (string) file_get_contents($templates . 'book/display.html.twig'));
+    }
 }

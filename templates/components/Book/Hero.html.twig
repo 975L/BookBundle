@@ -76,8 +76,8 @@
             </p>
         {% endif %}
 
-        {# Rating widget under the author line, off unless the site enables it #}
-        {% if config('book-rating')|to_bool %}
+        {# Rating widget under the author line, off unless the site enables it, and only once the book is out: a vote on an upcoming one is refused #}
+        {% if config('book-rating')|to_bool and not book.isToBePublished %}
             <twig:c975LUi:Rating:Rating ownerType="book" ownerId="{{ book.id }}" locale="{{ book.language }}"/>
         {% endif %}
 

@@ -1,5 +1,12 @@
 # Changelog
 
+## v2.54.8
+
+No rating on an upcoming book
+
+- Books: rating stars hidden on the page and the card of a book not out yet (30/12/2026)
+- Books: `aggregateRating` left out of the JSON-LD of a book not out yet (30/12/2026)
+
 ## v2.54.7
 
 Strips of a hidden serie no longer reachable
