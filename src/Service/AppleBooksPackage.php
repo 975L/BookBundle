@@ -22,7 +22,7 @@ use c975L\UiBundle\Storage\PrivateDirectory;
 use Symfony\Component\DependencyInjection\Attribute\Autowire;
 use Symfony\Component\Filesystem\Filesystem;
 
-// The package Apple's Transporter delivers (see AppleBooksDelivery): a "<vendor id>.itmsp" folder holding metadata.xml and the edition's EPUB, its sample and its front cover as drawn, named after the ISBN. A book Apple already has gets its files only, a new one its record too, drawn from what the ONIX says of it
+// Builds the "<vendor id>.itmsp" package for Transporter, files only for books Apple has, record too for new ones
 class AppleBooksPackage
 {
     public const string XML_NAMESPACE = 'http://apple.com/itunes/importer/publication';

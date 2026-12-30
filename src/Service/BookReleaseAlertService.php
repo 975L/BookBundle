@@ -23,13 +23,13 @@ use Doctrine\ORM\EntityManagerInterface;
 use Symfony\Component\Routing\Generator\UrlGeneratorInterface;
 use Symfony\Contracts\Translation\TranslatorInterface;
 
-// The whole life of a "tell me when it comes out" subscription: taken on the page of a book or a planche, acknowledged at once, told by the nightly command, and deleted the moment it is - a book or a planche is published once, so the row has nothing left to wait for
+// Release alert lifecycle: subscribe, acknowledge, notify by the nightly command and delete
 class BookReleaseAlertService implements BookReleaseAlertServiceInterface
 {
-    // How long a subscription survives a parution that never happens. A book announced and then abandoned would otherwise keep its waiting list for ever, which is an address kept for a purpose that no longer exists
+    // How long a subscription survives a release that never happens
     public const int PENDING_RETENTION_MONTHS = 24;
 
-    // How many refusals an address is given before it is let go. Three nights of trying is enough to tell a mailbox momentarily full from one that no longer exists, and the row is dropped rather than left to be retried for two years
+    // Send refusals before an address is dropped, three nights separating a full mailbox from a dead one
     public const int MAX_ATTEMPTS = 3;
 
     // What each kind of alert points at and is written with: a book and a planche each have their own templates, an admin rewording one without touching the other
@@ -62,12 +62,12 @@ class BookReleaseAlertService implements BookReleaseAlertServiceInterface
 
     public function subscribe(Book $book, string $email, string $locale): bool
     {
-        // Nothing to wait for on a book already out: taking the address would be taking it for an e-mail that is never sent. Nor on one the catalog has dropped - set aside, replaced, or held by a serie set aside: findReleased() reads the same conditions, so the parution e-mail would never go out and the row would be purged in silence two years later, the acknowledgement having promised otherwise
+        // No subscription for released, hidden or replaced books, whose release email would never be sent
         if (!$book->isToBePublished() || !$book->isShownInCatalog()) {
             return false;
         }
 
-        // Resolved before anything is read or written: raising once the row is flushed would leave an address subscribed with no acknowledgement and no way out, the next submission finding it already there and sending nothing
+        // Resolved before writing, since failing after flush would leave a subscription without acknowledgement or way out
         $url = $this->url('book', $book);
 
         $existing = $this->releaseAlertRepository->findOneByBookAndEmail($book, $email);
@@ -110,14 +110,14 @@ class BookReleaseAlertService implements BookReleaseAlertServiceInterface
                 continue;
             }
 
-            // A send that failed leaves the row waiting rather than deleted: the next run tries again, which is the whole point of holding the queue in the database - but the refusal is counted, an address that never accepts anything being let go rather than retried for ever
+            // A failed send keeps the row for retry and counts the refusal so dead addresses are eventually dropped
             if (!$this->sendRelease($releaseAlert, $kind, $target, $this->url($kind, $target))) {
                 $this->recordFailure($releaseAlert);
 
                 continue;
             }
 
-            // Deleted one by one as they are sent, rather than in one go at the end: a row throwing halfway through would otherwise keep everyone already served on the list, and the next run would write to them a second time
+            // Deleted one by one, so a mid-run failure does not email those already served again
             $this->drop($releaseAlert);
             ++$sent;
         }
@@ -137,7 +137,7 @@ class BookReleaseAlertService implements BookReleaseAlertServiceInterface
         );
     }
 
-    // Writes the address down, or renews the row already holding it, and acknowledges it the first time only. Sending it again on each submission would let the same form mail a stranger as often as the limiter allows, where the first one is the only way out offered before the parution
+    // Stores or renews the address, acknowledging only once so the form cannot be used to mail a stranger repeatedly
     private function register(BookReleaseAlert $releaseAlert, bool $subscribing, string $email, string $locale, string $url): bool
     {
         if ($subscribing) {
@@ -211,7 +211,7 @@ class BookReleaseAlertService implements BookReleaseAlertServiceInterface
         ];
     }
 
-    // The page's public address, which both e-mails are written around: the page is served and the site has no address of its own, so raising says the installation is half-done, where a blank link would take every waiting list to nowhere without a word (see BookPublicUrlResolver::resolve())
+    // Page URL both emails need, throwing rather than sending blank links when the installation is incomplete
     private function url(string $kind, Book | Strip $target): string
     {
         return $this->bookPublicUrlResolver->resolve(self::KINDS[$kind]['route'], ['slug' => $target->getSlug()])
@@ -238,7 +238,7 @@ class BookReleaseAlertService implements BookReleaseAlertServiceInterface
         ));
     }
 
-    // "<site name> - <what this e-mail is about>". The site's name and not a name of the bundle's own: BookBundle declares no address nor identity of its own, and the site-wide "email-*" keys are what the message goes out under
+    // Subject "<site name> - <topic>", using the site's "email-*" settings since BookBundle has no identity
     private function buildSubject(string $subjectKey, string $locale): string
     {
         return trim((string) $this->configService->get('site-name'))

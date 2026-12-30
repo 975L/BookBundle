@@ -24,7 +24,7 @@ use EasyCorp\Bundle\EasyAdminBundle\Config\Action;
 use EasyCorp\Bundle\EasyAdminBundle\Config\Option\EA;
 use EasyCorp\Bundle\EasyAdminBundle\Router\AdminUrlGeneratorInterface;
 
-// This bundle's guided projects, running the 6000 block GuidedProjectProviderInterface reserves them - the same docblock stating every other bundle's, so a range is read there rather than recopied here. They follow the order a catalog is actually built in - the people are credited by the series and the books, the serie holds the books, so each comes before what names it. Only the opening step of each carries an url: from there the parcours walks the screen the user has been sent to, highlighting the button or the field they are meant to use next (see ConfigBundle's assets/js/guided-project.js). A field is pointed at through the widget the user actually sees, which is not always the one carrying the id: a choice or an association stays a native select only below UiBundle's autocomplete threshold (ChoiceAutocompleteExtension, 10 options), TomSelect taking it over above and clipping the select away behind "ts-hidden-accessible" - so a field whose option count is the catalog's own is named through its row, ".form-group:has(#Entity_property)", the only form both regimes answer to. An association calling autocomplete() is always a TomSelect, its select printed by CrudAutocompleteType under an inner field named "autocomplete" - hence the "_autocomplete" suffix those steps carry, and the "+ .ts-wrapper" naming the widget drawn next to it. TrixEditorType hides its textarea behind "d-none", and a collection prints no field id at all, being marked on its own row instead (see the "data-*" markers of the CRUD controllers)
+// Guided projects in block 6000, in catalog building order, fields targeted through the visible widget such as TomSelect rows
 class BookGuidedProjectProvider extends AbstractGuidedProjectProvider
 {
     protected const string TRANSLATION_DOMAIN = 'book';
@@ -121,7 +121,7 @@ class BookGuidedProjectProvider extends AbstractGuidedProjectProvider
         ]);
     }
 
-    // The categories come before the books too, a book being filed under them from its own screen - and the whole parcours is worth nothing to a site that files its catalog by serie alone, which is why it says so on its very first step
+    // Categories come before books, filed from the book screen, which the first step flags as optional
     private function categoryCreationProject(): array
     {
         return self::project('book_category_creation', 6015, $this->roleNeeded(), [
@@ -137,7 +137,7 @@ class BookGuidedProjectProvider extends AbstractGuidedProjectProvider
         ]);
     }
 
-    // The page the catalog opens on, set once before the books are filled in: its sentence and the blocks under it are the first thing a visitor reads, and the only screen of this bundle editing a single row rather than a list
+    // The catalog index page, set before books since it is what visitors read first, a single row screen
     private function indexProject(): array
     {
         // Between the categories and the book: the catalog's own page is what one settles before filling the listing it prints
@@ -213,7 +213,7 @@ class BookGuidedProjectProvider extends AbstractGuidedProjectProvider
         ];
     }
 
-    // A file lands where it was dropped, and moving it afterwards is a drag from one collection to the other rather than a delete and a new upload - the markers carrying that gesture are laid by BookMediaMoveRowAttrBuilder, which lays nothing on a book with no id yet, so the parcours edits an existing book rather than creating one
+    // Moving a file by drag between collections needs a book with an id, so the tour edits an existing book
     private function mediaMoveProject(): array
     {
         return self::project('book_media_move', 6025, $this->roleNeeded(), [
@@ -236,11 +236,11 @@ class BookGuidedProjectProvider extends AbstractGuidedProjectProvider
             ['key' => 'edit', 'highlight' => '.action-edit'],
             // The blocks tab of the form
             ['key' => 'tab', 'highlight' => self::BLOCKS_TAB],
-            // The collection's add button in the active pane, adding a row opening the palette the step after this one points into (see UiBundle's block-collection.js). Scoped to the blocks pane the step before it opens: a book form carries three block collections, one per tab, and the first of them - the one an unscoped selector finds - sits on a tab nobody is looking at. The add button of a block's own medias, rendered inside its row and so before the collection's own, is left out
+            // Targets the add button of the active blocks pane, since unscoped selectors hit a hidden tab or a block's medias button
             ['key' => 'add', 'highlight' => self::BLOCKS_PANE . ' .field-collection-add-button:not(.field-collection-item .field-collection-add-button)'],
             // The silhouette of one listing kind in the palette, each tile carrying the kind it stands for (see UiBundle's block-picker.js). "book_books" stands for all of them, which read the same way
             ['key' => 'listing', 'highlight' => '.ui-block-picker [data-kind="book_books"]'],
-            // The heading a listing now carries of its own (see AbstractBookListingBlockType), which is what saves laying a "text_section" above the grid. Named by the row holding a "random" checkbox rather than by the title alone: every kind prints a "_data_title", where "random" is this bundle's listing kinds and nothing else - UiBundle's own collection block only offers it as a choice value. The last such row, a new one being appended after the blocks the book already holds (see EasyAdmin's field-collection.js)
+            // Listing heading step, targeted through the "random" checkbox row unique to these kinds, using the last such row
             ['key' => 'heading', 'highlight' => self::BLOCKS_PANE . ' .field-collection-item:has([id$="_data_random"]):last-child [id$="_data_title"]'],
             ['key' => 'save', 'description' => null, 'highlight' => '.action-saveAndReturn'],
             ['key' => 'done'],
@@ -259,7 +259,7 @@ class BookGuidedProjectProvider extends AbstractGuidedProjectProvider
         ]);
     }
 
-    // A book's drawings to colour on screen, beside its documents to print and walked the same way: what sets them apart is the illustration their crayons are read off, and that they show in an app rather than on the book's page
+    // Book colouring drawings, walked like printables, differing by their crayon source illustration and app display
     private function bookColoringsProject(): array
     {
         return self::project('book_colorings', 6027, $this->roleNeeded(), [
@@ -318,7 +318,7 @@ class BookGuidedProjectProvider extends AbstractGuidedProjectProvider
         ]);
     }
 
-    // The one block of this bundle whose content is its own attached medias: the pages of the album and the recording turned along with them. Its fields live inside a block row, whose ids are numbered by the collection ("Book_blocks_0_data_id"), so each is named by the end of its id - scoped to the last row holding an "_data_autoAdvance", the one just added, several UiBundle kinds printing a "_data_id" of their own and a book possibly holding a reader already
+    // Targets the flipbook block fields by id suffix in the last row with "_data_autoAdvance", as other kinds print similar ids
     private function bookReaderProject(): array
     {
         return self::project('book_reader', 6033, $this->roleNeeded(), [
@@ -333,7 +333,7 @@ class BookGuidedProjectProvider extends AbstractGuidedProjectProvider
             // The multi-file input the kind declares (media_multi_upload in services.yaml), the pages and the recording going up in one go
             ['key' => 'medias', 'highlight' => self::READER_ROW . ' input[type="file"][multiple]'],
             ['key' => 'id', 'highlight' => self::READER_ROW . ' [id$="_data_id"]'],
-            // Reached through its prototype rather than through an id: EasyAdmin's collection_widget replaces form_widget_compound entirely and renders no id at all, so only the placeholder it carries tells this collection from the block's medias
+            // Targeted by its prototype since EasyAdmin's collection widget renders no id
             ['key' => 'cues', 'highlight' => self::READER_ROW . ' [data-ea-collection-field][data-prototype*="_data_cues_"]'],
             ['key' => 'auto_advance', 'highlight' => self::READER_ROW . ' [id$="_data_autoAdvance"]'],
             ['key' => 'save', 'highlight' => '.action-saveAndReturn'],
@@ -360,7 +360,7 @@ class BookGuidedProjectProvider extends AbstractGuidedProjectProvider
         ]);
     }
 
-    // The order the public pages follow is laid by dragging the rows here, and nothing on the screen says so - the series, the people, the categories and the characters are sorted this way, their indexes being the four declaring the reorder markers (see serie_crud_index.html.twig, contributor_crud_index.html.twig, category_crud_index.html.twig and character_crud_index.html.twig)
+    // Public order is set by dragging here, on the four indexes declaring reorder markers
     private function sortingProject(): array
     {
         return self::project('book_sorting', 6035, $this->roleNeeded(), [
@@ -412,7 +412,7 @@ class BookGuidedProjectProvider extends AbstractGuidedProjectProvider
         ]);
     }
 
-    // A book close to another is copied rather than retyped: the copy carries everything that belongs to it, is saved at once and opens on its own edit screen, where it is waiting to be renamed (see BookDuplicator)
+    // Copying a similar book, saved at once and opened for renaming
     private function duplicationProject(): array
     {
         return self::project('book_duplication', 6045, $this->roleNeeded(), [
@@ -425,7 +425,7 @@ class BookGuidedProjectProvider extends AbstractGuidedProjectProvider
         ]);
     }
 
-    // The gesture no other content has: what has been published so far is set aside in a twin, and the book keeps its address, its ratings and its translations to receive the new text (see BookVersionPublisher)
+    // Publishing a new version archives a twin while the book keeps its address, ratings and translations
     private function versionPublicationProject(): array
     {
         return self::project('book_version_publication', 6050, $this->roleNeeded(), [
@@ -444,7 +444,7 @@ class BookGuidedProjectProvider extends AbstractGuidedProjectProvider
         ]);
     }
 
-    // The switch that takes a book off the site without touching it: it stays in the catalog with its files and its blocks, and its page simply answers 404 - a different gesture from the trash, which the parcours ends by saying (see HideableTrait)
+    // Hiding takes a book off the site with a 404 without deleting anything, unlike the trash
     private function hiddenProject(): array
     {
         return self::project('book_hidden', 6055, $this->roleNeeded(), [
@@ -459,7 +459,7 @@ class BookGuidedProjectProvider extends AbstractGuidedProjectProvider
         ]);
     }
 
-    // Nothing is lost in one click: a book put aside keeps its page and its files, and the same screen shows what is in the trash - the parcours stops there, restoring and deleting for good being held at the admin's role and highlighting buttons an editor never sees (see TrashableCrudTrait)
+    // Trashed books keep page and files, the tour stopping there since restore and permanent delete are admin only
     private function trashProject(): array
     {
         return self::project('book_trash', 6060, $this->roleNeeded(), [
@@ -470,14 +470,14 @@ class BookGuidedProjectProvider extends AbstractGuidedProjectProvider
         ]);
     }
 
-    // The catalog leaves the site as a file, which is the admin's business and not the editor's: a raw dump of the whole table is not what composing a catalog needs, and the three exports sit a role above everything else here (see TrashableCrudTrait::configureActions)
+    // Exporting the whole table is admin business, the three exports requiring a higher role
     private function exportProject(): array
     {
         return self::project('book_export', 6070, $this->adminRoleNeeded(), [
             ['key' => 'open', 'url' => $this->bookIndexUrl()],
             // The button of the group, its three formats living in the menu it unfolds
             ['key' => 'group', 'highlight' => '.action-export'],
-            // The button unfolding the menu and not an entry inside it: EasyAdmin lays no class of its own on the entries of a group, and a menu closes as soon as the panel is clicked - so the three formats are named by the voice
+            // Targets the dropdown button since group entries have no class and close on panel click
             ['key' => 'format', 'highlight' => '.action-export'],
             // The header box, the row ones being numbered by their rank on the page and no stable target for a step
             ['key' => 'select', 'highlight' => '#form-batch-checkbox-all'],
@@ -487,7 +487,7 @@ class BookGuidedProjectProvider extends AbstractGuidedProjectProvider
         ]);
     }
 
-    // The feed the stores read, opened on ConfigBundle's screen where its two settings live - the prices and the codes it carries being named rather than walked to, as they sit on other screens (see BookOnixBuilder)
+    // The store feed, opened on ConfigBundle's screen holding its two settings
     private function onixFeedProject(): array
     {
         // The bar ConfigCrudController states on its own actions
@@ -503,7 +503,7 @@ class BookGuidedProjectProvider extends AbstractGuidedProjectProvider
         ]);
     }
 
-    // An edition sold as files: its files and their prices dropped in its panel, its covers beside them, its channels ticked, and the book saved - which writes the product into the shop (see BookShopPublishSubscriber). On an existing book, an edition being sold once written
+    // Selling an edition as files, files, covers and channels then saving writes the shop product, on an existing book
     private function editionSaleProject(): array
     {
         return self::project('book_edition_sale', 6080, $this->roleNeeded(), [
@@ -522,7 +522,7 @@ class BookGuidedProjectProvider extends AbstractGuidedProjectProvider
         ]);
     }
 
-    // Apple Books set up by an administrator: Transporter's path on the server, the provider and the account with its app-specific password, then the editions ticked "Apple Books" - delivered nightly by c975l:book:apple:deliver (see AppleBooksDelivery), then linked by c975l:book:apple:link (see AppleBooksLinker)
+    // Admin setup of Apple Books, Transporter path and account, then ticking editions, delivered and linked nightly
     private function appleDeliveryProject(): array
     {
         return self::project('book_apple_delivery', 6095, $this->adminRoleNeeded(), [

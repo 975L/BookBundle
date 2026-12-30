@@ -59,7 +59,7 @@ class ContributorRepository extends ServiceEntityRepository
     {
         $query = $this->createQueryBuilder('c')
             ->andWhere('c.isDeleted = false')
-            // The public listing, read by the front, by the sitemap and by the link picker alike - a person set aside belongs to none of the three (see Entity\Trait\HideableTrait). The back-office lists them all, EasyAdmin building its own query
+            // Public listing for front, sitemap and link picker, excluding hidden people
             ->andWhere('c.hidden = false')
             ->orderBy('c.position', \SortDirection::Ascending)
             ->addOrderBy('c.name', \SortDirection::Ascending)
@@ -72,7 +72,7 @@ class ContributorRepository extends ServiceEntityRepository
         return $query->getQuery()->getResult();
     }
 
-    // The people the index lists: the ones a shown book or a shown serie still credits. Someone recorded but credited nowhere yet heads a page with nothing under it, so the index leaves them out - their screen still holds them, and they appear the day a book names them
+    // People credited by a shown book or serie, the others staying off the index until a book names them
     /**
      * @return Contributor[]
      */
@@ -83,7 +83,7 @@ class ContributorRepository extends ServiceEntityRepository
             ->addSelect('m')
             ->andWhere('c.isDeleted = false')
             ->andWhere('c.hidden = false')
-            // What credits them, asked as five existence tests rather than five joins: joined, the five collections of one person crossed one another row by row before a GROUP BY threw the crossing away, thirteen people costing five million rows and forty-five seconds. Nothing here is read, only answered yes or no, so a test says it at the price of a lookup. The parts held by a row count as much as the two columns: a narrator or a translator is credited nowhere else, and the index would list nobody it did not also record as an author
+            // Five EXISTS rather than joins, which cost five million rows and forty-five seconds for thirteen people
             ->andWhere(
                 'EXISTS (SELECT ab.id FROM ' . Book::class . ' ab WHERE ab.author = c AND ab.isDeleted = false AND ab.hidden = false AND ab.newerVersion IS NULL)'
                 . ' OR EXISTS (SELECT ib.id FROM ' . Book::class . ' ib WHERE ib.illustrator = c AND ib.isDeleted = false AND ib.hidden = false AND ib.newerVersion IS NULL)'
@@ -102,7 +102,7 @@ class ContributorRepository extends ServiceEntityRepository
         return $contributors;
     }
 
-    // The collections Contributor::getRoles() reads, filled one query each instead of one query per person: the existence tests above read nothing, so a listing printing the parts under every name asked Doctrine for the same four collections again, person by person, and one more query for each credited book. Read whole and unfiltered, unlike what those tests match on: a collection filled here has to say exactly what it says when it is read on its own, holdsContent() counting the very rows getRoles() sets aside - sorting out what the catalog shows stays where it was, in getRoles()
+    // Preloads the collections getRoles() reads, one query each, unfiltered so holdsContent() still sees every row
     /**
      * @param Contributor[] $contributors
      */
@@ -155,7 +155,7 @@ class ContributorRepository extends ServiceEntityRepository
         ;
     }
 
-    // A person with everything they are credited on. Looked up whatever their state - someone in the trash has to be found for their page to answer 410 rather than a plain 404 (see ContributorController::display()) - where what they are credited on leaves them as soon as it is trashed or set aside. A book replaced by a newer version leaves their page as it left the catalog: it keeps its own page, reached from the search or from the version replacing it (see Book::$newerVersion)
+    // A person with their credits, found even if trashed so the page answers 410, trashed or hidden works dropping off
     public function findOneBySlugWithWorks(string $slug): ?Contributor
     {
         // The person and their portrait, the one collection this query carries: what the page prints around them - blocks, books, series, credits - is filled below, one query each
@@ -177,7 +177,7 @@ class ContributorRepository extends ServiceEntityRepository
         return $contributor;
     }
 
-    // What a person's page is made of, filled one collection at a time rather than in the single query this used to be: the five collections crossed one another row by row, and someone signing sixty books turned six hundred covers into billions of rows - a temporary table MariaDB gave up writing after a hundred seconds. The same lesson findCredited() drew from its own five joins, and the same remedy. Each collection is read whole, what the catalog no longer shows being left out where the page reads it (see Contributor::getBooks() and getSeries()): a join filtering them would leave the collections holding part of their rows for the rest of the request
+    // Loads each collection separately and whole, since one joined query crossed billions of rows and MariaDB gave up
     private function preloadWorks(Contributor $contributor): void
     {
         // Where the site says the rest in its own words, read by the template as contributor.blocks
@@ -229,7 +229,7 @@ class ContributorRepository extends ServiceEntityRepository
         $this->withBookCovers($contributor->getBooks());
     }
 
-    // The person a name stands for, which is what the migration off the four string columns matches on, and what an import falls back to when the archive predates this entity (see ContributorImportProvider). Never someone in the trash: an import would credit them on a book, their page would answer 410, and the foreign key would then refuse to delete them for good
+    // Person by name for migration and old imports, never a trashed one since their page answers 410
     public function findOneByName(string $name): ?Contributor
     {
         return $this->findOneBy(['name' => $name, 'isDeleted' => false]);

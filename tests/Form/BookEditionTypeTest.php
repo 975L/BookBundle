@@ -143,7 +143,7 @@ class BookEditionTypeTest extends TestCase
         $this->assertNull($edition->getFileOf(BookEditionFileKind::Pdf));
     }
 
-    // Neither files nor platforms: they belong to the book and are edited under the gesture they serve - the recording under "Listen" with the podcast apps, the bookshops under "Buy" (see BookCrudController). An edition says only what the book comes out under
+    // Editions hold no files or platforms, those belonging to the book under their gesture
     public function testAFormatHoldsNeitherFilesNorPlatforms(): void
     {
         $added = $this->build();

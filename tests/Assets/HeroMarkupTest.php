@@ -15,7 +15,7 @@ use PHPUnit\Framework\TestCase;
 // What a book's hero writes and does not write: nothing checks it at rendering, a functional test asking for a kernel and a database
 class HeroMarkupTest extends TestCase
 {
-    // On a book's page the serie says where it comes from: it is named, neither painted nor clickable - its logo took a banner's room, and its link carried the reader away. The logo stays the serie page's own (Serie:Hero)
+    // On a book page the serie is only named, not linked or painted, the logo staying on the serie page
     public function testTheSerieIsNamedInTheHeroAndNeitherLinkedNorPainted(): void
     {
         $hero = $this->hero();
@@ -41,7 +41,7 @@ class HeroMarkupTest extends TestCase
         $this->assertStringContainsString('section.offered|default(false)', $this->hero());
     }
 
-    // What has been written and said about the book is reached from the hero like the four gestures above it: both sections were rendered lower down and nothing offered them, a reader having to scroll past every card to find out they existed
+    // Reviews and writings are offered from the hero too, else readers would not know they exist
     public function testThePressAndTheMarketingAreOfferedToo(): void
     {
         $hero = $this->hero();

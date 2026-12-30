@@ -13,7 +13,7 @@ namespace c975L\BookBundle\Field;
 use EasyCorp\Bundle\EasyAdminBundle\Contracts\Field\FieldInterface;
 use EasyCorp\Bundle\EasyAdminBundle\Field\FieldTrait;
 
-// A json column edited through a form type of its own - the fields a site adds to a book (see c975L\BookBundle\Contract\BookCustomizationProviderInterface), a category's trade codes. A field of its own rather than one of EasyAdmin's: an untyped field resolves off the Doctrine type, and a json column resolves to ArrayField, whose configurator hands the form type collection options ("allow_add", "entry_type"…) a plain form knows nothing of - TextField's own refuses the array outright
+// Own field since EasyAdmin resolves json columns to ArrayField, whose collection options a plain form rejects
 final class BookDataField implements FieldInterface
 {
     use FieldTrait;

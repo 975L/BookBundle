@@ -34,7 +34,7 @@ class BookDemoFixtureProvider implements DemoFixtureLinkerInterface, DemoFixture
     // The catalogue every sample text is read from, in the language the site is written in and in each of the others
     private const string DOMAIN = 'book';
 
-    // What each declared picture of a book is, in the order declared - "-1" the cover, "-2" the fourth cover, "-3" the backdrop its page opens on: three kinds and not three covers, a page reading them one by one (see book/display.html.twig)
+    // Declared pictures in order "-1" cover, "-2" back cover, "-3" backdrop, three distinct kinds
     private const array KINDS = ['cover', 'cover_back', 'background'];
 
     // The same three read off a serie: its cover, the emblem above its title, the picture its page opens on (see Serie::addCover(), addLogo() and addBackground(), the kind telling them apart)
@@ -55,7 +55,7 @@ class BookDemoFixtureProvider implements DemoFixtureLinkerInterface, DemoFixture
     ) {
     }
 
-    // The medias ride the ORM cascade off Book, so a reload fires VichUploader's removal listener on each and takes the file off the disk with the row; the serie is the inverse side and cascades nothing, so each book is yielded on its own, the serie first for the books to name it. A catalog with no picture is still a catalog - the card falls back on "no-cover.webp" - so nothing here needs the site to declare a media
+    // Medias cascade from Book so reload deletes files, books yielded separately since the serie does not cascade
     public function getDemoFixtures(): iterable
     {
         // The two people the demo credits, yielded before anything naming them: a book pointing at a row not yet recorded has nothing to point at
@@ -130,7 +130,7 @@ class BookDemoFixtureProvider implements DemoFixtureLinkerInterface, DemoFixture
         return $serie;
     }
 
-    // A planche staged for no other language: what it says is in its drawing, written in one language, and BookTranslatedLocales answers it in that one alone. The first declared picture is the whole page, the next ones its panels in reading order, the generic pool standing in with a page alone
+    // Planche in one language only, first picture the whole page and the next ones its panels in order
     /**
      * @param array{slug: string, number: int, published: string} $spec
      */
@@ -166,7 +166,7 @@ class BookDemoFixtureProvider implements DemoFixtureLinkerInterface, DemoFixture
         return $strip;
     }
 
-    // A made-up person, dated like the rest of the dataset rather than from the clock. No portrait: a demo catalog reads whole without one, and the card falls back on the bundle's "no-portrait.webp", the silhouette standing where a book falls back on its "no-cover.webp"
+    // Fictional person with fixed dates and no portrait, falling back on "no-portrait.webp"
     private function contributor(string $name, string $slug, int $position): Contributor
     {
         return new Contributor()
@@ -253,7 +253,7 @@ class BookDemoFixtureProvider implements DemoFixtureLinkerInterface, DemoFixture
         return [$pool[$first], $pool[($first + 1) % \count($pool)]];
     }
 
-    // The row's own pictures where the site declares them, keyed "book/<slug>", "serie/<slug>" or "strip/<slug>" (see PlaceholderMediaProviderInterface), failing which one of the generic pool, rotated: a shelf of identical covers says less than a shelf of different ones
+    // Site-declared pictures keyed by "book/<slug>" and the like, else a rotated generic one
     /** @return list<string> */
     private function pictures(string $owner, string $slug): array
     {
@@ -273,7 +273,7 @@ class BookDemoFixtureProvider implements DemoFixtureLinkerInterface, DemoFixture
         return [$pool[crc32($slug) % \count($pool)]];
     }
 
-    // The kind is set before the media joins its serie, and both before anything is written: SerieMedia builds its stored path out of the two (see getVichMediaPath()), and the other way round lands in "cover-temp"
+    // Kind and serie set before writing, since the stored path is built from both or lands in "cover-temp"
     private function serieMedia(string $image, string $kind, int $position): ?SerieMedia
     {
         $file = $this->demoFixtureMediaCopier->copy($image);

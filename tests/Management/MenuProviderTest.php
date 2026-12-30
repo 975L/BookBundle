@@ -45,7 +45,7 @@ class MenuProviderTest extends TestCase
         $this->assertSame(StripCrudController::class, $menus['strip']['controller']);
     }
 
-    // A catalog is written by whoever writes the site: without the key an entry takes the admin default and goes missing from an editor's sidebar, with the tour step that walks to it (see MenuProviderInterface::getMenus())
+    // Menu entries need the editor key, or they vanish from editors' sidebar and tour
     public function testEveryEntryNamesTheEditorBarItsOwnScreenStates(): void
     {
         $menus = $this->createProvider()->getMenus();

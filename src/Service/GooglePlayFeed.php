@@ -24,7 +24,7 @@ use Symfony\Component\String\Slugger\AsciiSlugger;
 use Symfony\Contracts\Cache\ItemInterface;
 use Symfony\Contracts\Cache\TagAwareCacheInterface;
 
-// What Google Play Books' crawler finds in the folders it is handed (see GooglePlayFeedController): the ONIX under "onix/<collection>-rights/", the ebooks' files and covers under "ebooks/<collection>/", the audiobooks' recording and cover under "audio/<collection>/", each named the way Google matches them - alphanumeric, the ISBN standing for the book
+// Folders Google Play Books crawls: ONIX, ebooks and audiobooks named by alphanumeric ISBN
 class GooglePlayFeed
 {
     private const string CACHE_KEY = 'book_google_';
@@ -48,7 +48,7 @@ class GooglePlayFeed
         return preg_replace('/[^A-Za-z0-9]/', '', (string) $this->configService->get('book-google-collection')) ?? '';
     }
 
-    // The single ONIX file, named after the publisher and the day the catalog last changed: a new name is what tells the crawler there is something to fetch again. A new version waiting for its day is announced in it, for Google to take pre-orders
+    // Single ONIX file named by publisher and last change date so the crawler detects updates, upcoming versions included
     /** @return array{name: string, content: string, modified: \DateTimeImmutable} */
     public function onix(string $baseUrl): array
     {
@@ -65,14 +65,14 @@ class GooglePlayFeed
         ];
     }
 
-    // Each ebook's own files and its front cover, keyed by the name the crawler asks for - "<ISBN>.epub", "<ISBN>.pdf", "<ISBN>_frontcover.jpg", "<ISBN>_backcover.jpg" - only those on disk, the front cover made from the pages' one for want of the edition's own. The booklet stays home: it is printed by a buyer, not read in a store. A new version waiting for its day hands its files over as soon as it is kept, Google wanting a pre-order's content three days before it comes out. Kept until the catalog or the waiting versions change, the crawler asking for every file in turn
+    // Ebook files and covers by crawler name, upcoming versions early for pre-orders, cached until the catalog changes
     /** @return array<string, array{path: string, modified: \DateTimeImmutable}> */
     public function ebooks(): array
     {
         return $this->files(false);
     }
 
-    // Each audiobook's recording and its front cover, Google taking one picture only - "<ISBN>.mp3" (or .m4a), "<ISBN>_frontcover.jpg" - an audiobook without its own square cover left home, the pages' portrait one being no stand-in
+    // Audiobook recording and one square cover, audiobooks without one being omitted
     /** @return array<string, array{path: string, modified: \DateTimeImmutable}> */
     public function audiobooks(): array
     {

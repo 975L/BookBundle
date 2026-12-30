@@ -24,7 +24,7 @@ use c975L\UiBundle\Storage\PrivateDirectory;
 use Symfony\Component\DependencyInjection\Attribute\Autowire;
 use Symfony\Contracts\Translation\TranslatorInterface;
 
-// Writes a book into the site's shop when one is installed (see ProductCatalogWriterInterface): one product per book, holding the files of every edition ticked "Shop", its earlier versions' too - the shop sells the text as it first came out beside the one rewritten, as it always has
+// Writes one shop product per book with the files of every "Shop" edition, earlier versions included
 class BookShopPublisher
 {
     public function __construct(

@@ -17,7 +17,7 @@ use c975L\BookBundle\Entity\Serie;
 use c975L\BookBundle\Service\BookPublicUrlResolver;
 use Twig\Attribute\AsTwigFunction;
 
-// The path of one of this bundle's public pages, in the language the page around it is being read in, null for a family this site does not serve. path() cannot answer that: the first segment of every one of those routes is a ConfigBundle entry (see BookRoutePrefix), and generating one whose entry is empty throws rather than returning nothing - which is how a book page belonging to a serie went down on a site serving books alone
+// Localised path of a public page, null if not served, since generating a route with an empty prefix throws
 class BookUrlExtension
 {
     public function __construct(private readonly BookPublicUrlResolver $publicUrlResolver)
@@ -73,7 +73,7 @@ class BookUrlExtension
         );
     }
 
-    // The url of every language the same book is written in, its own included, for the "alternate hreflang" links of the layout. Absolute urls, built from "site-url" like the canonical they sit next to: a hreflang group is read from another site than the one serving it, and a relative path says nothing there
+    // Absolute URLs of every language for hreflang, since relative paths mean nothing there
     /** @return array<string, string> */
     #[AsTwigFunction('book_alternates')]
     public function alternates(Book $book): array

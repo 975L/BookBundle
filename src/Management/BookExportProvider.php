@@ -20,7 +20,7 @@ use c975L\BookBundle\Repository\BookRepository;
 use c975L\ConfigBundle\Management\ExportProviderInterface;
 use c975L\UiBundle\Management\BlockDataExporter;
 
-// Serializes the books - their versions, the platforms that sell them, their covers, pages, videos, press clippings, marketing files and documents to print, real files bundled in the archive - into the shape ContentExporter/BookImportProvider expect. The serie and the translated book a row names travel as slugs rather than as ids, which never match between two environments, and each under its own kind
+// Serializes books with versions, links and real files, series and translated books referenced by slug
 class BookExportProvider implements ExportProviderInterface
 {
     public function __construct(
@@ -41,7 +41,7 @@ class BookExportProvider implements ExportProviderInterface
         return $this->serialize($this->bookRepository->findBy([]));
     }
 
-    // The rows an admin checked on the catalog's index, serialized exactly as the whole catalog is - what the "export selection" action of the crud screen hands to ContentExporter (see Controller\Management\Trait\TrashableCrudTrait::exportSelection())
+    // Serializes the checked rows like the full catalog, for the "export selection" action
     /** @param list<int> $ids */
     public function serializeIds(array $ids): array
     {
@@ -85,7 +85,7 @@ class BookExportProvider implements ExportProviderInterface
             'hidden' => $book->isHidden(),
             'serie' => $book->getSerie()?->getSlug(),
             'serieTitle' => $book->getSerie()?->getTitle(),
-            // What the book is about, named by the slugs its categories answer at - the categories themselves travel under their own kind, and a book naming one this site doesn't hold yet creates it on the way in (see BookCategoryResolver)
+            // Categories referenced by slug, missing ones being created on import
             'categories' => array_values(array_map(static fn (BookCategory $category): string => (string) $category->getSlug(), $book->getCategories()->toArray())),
             // The book this one translates, named by what it answers at - resolved in a second pass on the way back in, the two rows being imported in whichever order the archive lists them
             'translationBook' => $book->getTranslationBook()?->getSlug(),

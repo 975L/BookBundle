@@ -46,7 +46,7 @@ use Symfony\Component\Filesystem\Filesystem;
 use Symfony\Contracts\Translation\TranslatorInterface;
 use Vich\UploaderBundle\FileAbstraction\ReplacingFile;
 
-// One book written from a manifest, the way the back-office would: found by its slug or created, its texts, day, serie, translation, categories and contributors set, its medias and its editions with their files uploaded, visible from its day on, then written into the shop as saving it there does. Run again, it brings the same book up to date, a media or a file replaced only when the manifest names one of its kind. Manifest: {"slug": "item-1", "serie": "catalog", "title": "item-1", "published": "2026-12-03", "language": "en", "summary": "<p>…</p>", "age": "4-8", "number": 1, "translates": "item-0", "categories": ["catalog"], "contributors": [{"contributor": "item-2", "role": "narrator"}], "medias": {"cover": "cover.jpg", "page": ["page2.jpg"]}, "video": "film.mp4", "editions": [{"kind": "digital", "isbn": "…", "pages": 16, "format": "…", "price": 0, "currency": "EUR", "channels": ["shop", "onix"], "files": {"pdf": "book.pdf", "epub": {"file": "book.epub", "readAloud": true}}}]}, file paths relative to it, all but "slug", "serie", "title" and "published" optional; the last line printed is "BOOK <id> <address>". With "newVersion": true, a book already out is replaced by a new version on its day, unless every ISBN stays the same: what came out is set aside as BookVersionPublisher does, out of print everywhere with "withdrawPrevious": true, the manifest kept until then under var/book/versions and published by --pending, which the nightly maintenance runs
+// Writes a book from a JSON manifest, creating or updating it by slug, "newVersion" replacing a released book on its day
 #[AsCommand(name: 'c975l:book:publish', description: 'Creates or updates the book a JSON manifest describes, with its medias and editions, visible from its day on, writes it into the shop and prints its address. A new version of a book already out waits for its day, published by --pending. Shows it without writing with --dry-run.')]
 class BookPublishCommand extends Command
 {
@@ -125,7 +125,7 @@ class BookPublishCommand extends Command
         }
         ['manifest' => $manifest, 'serie' => $serie, 'published' => $published] = $read;
 
-        // Everything named checked before anything is written: a missing file, an unknown kind, a value its column cannot hold or a book to translate that is not there refuse the whole manifest, a category or a contributor the site does not hold is only left out
+        // Checks everything before writing, refusing the whole manifest on bad input but only skipping unknown categories or contributors
         $errors = [...$this->files(\dirname($path), $manifest)['missing'], ...$this->unknownKinds($manifest), ...$this->unknownLanguage($manifest)];
         $source = $this->source($manifest, $errors);
         if ([] !== $errors) {
@@ -368,7 +368,7 @@ class BookPublishCommand extends Command
         return \is_string($manifest['age'] ?? null) && mb_strlen($manifest['age']) > 20 ? [...$refused, 'âge ' . json_encode($manifest['age'], \JSON_UNESCAPED_UNICODE)] : $refused;
     }
 
-    // Every file the manifest names, read beside it only (see ArchivePath) and in an extension its kind takes: the book's medias with their kind, its film, every file found by the path the manifest gives it, those not found listed
+    // Every manifest file, read beside it only and in an allowed extension for its kind, listing those not found
     /**
      * @param array<mixed> $manifest
      *

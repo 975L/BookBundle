@@ -148,7 +148,7 @@ class BookReleaseAlertServiceTest extends TestCase
         $this->assertSame([], $this->sent);
     }
 
-    // findReleased() reads the catalog's own conditions, so a book the catalog has dropped is one nobody will ever be written to about: taking the address would acknowledge a promise the nightly command cannot keep
+    // No subscription for a dropped book, whose release email would never be sent
     public function testABookTheCatalogNoLongerCarriesRefusesASubscription(): void
     {
         $service = $this->createService($this->repositoryReturning());
@@ -198,7 +198,7 @@ class BookReleaseAlertServiceTest extends TestCase
         $service->subscribe($this->book('+2 months'), 'waiting@example.org', 'fr');
     }
 
-    // Raising after the row was written down would leave the address subscribed with no acknowledgement and no way out: the next submission would find it already there and send nothing, while the form answered a success
+    // Failing after writing would leave a subscription with no acknowledgement and no way out
     public function testAnAddressIsNotWrittenDownWhenTheAcknowledgementCannotBeSent(): void
     {
         $this->bookUrl = null;
@@ -212,7 +212,7 @@ class BookReleaseAlertServiceTest extends TestCase
         $this->assertSame([], $this->persisted);
     }
 
-    // The unique constraint on (book, email) leaves no second row to create, so subscribing again has to renew the one that exists. Sending it again on each submission would let the same form mail a stranger as often as the limiter allows
+    // Resubscribing renews the unique row, and acknowledgement is not resent so the form cannot spam
     public function testSubscribingAgainIsNotAcknowledgedASecondTime(): void
     {
         $book = $this->book('+2 months');

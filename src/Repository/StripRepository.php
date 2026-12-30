@@ -88,9 +88,9 @@ class StripRepository extends ServiceEntityRepository
         return $this->createQueryBuilder('s')
             ->leftJoin('s.serie', 'serie')
             ->andWhere('s.isDeleted = false')
-            // Every listing below carries the same pair: a planche set aside by its editor is off the site exactly as long as the box is ticked - out of the lists, out of the navigation from one planche to the next, out of the sitemap at its next run (see Entity\Trait\HideableTrait)
+            // Every listing excludes hidden planches, from lists, navigation and sitemap
             ->andWhere('s.hidden = false')
-            // A planche of a serie set aside is no more shown than the serie telling it: reading it here covers every way a row is written - the form, the index switch, the import and the fixtures - where a guard on each of them would not. The listings narrowed to one serie below are already reached through that serie's own page, which answers 404 when it is set aside
+            // Excludes planches of hidden series in the query, covering form, switch, import and fixtures alike
             ->andWhere('serie IS NULL OR serie.hidden = false')
             ->andWhere('s.published IS NOT NULL')
             ->andWhere('s.published <= :now')
@@ -197,7 +197,7 @@ class StripRepository extends ServiceEntityRepository
         ;
     }
 
-    // Whether a planche waits for a date still ahead, read for the same reason as BookRepository::hasScheduled(): a serie publishing one a week always has the next one dated, and an entry cached today would hold it back on the day it comes out
+    // Whether a planche awaits a future date, so a cached entry does not hold it back on its day
     public function hasScheduled(): bool
     {
         return [] !== $this->createQueryBuilder('s')
@@ -212,7 +212,7 @@ class StripRepository extends ServiceEntityRepository
         ;
     }
 
-    // The planche a number leads to, which a numbered url and a short link both ask for (see StripController::shortcut()) - a planche has no version replacing it, so its number names it alone. The same filters as the rest of the catalog: a number leads to what reads today, never to a draft or to a planche in the trash - which would answer 404 while the published planche bearing that number would never be reached
+    // The planche a number leads to, with catalog filters so drafts or trashed ones never shadow the published one
     public function findOneByNumber(int $number): ?Strip
     {
         return $this->createQueryBuilder('s')
@@ -295,7 +295,7 @@ class StripRepository extends ServiceEntityRepository
             ->getOneOrNullResult()
         ;
 
-        // At either end the serie loops rather than stopping: from the last planche the reader goes back to the first, and the bar keeps its three places filled instead of showing a hole. A serie of one loops on itself, which is no navigation at all, so it keeps its nulls
+        // Navigation loops at both ends of a serie, staying null when it holds a single planche
         $previous ??= $this->findEnd($strip, \SortDirection::Descending);
         $next ??= $this->findEnd($strip, \SortDirection::Ascending);
 
@@ -323,7 +323,7 @@ class StripRepository extends ServiceEntityRepository
         return $end === $strip ? null : $end;
     }
 
-    // The images a feed or a post reads, loaded in one query for the whole list rather than one per planche (see Strip::getRepresentativeMedia()). Kept out of the listing queries themselves, as the covers of the books are (see BookCoversTrait): a to-many join multiplies the rows their setMaxResults() then cuts
+    // Loads feed and post images in one query, kept separate since a to-many join breaks setMaxResults()
     /**
      * @param Strip[] $strips
      *
@@ -350,7 +350,7 @@ class StripRepository extends ServiceEntityRepository
         return $strips;
     }
 
-    // The characters speaking in one serie, each named once - the ones its own listing offers to filter on, which is who actually speaks in a published planche and not everyone the serie declares. Entities rather than a name and a slug, so the language being read can be laid over them (see BookTranslator::apply), and rooted on the character since Doctrine selects no joined entity without its root
+    // Characters actually speaking in published planches, as entities rooted on character so translations apply
     /** @return list<Character> */
     public function findCharactersBySerie(Serie $serie): array
     {

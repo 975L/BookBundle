@@ -23,8 +23,7 @@ use Symfony\Component\Console\Output\OutputInterface;
 use Symfony\Component\Console\Style\SymfonyStyle;
 use Symfony\Component\String\Slugger\AsciiSlugger;
 
-// The upgrade step of the release where who speaks in a planche stopped being text and became a row of its own (see Character): a site that had named its characters on every planche gets one character per distinct name, and the planches point at them
-// Reads the former column in SQL rather than through the entity, which no longer carries it - so it has to run while that column is still there, between the two migrations (see UPGRADE.md)
+// One-shot upgrade turning planche speaker names into Character rows, reading the old column in SQL between the two migrations
 #[AsCommand(
     name: 'c975l:book:characters:from-strips',
     description: 'Builds one character per name the planches used to carry as text, and points the planches at them'
@@ -91,9 +90,8 @@ class CharactersFromStripsCommand extends Command
         return array_any($this->connection->createSchemaManager()->introspectTableColumnsByUnquotedName('book_strip'), fn ($column) => self::LEGACY_COLUMN === $column->getObjectName()->getIdentifier()->getValue());
     }
 
+    // One character per distinct name inside a serie, and one link per planche naming it.
     /**
-     * One character per distinct name inside a serie, and one link per planche naming it.
-     *
      * @param list<array<string, mixed>> $rows
      *
      * @return array{0: int, 1: int}

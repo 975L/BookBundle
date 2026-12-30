@@ -24,7 +24,7 @@ use PHPUnit\Framework\TestCase;
 use Symfony\Component\Filesystem\Filesystem;
 use Symfony\Component\Routing\Generator\UrlGeneratorInterface;
 
-// A new version waiting for its day is announced by the feeds as a book of its own: its new editions only, its day, the live book's serie and credits, its kept cover - the live book left as it was, a version due or past announced no more
+// Upcoming versions are announced as separate books with new editions only, until due
 class BookPendingVersionsTest extends TestCase
 {
     private string $projectDir;

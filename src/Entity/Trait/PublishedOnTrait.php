@@ -13,7 +13,7 @@ namespace c975L\BookBundle\Entity\Trait;
 use Doctrine\DBAL\Types\Types;
 use Doctrine\ORM\Mapping as ORM;
 
-// The day a book's file shows, shared by the rows coming out one at a time - a document to print, a page to colour on screen. One column of book_media, single-table inheritance letting both subclasses map it
+// The day a book file shows, for documents and drawings released one at a time, one column mapped by both subclasses
 trait PublishedOnTrait
 {
     // None: it shows as soon as it is saved

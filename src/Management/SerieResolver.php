@@ -17,7 +17,7 @@ use Symfony\Component\HttpFoundation\RequestStack;
 use Symfony\Component\HttpFoundation\Session\FlashBagAwareSessionInterface;
 use Symfony\Contracts\Translation\TranslatorInterface;
 
-// The serie a book or a strip names in an archive, matched by slug and created on the fly when this environment doesn't hold it yet - same auto-creation as SiteBundle's CollectionGroupResolver, and what lets the three kinds of this bundle be imported in any order: a serie arriving after the books that name it fills in the shell they created rather than a second row
+// Finds or creates the serie by slug so the three kinds import in any order
 class SerieResolver
 {
     // What named a serie created set aside in this run, keyed by its slug, for the word the import ends on (see reportWaiting())
@@ -65,7 +65,7 @@ class SerieResolver
 
         $serie = $this->serieRepository->findOneBy(['slug' => $slug]);
         if (null === $serie) {
-            // The title falls back on the slug for an archive that doesn't carry one, the column being required - whatever the serie's own kind imports later writes over it. Set aside meanwhile: a shell with no cover nor summary stays off the index, the sitemap and the menus until SerieImportProvider brings the real one, shown as its archive says
+            // Title falls back to the slug, the shell staying hidden until SerieImportProvider brings the real serie
             $serie = new Serie()->setSlug($slug)->setTitle($title ?? $slug)->setHidden(true)->setCreation(new \DateTimeImmutable())->setModification(new \DateTimeImmutable());
             $this->em->persist($serie);
         }

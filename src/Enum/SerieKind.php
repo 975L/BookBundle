@@ -10,8 +10,7 @@
 
 namespace c975L\BookBundle\Enum;
 
-// What a serie tells, which decides where it is listed: a serie of books answers to the books' index, a serie of planches to the planches' one (see SerieController::index() and StripController::index()). The two indexes share no serie, so no listing repeats another
-// Stored as a plain string on c975L\BookBundle\Entity\Serie and left null on sites that never filled it in: a serie without a kind is then filed by what it actually holds, which is what the repository falls back on (see SerieRepository::findWithBooks())
+// Books or planches, deciding which index lists the serie, null falling back to what it actually holds
 enum SerieKind: string
 {
     case Book = 'book';

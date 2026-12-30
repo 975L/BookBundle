@@ -13,7 +13,7 @@ namespace c975L\BookBundle\Entity;
 use Doctrine\ORM\Mapping as ORM;
 use Symfony\Component\Validator\Constraints as Assert;
 
-// The part someone takes in a book - narrating it, translating it - held by the row that joins the two rather than by a column of its own: a person is a narrator on one title and a translator on the next, and a column per role would have to be added to every catalog the day one credits a colourist. Author and illustrator are not written here: they are the book's own columns, the only two a book inherits from its serie (see Book::getEffectiveAuthor())
+// A contributor's role held by the join row, so new roles need no columns, author and illustrator being book columns
 #[ORM\Entity]
 #[ORM\Table(name: 'book_book_contributor')]
 #[ORM\UniqueConstraint(name: 'book_contributor_role', columns: ['book_id', 'contributor_id', 'role'])]

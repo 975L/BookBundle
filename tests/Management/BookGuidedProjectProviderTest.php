@@ -53,7 +53,7 @@ class BookGuidedProjectProviderTest extends TestCase
         return $this->createProvider()->getGuidedProjects();
     }
 
-    // The 6000 block GuidedProjectProviderInterface reserves this bundle, at the step of 10 it states - an order shared with another provider's leaves their sequence to the order the providers happen to be registered in, which is what a block per bundle exists to prevent
+    // Guided projects use the bundle's 6000 block in steps of 10 so order is not left to registration
     public function testGetGuidedProjectsContinuesTheOrderSequence(): void
     {
         $projects = $this->projects();
@@ -80,7 +80,7 @@ class BookGuidedProjectProviderTest extends TestCase
         }
     }
 
-    // Every catalog screen sits behind the site's editor role, so a parcours walking them is dropped for anybody else - the exports, the ONIX feed's and Apple Books' settings alone sit a role above, and a parcours highlighting buttons the user never sees is a broken one (see TrashableCrudTrait::configureActions)
+    // Tours are dropped for non-editors, since exports and feed settings need a higher role
     public function testEveryProjectCarriesTheRoleItsOwnScreensState(): void
     {
         $expected = array_fill_keys([
@@ -119,7 +119,7 @@ class BookGuidedProjectProviderTest extends TestCase
         }
     }
 
-    // The catalog's own screens, each parcours opening on the one its task belongs to - ConfigBundle's for the ONIX feed, whose settings live there, and the catalog index's own, which opens straight on the single row it edits
+    // Each catalog tour opens on the screen its task belongs to, ONIX settings living in ConfigBundle
     public function testEveryProjectOpensOnACatalogCrudIndex(): void
     {
         $controllers = [];
@@ -154,7 +154,7 @@ class BookGuidedProjectProviderTest extends TestCase
     // A built-in action named by a step has to be one EasyAdmin still knows, the CRUD controllers' own ones being spelled out here
     public function testEveryBuiltInActionHighlightedIsAnEasyAdminOne(): void
     {
-        // The ones this bundle declares itself, next to EasyAdmin's (see BookCrudController, TrashableCrudTrait and ContentLocaleCrudTrait) - "export" being the group the three formats sit in, and the only part of it a step can point at
+        // Custom actions declared by this bundle, "export" being the only step target in the group
         $known = [...new \ReflectionClass(Action::class)->getConstants(), 'publishVersion', 'previewColorings', 'trash', 'duplicate', 'translate', 'export', 'exportSql', 'exportCsv', 'exportJson', 'exportSelection'];
 
         foreach ($this->highlights() as $highlight) {
@@ -170,7 +170,7 @@ class BookGuidedProjectProviderTest extends TestCase
         }
     }
 
-    // Restoring a row and deleting it for good sit at the admin's role, so a step highlighting them would show nothing to the editors the trash parcours is offered to - and the one parcours running at the admin's role exports the catalog rather than emptying its trash (see TrashableCrudTrait::configureActions)
+    // Trash restore and delete are admin only, so tour steps must not highlight them for editors
     public function testNoStepHighlightsAnActionHeldAboveTheEditorRole(): void
     {
         $highlights = $this->highlights();
@@ -179,7 +179,7 @@ class BookGuidedProjectProviderTest extends TestCase
         $this->assertNotContains('.action-deletePermanently', $highlights);
     }
 
-    // A field is pointed at through the widget the user sees: TrixEditorType hides its textarea, an autocompleted association has its select clipped by TomSelect, and a plain choice or association is a native select only below UiBundle's threshold of 10 options - so only the ones that can never reach it, "#Serie_kind" and its two values, are pointed at through their own id
+    // Fields targeted through visible widgets, ids only for those that can never become TomSelect
     public function testNoStepHighlightsAWidgetEasyAdminHidesFromSight(): void
     {
         $hidden = ['#Serie_summary', '#Serie_covers', '#Book_serie', '#Strip_serie', '#Strip_summary', '#Contributor_summary'];
@@ -189,7 +189,7 @@ class BookGuidedProjectProviderTest extends TestCase
         }
     }
 
-    // An association calling autocomplete() is rendered by CrudAutocompleteType, which prints its select under an inner field named "autocomplete": the id gains that suffix, and a step naming the property alone outlines nothing (see AssociationConfigurator and CrudAutocompleteSubscriber)
+    // Autocompleted associations have an "_autocomplete" id suffix, without which steps outline nothing
     public function testEveryAutocompletedAssociationIsHighlightedUnderItsInnerFieldId(): void
     {
         $autocompleted = $this->autocompletedProperties();
@@ -212,7 +212,7 @@ class BookGuidedProjectProviderTest extends TestCase
         }
     }
 
-    // A marker renamed in a controller would leave its step highlighting nothing at all, the panel going on showing itself - "data-ui-*" belongs to UiBundle, whose row_attr builder the blocks field takes its own from
+    // A marker renamed in a controller would leave its tour step silently highlighting nothing
     public function testEveryDataAttributeHighlightedIsStillDeclared(): void
     {
         $sources = '';

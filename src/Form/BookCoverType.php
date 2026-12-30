@@ -18,7 +18,7 @@ use Symfony\Component\OptionsResolver\OptionsResolver;
 use Symfony\Component\Validator\Constraints\File;
 use Vich\UploaderBundle\Form\Type\VichImageType;
 
-// The row of the three fields a book's own images are uploaded on - its first cover, its fourth and the backdrop of its page (see BookCrudController). Deliberately not BookMediaType: which of the three a file is, is what the field it was dropped on says (see Book::addCover() and its two siblings), where that form asks for a kind the site had to name itself. VichImageType directly, as SerieMediaType does: these rows are only ever images
+// Front cover, back cover and backdrop fields, the field saying which it is, so VichImageType rather than BookMediaType
 class BookCoverType extends AbstractType
 {
     use MediaFileFieldTrait;

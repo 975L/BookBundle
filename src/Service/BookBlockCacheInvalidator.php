@@ -12,10 +12,10 @@ namespace c975L\BookBundle\Service;
 
 use Symfony\Contracts\Cache\TagAwareCacheInterface;
 
-// The tag every cached block of this bundle carries, and the one place it is dropped from. UiBundle's BlockCacheInvalidationListener only ever invalidates the changed Block itself, and knows nothing of the catalog those blocks query at render time - the same gap ShopBundle closes for its own kinds
+// Single cache tag of all catalog blocks, since BlockCacheInvalidationListener only invalidates the changed Block
 class BookBlockCacheInvalidator
 {
-    // One tag for the whole catalog rather than one per kind: a book, a serie, a planche and the person signing them are read by the same five listings, and a finer tag would still have to be dropped wholesale on a rename - a block storing no id of what it shows, nothing finer could be built anyway
+    // One tag for the whole catalog, since blocks store no ids and a rename would drop finer tags anyway
     public const string CACHE_TAG_CATALOG = 'book_catalog';
 
     public function __construct(private readonly TagAwareCacheInterface $cache)

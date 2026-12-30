@@ -34,7 +34,7 @@ class BookService implements BookServiceInterface
         return $this->bookRepository->findAll();
     }
 
-    // The site's own list when it declares one, the bundle's otherwise, its page then cut in SQL: a catalog published in editions does not say "out" the way a book with a single date does (see BookCatalogProviderInterface)
+    // Site's catalog list if declared, else the bundle's, paginated in SQL
     public function findAllPaginated(InputBag $query): Pagination
     {
         $page = $this->paginator->getPage($query);

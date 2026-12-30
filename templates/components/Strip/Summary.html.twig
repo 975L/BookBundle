@@ -1,5 +1,5 @@
 {# <twig:c975LBook:Strip:Summary summary="{{ strip.summary }}" [heading="h2"] [label] [language] [editUrl]/> #}
-{# What a planche says in words: the transcription of a drawn page, the reply itself where the planche is the words. "heading" names the section - left out, the text reads bare, which is what a card holding it already announces #}
+{# The planche in words, drawn text or reply, "heading" naming the section and omitted when a card already does #}
 {% if summary is not null %}
     {% set heading = heading|default('') %}
     {% set language = language|default(null) %}

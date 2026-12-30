@@ -87,7 +87,7 @@ class ListingsOnADatabaseTest extends TestCase
         $this->fill();
     }
 
-    // A serie of five books out the same day and one undated, two pages each and a cover but for the undated one, five planches bearing one number, and a character of another serie sharing the slug of one of its own
+    // Fixture with dated and undated books, same-numbered planches and a clashing character slug
     private function fill(): void
     {
         $now = new \DateTimeImmutable('2026-01-01');

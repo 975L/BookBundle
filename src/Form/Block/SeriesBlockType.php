@@ -21,7 +21,7 @@ class SeriesBlockType extends AbstractBookListingBlockType
     {
         parent::buildForm($builder, $options);
 
-        // The series the block draws, named one by one - by slug and not by a picker, block data being stored as JSON and holding no entity (the same way SerieStripsBlockType names its serie). Left empty, the whole catalog, which is what every block stored before this field existed shows
+        // Series drawn by the block, by slug since block data holds no entity, empty meaning the whole catalog
         $builder
             ->add('serieSlugs', TextType::class, [
                 'label' => 'label.block_serie_slugs',

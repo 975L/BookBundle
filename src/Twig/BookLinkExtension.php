@@ -17,7 +17,7 @@ use c975L\BookBundle\Service\BookCustomizationRegistry;
 use c975L\ConfigBundle\Service\ConfigServiceInterface;
 use Twig\Attribute\AsTwigFunction;
 
-// How a platform names and shows itself on a page, and which links a card holds. The kind stored is the site's own word ("epub_fnac"), whose label, icon and group only the vocabulary knows (see c975L\BookBundle\Contract\BookCustomizationProviderInterface) - the entity used to answer all three off an enum, which is what tied the bundle to the Fnac and to Spotify
+// Platform label, icon and group from the site's vocabulary, no longer tied to an enum
 class BookLinkExtension
 {
     // The parameter Google Play reads a partner from, and the ConfigBundle entry holding that partner - a sensitive setting of the site, never a value written into this bundle (see config/configs.json)
@@ -31,7 +31,7 @@ class BookLinkExtension
     ) {
     }
 
-    // The address to open, which is the one stored (see c975L\BookBundle\Entity\BookLink) plus, on a Google Play address only, the affiliate the site configured. Nothing is rebuilt from the book: the stored address opens the right page on its own, the identifier is only added on top of it, and never over one the address already carries
+    // The stored address, plus the site's affiliate id on Google Play only, never overriding one already there
     #[AsTwigFunction('book_link_url')]
     public function url(PlatformLinkInterface | string | null $link): string
     {
@@ -76,7 +76,7 @@ class BookLinkExtension
     {
         $links = [];
 
-        // Read once in the book's own order (see Book::$links, sorted on position), rather than group after group: a card holding two groups printed the audiobooks before the podcasts whatever the order the back office had put them in
+        // Read once in the book's own order, since group by group would ignore the order set in the back office
         foreach ($book->getLinks() as $link) {
             if (\in_array($this->customizationRegistry->getLinkGroup($link), $groups, true)) {
                 $links[] = $link;

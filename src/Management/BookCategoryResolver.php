@@ -14,7 +14,7 @@ use c975L\BookBundle\Entity\BookCategory;
 use c975L\BookBundle\Repository\BookCategoryRepository;
 use Doctrine\ORM\EntityManagerInterface;
 
-// The categories a book names in an archive, matched by slug and created on the fly when this environment doesn't hold them yet - same auto-creation as SerieResolver, and what lets the two kinds be imported in any order: a category arriving after the books filed under it fills in the shell they created rather than a second row
+// Resolves named categories by slug, creating missing ones so import order does not matter
 class BookCategoryResolver
 {
     public function __construct(
@@ -23,7 +23,7 @@ class BookCategoryResolver
     ) {
     }
 
-    // $resolved is carried through one import, keyed by slug: findOneBy() can't see a category persisted but not yet flushed, so two books of the same absent category would otherwise each create their own. The slugs come from an archive file and are typed by nobody: anything that is not a name is skipped rather than trusted
+    // $resolved prevents duplicates of unflushed categories within one import, invalid slugs from the archive being skipped
     /**
      * @param array<mixed>                $slugs
      * @param array<string, BookCategory> $resolved

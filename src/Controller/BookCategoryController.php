@@ -22,7 +22,7 @@ use Symfony\Component\HttpFoundation\Response;
 use Symfony\Component\HttpKernel\Exception\GoneHttpException;
 use Symfony\Component\Routing\Attribute\Route;
 
-// Same as SerieController: the first segment is a ConfigBundle entry, empty when the categories are not served here - which is how a site using them as plain tags shows them on its book pages without giving each one a page of its own (see BookRoutePrefix). The route names carry the bundle's own prefix where the other families don't: "category_display" is ShopBundle's, and a site running both bundles would have the two routes fighting over the name
+// Categories route, its first segment a ConfigBundle entry, names prefixed to avoid clashing with ShopBundle's "category_display"
 class BookCategoryController extends AbstractController
 {
     // The index of the categories and the page of one of them share the same first segment, the page sitting below the index
@@ -120,7 +120,7 @@ class BookCategoryController extends AbstractController
             return $this->negotiator->vary($request, $askedLanguage);
         }
 
-        // Read through the catalog's own query rather than off the association: a category holds the books of a serie set aside too, which the catalog does not show (see BookRepository::findPublishedByCategory())
+        // Uses the catalog query rather than the association, which would include books of a serie set aside
         $books = $this->bookService->findPublishedByCategory($slug);
 
         // The category and the books filed under it, in the language being read (see BookTranslator::apply)

@@ -18,7 +18,7 @@ use Twig\Environment;
 use Twig\Loader\ArrayLoader;
 use Twig\TwigFunction;
 
-// What a contributor's page says of itself in its description metas: the biography written for them, a sentence naming them and the site without one. The line setting it is taken out of the page and rendered on its own, the rest of the page asking for a whole kernel
+// Renders the contributor description meta line alone, without a whole kernel
 class ContributorDescriptionTest extends TestCase
 {
     private const string DISPLAY = __DIR__ . '/../../templates/contributor/display.html.twig';

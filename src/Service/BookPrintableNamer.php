@@ -14,7 +14,7 @@ use c975L\BookBundle\Entity\BookPrintable;
 use Symfony\Component\String\Slugger\SluggerInterface;
 use Symfony\Contracts\Translation\TranslatorInterface;
 
-// The words a document to print is stored under, so the file a reader downloads says what it is: the "filename" the site gives its "printables" section, then the document's level, both in the book's language (see BookCustomizationProviderInterface::getSections()). A site giving none keeps the book's slug alone
+// Stored filename of a printable document: the section's "filename" and level in the book's language, then book slug
 class BookPrintableNamer
 {
     public function __construct(

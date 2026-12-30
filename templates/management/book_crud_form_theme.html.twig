@@ -1,6 +1,6 @@
 {# Form theme for BookCrudController's collections - the editions of a book, edited in place inside the accordion EasyAdmin renders a collection as #}
 
-{# One edition, in the "Informations techniques" tab. Same markup as EasyAdmin's own "collection_entry_row", whose classes field-collection.js needs, with a header naming the edition rather than printing the raw kind BookEdition::__toString() holds. Named "book_edition_row" after BookEditionType's own block prefix, which Twig looks up before EasyAdmin's generic block #}
+{# One edition row in "Informations techniques", keeping the markup field-collection.js needs, block "book_edition_row" #}
 {% block book_edition_row %}
     {% set allows_deleting_items = form_parent(form).vars.allow_delete|default(false) %}
     {# Opened on its own when it holds an error, which would otherwise sit in a panel nothing tells to unfold - same as EasyAdmin's own block #}

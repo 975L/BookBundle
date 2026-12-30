@@ -32,6 +32,6 @@ interface BookCategoryServiceInterface
     /** @return Pagination<BookCategory> */
     public function findWithBooksPaginated(InputBag $query): Pagination;
 
-    // The category carrying that slug, whatever its state: one in the trash has to be found for its page to answer 410 rather than a plain 404. What it holds is read apart, through the catalog's own query (see BookServiceInterface::findPublishedByCategory()): a listing must not answer what the catalog itself doesn't show.
+    // Category by slug in any state, so trashed ones answer 410, its books read via the catalog query
     public function findOneBySlug(string $slug): ?BookCategory;
 }

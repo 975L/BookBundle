@@ -12,7 +12,7 @@ namespace c975L\BookBundle\Tests\Templates;
 
 use PHPUnit\Framework\TestCase;
 
-// A planche's card is UiBundle's own Card with content nested in it, and nested content is rendered in the card's context: any variable of ours whose name is also one of the card's props is silently replaced by that prop. It cost the listing its rating icons once ("rating" is the card's read-only score) and its mark before that ("icon"), both times without an error and with nothing to see but a card missing a piece
+// Nested Card content must not reuse prop names like "rating" or "icon", which silently replace variables
 class StripCardShadowingTest extends TestCase
 {
     private const string CARD = __DIR__ . '/../../vendor/c975l/core-bundle/UiBundle/templates/components/Card/Card.html.twig';
@@ -36,11 +36,8 @@ class StripCardShadowingTest extends TestCase
         }
     }
 
-    /**
-     * The names UiBundle's card declares, read from the card itself rather than listed here: a prop added there tomorrow is one more name this listing may not use.
-     *
-     * @return string[]
-     */
+    // The names UiBundle's card declares, read from the card itself rather than listed here: a prop added there tomorrow is one more name this listing may not use.
+    /** @return string[] */
     private function cardProps(): array
     {
         $card = file_get_contents(self::CARD);
@@ -58,11 +55,7 @@ class StripCardShadowingTest extends TestCase
         return $props;
     }
 
-    /**
-     * Everything the nested content evaluates in the card's context: its tags, and the dynamic attributes of the components it calls in turn.
-     *
-     * Comments and plain text are left out - a prop's name written in a comment shadows nothing.
-     */
+    // Scans what is evaluated in the card context, ignoring comments and text
     private function nestedExpressions(): string
     {
         $template = file_get_contents(self::STRIP_CARD);

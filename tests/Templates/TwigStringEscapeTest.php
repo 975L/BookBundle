@@ -12,7 +12,7 @@ namespace c975L\BookBundle\Tests\Templates;
 
 use PHPUnit\Framework\TestCase;
 
-// Twig ignores a backslash it does not know and has deprecated it since 3.12, so a regular expression typed in a template - "matches '/\.mp4$/'" - logged a deprecation on every render and loses its escape outright in Twig 4. An extension is read with "ends with" here, but the trap is open to any template writing a pattern
+// Twig drops unknown backslashes, deprecated since 3.12 and lost in Twig 4, so regexes are risky
 class TwigStringEscapeTest extends TestCase
 {
     private const string TEMPLATES = __DIR__ . '/../../templates';

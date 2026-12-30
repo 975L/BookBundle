@@ -41,11 +41,8 @@ class StructuredDataMarkupTest extends TestCase
         $this->assertGreaterThan(0, $printed, 'No structured data block found at all: the pattern no longer matches the templates.');
     }
 
-    /**
-     * Every Twig template of the bundle.
-     *
-     * @return iterable<string>
-     */
+    // Every Twig template of the bundle.
+    /** @return iterable<string> */
     private function templates(): iterable
     {
         $directory = new \RecursiveDirectoryIterator(\dirname(__DIR__, 2) . '/templates');

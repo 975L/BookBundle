@@ -10,7 +10,7 @@
 
 namespace c975L\BookBundle\Service;
 
-// The crayons of a drawing to colour, read off the coloured illustration it was drawn from: its bright colours grouped by hue and lightness, the most present kept apart from each other, then livened up so they read as crayons and not as a photograph, in the order of the rainbow. A dark illustration narrows the gap allowed between two until enough are found. Black, a dark grey and a light grey always close the list
+// Crayon palette from the coloured illustration, grouped by hue and lightness, rainbow-ordered, black and greys last
 class BookColoringPalette
 {
     // How many colours the illustration gives, before the three fixed ones

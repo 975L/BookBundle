@@ -23,7 +23,7 @@ use PHPUnit\Framework\TestCase;
 use Symfony\Component\HttpFoundation\RequestStack;
 use Symfony\Component\Routing\Generator\UrlGeneratorInterface;
 
-// What the layout writes as "alternate hreflang" links: a book and its translations are the same page in several languages, and without those links a search engine reads them as several pages saying the same thing
+// Alternate hreflang links keep translations from reading as duplicate pages
 class BookUrlExtensionTest extends TestCase
 {
     use BookPublicUrlGeneratorTestTrait;
@@ -129,7 +129,7 @@ class BookUrlExtensionTest extends TestCase
         return [$original, $english, $spanish];
     }
 
-    // A generator that hands every url back exactly as the router built it: with no request in the stack there is no language being read, and LocalizedUrlGenerator falls through to the bare route (see ConfigBundle's LocalizedUrlGenerator::path)
+    // Without a request there is no language, so URLs keep the bare route
     private function createLocalizedUrlGenerator(UrlGeneratorInterface $urlGenerator): LocalizedUrlGenerator
     {
         return new LocalizedUrlGenerator($urlGenerator, new SiteLocales(['fr'], 'fr'), new RequestStack());

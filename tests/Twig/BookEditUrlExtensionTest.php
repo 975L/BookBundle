@@ -28,7 +28,7 @@ use EasyCorp\Bundle\EasyAdminBundle\Router\AdminUrlGeneratorInterface;
 use PHPUnit\Framework\TestCase;
 use Symfony\Contracts\Translation\TranslatorInterface;
 
-// The anchor a section is reached by on the public page and the property it is written in are two names nothing else keeps in step - a section renamed on one side alone loses its pencil, or lands the editor on a field it has nothing to do with
+// Checks section anchors and form properties stay in step, else pencils break
 class BookEditUrlExtensionTest extends TestCase
 {
     // Every section of a book's page has somewhere to go: the files lead to the editions they are uploaded under, and each gesture's card to the collection its platforms are written in
@@ -67,7 +67,7 @@ class BookEditUrlExtensionTest extends TestCase
         ], $urls);
     }
 
-    // A person's page opens on their name and the sentences they are introduced with, both inside the hero, and carries the card their books are bought from - what they signed being written on each book's own screen
+    // A person page shows name, intro and books card, works being edited on book screens
     public function testEachSectionOfAPersonLeadsToTheFieldItIsWrittenIn(): void
     {
         $urls = $this->extension()->contributor($this->withId(new Contributor(), 5));
@@ -85,7 +85,7 @@ class BookEditUrlExtensionTest extends TestCase
         $this->assertNull($this->extension()->contributorEditUrl(new Contributor()));
     }
 
-    // A serie's list of books is written on each book's own screen, so that section is deliberately left without a pencil rather than given one leading nowhere - unlike who peoples the serie, written on its own screen
+    // The serie book list has no pencil, being edited on each book
     public function testASectionWrittenOnAnotherScreenGetsNoPencil(): void
     {
         $urls = $this->extension()->serie($this->withId(new Serie(), 2));

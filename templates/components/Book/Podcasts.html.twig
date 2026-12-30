@@ -12,7 +12,7 @@
         {% if medias|length %}
             <div class="book-listen">
                 <twig:c975LUi:Audio:Audio src="{{ vich_uploader_asset(medias|first) }}" type="{{ (medias|first).mimeType }}" title="{{ book.title }}"/>
-                {# The pages turning along the voice need a page of their own, and only a book carrying their timecodes has them (see Book::getCues()). The best way to hear it, so before the files, set apart from their primary buttons #}
+                {# Read-along page link, only for books with timecodes, set apart before the files #}
                 {% set listenPath = book.cues and book.pages|length ? book_path('book_listen', {'slug': book.slug}) : null %}
                 {% if listenPath %}
                     <twig:c975LUi:Button:Button label="{{ 'label.listen_with_pages'|trans({}, 'book', book_ui_locale(book.language)) }}" url="{{ listenPath }}" type="secondary" inline="true"/>

@@ -21,7 +21,7 @@ class BooksBlockType extends AbstractBookListingBlockType
     {
         parent::buildForm($builder, $options);
 
-        // The catalog the listing draws from, narrowed down to one category - by slug and not by a picker, block data being stored as JSON and holding no entity (see SerieStripsBlockType, which names its serie the same way). Left empty, the whole catalog
+        // Restricts the listing to a category by slug since block data is JSON without entities, empty meaning the whole catalog
         $builder
             ->add('categorySlug', TextType::class, [
                 'label' => 'label.block_category_slug',
@@ -30,7 +30,7 @@ class BooksBlockType extends AbstractBookListingBlockType
             ])
         ;
 
-        // How the covers are laid out on a phone: stacked in the grid the listing has always shown, or scrolled sideways as one rail. From the two-column step on both are that same grid, a rail across a wide page being a row nobody scrolls
+        // Phone layout of covers, stacked grid or horizontal rail, identical from two columns up
         $builder
             ->add('variant', ChoiceType::class, [
                 'label' => 'label.block_books_variant',

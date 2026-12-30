@@ -21,7 +21,7 @@ use Symfony\Component\Console\Style\SymfonyStyle;
 use Symfony\Component\DependencyInjection\Attribute\Autowire;
 use Vich\UploaderBundle\FileAbstraction\ReplacingFile;
 
-// Documents to print laid on their books from a manifest, the way an editor would one by one: the PDF uploaded, named and given its thumbnail by the listeners an upload runs (see BookPrintableNameListener), its title, level and day set. Run again, it uploads nothing twice: a document already on its book, known by the bytes of its stored file, only gets its title, level and day again, and one of the same level and title whose bytes changed gets the new file in its place. Manifest: {"printables": [{"book": 1 or "slug", "file": "Petits-Coloriages.pdf", "title": "item-1", "kind": "small", "publishedOn": "2027-01-13"}]}, paths relative to it, "title", "kind" and "publishedOn" optional, a key left out leaving a document already there as it is
+// Lays printable documents on books from a manifest, rerunning never re-uploading identical bytes and replacing changed files
 #[AsCommand(name: 'c975l:book:printables:import', description: 'Adds the documents to print a JSON manifest lists to their books. Lists them without writing with --dry-run.')]
 class BookPrintablesImportCommand extends AbstractBookManifestImportCommand
 {
@@ -59,12 +59,12 @@ class BookPrintablesImportCommand extends AbstractBookManifestImportCommand
         return true;
     }
 
-    // One document on its book, created, replaced or brought up to date, flushed on its own so a failure further down keeps what is done. Null for a book or a file not found or a level the site doesn't name, throws on a day misspelt
+    // Creates, replaces or updates one document, flushed alone, null for unknown book, file or level, throws on a bad date
     /** @param array<mixed> $entry */
     protected function import(array $entry, string $directory, bool $dryRun): ?string
     {
         $book = $this->book($entry['book'] ?? null);
-        // Read beside the manifest only, and a PDF by its name and its bytes: it lands under public/ keeping its extension, where another kind of file would be served from the site's own origin (see ArchivePath)
+        // Read only beside the manifest, PDF checked by name and bytes, since under public/ another type would be served from our origin
         $file = ArchivePath::resolve($directory, $entry['file'] ?? null);
         $kind = $entry['kind'] ?? null;
         $title = \is_string($entry['title'] ?? null) ? $entry['title'] : null;
@@ -92,7 +92,7 @@ class BookPrintablesImportCommand extends AbstractBookManifestImportCommand
         return $line;
     }
 
-    // Created at the end of its book's documents, or given the new file in place of the old one (none to upload for a document already holding its bytes), then whatever the entry names: a key left out keeps what a document already carries, its day possibly still ahead
+    // Appends or replaces the document's file, applying what the entry names while omitted keys keep their current value
     private function write(Book $book, ?BookPrintable $printable, ?string $upload, ?string $kind, ?string $title, ?\DateTimeImmutable $publishedOn): BookPrintable
     {
         $created = null === $printable;

@@ -24,7 +24,7 @@ use Symfony\Component\Form\FormBuilderInterface;
 use Symfony\Component\Form\FormEvents;
 use Symfony\Component\OptionsResolver\OptionsResolver;
 
-// The collections of files a book holds - videos, presse, marketing, documents to print - all ask for the same thing: a rank, a title, the file. Only the entity behind the rows, the word naming the file and whether an address can stand in for it change, so BookVideoType, BookPresseType, BookMarketingType and BookPrintableType declare just that
+// Shared fields of the file collections (rank, title, file), subclasses only declaring the entity, file name and address support
 abstract class BookOwnedMediaType extends AbstractType
 {
     use MediaFileFieldTrait;
@@ -74,7 +74,7 @@ abstract class BookOwnedMediaType extends AbstractType
         $resolver->setAllowedTypes('translation_locale', ['null', 'string']);
     }
 
-    // The title alone, unmapped so what is written lands in the translation table rather than over the title the file was given - staged and never stored, the root form not being validated yet (see ContentTranslator::stage)
+    // Unmapped title written to the translation table, not over the original, staged and not stored since the root form is unvalidated
     private function buildTranslation(FormBuilderInterface $builder, string $locale): void
     {
         $builder->addEventListener(FormEvents::PRE_SET_DATA, function (PreSetDataEvent $event) use ($locale): void {

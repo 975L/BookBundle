@@ -30,7 +30,7 @@ class StripMediaType extends AbstractType
             ])
         ;
 
-        // Offered only where the collection does not say the role itself: the three collections named after a role write their own (see Strip::addCaseMedia()), and a choice there would let a file filed under one heading claim another. The view holding what no heading claims is the one place a role is picked by hand, and it is how a media uploaded before the roles existed is filed
+        // Role choice only where the collection does not set it, the view for unclaimed medias being where it is picked
         if ($options['kind_editable']) {
             $builder->add('kind', ChoiceType::class, [
                 'label' => 'label.kind',

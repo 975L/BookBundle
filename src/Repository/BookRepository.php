@@ -121,7 +121,7 @@ class BookRepository extends ServiceEntityRepository
         return array_values($this->withBookCovers($query->getQuery()->getResult()));
     }
 
-    // The catalog cut down to one category, in the very order the whole catalog reads (see findAllPublished()) - what a "books" block narrowed down to a category prints, and nothing when the slug names no category
+    // One category's books in catalog order, nothing when the slug matches no category
     /**
      * @return Book[]
      */
@@ -142,7 +142,7 @@ class BookRepository extends ServiceEntityRepository
         return $this->withBookCovers($query->getQuery()->getResult());
     }
 
-    // Every book whose page answers, the ones a newer version replaces included: what a sitemap lists and what a link checker walks, where the catalog above lists only what a reader browses (see Book::$newerVersion)
+    // Every book whose page answers, replaced versions included, for sitemap and link checker
     /**
      * @return Book[] Returns an array of Book objects
      */
@@ -154,7 +154,7 @@ class BookRepository extends ServiceEntityRepository
         ;
     }
 
-    // The books behind a set of ids, whatever the order asked for, and only the ones a visitor may reach: what a wishlist and a review page both need before naming one (see BookFavoriteItemProvider). Replaced versions included, their page still answering
+    // Reachable books for a set of ids, replaced versions included, for wishlist and review pages
     /**
      * @param int[] $ids
      *
@@ -185,7 +185,7 @@ class BookRepository extends ServiceEntityRepository
         ;
     }
 
-    // How many books each of the given series has out, in one query for the whole listing rather than one per card - what a rail of series prints under each title. Read through the same query builder as every other listing, so a book set aside, trashed, undated or replaced is counted by none of them
+    // Published book count per serie in one query, using the same query builder as other listings
     /**
      * @param int[] $serieIds
      *
@@ -229,7 +229,7 @@ class BookRepository extends ServiceEntityRepository
         ;
     }
 
-    // Whether a book waits for a date still ahead, which is what tells a listing moving on its own from one only ever changed by a save: the answer is what BookBlockCacheTagProvider caches or renders live on. A book left undated is not one of them - it comes out the day someone dates it, which is an event of its own
+    // Whether any book awaits a future date, deciding if BookBlockCacheTagProvider caches or renders live
     public function hasScheduled(): bool
     {
         return [] !== $this->createQueryBuilder('b')
@@ -245,7 +245,7 @@ class BookRepository extends ServiceEntityRepository
         ;
     }
 
-    // The book a number leads to, which a numbered url and a short link both ask for (see BookController::shortcut()). Two rows can carry the same number - a version and the one replacing it - so the one still listed answers, a reader following a number being meant to land on what the catalog reads today (see Book::$newerVersion)
+    // The book a number leads to, preferring the listed version when a replaced one shares the number
     public function findOneByNumber(int $number): ?Book
     {
         return $this->createQueryBuilder('b')
@@ -264,7 +264,7 @@ class BookRepository extends ServiceEntityRepository
         ;
     }
 
-    // The one book whose slug opens on what was asked, a link cut short along the way ("/livre/la-neige-et-les-canard"): null when it is too short to tell or when two books open alike, a guess between them being no answer. A version replaced is left aside, as findOneByNumber() does: its slug opens on the book's own (see BookVersionPublisher::previousSlug()), and looked for, it would make every book holding a new version ambiguous
+    // The single book whose slug starts with the input, null if too short or ambiguous, replaced versions ignored
     public function findOneBySlugPrefix(string $prefix): ?Book
     {
         if (\strlen($prefix) < self::SLUG_PREFIX_MIN_LENGTH) {
@@ -287,7 +287,7 @@ class BookRepository extends ServiceEntityRepository
         return 1 === \count($books) ? $books[0] : null;
     }
 
-    // The catalog: every book a reader can open, the most recently published first. A book is out when its date has come - the only one it carries, its editions having none (see BookEdition). A book replaced by a newer version is not listed: it keeps its page, its ISBN and its place in the sitemap, and is reached from the version that replaces it (see Book::$newerVersion)
+    // Every readable book, newest first, dated by the book itself and without replaced versions
     private function publishedQueryBuilder(?string $language = null, bool $includeReplaced = false): QueryBuilder
     {
         $queryBuilder = $this->createQueryBuilder('b')
@@ -295,7 +295,7 @@ class BookRepository extends ServiceEntityRepository
             ->andWhere('b.isDeleted = false')
             // A book set aside by its editor leaves every one of these lists, the sitemap included, until the box is unticked (see Entity\Trait\HideableTrait)
             ->andWhere('b.hidden = false')
-            // A book of a serie set aside is no more shown than the serie telling it: reading it here covers every way a row is written - the form, the index switch, the import and the fixtures - where a guard on each of them would not
+            // Excludes books of hidden series in the query, covering form, switch, import and fixtures alike
             ->andWhere('serie IS NULL OR serie.hidden = false')
             ->andWhere('b.published IS NOT NULL AND b.published <= :now')
             ->orderBy('b.published', \SortDirection::Descending)
@@ -343,7 +343,7 @@ class BookRepository extends ServiceEntityRepository
         return $this->withBookCovers($books);
     }
 
-    // What the "book_printables" block lists: the books a reader can print something from today, a row saved without its file not counting, each with all its documents joined so that the block reads the first one out (Book::getPublishedPrintables()) without a query per book - the filter an EXISTS rather than a join, which would cross the documents with themselves or leave the collection holding part of its rows
+    // Books with printable documents today, documents joined for one query, filtering with EXISTS to keep collections whole
     /** @return Book[] */
     public function findAllWithPrintables(): array
     {
@@ -357,7 +357,7 @@ class BookRepository extends ServiceEntityRepository
         ;
     }
 
-    // The books out today holding an edition with an ISBN and no link of that kind yet, the latest first - a book set aside, in the trash or replaced left out. The ISBN and the links are read by an EXISTS, a filtered join leaving the collection holding part of its rows
+    // Published books with an ISBN edition missing that link kind, newest first, using EXISTS to keep collections whole
     /** @return Book[] */
     public function findAllWithoutLink(string $kind): array
     {
@@ -382,7 +382,7 @@ class BookRepository extends ServiceEntityRepository
         ;
     }
 
-    // What the ONIX feed announces: every current book holding an edition with an ISBN, the dated ones still to come included - a store takes preorders - and those with no date left out, being announced for no day at all. A version replaced is announced only by its editions out of print, for the stores to stop selling them. Editions, categories and medias joined in one query, the feed reading them all
+    // ONIX feed books with an ISBN edition, upcoming included, undated excluded, replaced versions only via out-of-print editions
     /** @return Book[] */
     public function findAllForOnix(): array
     {
@@ -432,7 +432,7 @@ class BookRepository extends ServiceEntityRepository
         ;
     }
 
-    // Who made each book and its videos, loaded for the whole list rather than one book at a time (see ListenJsonController::credits()). Two queries rather than one: joining both collections at once would multiply the rows by one another
+    // Loads credits and videos for the whole list in two queries, one join would multiply rows
     /** @param Book[] $books */
     public function withCreditsAndVideos(array $books): void
     {
@@ -509,7 +509,7 @@ class BookRepository extends ServiceEntityRepository
         return array_values(array_filter($rows, static fn (?string $language): bool => null !== $language && '' !== $language));
     }
 
-    // Finds books based on search. "$serieId": the search a serie's own page carries, which looks inside that serie alone - the same field asks the whole catalog elsewhere (see book/index.html.twig). A book replaced by a newer version is answered here, where no list shows it any more: the search and the page of the book replacing it are the two ways left to reach it (see Book::$newerVersion)
+    // Book search, within one serie when "$serieId" is set, replaced books included since lists no longer show them
     public function search(string $query, ?int $serieId = null): array
     {
         if (empty($query)) {

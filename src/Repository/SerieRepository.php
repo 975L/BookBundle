@@ -58,7 +58,7 @@ class SerieRepository extends ServiceEntityRepository
     {
         $query = $this->createQueryBuilder('s')
             ->andWhere('s.isDeleted = false')
-            // The public listing, read by the front, by the sitemap and by the link picker alike - a serie set aside belongs to none of the three (see Entity\Trait\HideableTrait). The back-office lists them all, EasyAdmin building its own query
+            // Public listing for front, sitemap and link picker, excluding hidden series
             ->andWhere('s.hidden = false')
             ->orderBy('s.position', \SortDirection::Ascending)
             ->addOrderBy('s.title', \SortDirection::Ascending)
@@ -71,7 +71,7 @@ class SerieRepository extends ServiceEntityRepository
         return $this->withCovers($query->getQuery()->getResult());
     }
 
-    // The covers the cards of this listing read, loaded in one query for the whole list rather than one per serie. Kept out of the query above for the same reason as the covers of the books (see BookCoversTrait): a to-many join multiplies the rows its setMaxResults() cuts
+    // Loads covers for the whole list in one query, kept separate since a to-many join breaks setMaxResults()
     /**
      * @param Serie[] $series
      *
@@ -98,14 +98,14 @@ class SerieRepository extends ServiceEntityRepository
         return $series;
     }
 
-    // The two lists below share no serie: a serie is filed under the kind it declares, and under what it holds when it declares none (see SerieKind). That is what keeps the books' index and the planches' one from listing the same serie twice
+    // The two lists share no serie, filed by declared kind or else by content
     /**
      * @return Serie[] Series of books holding at least one book
      */
     public function findWithBooks(): array
     {
         return $this->createQueryBuilder('s')
-            // An EXISTS and not a join, which would read the serie and its medias once per book: a serie whose every book is set aside, or whose every book is still to come out, holds none the index could list, and would head a section with nothing under it - the same conditions the catalog reads a book by (see BookRepository::publishedQueryBuilder())
+            // EXISTS rather than join, listing only series with a published book under the catalog's conditions
             ->andWhere('EXISTS (SELECT b.id FROM ' . Book::class . ' b WHERE b.serie = s AND b.isDeleted = false AND b.hidden = false AND b.newerVersion IS NULL AND b.published IS NOT NULL AND b.published <= :now)')
             ->leftJoin('s.medias', 'm')
             ->addSelect('m')
@@ -142,7 +142,7 @@ class SerieRepository extends ServiceEntityRepository
         ;
     }
 
-    // A serie with all its books sorted, the unpublished ones first. The serie itself is looked up whatever its state - a serie in the trash has to be found for its page to answer 410 rather than a plain 404 (see SerieController::display()). Its books are joined whole and the page lists Serie::getShownBooks(): a join filtering them would leave the collection holding part of its rows for the rest of the request
+    // A serie with all books, unpublished first, found even if trashed for its 410, books joined unfiltered to stay whole
     public function findOneBySlugWithSortedBooks(string $slug): ?Serie
     {
         $serie = $this->createQueryBuilder('s')

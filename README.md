@@ -714,8 +714,9 @@ The filtering lives in the repositories, so a site reading its catalog through `
 planche, the character chips, the numbered urls and the short links,
 the linkable routes offered to a menu, and the sitemap. A person set aside leaves the index of people, their own page and the author and illustrator
 autocompletion of a book alike. A serie whose every book is set aside stops heading
-a section with nothing under it, and a book or a planche of a serie set aside leaves those listings with it —
-its trail still names the serie, without linking to a page that answers 404. What still lists a hidden row on
+a section with nothing under it, and a book or a planche of a serie set aside leaves those listings with it,
+its own page answering 404 — and
+wherever a site prints the trail itself, the serie is named there without a link. What still lists a hidden row on
 purpose is the back office: its index shows it, its switch on, and `BookRepository::findAll()` — the link
 health check — still walks it.
 

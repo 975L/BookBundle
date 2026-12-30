@@ -16,7 +16,7 @@ use c975L\BookBundle\Twig\BookTranslationExtension;
 use c975L\UiBundle\Contract\CollectionSourceProviderInterface;
 use c975L\UiBundle\Model\CollectionItem;
 
-// Exposes the catalog to UiBundle's "collection" block, so a home page rail follows every publication on its own. One source per language on top of the whole catalog: a book and its translation are two rows, and a rail showing both reads as a bug to a visitor looking for their own language
+// Feeds UiBundle's "collection" block, one source per language plus the whole catalog to avoid duplicate books
 class BookCollectionSourceProvider implements CollectionSourceProviderInterface
 {
     // The rail draws the cover in portrait beside nothing else, which the built-in card does not - Book:Card draws exactly that
@@ -29,7 +29,7 @@ class BookCollectionSourceProvider implements CollectionSourceProviderInterface
     ) {
     }
 
-    // Tagged with the catalog, which BookCacheInvalidationListener invalidates on any book saved: each card is then one cache entry, the book it draws never stored with it. No tag while a book waits for a date still ahead, the same veto BookBlockCacheTagProvider applies: no event fires the day it comes out, and a cached listing would leave it out
+    // Tagged for invalidation on book saves, untagged while a book is scheduled so it is not missed on its day
     public function getSources(): array
     {
         $cacheTags = $this->bookRepository->hasScheduled() ? [] : [BookBlockCacheInvalidator::CACHE_TAG_CATALOG];

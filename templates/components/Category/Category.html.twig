@@ -1,5 +1,5 @@
 {# <twig:c975LBook:Category:Category category="{{ category }}" [:editable="false"] [level="h3"]/> - a category as a listing shows it #}
-{# No cover: a category is a word the catalog is cut by, not an object with a picture. Its card carries the name and the sentence the editor wrote under it - a plain <article>, as a serie's and a person's card are, rather than UiBundle's Card: a component tag takes no conditional attribute, and the editing pencil is laid on one #}
+{# Category card as plain <article> without cover, since component tags cannot take a conditional pencil attribute #}
 {% props category, editable = false, level = 'h3' %}
 {# "editable": the pencil leading to the category's screen, drawn by UiBundle's overlay above what carries the url - the same condition as a serie's card, a listing rendered outside the blocks cache #}
 {% set editUrl = editable|default(false)|to_bool and is_granted(config('site-role-editor')) ? book_category_edit_url(category) : null %}

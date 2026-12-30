@@ -14,7 +14,7 @@ use c975L\BookBundle\Entity\Media;
 use c975L\UiBundle\Storage\PrivateDirectory;
 use Symfony\Component\DependencyInjection\Attribute\Autowire;
 
-// How long a recording plays, read from the file itself rather than typed in: a duration kept by hand drifts the day the file is replaced. MP3 only, read from its first frame - no getID3, no ffprobe, neither being sure to exist on a managed host
+// MP3 duration read from the first frame, without getID3 or ffprobe which a managed host may lack
 class AudioDurationReader
 {
     // Kilobits per second by MPEG version (1, then 2 and 2.5) and layer (I, II, III), indexed by the frame header's bitrate bits

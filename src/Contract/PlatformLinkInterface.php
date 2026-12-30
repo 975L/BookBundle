@@ -10,7 +10,7 @@
 
 namespace c975L\BookBundle\Contract;
 
-// One stored platform address: the kind naming the platform in the site's own vocabulary (see BookCustomizationProviderInterface::getLinkKinds()) and the whole address that platform hands over. Implemented by every row carrying one - a book's and a person's - so the vocabulary, the twig functions and the templates read the two the same way (see Service\BookCustomizationRegistry and Twig\BookLinkExtension)
+// One platform link, a kind from the site's vocabulary plus the full address, read the same way for books and people
 interface PlatformLinkInterface
 {
     public function getKind(): ?string;

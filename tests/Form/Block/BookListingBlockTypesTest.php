@@ -29,7 +29,7 @@ use Symfony\Component\OptionsResolver\OptionsResolver;
 use Symfony\Component\String\Slugger\AsciiSlugger;
 use Symfony\Component\Validator\Constraints\NotBlank;
 
-// The head every listing kind carries of its own, which is what saves laying a "text_section" above the grid - the two used to be one section on the page and two rows in the back office (see AbstractBookListingBlockType)
+// Each listing kind has its own head, saving a separate "text_section" block
 class BookListingBlockTypesTest extends TestCase
 {
     /** @return array<string, array{type: ?string, options: array<string, mixed>}> */

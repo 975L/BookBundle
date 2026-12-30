@@ -1,7 +1,7 @@
 {# <twig:c975LBook:Strip:Random strip="{{ strip }}"/> - a random planche, and the way to all of them #}
 <article>
     <twig:c975LBook:Strip:Card card="{{ strip }}"/>
-    {# To its serie, which holds the listing of planches; to the index of planche series when it has none and the site serves it - the "book-route-strips" setting emptied, that route answers nothing (see BookRoutePrefix) #}
+    {# Links to the serie, else the planche series index, which answers nothing if "book-route-strips" is emptied #}
     {% if strip.serie and serie_path(strip.serie) %}
         <twig:c975LUi:Button:Button label="{{ strip.serie.title }}" url="{{ serie_path(strip.serie) }}"/>
     {% elseif config('book-route-strips')|default('') is not empty %}

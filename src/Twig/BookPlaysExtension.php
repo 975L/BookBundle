@@ -25,7 +25,7 @@ class BookPlaysExtension
     ) {
     }
 
-    // The count, or null below the site's "book-plays-minimum": a handful of listens says less for a story than no figure at all. Read when the page is rendered, so a page the site caches shows it as it stood then
+    // Listen count, or null under "book-plays-minimum", a few listens saying less than none, as of page render time
     #[AsTwigFunction('book_plays')]
     public function plays(Book $book): ?int
     {

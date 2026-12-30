@@ -10,7 +10,7 @@
 
 namespace c975L\BookBundle\Enum;
 
-// The platforms a book can be read, listened to or watched on, used as the default vocabulary when no site declares its own (see c975L\BookBundle\Contract\BookCustomizationProviderInterface). A kind is stored as a plain string on c975L\BookBundle\Entity\BookLink, so a site selling on a store the bundle never heard of names it without the bundle having to know it - the same move the editions made
+// Default platforms, stored as plain strings so sites can sell on stores the bundle does not know
 enum BookLinkKind: string
 {
     // The site's own shop, where the paper is ordered and the digital downloaded: the only entry of this list that is no outside platform, hence a pictogram and not a brand logo
@@ -38,7 +38,7 @@ enum BookLinkKind: string
         };
     }
 
-    // Shown as-is, a platform's name being its own brand and never translated - except the site's own shop, which is no brand but a common noun: it gives a key, which the registry translates in the book's language (see BookCustomizationRegistry::getLinkLabel())
+    // Platform brand names shown untranslated, except the site's own shop which returns a translation key
     public function label(): string
     {
         return match ($this) {

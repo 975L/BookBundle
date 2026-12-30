@@ -28,20 +28,20 @@ use EasyCorp\Bundle\EasyAdminBundle\Config\Action;
 use EasyCorp\Bundle\EasyAdminBundle\Router\AdminUrlGeneratorInterface;
 use Symfony\Contracts\Translation\TranslatorInterface;
 
-// Where a catalog sends its readers away: the platform addresses a book declares (see BookLink) and the ones a person declares (see ContributorLink), checked one by one so a store that closed, a podcast feed that moved or a mistyped address surfaces on the Health check dashboard instead of on a reader's screen. The bundle's own pages are checked elsewhere - ConfigBundle's DeclaredUrlsHealthCheckProvider already runs over what BookSitemapProvider declares. No command of its own and no scheduler entry: c975l:health-check:run --frequency=weekly is already scheduled by ConfigBundle (see ConfigMaintenanceTaskProvider), and a provider is the whole of what a bundle contributes. One run on demand is c975l:health-check:run --kind=book-links
+// Weekly health check of book and person platform links, run on demand with c975l:health-check:run --kind=book-links
 #[AsHealthCheck(AsHealthCheck::FREQUENCY_WEEKLY)]
 class BookLinkHealthCheckProvider implements HealthCheckExhaustiveInterface
 {
     // What the label column holds, the row being persisted as it is returned here
     private const int LABEL_MAX_LENGTH = 255;
 
-    // A platform answering one of these is up and simply refuses to be probed - most stores turn down a HEAD carrying no browser behind it. Reported as skipped rather than as an error: there is nothing for the editor to fix, and a red row nobody can act on is what makes a dashboard get ignored
+    // Statuses from stores refusing probes are reported as skipped, since editors cannot fix them
     private const array REFUSED_CODES = [401, 403, 405, 429];
 
-    // Answers telling to come back later, which say nothing of the page: a store throttling a burst of probes from one address (Google Play answers 503, sometimes 500, to a few of them) or failing on its own side is asked once more after a pause, and only that second answer makes the verdict
+    // Throttling or server errors are retried once after a pause, the second answer deciding
     private const array RETRY_LATER_CODES = [429, 500, 502, 503, 504];
 
-    // Which collection of a book's screen the address is typed in, read from the platform's own group (see BookCrudController, where each gesture holds one): the pencil of the dashboard opens the very field to correct, as the pencils of the public page do (see Twig\BookEditUrlExtension)
+    // Book screen collection holding the address by platform group, so the dashboard pencil opens the right field
     private const array BOOK_LINK_FIELDS = [
         BookLinkGroup::Epub->value => 'buyLinks',
         BookLinkGroup::Audio->value => 'listenLinks',
@@ -75,7 +75,7 @@ class BookLinkHealthCheckProvider implements HealthCheckExhaustiveInterface
         return 'book-links';
     }
 
-    // Every book, published or not: a book to be published shows its pre-order links on its page, and those are precisely the ones worth catching before its release day. The people follow, their own store pages being read from their page the same way - someone set aside is left out, their page answering 404 for as long as the box is ticked
+    // Every book, unpublished included for pre-order links, then people except those hidden whose page answers 404
     public function runChecks(): array
     {
         /** @var array<string, array<string, mixed>> $rows the results by the address they report on */
@@ -118,7 +118,7 @@ class BookLinkHealthCheckProvider implements HealthCheckExhaustiveInterface
     {
         $label = $this->labelOf($owner, $link);
 
-        // The site's own shop is written as it is read on the page - "/shop/category/...", never the whole address - so it is probed against the address the site declares for itself, and reported as nothing to probe when it declares none
+        // The relative shop address is probed against the site's declared address, skipped if none
         if (str_starts_with($url, '/')) {
             $base = rtrim((string) $this->configService->get(self::SITE_URL_CONFIG), '/');
 
@@ -136,7 +136,7 @@ class BookLinkHealthCheckProvider implements HealthCheckExhaustiveInterface
         return $this->verdict($url, $url, $label, $owner, $link);
     }
 
-    // What the host answered, read from the status code alone: the row is filed under the address as it is stored, whichever one was actually probed. No answer at all is asked once more as well, a single probe timing out saying nothing of the host
+    // Status read from the code only, filed under the stored address, no answer being retried once
     /** @return array{url: string, label: string, status: string, summary: string, details: array<string, mixed>, editUrl: ?string} */
     private function verdict(string $url, string $probed, string $label, Book | Contributor $owner, PlatformLinkInterface $link): array
     {
@@ -185,7 +185,7 @@ class BookLinkHealthCheckProvider implements HealthCheckExhaustiveInterface
         return mb_substr($label, 0, self::LABEL_MAX_LENGTH);
     }
 
-    // The screen the address is typed on, opened on the very collection holding it. Swallowed as BookEditUrlExtension does, and for the same reason: this runs from a cron, and losing the dashboard's edit button beats losing the whole run
+    // Edit screen opened on the holding collection, errors swallowed since this runs from cron
     private function editUrl(Book | Contributor $owner, PlatformLinkInterface $link): ?string
     {
         if (null === $owner->getId()) {

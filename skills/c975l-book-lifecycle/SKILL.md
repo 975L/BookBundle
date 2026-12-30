@@ -170,7 +170,8 @@ with one click.
 | `hidden` | simply not shown, nothing taken away | **404** | the switch on the row |
 
 **A serie is refused the switch while it still holds a book or a planche that is shown** (`holdsVisibleContent()`),
-the same guard `deleteEntity()` carries for the trash — what it holds would name a serie answering 404. **A
+the same guard `deleteEntity()` carries for the trash — what it holds would name a serie answering 404. The page of a
+book or a planche whose serie is hidden answers 404 too (`Strip::isShownInCatalog()`). **A
 person is refused both while a book or a serie still credits them** — as its author, its illustrator, or under
 a `BookContributor` row naming any other part — for the same reason and by the same
 method; the index switch is refused in `ajaxEdit()`, which answers an error so the switch goes back rather

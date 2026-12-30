@@ -76,8 +76,7 @@ class SerieController extends AbstractController
         ));
     }
 
-    // DISPLAY
-    // Two routes for one page: a serie is read below the index listing it - "/series/{slug}" for the ones telling books, "/strips/{slug}" for the ones telling planches (see SerieKind). A segment of its own would have filed both under a word neither index wears, and search engines read the hierarchy the url draws
+    // Two routes for one page, "/series/{slug}" for book series and "/strips/{slug}" for strip series, matching the index hierarchy
     #[Route(
         '/{_locale}/{series_prefix}/{slug}',
         name: 'serie_display_localized',
@@ -138,7 +137,7 @@ class SerieController extends AbstractController
             throw $this->createNotFoundException();
         }
 
-        // A serie has but one address, the one its kind wears: asked under the other index' segment, it points there once and for all, in the language it was read in - "/en/strips/x" leading to "/en/series/x" (see LocalizedRouteNegotiator::bareRoute)
+        // A serie has one address for its kind, the other segment redirecting there in the same language
         $route = BookPublicUrlResolver::serieRoute($serie);
         if ($route !== $this->negotiator->bareRoute($request)) {
             return $this->redirect(

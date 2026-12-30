@@ -20,7 +20,7 @@ use c975L\ConfigBundle\Management\LinkableRouteCacheTagsInterface;
 use c975L\ConfigBundle\Management\LinkableRouteProviderInterface;
 use Symfony\Contracts\Translation\TranslatorInterface;
 
-// Exposes the catalog's public pages as SiteBundle Menu targets (navbar/footer): the indexes, and one entry per serie and per category - a publisher's navbar usually names a collection rather than the whole catalog. Nothing is stored but the target itself: the url is generated at render time (see MenuExtension), so renaming a route prefix or a serie's slug leaves no menu item behind
+// Exposes catalog indexes, series and categories as Menu targets, URLs generated at render so renames leave no orphans
 class LinkableRouteProvider implements LinkableRouteProviderInterface, LinkableRouteCacheTagsInterface
 {
     // What a serie entry is keyed on, its id following - the menu item stores it as "route:book_serie.12"
@@ -92,7 +92,7 @@ class LinkableRouteProvider implements LinkableRouteProviderInterface, LinkableR
 
         $serie = $this->translator->trans('label.serie', [], 'book');
 
-        // Every serie the two indexes list, alphabetically as the repository returns them - each below the index listing its kind, and left out when that index is not served here (see BookPublicUrlResolver::serieRoute()). Keyed by id rather than by slug: a renamed serie keeps the menu item pointing at it, its slug and its title both being read here again at each render
+        // Series of the served indexes, keyed by id so renames keep menu items pointing at them
         foreach ($this->serieRepository->findAll() as $entity) {
             if (!$this->routePrefix->isEnabled($entity->isStripSerie() ? 'book-route-strips' : 'book-route-series')) {
                 continue;
@@ -112,7 +112,7 @@ class LinkableRouteProvider implements LinkableRouteProviderInterface, LinkableR
         return $routes;
     }
 
-    // Every category the index lists, each below the very segment of that index and left out when it is not served here (see BookRoutePrefix). Keyed by id rather than by slug: a renamed category keeps the menu item pointing at it, its slug and its title both being read here again at each render
+    // Categories of the index, omitted when not served, keyed by id so renames keep menu items
     /** @return array<string, array<string, mixed>> */
     private function categoryRoutes(): array
     {
@@ -138,7 +138,7 @@ class LinkableRouteProvider implements LinkableRouteProviderInterface, LinkableR
         return $routes;
     }
 
-    // Every person the index lists, each below their own segment and left out when that segment is not served here (see BookRoutePrefix). Keyed by id rather than by slug: a renamed person keeps the menu item pointing at them, their slug and their name both being read here again at each render
+    // People of the index, omitted when not served, keyed by id so renames keep menu items
     /** @return array<string, array<string, mixed>> */
     private function contributorRoutes(): array
     {

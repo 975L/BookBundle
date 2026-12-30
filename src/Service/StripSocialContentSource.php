@@ -64,7 +64,7 @@ class StripSocialContentSource implements BrowsableSocialContentSourceInterface,
         return null;
     }
 
-    // Null for a planche taken off the site since its post was prepared, or whose serie was, or one given no day; a planche scheduled for a day to come is one already, held by the post prepared for that day (its teaser), the series drawing only from the planches out
+    // Null if the planche or serie is off the site or undated, scheduled ones counting since a post was prepared for them
     public function getContent(string $sourceId): ?SocialContent
     {
         $strip = $this->stripRepository->find((int) $sourceId);

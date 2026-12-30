@@ -20,7 +20,7 @@ use Symfony\Component\HttpFoundation\Response;
 use Symfony\Component\HttpKernel\Exception\NotFoundHttpException;
 use Symfony\Component\Routing\Attribute\Route;
 
-// The folders Google Play Books' crawler reads on its own schedule ("automated content fetching"): plain directory listings as a web server prints them, the ONIX of the ebooks and audiobooks and their files, behind HTTP Basic. Served under the segment the "book-route-google" entry names, empty by default, and only once the collection code, the user and the password are all set - the files being what a buyer pays for, nothing is ever served without them
+// Folders crawled by Google Play Books behind HTTP Basic, served only once the collection code, user and password are all set, as these are paid files
 class GooglePlayFeedController extends AbstractController
 {
     private const string CONDITION = "service('" . BookRoutePrefix::ALIAS . "').matches('book-route-google', params['google_prefix'])";

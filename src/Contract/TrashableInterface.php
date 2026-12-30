@@ -10,7 +10,7 @@
 
 namespace c975L\BookBundle\Contract;
 
-// Implemented by the three rows a back-office deletion only takes off the site - a serie, a book, a strip. What the trash needs of them and nothing else, so BookTrashManager works on the three without knowing which one it holds (see Entity\Trait\TrashableTrait for the implementation they all share)
+// Implemented by serie, book and strip, only trashed on deletion, so BookTrashManager handles all three alike
 interface TrashableInterface
 {
     public function getId(): ?int;

@@ -1,5 +1,5 @@
 {# <twig:c975LBook:Book:Links links="{{ links }}" [book="{{ book }}"] [section="{{ section }}"] [id=""] [title=""] [lang=""] [editUrl=""] /> #}
-{# One card of platform buttons, whatever the group: the icon, the label and the address all come from the link itself (see c975L\BookBundle\Entity\BookLink), so a platform added to the enum shows up here without touching this template #}
+{# One card of platform buttons from each link, so new platforms appear without template changes #}
 {% props links, book = null, section = {}, id = "", title = "", lang = "", editUrl = "" %}
 {# "id"/"title" are what a caller naming the card itself hands over, the section standing above them when the site declared one #}
 {% set section = {anchor: id, label: title}|merge(section) %}

@@ -14,7 +14,7 @@ use c975L\BookBundle\Contract\PlatformLinkInterface;
 use Doctrine\ORM\Mapping as ORM;
 use Symfony\Component\Validator\Constraints as Assert;
 
-// Where the books someone signed are bought, one row per platform holding its address - their own page at a store, not one book's (see BookLink, which the page of a book reads). The two are kept apart as the medias are (see ContributorMedia): a person's row belongs to no book
+// A person's own store pages, one per platform, kept apart from book links since these rows belong to no book
 #[ORM\Entity]
 #[ORM\Table(name: 'book_contributor_link')]
 class ContributorLink implements PlatformLinkInterface, \Stringable

@@ -8,7 +8,7 @@
 {% set hasLink = linkLabel|default('') and linkUrl|default('') %}
 <{{ tag }} class="book-listing{{ background }}"{% if id|default('') %} id="{{ id }}"{% endif %}>
     <div class="section-wrap">
-        {# The link stands on the head's own line, against the far edge - where the card closing the grid ("displayMore") sits at its end instead. A listing offers either, never both: the two say the same thing twice #}
+        {# Link at the far end of the head line, a listing offering either this or "displayMore" #}
         {% if hasLink %}
             <div class="book-listing__head">
                 <div>{{ include('@c975LUi/components/Section/_head.html.twig') }}</div>
@@ -17,7 +17,7 @@
         {% else %}
             {{ include('@c975LUi/components/Section/_head.html.twig') }}
         {% endif %}
-        {# The paragraph opening the section, laid on a reading measure rather than on the grid's full width (see sass/_book.scss). No nl2br: Trix already encodes its line breaks, so it would double them into blank lines #}
+        {# Intro paragraph at reading width, no nl2br since Trix already encodes breaks #}
         {% if text|default('') %}
             <div class="book-listing__intro">{{ text|sanitize_html('c975l.rich') }}</div>
         {% endif %}

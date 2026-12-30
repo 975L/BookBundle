@@ -23,7 +23,7 @@ use c975L\UiBundle\Service\JsonLdBuilder;
 use c975L\UiBundle\Service\RatingSnippetBuilder;
 use c975L\UiBundle\Video\VideoPlatform;
 
-// Builds the schema.org graph a book's, a serie's or a strip's page publishes as JSON-LD, out of the fields those pages already show. Assembled here rather than as microdata on the rendered elements, for the same reason as UiBundle's ContactSnippetBuilder: an itemprop pinned to an element leaves an empty node behind when the field is empty, where a graph simply drops what wasn't filled in - and it can carry what no template displays (the two ISBNs as two editions, the rank of a volume in its serie). Each edition carries its own offer, at the price the ONIX feed announces, so an ISBN and its price are read together.
+// Builds JSON-LD as a graph so empty fields leave no node, including data like both ISBNs that no template shows
 class BookSnippetBuilder
 {
     public function __construct(
@@ -55,7 +55,7 @@ class BookSnippetBuilder
             'video' => $this->buildVideos($book),
             'author' => $this->person($book->getEffectiveAuthor()),
             'illustrator' => $this->person($book->getEffectiveIllustrator()),
-            // The one part of a book's credits schema.org names on a CreativeWork: the voice reading it is "readBy", which belongs to an Audiobook and not to the Book node this is (see BookContributorRole), so it stays on the page and out of the graph
+            // The only contributor schema.org names on a CreativeWork: the narrator is omitted, "readBy" belonging to Audiobook, not Book
             'translator' => $this->persons($book->getContributorsOf(BookContributorRole::Translator->value)),
             // The publishing house, the very name the ONIX feed speaks for so the page and the feed never disagree
             'publisher' => $this->publisher(),
@@ -70,16 +70,16 @@ class BookSnippetBuilder
             // The same work in another language, said as a pair rather than as two unrelated books: a translation is not an edition, and carries neither the ISBNs nor the pages of the one it translates
             'translationOfWork' => $this->translation($book->getTranslationBook()),
             'workTranslation' => $this->translations($book),
-            // The version this one replaces - the text before it was illustrated, revised or recomposed. Said one way only, schema.org having no inverse of "isBasedOn": the old one says nothing of the new, which is exactly what lets an engine tell them apart (see Book::$newerVersion)
+            // Links only the replaced version with "isBasedOn", schema.org having no inverse
             'isBasedOn' => $this->translation($book->getPreviousVersion()),
             'isPartOf' => $this->partOfSerie($book->getSerie()),
             'position' => $this->positionInSerie($book),
-            // The tally the page already shows above its title, said in the graph too - what puts the stars in a search result. Only where the page shows the widget ($withRating, the site's "book-rating" switch): stars a visitor cannot find on the page are what Google penalizes. Empty while nobody has voted (see UiBundle's RatingSnippetBuilder)
+            // Rating in JSON-LD only when the widget is shown, since Google penalizes hidden stars
             'aggregateRating' => $withRating ? $this->rating('book', $book->getId()) : [],
         ]);
     }
 
-    // One VideoObject per video the book carries on a platform, public so BookSitemapProvider declares the very same videos the page describes. An uploaded file is left out, only a template turning it into an absolute url, and so is a platform serving no guessable still: Google indexes no video without its thumbnail (see VideoPlatform::posterUrls())
+    // One VideoObject per platform video with a thumbnail, as Google ignores videos without, shared with the sitemap
     public function buildVideos(Book $book): array
     {
         return array_values(array_filter(array_map(
@@ -144,7 +144,7 @@ class BookSnippetBuilder
         ]);
     }
 
-    // The person a page is about, as the entity a search engine files them under: what they signed is published by the books themselves, each naming its author, so their own page states who they are and where else they are found rather than repeating a catalog
+    // The person entity of a page, identity and links only since books name their authors themselves
     public function buildContributor(Contributor $contributor, ?string $imageUrl = null, ?string $url = null): array
     {
         $name = trim((string) $contributor->getName());
@@ -172,7 +172,7 @@ class BookSnippetBuilder
         ]);
     }
 
-    // The trail leading to the page, as the BreadcrumbList a search engine prints in place of the raw url: the levels are handed over already resolved, names translated and urls depending on prefixes a site may empty (see Breadcrumb.html.twig)
+    // BreadcrumbList for search engines from already resolved levels, names translated and urls built
     /** @param list<array{name: string, url: string}> $trail the levels in reading order, the page's own included */
     public function buildBreadcrumb(array $trail): array
     {
@@ -225,7 +225,7 @@ class BookSnippetBuilder
         return '' === $name ? [] : ['@type' => 'Organization', 'name' => $name];
     }
 
-    // A named person, with their site as their identity when they have one - a bare name would leave two authors called the same indistinguishable. The categories the book carries, as plain names: schema.org's "genre" takes a text or an url, and a category page of ours is a listing rather than a thing to point at
+    // Person identified by their site so namesakes stay distinct, categories given as plain genre names
     /**
      * @return list<string>
      */
@@ -325,7 +325,7 @@ class BookSnippetBuilder
         ]);
     }
 
-    // The schema.org format an edition's kind stands for, read the way the ONIX reads it (see BookEditionKind::of()) - the kind being the site's own word, one naming no file is taken for a printed book, which a decorated service of a site's own overrides
+    // schema.org format from the edition kind, unrecognized ones counting as printed
     private function editionFormat(BookEdition $edition): string
     {
         return match (BookEditionKind::of($edition->getKind())) {
@@ -335,7 +335,7 @@ class BookSnippetBuilder
         };
     }
 
-    // The addresses this edition is found at: the book's own, taken in the gesture the edition serves - a recording is listened to where the podcast apps carry it, a printed or digital book is bought where the bookshops sell it. The platforms belong to the book, an edition saying only what it comes out under (see BookEditionType)
+    // Edition URLs from the book's platforms matching its gesture, listen for audio and buy otherwise
     private function editionLinks(Book $book, BookEdition $edition): array
     {
         $urls = [];
@@ -409,7 +409,7 @@ class BookSnippetBuilder
         ];
     }
 
-    // The volume number the book carries, and failing that its rank among the published volumes of its serie - a number is only ever written on a serie a reader follows in order, and where none is written the order the books came out in is that same order
+    // Volume number, or else rank among the serie's published volumes in publication order
     private function positionInSerie(Book $book): int
     {
         $serie = $book->getSerie();
@@ -485,7 +485,7 @@ class BookSnippetBuilder
         ]);
     }
 
-    // The platform's own date when fetched (see BookVideoUploadDatesCommand), else the book's publication, else the row's last change. Never later than today, which Google flags: a book announced for later dates a video already online. A full datetime with its offset, which Google flags a bare date for missing
+    // Video date from platform, book publication or last change, never future, with offset as Google requires
     private function uploadDate(Book $book, BookVideo $video): string
     {
         $date = $video->getUploadDate() ?? $book->getPublished() ?? $video->getUpdatedAt();

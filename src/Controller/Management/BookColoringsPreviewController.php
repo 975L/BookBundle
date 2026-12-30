@@ -20,7 +20,7 @@ use Symfony\Bundle\FrameworkBundle\Controller\AbstractController;
 use Symfony\Component\HttpFoundation\Response;
 use Symfony\Component\HttpKernel\Exception\NotFoundHttpException;
 
-// A book's drawings to colour as an app will show them, those waiting for their day included, so whoever composes the book checks them before they come out, at the role its drawings are edited at: each with its image, title, day and crayons, grouped by level in the order the site names them
+// Previews a book's colouring drawings, including unreleased ones, grouped by level, at the drawings' editing role
 class BookColoringsPreviewController extends AbstractController
 {
     // EasyAdmin prefixes the name with the Dashboard's own route name

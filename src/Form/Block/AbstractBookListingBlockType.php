@@ -21,7 +21,7 @@ use Symfony\Component\Form\Extension\Core\Type\IntegerType;
 use Symfony\Component\Form\Extension\Core\Type\TextType;
 use Symfony\Component\Form\FormBuilderInterface;
 
-// The head every listing kind of this bundle carries - anchor, eyebrow, title, paragraph and colored flat, the very fields a "text_section" offers. Written here rather than left to a text block placed above each listing: the two were one section on the page and two rows in the back office, and the pair had to be moved, hidden and translated together (see templates/components/Listing/Section.html.twig)
+// Shared listing head (anchor, eyebrow, title, paragraph, flat), built in so head and grid move and translate together
 abstract class AbstractBookListingBlockType extends AbstractBlockType
 {
     use HasAnchorFieldTrait;
@@ -77,7 +77,7 @@ abstract class AbstractBookListingBlockType extends AbstractBlockType
                 'required' => false,
                 'attr' => ['min' => 1],
             ])
-            // Only meaningful together with a maximum: it decides which rows of the catalog that maximum keeps, the block then declining its own cache entry so the draw is renewed at every render (see BookBlockCacheTagProvider)
+            // Only with a maximum, picking which rows to keep, the block skipping its cache so each render redraws
             ->add('random', CheckboxType::class, [
                 'label' => 'label.block_random',
                 'help' => 'label.block_random_help',

@@ -46,7 +46,7 @@ class BookCategoryRepository extends ServiceEntityRepository
         ;
     }
 
-    // The public listing, read by the front, by the sitemap and by the link picker alike - a category trashed or set aside belongs to none of the three (see Entity\Trait\HideableTrait). The back office lists them all, EasyAdmin building its own query
+    // Public listing for front, sitemap and link picker, excluding trashed and hidden categories
     /**
      * @return BookCategory[]
      */
@@ -66,7 +66,7 @@ class BookCategoryRepository extends ServiceEntityRepository
         return $query->getQuery()->getResult();
     }
 
-    // The categories a visitor can actually open: one holding nothing the site shows heads a page with an empty list under it, the same rule SerieRepository::findWithBooks() applies to the series. The conditions on the book are the catalog's own, the serie and the publication date included - a book of a serie set aside, or one still to come out, is no more shown here than it is in the catalog (see BookRepository::publishedQueryBuilder()), and a category holding only those has nothing to list
+    // Categories with shown content only, applying the catalog's own book conditions including serie and publication date
     /**
      * @return BookCategory[]
      */

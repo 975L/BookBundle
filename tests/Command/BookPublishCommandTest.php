@@ -127,7 +127,7 @@ class BookPublishCommandTest extends TestCase
         $this->assertCount(1, $book->getMedias());
     }
 
-    // The film is laid on the video the book shows from a platform, its address kept, on its only row otherwise, a book without any given one; left out of the manifest, nothing changes, and anything but an mp4 is refused
+    // The film goes on the platform video row, else the only one, nothing changing if omitted, only mp4 accepted
     public function testTheFilmIsLaidOnTheVideoOfTheBook(): void
     {
         $file = new BookVideo()->setName('medias/film-0.mp4');
@@ -194,7 +194,7 @@ class BookPublishCommandTest extends TestCase
         $this->assertFalse($this->flushed);
     }
 
-    // A file in an extension its kind does not take, a file its edition does not hold, a value its column cannot hold, a language the back office does not offer, a slug no address takes or a book translating itself refuse the manifest, nothing written
+    // Invalid extensions, files, values, languages, slugs or self-translation refuse the whole manifest
     public function testWhatTheCatalogCannotHoldWritesNothing(): void
     {
         $this->assertSame(Command::FAILURE, $this->publish(['medias' => ['cover' => 'book.json']])->getStatusCode());
@@ -271,7 +271,7 @@ class BookPublishCommandTest extends TestCase
         $this->assertSame(1, $this->setAside);
     }
 
-    // Under the ISBNs it came out under the book is the same one: brought up to date under its own day, an edition of a new kind changing nothing to it, while one ISBN changed makes a new version even when another is kept
+    // Same ISBNs update the book in place, one changed ISBN making a new version
     public function testNewVersionKeepingEveryIsbnOnlyBringsTheBookUpToDate(): void
     {
         $day = new \DateTimeImmutable('today')->format('Y-m-d');

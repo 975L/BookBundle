@@ -29,7 +29,7 @@ use Symfony\Component\Form\FormEvent;
 use Symfony\Component\Form\FormEvents;
 use Symfony\Component\OptionsResolver\OptionsResolver;
 
-// An edition a book comes out under - paper, digital, audio - edited where it reads, in the accordion the book's form unfolds. Nothing but what belongs to it: its ISBN, its size, its pagination, its price, the files it is sold as and where it is handed out. The other files and the platforms belong to the book and are edited under the gesture they serve - the recording under "Listen" with the podcast apps, the bookshops under "Buy" (see BookCrudController)
+// An edition edited in the book form accordion, holding only its own data and files, other files and links staying with the book
 class BookEditionType extends AbstractType
 {
     public function __construct(
@@ -106,7 +106,7 @@ class BookEditionType extends AbstractType
             ])
         ;
 
-        // The files it is sold as, one slot per kind the edition can be sold as (see BookEditionFileKind::forEdition()), read and written through the edition's own accessors: a slot left empty or emptied with its checkbox takes the kind's file away (see BookEdition::setFileOf()). Edited by reference, a clone of the stored file being a new row to Doctrine, inserted over the one it copies
+        // One slot per sellable file kind, emptying it removing the file, edited by reference since a clone would be a new Doctrine row
         $builder->addEventListener(FormEvents::PRE_SET_DATA, static function (FormEvent $event): void {
             $edition = $event->getData();
             foreach (BookEditionFileKind::forEdition($edition instanceof BookEdition ? $edition->getKind() : null) as $kind) {

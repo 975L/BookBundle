@@ -16,17 +16,17 @@ use c975L\UiBundle\Contract\BlockCacheTagProviderInterface;
 use c975L\UiBundle\Entity\Block;
 use Symfony\Contracts\Service\ResetInterface;
 
-// Every kind of this bundle resolves its content live at render time (see BookBlockExtension), which no Block/Media event ever signals a change of - so each entry carries the catalog tag BookCacheInvalidationListener drops whenever a book, a serie, a planche, a contributor or one of their medias changes. That is what lets those kinds be cached at all rather than declared "cacheable: false", the same way ShopBundle's own are
+// Entries carry the catalog tag so live-resolved blocks can be cached and invalidated on catalog changes
 class BookBlockCacheTagProvider implements BlockCacheTagProviderInterface, ResetInterface
 {
-    // The kinds listing what is out today, which is a question of the hour it is asked at: their queries read "published <= now" (see BookRepository::publishedQueryBuilder, findAllToBePublished and BookCategoryRepository::findWithBooks), and a book dated next week moves from the second listing to the first - or brings its category in - with nobody saving anything
+    // Kinds listing what is out today depend on time, since books move between listings without any save
     private const array BOOK_KINDS = [
         'book_books',
         'book_to_be_published',
         'book_categories',
     ];
 
-    // The kinds reading no date at all: a serie is listed whatever the hour, a person as long as they are credited on something (see ContributorRepository::findCredited). Their entry only ever goes stale on a row being saved, which the tag covers - the draw at random set aside, see resolveCatalog()
+    // Kinds reading no date only go stale on a save, which the tag covers
     private const array DATELESS_KINDS = [
         'book_series',
         'book_contributors',
@@ -63,7 +63,7 @@ class BookBlockCacheTagProvider implements BlockCacheTagProviderInterface, Reset
         return $resolvers;
     }
 
-    // Dropped between two requests, a worker runtime (FrankenPHP, RoadRunner...) keeping this service alive from one to the next - a book coming out would otherwise stay "scheduled" for as long as the process lives
+    // Reset between requests so long-running workers do not keep a released book as scheduled
     public function reset(): void
     {
         $this->scheduledBook = null;
@@ -80,7 +80,7 @@ class BookBlockCacheTagProvider implements BlockCacheTagProviderInterface, Reset
         return $this->random($block) ? null : [BookBlockCacheInvalidator::CACHE_TAG_CATALOG];
     }
 
-    // Null, i.e. render this block live, for as long as a book waits for a date still ahead: a cache entry never expires (see BookExtension, $item->expiresAfter(null)) and no event fires the day that date comes round, so the entry would announce a book as "to be published" long after it came out. Nothing scheduled, nothing to go stale: the listing is then cached like any other, and putting a date on a book is a save, which drops the tag and puts this very question back
+    // Renders live while a book awaits a future date, since cache entries never expire and no event fires that day
     /**
      * @return string[]|null
      */
@@ -95,7 +95,7 @@ class BookBlockCacheTagProvider implements BlockCacheTagProviderInterface, Reset
             : [BookBlockCacheInvalidator::CACHE_TAG_CATALOG];
     }
 
-    // The books holding a document to print move on two dates: the book's own, and each document's day (see BookPrintable::$publishedOn), which a series of colouring pages coming out one a week always has ahead
+    // Printable document blocks move on both book and document dates
     /**
      * @return string[]|null
      */
@@ -125,7 +125,7 @@ class BookBlockCacheTagProvider implements BlockCacheTagProviderInterface, Reset
             : [BookBlockCacheInvalidator::CACHE_TAG_CATALOG];
     }
 
-    // A listing drawing its rows at random is rendered live too: a cached entry would freeze one single draw until the catalog itself changed, which is the very thing the option asks not to happen (the same veto ShopBlockCacheTagProvider applies to a shop listing)
+    // Random listings render live so the draw is not frozen in cache
     private function random(Block $block): bool
     {
         return true === ($block->getData()['random'] ?? false);

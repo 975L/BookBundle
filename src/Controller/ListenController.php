@@ -23,7 +23,7 @@ use Symfony\Component\HttpFoundation\Response;
 use Symfony\Component\HttpKernel\Exception\GoneHttpException;
 use Symfony\Component\Routing\Attribute\Route;
 
-// The books that can be listened to, and each one played: its recording, and its pages turning along it when the book carries their timecodes (see Book::getCues()). Same as SerieController: the index and the page share one first segment, a ConfigBundle entry left empty by default - a site turns the listening pages on by naming them (see BookRoutePrefix)
+// Listening pages for books with audio and optional timecoded pages, their route segment empty by default until a site names it
 class ListenController extends AbstractController
 {
     public function __construct(
@@ -99,7 +99,7 @@ class ListenController extends AbstractController
             throw new GoneHttpException();
         }
 
-        // A book still to come keeps this page to itself, where one a newer version replaces goes on answering as its own page does. And what the page will play, not what is filed as audio: a recording whose type is not "audio/*" would leave the player empty
+        // An upcoming book keeps this page, and only audio/* files are played so the player is never empty
         if ($book->isHidden() || ($book->getSerie()?->isHidden() ?? false) || $book->isToBePublished() || [] === BookSectionsExtension::audioMedias($book)) {
             throw $this->createNotFoundException();
         }

@@ -18,7 +18,7 @@ use Doctrine\DBAL\Types\Types;
 use Doctrine\ORM\Mapping as ORM;
 use Symfony\Component\Validator\Constraints as Assert;
 
-// An edition a book comes out under - paper, digital, audio - each with its ISBN and its release date. These were three "isbn_*" columns on the book itself, which said nothing of when each came out and could hold no fourth: an edition is a row now, its name a value the site can redeclare (see c975L\BookBundle\Contract\BookCustomizationProviderInterface), the same gesture as BookLink for the shops. An edition is not a version of the text: a rewritten, revised or newly illustrated book comes out in all those editions too, and is therefore a book apart (see Book::$newerVersion)
+// A format such as paper, digital or audio with its ISBN and date, not a text version which is a separate book
 #[ORM\Entity]
 #[ORM\Table(name: 'book_edition')]
 class BookEdition implements \Stringable
@@ -72,7 +72,7 @@ class BookEdition implements \Stringable
     #[ORM\Column(type: Types::JSON, options: ['default' => '[]'])]
     private array $channels = [];
 
-    // An edition no longer sold, the publisher printing or producing it no more - what the ONIX feed tells the stores, which keep the record without selling it, the shop sets its files aside and Apple Books takes it off sale
+    // An edition no longer sold, which the ONIX feed tells stores, the shop setting its files aside and Apple Books removing it from sale
     #[ORM\Column(options: ['default' => false])]
     private bool $outOfPrint = false;
 

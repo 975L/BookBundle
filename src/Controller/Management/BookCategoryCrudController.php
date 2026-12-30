@@ -54,7 +54,7 @@ class BookCategoryCrudController extends AbstractCrudController
 
     use TrashableCrudTrait;
 
-    // The two actions of the trash are posted by their row button, their token travelling in the url it posts to (see trashActionUrl()) - a confirmation modal only holds a click back, never a request forged elsewhere
+    // Trash actions are posted with their token in the url, since a confirmation modal does not stop forged requests
     public const string RESTORE_CSRF_TOKEN = 'book_category_restore';
     public const string DELETE_PERMANENTLY_CSRF_TOKEN = 'book_category_delete_permanently';
     public const string DUPLICATE_CSRF_TOKEN = 'book_category_duplicate';
@@ -93,7 +93,7 @@ class BookCategoryCrudController extends AbstractCrudController
     // A declaration of fields, one line per field: its length says how much the screen shows, not how much the method decides
     public function configureFields(string $pageName): iterable
     {
-        // The very same edit screen, opened on another language: what that language says of this row, and nothing else. A number, a slug, an ISBN, a date and a sales link are the same in every language and are written on the screen the row was written on (see ContentLocaleScreen)
+        // Same edit screen in another language, showing only translatable text, not numbers, slugs, ISBNs, dates or links
         $contentLocale = Crud::PAGE_EDIT === $pageName ? $this->contentLocale() : null;
         if (null !== $contentLocale) {
             return $this->translationFields($contentLocale);
@@ -118,7 +118,7 @@ class BookCategoryCrudController extends AbstractCrudController
                 ->hideOnIndex()
                 ->setLabel(t('label.slug', [], 'book'))
                 ->setTargetFieldName('title'),
-            // TrixEditorType rather than EasyAdmin's own TextEditorField: its widget is where the rephrase button is wired, EasyAdmin's own rendering through a different form block. Above the code, which is the order the guided project walks the screen in: a subject is written out before it is filed under a trade nomenclature, and the serie's screen reads the same way
+            // TrixEditorType because the rephrase button is wired into its widget, placed above the code to match the guided project order
             TextareaField::new('summary')
                 ->hideOnIndex()
                 ->setLabel(t('label.summary', [], 'book'))
@@ -175,7 +175,7 @@ class BookCategoryCrudController extends AbstractCrudController
         ;
     }
 
-    // Saves a new order for the categories, as the drag and drop asks (see category_crud_index.html.twig and UiBundle's assets/js/ea-index-sort.js). The ids received are read back from database rather than taken on trust
+    // Saves the dragged category order, the received ids being read back from the database rather than trusted
     #[AdminRoute(path: '/reorder', options: ['methods' => ['POST']])]
     public function reorder(Request $request, EntityManagerInterface $entityManager): JsonResponse
     {

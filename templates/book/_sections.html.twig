@@ -1,4 +1,4 @@
-{# A book's sections, in the order and the words the site gives them (see book_sections()): held in the cache by book/display.html.twig, so nothing here may print anything of one visitor. A grid of their own rather than the column having it: the player below rests against the bottom of the screen, which position: sticky only does for a child of a box taller than itself - a grid item's own area is exactly its size, and the player would stop sticking #}
+{# Cached sections so nothing per visitor, in their own grid so the sticky player keeps working #}
 <div class="book-page__grid">
 {% for section in sections %}
     {% if components[section.key] is defined %}

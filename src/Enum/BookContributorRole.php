@@ -10,7 +10,7 @@
 
 namespace c975L\BookBundle\Enum;
 
-// The parts someone takes in a book beyond signing or drawing it, used as the default vocabulary when no site declares its own (see c975L\BookBundle\Contract\BookCustomizationProviderInterface). A role is stored as a plain string on c975L\BookBundle\Entity\BookContributor, so a catalog crediting a colourist, a letterer or a preface writer names it without the bundle having to know it. Neither author nor illustrator: those two are the book's own columns, inherited from its serie when it names none (see Book::getEffectiveAuthor()), and a list offering them beside the fields holding them would have an editor credit the same person twice
+// Default contributor roles, stored as plain strings so sites can add any, excluding author and illustrator which are book columns
 enum BookContributorRole: string
 {
     case Narrator = 'narrator';

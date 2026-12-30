@@ -274,7 +274,7 @@ class StripImportCommand extends Command
         return $strip;
     }
 
-    // The comma-separated column of the source table, resolved against the serie's own people and creating whoever it does not yet hold - the former site named its characters as text, this one points at them
+    // Resolves the old comma-separated names against the serie's characters, creating any missing one
     private function fillCharacters(Strip $strip, Serie $serie, string $characters, bool $dryRun): void
     {
         $slugger = new AsciiSlugger();

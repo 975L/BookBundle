@@ -10,8 +10,7 @@
 
 namespace c975L\BookBundle\Enum;
 
-// What a book's files are, used as the default vocabulary when no site declares its own (see c975L\BookBundle\Contract\BookCustomizationProviderInterface). A kind is stored as a plain string on c975L\BookBundle\Entity\Media, so a site holding a file this bundle never heard of names it without the bundle having to know it - the same move the editions and the platforms made
-// These words are the bundle's own reserved ones all the same: it already sets three of them itself (see Book::addCover() and its siblings) and reads the others to decide what a page prints, so a site renaming them renames what its own pages find
+// Default media kinds stored as strings, reserved since the bundle sets and reads them, so renaming them affects its pages
 enum BookMediaKind: string
 {
     // The image standing for the book wherever it is named - its page, its card, a rail listing it, the social card a shared link is drawn with. A book has one image to introduce itself, not two

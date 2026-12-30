@@ -78,7 +78,7 @@ class Serie implements HasBlocksInterface, TrashableInterface, \Stringable, Tran
     #[ORM\ManyToOne(targetEntity: Contributor::class, inversedBy: 'illustratedSeries')]
     private ?Contributor $illustrator = null;
 
-    // The id breaks the ties on every collection below: a position is typed in the back-office and a date is shared by two rows, so nothing here is unique on its own and the database was free to order the rows sharing one as it liked
+    // The id breaks ties since typed positions and shared dates are not unique and the database order would be arbitrary
     #[ORM\ManyToMany(targetEntity: Block::class, cascade: ['persist', 'remove'])]
     #[ORM\JoinTable(name: 'book_serie_block')]
     #[ORM\OrderBy(['position' => \SortDirection::Ascending, 'id' => \SortDirection::Ascending])]
@@ -117,7 +117,7 @@ class Serie implements HasBlocksInterface, TrashableInterface, \Stringable, Tran
         return (string) $this->title;
     }
 
-    // What this row says in the language being rendered, laid over the texts below and stored nowhere on the row: unmapped on purpose, Doctrine computing its changeset from the mapped properties and never from these getters, so a screen rendered in English cannot write English over the text the row was written in (see BookTranslator, the only thing that sets it)
+    // Translation laid over the texts below, unmapped so rendering another language never writes over the original
     /** @var array<string, string|null>|null */
     private ?array $translated = null;
 
@@ -230,7 +230,7 @@ class Serie implements HasBlocksInterface, TrashableInterface, \Stringable, Tran
         return $this->books;
     }
 
-    // What its page lists, in the collection's order: neither in the trash, set aside, nor replaced by a newer version - read here rather than by a join filtering the collection, which would leave it holding part of its rows for the rest of the request
+    // The page's list in collection order, without trashed, hidden or replaced books, filtered here to leave the collection whole
     /** @return list<Book> */
     public function getShownBooks(): array
     {
@@ -296,11 +296,8 @@ class Serie implements HasBlocksInterface, TrashableInterface, \Stringable, Tran
         return null;
     }
 
-    /**
-     * Who peoples the serie, parted into the rows its page presents - one row named by nothing where a serie tells them all apart the same way, several where it says "heroes" and "villains" of the same books.
-     *
-     * @return array<string, list<Character>>
-     */
+    // The serie's characters split into the rows its page presents, a single unnamed row when not grouped
+    /** @return array<string, list<Character>> */
     public function getCharacterGroups(): array
     {
         $groups = [];
@@ -344,7 +341,7 @@ class Serie implements HasBlocksInterface, TrashableInterface, \Stringable, Tran
         return $this->strips;
     }
 
-    // Which of the two indexes this serie answers to, they share none: what it declares, and what it holds when it declares nothing (see SerieKind). The same rule SerieRepository::findWithStrips() writes in DQL, said once here for the pages reading a serie in hand - the breadcrumb above all, which would otherwise send a visitor back to an index this serie is not on
+    // Which index the serie belongs to, from its declared kind or its contents, same rule as findWithStrips()
     public function isStripSerie(): bool
     {
         if (null !== $this->kind) {
@@ -375,13 +372,13 @@ class Serie implements HasBlocksInterface, TrashableInterface, \Stringable, Tran
         return $this;
     }
 
-    // Whether any book or strip still names this serie - what refuses it the trash, a serie being removed once it is empty and not before (see SerieCrudController::deleteEntity()). Counts the rows already in the trash too: they name it just as much, and are what the foreign key would trip on the day the serie is removed for good
+    // Whether any book or strip, trashed included, names the serie, which blocks trashing since the foreign key would trip
     public function holdsContent(): bool
     {
         return !$this->books->isEmpty() || !$this->strips->isEmpty();
     }
 
-    // What the site still shows of the serie, which is what setting it aside would leave pointing at a page answering 404 (see SerieCrudController::updateEntity). A book or a planche already hidden, or in the trash, is off the site too and holds nothing back - where holdsContent() above counts them all, the foreign key of the trash caring nothing for whether a row is shown
+    // Visible content that hiding the serie would leave on 404 pages, unlike holdsContent() hidden or trashed rows not counting
     public function holdsVisibleContent(): bool
     {
         foreach ($this->books as $book) {
@@ -434,11 +431,8 @@ class Serie implements HasBlocksInterface, TrashableInterface, \Stringable, Tran
         return $this->removeMedia($media);
     }
 
-    /**
-     * The picture the page opens on, behind its title - the same "background" a book carries (see BookMediaKind), a serie being presented the same way.
-     *
-     * @return Collection<int, SerieMedia>
-     */
+    // The picture the page opens on, behind its title - the same "background" a book carries (see BookMediaKind), a serie being presented the same way.
+    /** @return Collection<int, SerieMedia> */
     public function getBackgrounds(): Collection
     {
         return $this->medias->filter(fn (SerieMedia $m) => 'background' === $m->getKind());
@@ -487,14 +481,14 @@ class Serie implements HasBlocksInterface, TrashableInterface, \Stringable, Tran
         return null;
     }
 
-    // Lays what a language says over the texts this row was written with, for the render being built and no longer than that - only BookTranslator calls it, and only on the front, a form screen having to go on reading the row
+    // Lays a translation over the original texts for one front render only, form screens having to keep the row's text
     /** @param array<string, string|null> $values field => value */
     public function setTranslated(array $values): void
     {
         $this->translated = $values;
     }
 
-    // The text the row itself carries, whatever language is being rendered - what a language screen offers as the thing to translate, and what tells an untouched field from a written one (see BookTranslator)
+    // The row's own text whatever the rendered language, offered for translation and used to detect untouched fields
     public function getUntranslated(string $field): ?string
     {
         return match ($field) {

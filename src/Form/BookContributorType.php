@@ -21,7 +21,7 @@ use Symfony\Component\Form\Extension\Core\Type\HiddenType;
 use Symfony\Component\Form\FormBuilderInterface;
 use Symfony\Component\OptionsResolver\OptionsResolver;
 
-// One credit written on the book's screen: who, and what part they took. Author and illustrator are not offered here - each has a field of its own above, being the two a book takes from its serie (see BookCrudController)
+// One credit on the book screen, person and role, author and illustrator having their own fields
 class BookContributorType extends AbstractType
 {
     public function __construct(

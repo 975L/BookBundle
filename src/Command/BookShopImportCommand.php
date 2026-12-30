@@ -30,7 +30,7 @@ use Symfony\Component\Console\Style\SymfonyStyle;
 use Symfony\Component\String\Slugger\AsciiSlugger;
 use Vich\UploaderBundle\FileAbstraction\ReplacingFile;
 
-// The one-shot step of the release where the catalog became the home of the files sold: every file the shop holds is copied into the edition it belongs to, with its price, and the shop's rows are stamped with the keys the catalog writes them under from then on - without that, the first save would create every item anew. A product is matched to a book by its slug, then by its title; an item to a kind of file by its slug and its extension, "version originale" sending it to the book's earlier version. What cannot be matched is listed and left alone
+// One-shot migration moving shop files and prices into catalog editions, matching by slug or title and listing what cannot match
 #[AsCommand(
     name: 'c975l:book:shop:import',
     description: 'Copies the files the shop sells into the editions of the catalog, once'
@@ -73,7 +73,7 @@ class BookShopImportCommand extends Command
         $productKeys = [];
         // The slots filled by this very run, which a dry run never writes and would otherwise see empty again
         $taken = [];
-        // The items not imported yet, of the product asked for if any - then the original versions last, and an EPUB read aloud before a plain one: a book sold illustrated keeps its illustrated files, one sold read aloud its read-aloud EPUB - which holds the text too - the other then finding the slot taken
+        // Items not yet imported, original versions last and read-aloud EPUB after plain, so preferred files take their slots first
         $items = array_filter($this->writer->itemsWithFile(), static fn (CatalogProductItem $item): bool => null === $item->key && (null === $product || $product === $item->productSlug));
         usort($items, fn (CatalogProductItem $a, CatalogProductItem $b): int => [self::isEarlierVersion($a), !$this->isReadAloud($a->filePath)] <=> [self::isEarlierVersion($b), !$this->isReadAloud($b->filePath)]);
         foreach ($items as $item) {

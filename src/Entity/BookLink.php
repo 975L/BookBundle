@@ -14,7 +14,7 @@ use c975L\BookBundle\Contract\PlatformLinkInterface;
 use Doctrine\ORM\Mapping as ORM;
 use Symfony\Component\Validator\Constraints as Assert;
 
-// Where a book is read, listened to or watched, one row per platform holding its address. Used to be four "epub_*" columns on the book itself, which is what made adding a store a migration on every site - the platform is now a value (see c975L\BookBundle\Enum\BookLinkKind) and no longer a column
+// Where a book is read, listened to or watched, one row per platform address, the platform being a value rather than a column
 #[ORM\Entity]
 #[ORM\Table(name: 'book_link')]
 class BookLink implements PlatformLinkInterface, \Stringable
@@ -28,7 +28,7 @@ class BookLink implements PlatformLinkInterface, \Stringable
     #[ORM\JoinColumn(nullable: false, onDelete: 'CASCADE')]
     private ?Book $book = null;
 
-    // The platform, stored as the site's own word rather than as a case of an enum the bundle would have to know (see c975L\BookBundle\Contract\BookCustomizationProviderInterface). What it is called, the card it prints in and its icon are read from that vocabulary (see BookCustomizationRegistry)
+    // The platform stored as the site's own word, its name, card and icon read from that vocabulary (BookCustomizationRegistry)
     #[ORM\Column(length: 30)]
     #[Assert\Length(max: 30)]
     #[Assert\NotBlank]

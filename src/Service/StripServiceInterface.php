@@ -45,39 +45,22 @@ interface StripServiceInterface
      */
     public function findAllByCharacter(string $character): array;
 
-    /**
-     * The planches of one serie, 24 per page: a serie's own page lists them whole, in the order it tells them, rather than showing a handful (see serie/display.html.twig, which grows the list as the visitor scrolls).
-     *
-     * @return Pagination<Strip>
-     */
+    // Planches of one serie, 24 per page in the serie's own order, the list growing on scroll
+    /** @return Pagination<Strip> */
     public function findAllBySeriePaginated(Serie $serie, InputBag $query, ?string $character = null): Pagination;
 
-    /**
-     * The strips surrounding $strip within its own serie, for the reader's prev/next links.
-     *
-     * @return array{previous: ?Strip, next: ?Strip} null on either side at the ends of the serie
-     */
-    /**
-     * Returns the planche carrying that slug, null when none does.
-     */
+    // Returns the planche carrying that slug, null when none does.
     public function findOneBySlug(string $slug): ?Strip;
 
-    /**
-     * Returns the planche a number leads to, null when none does.
-     */
+    // Returns the planche a number leads to, null when none does.
     public function findOneByNumber(int $number): ?Strip;
 
-    /**
-     * Returns the one planche whose slug opens on that prefix, null when too short to tell or shared by two.
-     */
+    // Returns the one planche whose slug opens on that prefix, null when too short to tell or shared by two.
     public function findOneBySlugPrefix(string $prefix): ?Strip;
 
     public function findPreviousNext(Strip $strip): array;
 
-    /**
-     * Matches published strips on their title, their characters and their summary - within one serie when $serieId is given, which is what a serie's own page searches.
-     *
-     * @return Strip[] empty for an empty search
-     */
+    // Matches published strips on their title, their characters and their summary - within one serie when $serieId is given, which is what a serie's own page searches.
+    /** @return Strip[] empty for an empty search */
     public function search(string $query, ?int $serieId = null): array;
 }

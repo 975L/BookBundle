@@ -34,8 +34,7 @@ use Symfony\Component\HttpFoundation\Request;
 
 use function Symfony\Component\Translation\t;
 
-// A screen of their own and not a row inside their serie's: a character carries a face, a presentation and a slug the urls are built on, which is more than a form nested in another can hold - and it is what gives each of them an address the page's pencil can lead to (see BookEditUrlExtension::characterEditUrl())
-// No TrashableCrudTrait: a character is deleted outright, its planches simply losing the link - so there is nothing to restore, and the serie's own export carries them (see SerieExportProvider::exportSerieData())
+// Characters have their own screen for face, presentation, slug and pencil target, and are deleted outright, not trashed
 class CharacterCrudController extends AbstractCrudController
 {
     use ContentLocaleCrudTrait;
@@ -71,6 +70,12 @@ class CharacterCrudController extends AbstractCrudController
         // EasyAdmin's own Edit and Delete as icons on the list, their label kept as the title
         EasyAdminActionHelper::iconOnlyDefaults($actions, $this->translator());
 
+        // The list too, the entity permission hiding its rows alone
+        $role = $this->configService->get('site-role-editor');
+        foreach ([Action::INDEX, Action::NEW, Action::EDIT, Action::DELETE, 'translate'] as $actionName) {
+            $actions->setPermission($actionName, $role);
+        }
+
         return $actions
             ->add(Crud::PAGE_INDEX, $this->translateAction())
             ->reorder(Crud::PAGE_INDEX, [Action::EDIT, 'translate', Action::DELETE])
@@ -81,7 +86,7 @@ class CharacterCrudController extends AbstractCrudController
 
     public function configureFields(string $pageName): iterable
     {
-        // The very same edit screen, opened on another language: what that language says of this row, and nothing else. A number, a slug, an ISBN, a date and a sales link are the same in every language and are written on the screen the row was written on (see ContentLocaleScreen)
+        // Same edit screen in another language, showing only translatable text, not numbers, slugs, ISBNs, dates or links
         $contentLocale = Crud::PAGE_EDIT === $pageName ? $this->contentLocale() : null;
         if (null !== $contentLocale) {
             return $this->translationFields($contentLocale);
@@ -127,7 +132,7 @@ class CharacterCrudController extends AbstractCrudController
         ];
     }
 
-    // Saves a new order for the characters of one serie, as the drag and drop asks (see character_crud_index.html.twig and UiBundle's assets/js/ea-index-sort.js). The ids received are read back from database, and one belonging to another serie is refused outright
+    // Saves the dragged order of one serie's characters, reading ids from the database and refusing another serie's
     #[AdminRoute(path: '/reorder', options: ['methods' => ['POST']])]
     public function reorder(Request $request, EntityManagerInterface $entityManager): JsonResponse
     {

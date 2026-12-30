@@ -59,7 +59,7 @@ class TrashableCrudDeleteTest extends TestCase
         $this->stripController($trashManager)->deleteEntity($this->createStub(EntityManagerInterface::class), $strip);
     }
 
-    // Deleting a row already in the trash, which is what the batch action of the trash does, removes it for good through the same path as its row button - the message for the whole selection is TrashBatchDeleteTrait's, said once rather than per row
+    // Batch delete in the trash removes rows like the row button, with one message for the whole selection
     public function testDeletingATrashedRowRemovesItForGood(): void
     {
         $strip = new Strip()->setIsDeleted(true);

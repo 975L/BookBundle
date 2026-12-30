@@ -7,8 +7,7 @@
  */
 import { Controller } from "@hotwired/stimulus";
 
-// Reads an illustrated album page by page along its recording: the voice turns the pages, and turning one by hand moves the playhead to that page's cue.
-// Talks to UiBundle's slider only through its public surface - its dots to turn a page, its "slider:changed" event to learn one was turned - so the two stay independent.
+// Plays an album with its recording, syncing pages and playhead through the slider's public dots and events
 export default class extends Controller {
     static values = { cues: Array, cuesUrl: String, autoAdvance: Boolean, pageSoundUrl: String };
 
@@ -111,7 +110,7 @@ export default class extends Controller {
         this.pageSound.play().catch(() => {});
     }
 
-    // A page turned by hand moves the recording to that page's cue, so the voice never reads a page that is no longer shown. The page the voice has just turned comes back here too, already current: nothing to seek
+    // Manual page turns seek the recording, the voice's own turns being ignored as already current
     followReader(event) {
         const page = Number(event.detail?.page);
         const cue = this.cues.find((entry) => entry.page === page);

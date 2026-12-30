@@ -96,7 +96,7 @@ class StripImportProvider implements ImportProviderInterface
         $this->fillStripCharacters($strip, $item);
     }
 
-    // Who speaks, matched by slug against the serie's own people - and written as a bare character where the serie carries no such slug, so an archive from a site that never presented its characters comes in whole rather than losing who spoke in it. The name is the slug until an editor types a better one
+    // Matches speakers by slug, creating a bare character named by the slug when the serie lacks it, so none are lost
     private function fillStripCharacters(Strip $strip, array $item): void
     {
         foreach ($strip->getCharacters() as $character) {
@@ -163,7 +163,7 @@ class StripImportProvider implements ImportProviderInterface
             ->setHidden($item['hidden'] ?? false);
     }
 
-    // Existing Blocks have no natural key to match the imported ones against, so the whole collection is replaced - BlockRemovalListener removes the orphaned rows (and their Medias) on flush, same as PageImportProvider
+    // Blocks have no natural key, so the collection is replaced, BlockRemovalListener removing orphans on flush
     private function replaceBlocks(Strip $strip, array $blocksData, ?string $filesDir): void
     {
         foreach ($strip->getBlocks()->toArray() as $existingBlock) {

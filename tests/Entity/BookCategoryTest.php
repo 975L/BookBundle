@@ -17,7 +17,7 @@ use PHPUnit\Framework\TestCase;
 
 class BookCategoryTest extends TestCase
 {
-    // The owning side of the relation is the book, which is the screen a category is picked on: adding from either end has to leave both holding the other, or a category loaded in memory lists nothing of what was just filed under it
+    // Adding from either side must update both, or a loaded category lists nothing
     public function testFilingABookUnderACategoryIsReadFromBothEnds(): void
     {
         $category = new BookCategory();

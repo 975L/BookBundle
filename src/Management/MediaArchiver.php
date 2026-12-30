@@ -21,10 +21,10 @@ use Doctrine\ORM\EntityManagerInterface;
 use Symfony\Component\DependencyInjection\Attribute\Autowire;
 use Symfony\Component\Filesystem\Filesystem;
 
-// What the export and import providers of this bundle do alike with a file: the subclasses of Media carry the same columns and the same stored name, whether they hang off a serie, a book, one of its versions or a strip. The name is this hierarchy's own natural key - unique across the table, and the very path the file is served under - so an archive puts its files straight back where they were rather than re-uploading them: a catalog carried to another site answers at the same urls, and an import re-encodes nothing
+// Shared media file handling, the stored name being the unique natural key so imports restore the same URLs without re-encoding
 class MediaArchiver
 {
-    // The siblings UiBundle's VichImageResizeListener cuts beside a multi-size image, which only an upload produces: an archive not carrying them would bring the pages back without their zoom, and nothing short of a new upload could make them again
+    // Highres siblings produced only by upload, carried in the archive so zoom survives the import
     private const array DERIVATIVE_SUFFIXES = ['-highres', '-thumb'];
 
     private readonly Filesystem $filesystem;
@@ -37,7 +37,7 @@ class MediaArchiver
         $this->filesystem = new Filesystem();
     }
 
-    // Serializes one media and registers its physical file for the zip archive (&$files: archive-relative path => disk path). Returns null for a media whose file has left the disk, the caller dropping it rather than exporting a broken reference - a media standing for a YouTube url holds no file at all and travels all the same, that url being everything it is, or all that is left of a video whose file is gone
+    // Serializes a media and its file for the zip, null if the file is missing, URL-only videos still travelling
     public function export(Media $media, array &$files): ?array
     {
         $name = $media->getName();
@@ -75,9 +75,8 @@ class MediaArchiver
         return $data;
     }
 
+    // Writes exported medias by file name, updating in place so existing files keep their row, and detaching absent ones
     /**
-     * Writes the exported medias over an owner's collection, each row matched by the name its file is served under - what the archive no longer holds is detached, the rest is written over rather than dropped and built anew, so a file already on disk under that name keeps its row and its id.
-     *
      * @template T of Media
      *
      * @param Collection<int, T> $medias  the owner's own collection, read to match and left to the callbacks to mutate
@@ -127,11 +126,8 @@ class MediaArchiver
         return $written;
     }
 
-    /**
-     * Copies every archived file back under the very name its media is served at, after the flush that made the rows real - nothing is done for an entry the archive doesn't hold, which is what a YouTube media and an archive predating the files both get.
-     *
-     * @param list<array{0: Media, 1: array}> $written
-     */
+    // Restores archived files under their served names after flush, skipping entries the archive lacks
+    /** @param list<array{0: Media, 1: array}> $written */
     public function restoreFiles(array $written, ?string $filesDir): void
     {
         if (null === $filesDir) {
@@ -193,7 +189,7 @@ class MediaArchiver
         }
     }
 
-    // Registers one physical file for the zip archive and returns the reference the metadata carries, null for a file that has since left the disk so an archive never points at bytes it doesn't hold. The random prefix keeps the same-named files of two medias apart, an archive laying every file of every kind in one flat directory
+    // Registers a file for the zip and returns its archive name, prefixed against homonyms, or null when it has left the disk
     private function registerFile(Media $media, string $name, array &$files): ?string
     {
         $path = $this->path($media, $name);
@@ -227,7 +223,7 @@ class MediaArchiver
         return $this->projectDir . '/' . (PrivateDirectory::resolve($media) ?? 'public') . '/' . $name;
     }
 
-    // Whether a name out of an archive is one this bundle would write: it is only honoured under this bundle's own media directory, only as a plain relative name - a "../" or an absolute path would have an import lay files anywhere the process can write, and a null byte would have PHP stop reading the name where C does - and only with an extension an upload takes: a ".php" or an ".html" laid under public/ would be run or served from the site's own origin
+    // Accepts only a plain relative name under this bundle's media directory with an uploadable extension, so an archive can write nothing else
     private function isSafeName(string $name): bool
     {
         return str_starts_with($name, Media::MEDIA_DIRECTORY . '/')

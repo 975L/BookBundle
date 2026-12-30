@@ -15,7 +15,7 @@
                 {% endif %}
             </strong>
         </p>
-        {# The serie's author and illustrator stand for a book naming none of its own - the same reading BookSnippetBuilder gives the structured data, so the page and the snippet never name two different people. Their name leads to their own page now that they have one, not to their site off ours: that address is printed there, beside everything else they signed. Null when this site doesn't serve the family, the name then reading as plain text (see BookRoutePrefix) #}
+        {# Author and illustrator fall back to the serie's, as in structured data, linking to their page when served #}
         {% if book.effectiveAuthor %}
             <p>
                 {{ 'label.author'|trans({}, 'book', book_ui_locale(book.language)) }} :
@@ -38,7 +38,7 @@
                 {% endif %}
             </p>
         {% endif %}
-        {# Everyone else the book credits, one line per row in the order the back office lays them: the part they took is said in the site's own vocabulary, whose label only that vocabulary knows (see BookCustomizationProviderInterface::getContributorRoles()) #}
+        {# Other contributors with roles in the site's vocabulary, in back office order #}
         {% for credit in book.contributors %}
             {% if credit.contributor %}
                 <p>
@@ -57,7 +57,7 @@
         {% if book.age %}
             <p>{{ 'label.age'|trans({}, 'book', book_ui_locale(book.language)) }} : <strong>{{ book.age }}</strong></p>
         {% endif %}
-        {# The serie on one line and no longer in a card of its own: its cover and its summary spoke of another work. The hero names it, the informations lead to it - the path being null on a site serving books but no series (see BookUrlExtension), where the name stays written but is clickable nowhere #}
+        {# Serie on one line, clickable only when the site serves series pages #}
         {% if book.serie %}
             {% set seriePath = serie_path(book.serie) %}
             <p>
@@ -69,7 +69,7 @@
                 {% endif %}
             </p>
         {% endif %}
-        {# What the book is about, on the line following what it belongs to - the path being null on a site giving its categories no page of their own, where the names stay written but are clickable nowhere (see BookUrlExtension). Only the ones the site shows: a category set aside answers 404 #}
+        {# Visible categories, linked only when category pages exist, hidden ones answering 404 #}
         {% set categories = book.shownCategories %}
         {% if categories|length %}
             <p>
@@ -81,7 +81,7 @@
                 {% endfor %}
             </p>
         {% endif %}
-        {# The other languages and the other versions of the same text: they read in the book's informations rather than in the hero, where three buttons already say what a reader came for. Each language named in the page's language, each version by the title its publisher gave it: the bundle translates neither (see BookTranslationExtension and BookVersionExtension) #}
+        {# Other languages and versions listed in the informations, named by their own titles #}
         {% set others = [] %}
         {% for translation in book_translations(book) %}
             {% set path = book_path('book_display', {'slug': translation.slug}) %}
@@ -104,7 +104,7 @@
                 {% for version in versions %}<a href="{{ version.url }}">{{ version.label }}</a>{% if not loop.last %}, {% endif %}{% endfor %}
             </p>
         {% endif %}
-        {# One line per edition: its name, its ISBN, and what it is physically - the date is the book's and reads above. An edition holding neither ISBN, format nor pagination has nothing to say and drops out here #}
+        {# One line per edition, those with no ISBN, format or pagination left out #}
         {% set editions = book.editions|filter(edition => edition.isbn or edition.format or edition.pages) %}
         {% if editions|length %}
             <h3>{{ 'label.editions'|trans({}, 'book', book_ui_locale(book.language)) }}</h3>

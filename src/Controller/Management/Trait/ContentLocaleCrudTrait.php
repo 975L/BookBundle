@@ -36,7 +36,7 @@ use Symfony\Contracts\Translation\TranslatorInterface;
 
 use function Symfony\Component\Translation\t;
 
-// The same edit screen opened on another language, written once for the seven screens holding prose - which texts it carries is BookTranslator::fields(), each one unmapped so it never overwrites the text the row was written in
+// Translation edit screen shared by seven screens, translated fields unmapped so they never overwrite the original
 trait ContentLocaleCrudTrait
 {
     // Subscribed rather than injected, so the seven screens using this trait do not each carry its collaborators in their constructor - EasyAdmin already subscribes the admin context
@@ -117,7 +117,7 @@ trait ContentLocaleCrudTrait
         ];
 
         foreach ($this->bookTranslator()->fields($row) as $field) {
-            // A title or a name is a line, and the one a listing, a card and a <title> read; everything else is prose - a person's presentation included, which is the only text they carry (see BookTranslator::LINE_FIELDS)
+            // Titles and names are single lines, everything else is prose, including a person's presentation
             $fields[] = \in_array($field, BookTranslator::LINE_FIELDS, true)
                 ? TextField::new($field)
                     ->setLabel(t('label.' . $field, [], 'book'))
@@ -136,7 +136,7 @@ trait ContentLocaleCrudTrait
         return $fields;
     }
 
-    // Opens the first language screen straight from the list, the way SiteBundle's pages and ShopBundle's products are translated - the tabs above a row already opened are the only other way in, and a translation screen nobody finds translates nothing. Born icon-only, as every row action of the catalog, so no screen has to dress it again
+    // Opens the first language screen from the list, an icon-only row action so translation is easy to find
     private function translateAction(): Action
     {
         $action = $this->contentLocaleScreen()

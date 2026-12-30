@@ -45,7 +45,7 @@ class BookVideoNoCookieListenerTest extends TestCase
         $this->assertSame('https://www.youtube.com/watch?v=PbSR03g31vk', $video->getYoutubeUrl());
     }
 
-    // Une vidéo téléversée ne porte aucune adresse : rien à réécrire, et surtout rien à écrire
+    // An uploaded video has no address, so there is nothing to rewrite or write
     public function testAnUploadedVideoIsLeftAlone(): void
     {
         $video = new BookVideo()->setName('trailer.mp4');

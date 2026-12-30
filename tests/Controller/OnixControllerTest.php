@@ -20,7 +20,7 @@ use PHPUnit\Framework\TestCase;
 use Symfony\Component\HttpFoundation\Request;
 use Symfony\Component\HttpKernel\Exception\NotFoundHttpException;
 
-// The feed is served as XML, cached an hour, in the name of the publisher the settings give - the site's name for want of one - announcing the new versions waiting for their day, whose cover it serves until then
+// Feed served as XML, cached an hour, under the publisher name or else site name, with upcoming covers
 class OnixControllerTest extends TestCase
 {
     /** @var array{books?: list<Book>, sender?: string, baseUrl?: string} what the builder was handed */

@@ -12,8 +12,7 @@ namespace c975L\BookBundle\Tests\Assets;
 
 use PHPUnit\Framework\TestCase;
 
-// The scaffolded book.css is a hand-maintained copy of the token defaults, so it drifts on its own
-// Only this bundle's own tokens are asserted: the colors it reads from UiBundle are the site's palette, admin-editable and deliberately absent from both, and the summary of anchors standing beside a book page is UiBundle's --toc-*, offered by that bundle's own themes/ui.css
+// Checks only the bundle's own tokens in the hand-copied book.css, not UiBundle's palette or --toc-*
 class ScaffoldThemeTest extends TestCase
 {
     // A. Every token the bundle declares is offered, so the file stays the single place to look
@@ -68,11 +67,8 @@ class ScaffoldThemeTest extends TestCase
         ));
     }
 
-    /**
-     * Every "--book-" token this bundle's own sass reads, whatever the rule reading it.
-     *
-     * @return array<string, true>
-     */
+    // Every "--book-" token this bundle's own sass reads, whatever the rule reading it.
+    /** @return array<string, true> */
     private function tokensReadFromSass(): array
     {
         $root = \dirname(__DIR__, 2) . '/sass';
@@ -95,11 +91,8 @@ class ScaffoldThemeTest extends TestCase
         return $tokens;
     }
 
-    /**
-     * Declarations of the compiled :root - the defaults actually served, rather than the sass that produced them.
-     *
-     * @return array<string, string>
-     */
+    // Declarations of the compiled :root - the defaults actually served, rather than the sass that produced them.
+    /** @return array<string, string> */
     private function compiledRoot(): array
     {
         $path = \dirname(__DIR__, 2) . '/public/css/styles.css';
@@ -128,11 +121,8 @@ class ScaffoldThemeTest extends TestCase
         return $this->declarations((string) file_get_contents($path));
     }
 
-    /**
-     * Token => value, whether the line is commented out (the scaffold) or not (the compiled sheet).
-     *
-     * @return array<string, string>
-     */
+    // Token => value, whether the line is commented out (the scaffold) or not (the compiled sheet)
+    /** @return array<string, string> */
     private function declarations(string $css): array
     {
         preg_match_all('/(--[a-z0-9-]+):\s*([^;]+);/', $css, $matches, PREG_SET_ORDER);

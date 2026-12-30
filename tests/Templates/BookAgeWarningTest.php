@@ -12,7 +12,7 @@ namespace c975L\BookBundle\Tests\Templates;
 
 use PHPUnit\Framework\TestCase;
 
-// The sheet hands the fragment the two things only it knows - the age the book declares and the language it is read in - and the fragment decides whether there is anything to say. Nothing renders here, so the call is read where it is written
+// The fragment decides what to show from age and language, checked at the call since nothing renders
 class BookAgeWarningTest extends TestCase
 {
     private const string DISPLAY = __DIR__ . '/../../templates/book/display.html.twig';
@@ -29,7 +29,7 @@ class BookAgeWarningTest extends TestCase
         $this->assertStringContainsString('locale="{{ book.language }}"/>', $this->contents());
     }
 
-    // The sentence and the "has the site written one" question are the fragment's own business - reading the setting here too would be the same guard written in two places, and the shop sheet would then owe the third
+    // The sentence guard stays in the fragment, to avoid writing it twice
     public function testThePageDoesNotReadTheSettingItself(): void
     {
         $this->assertStringNotContainsString("config('site-age-warning')", $this->contents());

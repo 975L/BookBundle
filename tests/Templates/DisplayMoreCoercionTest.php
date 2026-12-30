@@ -12,7 +12,7 @@ namespace c975L\BookBundle\Tests\Templates;
 
 use PHPUnit\Framework\TestCase;
 
-// The three listings are called with three different shapes of the same answer: the blocks interpolate their checkbox as "1"/"", the pages spell out "true"/"false", and any non-empty string is true in Twig - so the value is coerced once at the top of each and never compared to a string, a "false" compared as one reading true and a "1" compared to "true" reading false
+// Listings receive "1", "true" or "false", so the value is coerced once since "false" is truthy in Twig
 class DisplayMoreCoercionTest extends TestCase
 {
     private const array LISTINGS = [

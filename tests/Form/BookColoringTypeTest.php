@@ -23,7 +23,7 @@ use Symfony\Component\Form\FormInterface;
 use Symfony\Component\HttpFoundation\File\UploadedFile;
 use Symfony\Contracts\Translation\TranslatorInterface;
 
-// A drawing asks for its day, its level on a site naming some, and the illustration its crayons are read off, read on the save it is sent with and only when it gives some; a language screen asks for the title alone
+// Drawings ask day, level and source illustration, a language screen only the title
 class BookColoringTypeTest extends TestCase
 {
     /** @var list<string> */

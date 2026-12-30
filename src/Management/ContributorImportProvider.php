@@ -18,7 +18,7 @@ use c975L\ConfigBundle\Management\ImportProviderInterface;
 use c975L\UiBundle\Management\BlockDataImporter;
 use Doctrine\ORM\EntityManagerInterface;
 
-// Imports a "book_contributor" content export (see ContributorExportProvider) - matches by slug, which is what a person answers at, and never by the exported id. A row created on the fly by ContributorResolver, when a book naming someone was imported first, is filled in here rather than doubled: the two match on the same slug
+// Imports "book_contributor" exports by slug, filling shells created by ContributorResolver rather than duplicating
 class ContributorImportProvider implements ImportProviderInterface
 {
     public const KIND = 'book_contributor';
@@ -73,7 +73,7 @@ class ContributorImportProvider implements ImportProviderInterface
         return ['created' => $created, 'updated' => $updated];
     }
 
-    // The row ContributorResolver leaves behind carries nothing but a name and a slug: someone the site has actually written up is a namesake and not that shell, so the archive gets a row of its own rather than overwriting their page
+    // Only a bare shell is filled, a written-up namesake gets a separate row instead of being overwritten
     private function findShell(string $name): ?Contributor
     {
         $found = $this->contributorRepository->findOneByName($name);
@@ -99,7 +99,7 @@ class ContributorImportProvider implements ImportProviderInterface
             ->setHidden($item['hidden'] ?? false);
     }
 
-    // The platforms overwritten on their kind, a person having one address per platform - what the archive no longer holds is detached, orphanRemoval deleting the row on flush (see BookImportProvider::syncLinks())
+    // Links overwritten by platform, those absent from the archive being detached and removed by orphanRemoval
     private function syncLinks(Contributor $contributor, array $linksData): void
     {
         $existing = [];
@@ -136,7 +136,7 @@ class ContributorImportProvider implements ImportProviderInterface
         return $key;
     }
 
-    // Existing Blocks have no natural key to match the imported ones against, so the whole collection is replaced - BlockRemovalListener removes the orphaned rows (and their Medias) on flush, same as SerieImportProvider
+    // Blocks have no natural key, so the collection is replaced, BlockRemovalListener removing orphans on flush
     private function replaceBlocks(Contributor $contributor, array $blocksData, ?string $filesDir): void
     {
         foreach ($contributor->getBlocks()->toArray() as $existingBlock) {

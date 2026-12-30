@@ -1,9 +1,12 @@
+// (c) 2026: 975L <contact@975l.com>
+// (c) 2026: Laurent Marquet <laurent.marquet@laposte.net>
+//
+// This source file is subject to the MIT license that is bundled
+// with this source code in the file LICENSE.
+
 /* TOKEN DEFAULTS */
 
-// The book pages' own shapes. Nothing here says a color of its own: the ground, the ink and the accents are the site's,
-// read through UiBundle's --background/--text/--primary, which the back-office palette (theme-color-*) already feeds.
-// A site retunes what follows from its own assets/styles/themes/book.css, copied there once by the scaffold and owned by the app from then on.
-// Cascade: this sheet, then the compiled site-theme.css holding the admin's values, then the site's own book.css - so a token uncommented there wins over the back-office, as everywhere else
+// Book shapes only, colors from UiBundle tokens, the site's book.css winning over the back-office
 :root {
     /* The cover on a phone, where it is the whole width of the hero it can take without pushing the title below the fold */
     --book-cover-width: 180px;
@@ -46,10 +49,10 @@
     --book-roles-opacity: 0.75;
     --book-roles-space: 0.2rem;
 
-    /* A card's title on a listing - a book's, a serie's, a category's, a person's - at the scale it has always had, whatever rank the listing gives it: an <h2> straight under the page's <h1> would otherwise take the theme's page-heading size */
+    // Listing card titles keep one scale whatever their heading rank
     --book-card-title-size: calc(1.3rem * var(--font-size-title-scale, 1));
 
-    /* What a section holds decides its shape (see sass/_book.scss): text reads at a paragraph's measure, a media is bounded in height rather than taking its natural size, and a row of platforms fits on one line - the ceiling in vh on a phone, in px once there is room enough */
+    // Section content sets its shape: text at reading width, media bounded in height, links on one line
     /* The flipbook shows the book being turned: it accompanies, it does not take over */
     --book-flipbook-max-height: 40vh;
     --book-flipbook-max-height-wide: 400px;
@@ -102,15 +105,15 @@
 
     --book-grid-gap: clamp(1rem, 2vw, 1.5rem);
 
-    /* A hero laid over a picture of the book itself (Book:Hero's "background"). The veil is opaque at the foot and clear at the top, so the page continues out of the picture instead of stopping against an edge - and the title keeps its contrast wherever the picture happens to be light */
+    // Veil opaque at the foot and clear on top, keeping title contrast over any picture
     --book-hero-radius: var(--block-radius-large, 28px);
     --book-hero-padding: clamp(1.2rem, 4vw, 2.5rem);
     --book-hero-veil: linear-gradient(to top, var(--background) 4%, color-mix(in srgb, var(--background) 72%, transparent) 45%, color-mix(in srgb, var(--background) 35%, transparent));
 
-    /* A planche is bounded on every screen: a hair short of the full width on a phone, where the edge of the paper is what tells it apart from the page, and stopped well before the column on a wide one - a drawing read at arm's length is not read better at 1200px. A site whose planches are wide pages rather than single panels raises the last number */
+    // Planche width bounded per screen, the last value raised for sites with wide pages
     --book-strip-media-max-width: clamp(280px, 88vw, 640px);
 
-    /* A planche card is three per row in the box holding the listing, not at the page's measure, so the width is taken on the parent (see sass/_book.scss). This token is the floor under which the row falls to two cards, then to one */
+    // Floor below which planche cards drop to two then one per row
     --book-strip-card-min-width: 300px;
 
     /* The drawing on a card of the listing, and the lines of summary shown on one - both bounded so a row of cards reads as a row rather than as a column of assorted heights */
@@ -132,7 +135,7 @@
     /* What parts the summary from the mark above it. A measure and not a centring: every card of a row opens its text at the same height, whether it holds two lines or six */
     --book-strip-card-text-space: 0.75em;
 
-    /* What parts the sections a planche's page is read in turn: the panels, the whole page they were cut from, and the transcription under them - each announced by its own heading, so they need a real space between them rather than the ambient one */
+    // Real spacing between the headed sections of a planche page, panels, whole page and transcription
     --book-strip-section-gap: 1.5rem;
 
 
@@ -161,19 +164,19 @@
     --book-breadcrumb-font-size: 1.1rem;
     --book-breadcrumb-color: color-mix(in srgb, var(--text) 60%, var(--background));
 
-    /* The tile a serie is entered through on a listing showing it full-frame (Serie:Serie's "tiles" variant): its cover fills the whole tile and the text is laid over the foot, so the veil below is what keeps that text readable whatever the picture */
+    // Full-frame serie tile with the text over the foot, veil keeping it readable
     --book-serie-tile-height: clamp(220px, 34vw, 420px);
     --book-serie-tile-radius: var(--block-radius-medium, 14px);
     --book-serie-tile-padding: clamp(1.25rem, 3vw, 1.9rem);
     --book-serie-tile-veil: linear-gradient(rgba(0, 0, 0, 0.05), rgba(0, 0, 0, 0.72));
 
-    /* The only fixed colors of this group, and for the same reason as the platform tiles below: the text sits on a picture and not on the page, so the site's own ink says nothing about whether it can be read there. Stated on each part rather than left to inherit from the tile: UiBundle sets the page's ink through a universal selector, which no inherited value ever reaches past */
+    // Fixed colors since text sits on a picture, set on each part as UiBundle's universal ink blocks inheritance
     --book-serie-tile-color: #fff;
     --book-serie-tile-text-color: rgba(255, 255, 255, 0.86);
     --book-serie-tile-title-size: clamp(1.5rem, 3.2vw, 2rem);
     --book-serie-tile-text-size: clamp(0.875rem, 1.1vw, 1rem);
 
-    /* The lines the sentence under a title is given before it is cut short, ellipsis included - the count is read by the line clamp and by the height ceiling under it alike (see sass/_book.scss, .serie-tile__text) */
+    // Lines of the tile sentence before truncation, used by the clamp and height ceiling
     --book-serie-tile-text-lines: 2;
     --book-serie-tile-text-line-height: 1.35;
 
@@ -181,7 +184,7 @@
     --book-serie-thumb-radius: var(--block-radius-medium, 14px);
     --book-serie-thumb-title-size: clamp(0.8rem, 1.4vw, 1.05rem);
 
-    /* From the two-column step on, the vignette stops standing over its title and sits beside it, in a card of its own: a row of three squares under a row of three full-frame tiles read as a second, smaller listing, where the card reads as the quiet half of one row */
+    // From two columns on, the vignette sits beside its title in a card, so it reads as the quiet half of the row
     --book-serie-thumb-card-padding: 16px;
     --book-serie-thumb-card-gap: 18px;
     --book-serie-thumb-frame-size: 92px;
@@ -197,7 +200,7 @@
     --book-cards-rail-width: 45vw;
     --book-cards-rail-gap: 12px;
 
-    /* The tile a platform is reached through - a shop, a podcast app, any of the Links card's buttons. All one size whatever the mark inside, so a row reads as a row of buttons rather than as logos of assorted heights */
+    // Platform button tile, one size whatever the mark inside, so rows read as buttons rather than logos
     --book-link-tile-width: 104px;
     --book-link-tile-height: 96px;
     --book-link-tile-padding: 0.55rem 0.4rem;
@@ -206,16 +209,16 @@
     --book-link-tile-icon-size: 46px;
     --book-link-tile-label-size: 0.72rem;
 
-    /* The lines a platform's name is given before it is cut short. The tile's height is firm rather than a floor, so a name that wraps never raises its row - which is also what lets the mark and its name be centered in the tile instead of hanging from its top edge, the room left over falling equally above and below them */
+    // Lines of a platform name before truncation, the fixed tile height letting mark and name stay centred
     --book-link-tile-label-lines: 2;
 
-    /* The only fixed colors of this sheet, and for the same reason as UiBundle's --hero-media-grid-background - a platform's mark is drawn in the brand's own colors on a light ground, so it needs one wherever the page is dark. Translucent, so the site still shows through, and the label is set on that plate rather than on the page - hence an ink of its own, --text being the page's and unreadable here */
+    // Fixed translucent plate with its own ink, since brand-coloured marks need a light ground on dark pages
     --book-link-tile-background: rgba(255, 255, 255, 0.88);
     --book-link-tile-background-hover: rgba(255, 255, 255, 1);
     /* Neutral rather than white: on a light site the plate melts into the page, and the hairline is then the only thing saying where one button ends and the next begins */
     --book-link-tile-border-color: rgba(0, 0, 0, 0.12);
     --book-link-tile-color: #1a1a1a;
-    /* The site's own shop among the bookshops: the site color fills the tile, neither larger nor otherwise shaped. The ink follows the ground, and the mark with it through a filter, an <img> icon not taking currentColor - a site whose mark must keep its colors sets it back to "none" */
+    // The site's shop tile in the site color, ink and icon following through a filter that a site may set to "none"
     --book-link-tile-own-background: var(--primary, #1a1a1a);
     --book-link-tile-own-border-color: var(--primary, #1a1a1a);
     --book-link-tile-own-color: var(--button-color, #fff);

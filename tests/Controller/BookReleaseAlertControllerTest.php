@@ -283,7 +283,7 @@ class BookReleaseAlertControllerTest extends TestCase
         ;
     }
 
-    // The link opens a page and takes nobody off the list: a mail gateway walking the addresses of the acknowledgement - Outlook's Safe Links, an antivirus - would otherwise unsubscribe the visitor minutes after they subscribed
+    // The link only opens a page, since mail scanners would otherwise unsubscribe the visitor
     public function testTheTokenLinkOnlyAsksTheQuestion(): void
     {
         $releaseAlertService = $this->createMock(BookReleaseAlertServiceInterface::class);

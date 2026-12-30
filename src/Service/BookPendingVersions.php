@@ -21,7 +21,7 @@ use c975L\ConfigBundle\Management\ArchivePath;
 use Symfony\Component\DependencyInjection\Attribute\Autowire;
 use Symfony\Component\Routing\Generator\UrlGeneratorInterface;
 
-// The new versions of books waiting for their day under BookPublishCommand::VERSIONS_DIRECTORY, announced by the feeds before it: a store takes a forthcoming edition as a pre-order, which only comes if the edition is announced ahead, Google wanting its files too (see OnixController and GooglePlayFeed)
+// New book versions awaiting their day under BookPublishCommand::VERSIONS_DIRECTORY, announced ahead by the feeds so stores take pre-orders
 class BookPendingVersions
 {
     // The pictures a cover is kept as
@@ -35,7 +35,7 @@ class BookPendingVersions
     ) {
     }
 
-    // Each version still to come of a book the feed sends, as a book of its own read like any other but never saved nor attached to a saved row: the live book's serie, categories and credits, the manifest's texts, day and editions - an ISBN the feed already sends left to the edition holding it - and the cover the manifest keeps
+    // Upcoming versions built as unsaved books from the live book and the manifest, skipping ISBNs already sent
     /**
      * @param Book[] $books the books the feed already sends
      *
@@ -79,7 +79,7 @@ class BookPendingVersions
         return null === $version ? null : self::inside($version['folder'], $version['manifest']['medias']['cover'] ?? null, self::COVER_EXTENSIONS);
     }
 
-    // The files a version still to come names for its edition of that ISBN, by kind, handed to a store ahead of the day for its pre-order (Google wants them three days before): each a file of the version's own folder in an extension its kind takes, none for a slug or an ISBN it does not hold
+    // Files of an upcoming version by ISBN, handed early for pre-orders (Google needs three days), none for unknown ids
     /** @return array<string, string> */
     public function files(string $slug, string $isbn): array
     {

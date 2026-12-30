@@ -38,7 +38,7 @@ class BookReleaseAlertRepository extends ServiceEntityRepository
         return $this->findOneBy(['strip' => $strip, 'email' => $email]);
     }
 
-    // The subscriptions whose book or planche has come out, read in the database rather than filtered in PHP: the conditions are BookRepository's and StripRepository's publishedQueryBuilder() own, so what is set aside, of a serie set aside, in the trash or replaced is not published and nobody is written to. Ordered by the refusals counted on each address first, a row whose send keeps failing going to the back rather than filling every batch (see BookReleaseAlert::$attempts)
+    // Subscriptions whose book or planche is published per the repositories' own rules, fewest failed attempts first
     /** @return BookReleaseAlert[] */
     public function findReleased(int $limit): array
     {

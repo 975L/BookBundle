@@ -18,7 +18,7 @@ use c975L\BookBundle\Service\BookSnippetBuilder;
 use c975L\BookBundle\Twig\BookJsonLdExtension;
 use PHPUnit\Framework\TestCase;
 
-// The six functions a template publishes its structured data through: each hands its node to the builder and asks it for the script payload, so what a page prints and what the builder makes can never part
+// The six JSON-LD functions pass the builder node to the script payload
 class BookJsonLdExtensionTest extends TestCase
 {
     private function extension(array $node = ['@type' => 'Book'], string $json = '{"@type":"Book"}'): BookJsonLdExtension

@@ -26,7 +26,7 @@ class BookPageStyleTest extends TestCase
         ];
     }
 
-    // One column, in source order: hero, then the summary bar, then the sections - nothing is reordered for a phone. The second column is only opened on a page carrying a summary of anchors: a planche and a serie have none, and were laying their whole content in the column that summary would have stood in
+    // Single column in source order, the second only for pages with an anchor summary, which planches and series lack
     #[\PHPUnit\Framework\Attributes\DataProvider('stylesheetProvider')]
     public function testThePageIsOneColumnUntilASummaryAsksForTwo(string $file): void
     {

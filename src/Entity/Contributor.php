@@ -28,7 +28,7 @@ use Doctrine\ORM\Mapping as ORM;
 use Symfony\Bridge\Doctrine\Validator\Constraints\UniqueEntity;
 use Symfony\Component\Validator\Constraints as Assert;
 
-// The person a book or a serie credits, who used to be a name retyped on each of them along with the address of their site - a spelling apart made a fourth author out of the same one, and the site had nowhere to say who they are. One entity and not two: writing and illustrating are two roles, not two natures, and the same person often holds both. Which role is held is said by the relation - Book::$author and Book::$illustrator both point here, and every other part is a BookContributor row naming it - so a person exists once, with one page and one slug, however many hats they wear
+// A person credited by books or series, one entity for every role so each has a single page and slug
 #[ORM\Entity(repositoryClass: ContributorRepository::class)]
 #[ORM\Table(name: 'book_contributor')]
 // The public page of each is found by its slug
@@ -57,7 +57,7 @@ class Contributor implements HasBlocksInterface, TrashableInterface, \Stringable
     #[Assert\Length(max: 50)]
     private ?string $name = null;
 
-    // Unique in database and not only through #[UniqueEntity]: the migration off the four string columns inserts in SQL, where no validator runs, and two names slugifying alike would both come in and make their page answer with an error
+    // Unique in database too, since the SQL migration runs no validator and two names slugifying alike would break their page
     #[ORM\Column(length: 100, unique: true)]
     #[Assert\Length(max: 100)]
     private ?string $slug = null;
@@ -71,7 +71,7 @@ class Contributor implements HasBlocksInterface, TrashableInterface, \Stringable
     #[Assert\Url(protocols: ['http', 'https'])]
     private ?string $website = null;
 
-    // The id breaks the ties on every collection below: a position is typed in the back-office and a date is shared by two rows, so nothing here is unique on its own and the database was free to order the rows sharing one as it liked
+    // The id breaks ties since typed positions and shared dates are not unique and the database order would be arbitrary
     #[ORM\ManyToMany(targetEntity: Block::class, cascade: ['persist', 'remove'])]
     #[ORM\JoinTable(name: 'book_contributor_block')]
     #[ORM\OrderBy(['position' => \SortDirection::Ascending, 'id' => \SortDirection::Ascending])]
@@ -93,7 +93,7 @@ class Contributor implements HasBlocksInterface, TrashableInterface, \Stringable
     #[ORM\OrderBy(['position' => \SortDirection::Ascending, 'id' => \SortDirection::Ascending])]
     private Collection $illustratedSeries;
 
-    // The books crediting them under a part the two columns above do not hold - narrating it, translating it (see BookContributor). Read only from here: a credit is written on the book's own screen, where the rest of what it says is written
+    // Books crediting them as BookContributor, read only here as credits are written on the book screen
     #[ORM\OneToMany(targetEntity: BookContributor::class, mappedBy: 'contributor')]
     private Collection $credits;
 
@@ -126,7 +126,7 @@ class Contributor implements HasBlocksInterface, TrashableInterface, \Stringable
         return (string) $this->name;
     }
 
-    // What this row says in the language being rendered, laid over the texts below and stored nowhere on the row: unmapped on purpose, Doctrine computing its changeset from the mapped properties and never from these getters, so a screen rendered in English cannot write English over the text the row was written in (see BookTranslator, the only thing that sets it)
+    // Translation laid over the texts below, unmapped so rendering another language never writes over the original
     /** @var array<string, string|null>|null */
     private ?array $translated = null;
 
@@ -225,14 +225,14 @@ class Contributor implements HasBlocksInterface, TrashableInterface, \Stringable
         return $this->credits;
     }
 
-    // Every book they had a hand in, whichever hat they wore - what their page lists, an illustrated album belonging on it as much as a text. Written once here rather than merged again in each template, and deduplicated: the two collections overlap on a book they both wrote and drew
+    // Every book they had a hand in, whatever the role, deduplicated for their page
     /** @return list<Book> */
     public function getBooks(): array
     {
         // The ones they only narrated or translated belong on their page just as much - a voice reading a story is credited on it, and their page would otherwise stand empty
         $credited = array_map(static fn (BookContributor $credit): ?Book => $credit->getBook(), $this->credits->toArray());
 
-        // What the catalog no longer shows is left out here, the collections being read whole (see ContributorRepository::findOneBySlugWithWorks()): a book in the trash, set aside, in a serie set aside or replaced by a newer version (Book::isShownInCatalog())
+        // Books the catalog no longer shows are filtered here since the collections are read whole
         $books = [];
         foreach ([...$this->authoredBooks, ...$this->illustratedBooks, ...$credited] as $book) {
             if (null !== $book && $book->isShownInCatalog()) {
@@ -343,7 +343,7 @@ class Contributor implements HasBlocksInterface, TrashableInterface, \Stringable
         return $this->removeMedia($media);
     }
 
-    // The parts they are credited under across the whole catalog, which is what their page and their card say under their name: nobody carries the word "author" on their row, it is read from what credits them. The two columns first, in the order a book's sheet prints them, then whatever the rows name - a person signing one book and reading another is both, and says so once each
+    // Their roles across the catalog, for their page and card, author and illustrator first then others, each once
     /** @return list<string> */
     public function getRoles(): array
     {
@@ -382,7 +382,7 @@ class Contributor implements HasBlocksInterface, TrashableInterface, \Stringable
             && (!$entity instanceof Book || null === $entity->getNewerVersion());
     }
 
-    // Whether a book or a serie still credits them - what refuses them the trash, the same rule a serie holding a book answers to (see ContributorCrudController::deleteEntity()). Counts the rows already in the trash too: they name them just as much, and are what the foreign key would trip on the day the person is removed for good
+    // Whether any book or serie, trashed included, credits them, which blocks trashing since the foreign key would trip
     public function holdsContent(): bool
     {
         return !$this->authoredBooks->isEmpty()
@@ -392,20 +392,20 @@ class Contributor implements HasBlocksInterface, TrashableInterface, \Stringable
             || !$this->credits->isEmpty();
     }
 
-    // What the site still credits them on, which is what setting them aside would leave pointing at a page answering 404 (see ContributorCrudController::updateEntity). A book or a serie already hidden, or in the trash, is off the site too and holds nothing back
+    // Visible credits that hiding them would leave pointing at a 404, hidden or trashed books and series not counting
     public function holdsVisibleContent(): bool
     {
         return array_any([...$this->getBooks(), ...$this->getSeries()], fn ($entity) => !$entity->isHidden() && !$entity->isDeleted());
     }
 
-    // Lays what a language says over the texts this row was written with, for the render being built and no longer than that - only BookTranslator calls it, and only on the front, a form screen having to go on reading the row
+    // Lays a translation over the original texts for one front render only, form screens having to keep the row's text
     /** @param array<string, string|null> $values field => value */
     public function setTranslated(array $values): void
     {
         $this->translated = $values;
     }
 
-    // The text the row itself carries, whatever language is being rendered - what a language screen offers as the thing to translate, and what tells an untouched field from a written one (see BookTranslator)
+    // The row's own text whatever the rendered language, offered for translation and used to detect untouched fields
     public function getUntranslated(string $field): ?string
     {
         return match ($field) {

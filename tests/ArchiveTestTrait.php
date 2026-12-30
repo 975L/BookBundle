@@ -12,7 +12,7 @@ namespace c975L\BookBundle\Tests;
 
 use c975L\BookBundle\Entity\Media;
 
-// Shared by every test of the export and import providers - the two directories they work between: the site's own project directory, where the stored files live under public/, and the one an uploaded zip was extracted into (see ConfigBundle's ContentImportController)
+// The two directories shared by the export and import tests: the project directory and the one a zip is extracted into
 trait ArchiveTestTrait
 {
     /** @param array<string, string> $files stored name (relative to public/) => bytes */

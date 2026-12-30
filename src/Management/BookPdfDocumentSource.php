@@ -20,10 +20,10 @@ use c975L\UiBundle\Contract\VichPrivateFileInterface;
 use EasyCorp\Bundle\EasyAdminBundle\Config\Action;
 use EasyCorp\Bundle\EasyAdminBundle\Router\AdminUrlGeneratorInterface;
 
-// Hands this bundle's PDF documents to UiBundle's thumbnail check, which reads its own library and would otherwise see none of them: a press kit and a marketing sheet are rows of book_media, not of site_media. Failing to produce a thumbnail is silent by design (see VichPdfThumbnailListener) and the page falls back to a placeholder, so without this the whole catalog can lose its thumbnails without a single row saying so - which is exactly what happened when the migration swept the files no row named
+// Feeds book PDFs to UiBundle's thumbnail check, since failures are silent and the whole catalog once lost its thumbnails
 class BookPdfDocumentSource implements PdfDocumentSourceInterface
 {
-    // Which collection of a book's screen the document is uploaded in, so the dashboard's pencil opens the right tab rather than the top of the form (see BookCrudController, and UiBundle's assets/js/field-focus.js)
+    // Which book screen collection holds the document, so the dashboard pencil opens the right tab
     private const array FIELDS = [
         BookPresse::class => 'presses',
         BookMarketing::class => 'marketings',

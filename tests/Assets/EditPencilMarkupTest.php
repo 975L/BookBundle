@@ -17,7 +17,7 @@ use c975L\BookBundle\Twig\BookEditUrlExtension;
 use PHPUnit\Framework\Attributes\DataProvider;
 use PHPUnit\Framework\TestCase;
 
-// The pencil is three ends nothing checks at runtime: a page gating and mounting UiBundle's overlay, a section handing over the url it was given, and the map naming the field it leads to. Any of them dropped takes the pencils away without a single error
+// Checks the pencil chain of gating, URL and field map, any break removing pencils silently
 class EditPencilMarkupTest extends TestCase
 {
     /** @return iterable<string, array{string, string, string}> */
@@ -45,7 +45,7 @@ class EditPencilMarkupTest extends TestCase
     {
         $twig = $this->template($page);
 
-        // Mounted alone or with others: a book's page builds its list of controllers (the confetti join the overlay behind a setting), so the name is what is looked for and not the attribute written in one piece
+        // Looks for the controller name, since book pages build their controller list dynamically
         $this->assertMatchesRegularExpression("/(data-controller=\"[^\"]*blockEditOverlay|'blockEditOverlay')/", $twig, sprintf('The %s page no longer mounts the overlay drawing the pencil.', $page));
         $this->assertStringContainsString("data-edit-label=\"{{ 'label.edit'|trans({}, 'ui') }}\"", $twig);
     }
@@ -74,7 +74,7 @@ class EditPencilMarkupTest extends TestCase
         yield 'strip' => ['STRIP_FIELDS', Strip::class];
     }
 
-    // A field renamed on the entity, or misspelled in the map, leaves a pencil landing at the top of the form and says nothing about it - the url is built all the same, only nothing on the screen answers to the name it carries
+    // Catches renamed or misspelled fields, which would land the pencil at the top of the form silently
     #[DataProvider('maps')]
     public function testEveryFieldTheMapNamesIsOneItsEntityAnswersTo(string $constant, string $entityFqcn): void
     {

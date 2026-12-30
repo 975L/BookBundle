@@ -12,7 +12,7 @@ namespace c975L\BookBundle\Service;
 
 use c975L\UiBundle\Contract\BlockFixtureProviderInterface;
 
-// Sample data for the block gallery. Only the one kind holding its own content is here - "book_reader", whose medias BlockFixtureMediaAttacher fills from the placeholders. The kinds querying the catalog live are rendered by GalleryShowcaseProvider instead
+// Block gallery sample for "book_reader" only, catalog kinds being rendered by GalleryShowcaseProvider
 class BlockFixtureProvider implements BlockFixtureProviderInterface
 {
     public function getFixtures(): array

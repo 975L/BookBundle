@@ -105,7 +105,7 @@ class BookLinkLocalizerTest extends TestCase
         $configService = $this->createStub(ConfigServiceInterface::class);
         $configService->method('get')->willReturnCallback(static fn (string $slug): ?string => $prefixes[$slug] ?? null);
 
-        // The segment is read off the parameters handed over and nowhere else, as the real router does: a prefix left to the request context is missing here exactly as it is on a render with no request (a command, a message, an email)
+        // Reads the prefix from parameters only, as on renders without a request
         $router = $this->createStub(UrlGeneratorInterface::class);
         $router->method('generate')->willReturnCallback(
             static function (string $route, array $parameters = []): string {

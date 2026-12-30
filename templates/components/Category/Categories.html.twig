@@ -1,9 +1,9 @@
 {# <twig:c975LBook:Category:Categories categories="{{ categories }}" [:editable="false"] [:infinite="false"] [displayMore="false"] [level="h3"]/> #}
-{# The block interpolates "1"/"" where the pages pass "true"/"false" spelled out, and any non-empty string is true in Twig: the value is brought down to a boolean once here rather than tested at each call #}
+{# Value coerced to boolean once, since blocks pass "1"/"" and pages "true"/"false" and any non-empty string is true #}
 {% set displayMore = displayMore|default(false)|to_bool %}
 {# The rank of every title in the row, the cards' and the closing one's alike: <h3> under a titled section, <h2> straight under the page's <h1>. Matched, not interpolated: it writes a tag name #}
 {% set level = level|default('') in ['h2', 'h3', 'h4'] ? level : 'h3' %}
-{# "infinite" marks the list for UiBundle's infiniteScroll controller, which reads the page it fetches through this very attribute - only the listing that grows carries it, another listing sitting on the same page would otherwise answer in its place #}
+{# "infinite" marks only the growing list, so another listing on the page is not answered instead #}
 <div class="cards"{% if infinite|default(false) %} data-infiniteScroll-target="list"{% endif %}>
     {% for category in categories %}
         <twig:c975LBook:Category:Category category="{{ category }}" :editable="editable|default(false)" level="{{ level }}"/>

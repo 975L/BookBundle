@@ -18,7 +18,7 @@ use Symfony\Component\Console\Input\InputOption;
 use Symfony\Component\Console\Output\OutputInterface;
 use Symfony\Component\Console\Style\SymfonyStyle;
 
-// Delivers the ebooks ticked "Apple" to Apple Books through Transporter, nightly (see BookMaintenanceTaskProvider) or by hand. A refusal is told as a warning and the run goes on, a failing console command raising an alert in prod
+// Delivers the ebooks ticked "Apple" via Transporter, nightly or by hand, a refusal only warning so prod raises no alert
 #[AsCommand(
     name: 'c975l:book:apple:deliver',
     description: 'Delivers the ebooks ticked "Apple" whose files changed to Apple Books through Transporter'

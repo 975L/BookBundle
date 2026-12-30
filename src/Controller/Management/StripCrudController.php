@@ -44,7 +44,6 @@ use EasyCorp\Bundle\EasyAdminBundle\Field\TextareaField;
 use EasyCorp\Bundle\EasyAdminBundle\Field\TextField;
 use EasyCorp\Bundle\EasyAdminBundle\Field\UrlField;
 use EasyCorp\Bundle\EasyAdminBundle\Router\AdminUrlGenerator;
-use Symfony\Component\HttpFoundation\Request;
 use Symfony\Component\HttpFoundation\RequestStack;
 use Symfony\Component\Security\Csrf\CsrfTokenManagerInterface;
 use Symfony\Contracts\Translation\TranslatorInterface;
@@ -59,7 +58,7 @@ class StripCrudController extends AbstractCrudController
 
     use TrashableCrudTrait;
 
-    // The two actions of the trash are posted by their row button, their token travelling in the url it posts to (see trashActionUrl()) - a confirmation modal only holds a click back, never a request forged elsewhere
+    // Trash actions are posted with their token in the url, since a confirmation modal does not stop forged requests
     public const string RESTORE_CSRF_TOKEN = 'book_strip_restore';
     public const string DELETE_PERMANENTLY_CSRF_TOKEN = 'book_strip_delete_permanently';
     public const string DUPLICATE_CSRF_TOKEN = 'book_strip_duplicate';
@@ -113,7 +112,7 @@ class StripCrudController extends AbstractCrudController
 
     public function configureFields(string $pageName): iterable
     {
-        // The very same edit screen, opened on another language: what that language says of this row, and nothing else. A number, a slug, an ISBN, a date and a sales link are the same in every language and are written on the screen the row was written on (see ContentLocaleScreen)
+        // Same edit screen in another language, showing only translatable text, not numbers, slugs, ISBNs, dates or links
         $contentLocale = Crud::PAGE_EDIT === $pageName ? $this->contentLocale() : null;
         if (null !== $contentLocale) {
             return $this->translationFields($contentLocale);
@@ -151,8 +150,7 @@ class StripCrudController extends AbstractCrudController
             DateField::new('published')
                 ->setLabel(t('label.published', [], 'book')),
             ...$this->socialStatusFields(),
-            // Who speaks in the planche, picked among the people its serie is peopled with rather than typed (see Entity\Character). Narrowed to that serie once the planche is filed under one: on the creation screen there is no serie yet, so the whole catalog's people are offered and who speaks is picked back on the edit screen
-            // No autocomplete() here, but the field is multiple, so ChoiceAutocompleteExtension turns it into a TomSelect all the same: the guided tour outlines its row and not the clipped select (see BookGuidedProjectProvider)
+            // Speakers picked from the serie's characters, all catalog ones at creation, the multiple field becoming a TomSelect anyway
             AssociationField::new('characters')
                 ->setLabel(t('label.characters', [], 'book'))
                 ->hideOnIndex()
@@ -185,12 +183,11 @@ class StripCrudController extends AbstractCrudController
             FormField::addTab(t('label.media', [], 'book'))
                 ->setTabId(self::TAB_MEDIA)
                 ->hideOnIndex(),
-            // One collection per role rather than one holding them all: the heading a file is filed under is what writes its role (see Strip::addCaseMedia()), so the page a planche was cut from is never mixed with the panels cut from it, and each pencil of the public page opens the collection its own section is drawn from (see BookEditUrlExtension)
-            // The marker laid on the row is what BookGuidedProjectProvider's tour points at, a collection printing no field id of its own - it stays on the panels, which is what the tour asks the editor to attach
+            // One collection per role, the heading setting the file role, the row marker on panels being the guided tour target
             $this->mediaCollection('caseMedias', 'label.strip_cases')
                 ->setFormTypeOption('row_attr', ['data-strip-medias' => '1']),
             $this->mediaCollection('pageMedias', 'label.strip_page'),
-            // What neither heading above claims (see Strip::getOtherMedias()). Named "Medias" and not after a role: on a site whose planches are a single picture - a reply, a gag - this is the only collection that ever holds anything, and it is the very field that screen carried before the roles existed. The only view offering the role as a choice, since it is the only one whose heading does not say it
+            // Medias with no role above, named "Medias" for single-picture sites, the only view offering the role as a choice
             $this->mediaCollection('otherMedias', 'label.media', true)
                 ->setHelp(t('label.strip_media_gallery-help', [], 'book')),
 
@@ -200,7 +197,7 @@ class StripCrudController extends AbstractCrudController
                 ->hideOnIndex(),
             CollectionField::new('blocks')
                 ->hideOnIndex()
-                // CollectionField's own default is "col-md-8 col-xxl-7" - every nesting level of blocks-in-blocks eats into that same width (EasyAdmin lays each entry out as a 20% label + the rest), so the block editor is given the full row instead of 7/12 of it
+                // Full row for the block editor, since CollectionField's default width shrinks further with each nested block level
                 ->setColumns('col-12')
                 ->setEntryType(BlockType::class)
                 ->allowAdd()
@@ -217,7 +214,7 @@ class StripCrudController extends AbstractCrudController
             ->setLabel(t($label, [], 'book'))
             ->hideOnIndex()
             ->setEntryType(StripMediaType::class)
-            // The dotted form and not the whole array: EasyAdmin's own configurator writes entry_options.label, .empty_data and .entityDto into it, and replacing it would drop whichever of them was set first (see CollectionConfigurator)
+            // Dotted option keys, since replacing entry_options would drop what EasyAdmin's configurator writes into it
             ->setFormTypeOption('entry_options.kind_editable', $kindEditable)
             ->allowAdd()
             ->allowDelete()

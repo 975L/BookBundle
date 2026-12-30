@@ -99,7 +99,9 @@ class CharacterCrudControllerTest extends TestCase
         $contentLocaleScreen = $this->createStub(ContentLocaleScreen::class);
         $contentLocaleScreen->method('action')->willReturn(Action::new('translate', 'Translate', 'fa fa-language')->linkToUrl('/translate'));
 
-        $controller = new CharacterCrudController($this->createStub(ConfigServiceInterface::class));
+        $configService = $this->createStub(ConfigServiceInterface::class);
+        $configService->method('get')->willReturnArgument(0);
+        $controller = new CharacterCrudController($configService);
         $controller->setContainer($this->servicesContainer([
             ContentLocaleScreen::class => $contentLocaleScreen,
             BookTranslator::class => $this->createStub(BookTranslator::class),
@@ -116,6 +118,7 @@ class CharacterCrudControllerTest extends TestCase
             $this->assertSame($titles[$index], $action->getHtmlAttributes()['title']);
         }
         $this->assertContains(Action::DETAIL, $dto->getDisabledActions());
+        $this->assertSame('site-role-editor', $dto->getActionPermissions()[Action::INDEX]);
     }
 
     /** @param list<Character> $found @param list<int> $ids */

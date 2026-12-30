@@ -18,7 +18,7 @@ use Twig\Environment;
 use Twig\Loader\ArrayLoader;
 use Twig\TwigFunction;
 
-// What a planche's page says of itself in its description metas: its summary when it is long enough to describe the page, a sentence naming it and the site otherwise. The lines setting it are taken out of the page and rendered on their own, the rest of the page asking for a whole kernel
+// Renders the planche description meta lines alone, without a whole kernel
 class StripDescriptionTest extends TestCase
 {
     private const string DISPLAY = __DIR__ . '/../../templates/strip/display.html.twig';

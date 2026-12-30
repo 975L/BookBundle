@@ -16,7 +16,7 @@ use c975L\BookBundle\Repository\ContributorRepository;
 use c975L\ConfigBundle\Management\ExportProviderInterface;
 use c975L\UiBundle\Management\BlockDataExporter;
 
-// Serializes the people (their portrait, their background and their editorial blocks, real files bundled in the archive) into the shape ContentExporter/ContributorImportProvider expect - what they signed travels under its own kind, each book and each serie naming them by name
+// Serializes people with portrait, background and blocks for export, their works travelling separately
 class ContributorExportProvider implements ExportProviderInterface
 {
     public function __construct(
@@ -33,11 +33,11 @@ class ContributorExportProvider implements ExportProviderInterface
 
     public function exportAll(): array
     {
-        // findBy([]) rather than findAll(), which hides the trash (see ContributorRepository): the archive is a faithful copy, someone exported out of the trash coming back to the trash rather than onto the site
+        // findBy([]) includes trashed people that findAll() hides, so the archive restores them to the trash
         return $this->serialize($this->contributorRepository->findBy([]));
     }
 
-    // The rows an admin checked on the index, serialized exactly as the whole list is - what the "export selection" action of the crud screen hands to ContentExporter (see Controller\Management\Trait\TrashableCrudTrait::exportSelection())
+    // Serializes the checked rows like the full list, for the "export selection" action
     /** @param list<int> $ids */
     public function serializeIds(array $ids): array
     {

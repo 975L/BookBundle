@@ -64,7 +64,7 @@ class SerieCrudController extends AbstractCrudController
         deleteEntity as private trashableDeleteEntity;
     }
 
-    // The two actions of the trash are posted by their row button, their token travelling in the url it posts to (see trashActionUrl()) - a confirmation modal only holds a click back, never a request forged elsewhere
+    // Trash actions are posted with their token in the url, since a confirmation modal does not stop forged requests
     public const string RESTORE_CSRF_TOKEN = 'book_serie_restore';
     public const string DELETE_PERMANENTLY_CSRF_TOKEN = 'book_serie_delete_permanently';
     public const string DUPLICATE_CSRF_TOKEN = 'book_serie_duplicate';
@@ -103,7 +103,7 @@ class SerieCrudController extends AbstractCrudController
     // The serie's fields, or only its translatable texts on a language screen
     public function configureFields(string $pageName): iterable
     {
-        // The very same edit screen, opened on another language: what that language says of this row, and nothing else. A number, a slug, an ISBN, a date and a sales link are the same in every language and are written on the screen the row was written on (see ContentLocaleScreen)
+        // Same edit screen in another language, showing only translatable text, not numbers, slugs, ISBNs, dates or links
         $contentLocale = Crud::PAGE_EDIT === $pageName ? $this->contentLocale() : null;
         if (null !== $contentLocale) {
             return $this->translationFields($contentLocale);
@@ -256,7 +256,7 @@ class SerieCrudController extends AbstractCrudController
         ];
     }
 
-    // A serie has one cover and one logo only: "Add an item" under the one already laid invited a second nothing would have shown. Read on the row as it stands in database, so the link comes back on saving a removal - laying another file on the existing row stays the gesture replacing an image
+    // One cover and one logo per serie, "Add" returning only after a removal is saved
     /** @param Collection<int, mixed>|null $medias */
     private static function isEmpty(?Collection $medias): bool
     {
@@ -281,8 +281,7 @@ class SerieCrudController extends AbstractCrudController
         ;
     }
 
-    // Deleting only takes the serie off the site: it goes to the trash, where it can be brought back or removed for good. Refused while it still holds a book or a strip - what it holds would otherwise stay on the site naming a serie that is not on it any more, and the foreign key would refuse the day the serie is removed for good. Trashed books and strips count just as much: they name it too
-    // Saves a new order for the series, as the drag and drop asks (see serie_crud_index.html.twig and UiBundle's assets/js/ea-index-sort.js). The ids received are read back from database rather than taken on trust
+    // Deleting trashes the serie, refused while any book or strip, even trashed, holds it, and saves the dragged series order
     #[AdminRoute(path: '/reorder', options: ['methods' => ['POST']])]
     public function reorder(Request $request, EntityManagerInterface $entityManager): JsonResponse
     {
@@ -313,7 +312,7 @@ class SerieCrudController extends AbstractCrudController
         return new JsonResponse(['positions' => $positions]);
     }
 
-    // The index switch goes through here and not through the form: the refusal has to answer with an error, which is what puts the switch back and greys it out (see EasyAdmin's assets/js/field-boolean.js), a 200 leaving the row saying the serie was hidden when it was not
+    // The index switch goes through here so a refusal returns an error that reverts it, where a 200 would show a false state
     protected function ajaxEdit(EntityDto $entityDto, ?string $propertyName, bool $newValue): AfterCrudActionEvent
     {
         $serie = $entityDto->getInstance();
@@ -325,7 +324,7 @@ class SerieCrudController extends AbstractCrudController
         return parent::ajaxEdit($entityDto, $propertyName, $newValue);
     }
 
-    // Refused for the very reason the trash is (see deleteEntity below): the books and the planches it holds would stay on the site, each naming a serie whose own page has just started answering 404 - which the "urls-book" health check reports as a broken link. The switch is put back rather than the save refused, so the edit form shows what was actually stored - the index switch is refused earlier, in ajaxEdit() above
+    // Refused like trashing, as its books and planches would name a hidden serie whose page 404s, the switch being reset
     public function updateEntity(EntityManagerInterface $entityManager, mixed $serie): void
     {
         if ($serie instanceof Serie && $serie->isHidden() && $serie->holdsVisibleContent()) {

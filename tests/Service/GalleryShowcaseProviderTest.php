@@ -195,7 +195,7 @@ class GalleryShowcaseProviderTest extends TestCase
         }
     }
 
-    // A site declaring the real cover of a made-up book is served that one, and the pool is left to the rows it declares nothing for - the very keys BookDemoFixtureProvider reads, so a demo site and the showcase show the same book
+    // Site-declared covers are used first, so demo site and showcase show the same book
     public function testADeclaredCoverWinsOverThePool(): void
     {
         $this->createProvider(declaredImages: ['book/le-fil-rouge-1' => ['showcase/book/le-fil-rouge-1.webp']])->getShowcases();

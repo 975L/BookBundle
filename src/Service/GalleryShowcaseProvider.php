@@ -22,7 +22,7 @@ use c975L\UiBundle\Registry\PlaceholderMediaRegistry;
 use Symfony\Contracts\Translation\TranslatorInterface;
 use Twig\Environment;
 
-// Shows all 5 of BookBundle's block kinds in a block gallery/showcase (see UiBundle's GalleryShowcaseRegistry, consumed by the public block showcase). None fit BlockFixtureProviderInterface: their templates all resolve real content live via book_block_*() (BookBlockExtension), querying Book/Serie/Strip straight from the database. Rendered here instead, directly against the same underlying components with in-memory (never persisted) sample entities, bypassing those queries.
+// Showcases the 5 block kinds with in-memory samples, since their templates query the database live
 class GalleryShowcaseProvider implements GalleryShowcaseProviderInterface
 {
     public function __construct(
@@ -39,7 +39,7 @@ class GalleryShowcaseProvider implements GalleryShowcaseProviderInterface
             $this->translator->trans('label.gallery_showcase_book_series', [], 'book') => [
                 'description' => $this->translator->trans('label.gallery_showcase_book_series_description', [], 'book'),
                 'kind' => 'book_series',
-                // Keyed by the label the showcase prints under each panel, not by the stored value: the interface reads that key as a name (see GalleryShowcaseProviderInterface), and the three are already written in every locale, the form choosing among them
+                // Keyed by the showcase label, already translated, not by the stored value
                 'variants' => [
                     $this->trans('label.block_series_variant_cards') => $this->seriesVariant(),
                     $this->trans('label.block_series_variant_tiles') => $this->seriesVariant('tiles'),
@@ -69,7 +69,7 @@ class GalleryShowcaseProvider implements GalleryShowcaseProviderInterface
         ];
     }
 
-    // A rail of series is read for its covers: each sample carries one, Serie/Serie.html.twig otherwise falling back on the bundle's "no-cover.webp" - which is what an app declaring no picture at all still gets. The samples are never persisted, so they carry no id: the counts the tile and vignette variants print are asked for none of them, and both show their language alone
+    // Sample series each carry a cover, and no id so tile counts are not queried
     private function seriesVariant(string $variant = ''): string
     {
         $series = [];
@@ -139,7 +139,7 @@ class GalleryShowcaseProvider implements GalleryShowcaseProviderInterface
         ]);
     }
 
-    // "published" left null on purpose: Book/Book.html.twig reads it to display the "à paraître" wording, and the catalog holds one such book for exactly this. The same grid as the variant above, which is what the kind now draws: its heading is typed on the block and no longer written by a component of its own
+    // "published" left null on purpose so the book shows the "à paraître" wording
     private function toBePublishedVariant(): string
     {
         $books = [];
@@ -158,7 +158,7 @@ class GalleryShowcaseProvider implements GalleryShowcaseProviderInterface
         ]);
     }
 
-    // A planche is read for its drawing: Strip/Card.html.twig prints no image when a strip has no media, so each sample carries the page the site declares for it (keyed "strip/<slug>", the one the seeded demo files first), failing which one of the generic pool dealt by rank, an app declaring none keeping the bare cards
+    // Sample strips get the declared page picture or a generic one by rank, else bare cards
     private function serieStripsVariant(): string
     {
         $strips = [];
@@ -196,7 +196,7 @@ class GalleryShowcaseProvider implements GalleryShowcaseProviderInterface
         return $book;
     }
 
-    // The picture a sample card shows: the one the site declares for that row, keyed "book/<slug>", "serie/<slug>" or "strip/<slug>" - the keys the seeded demo reads, so showcase and demo show the same cover - failing which one of the generic pool, dealt by rank, two cards of a rail sharing a photograph reading as a bug (where BookDemoFixtureProvider deals off the slug, a stored row standing in no rail)
+    // Sample picture by the demo keys, else generic by rank so cards in a rail differ
     private function picture(string $owner, string $slug, int $rank): ?string
     {
         $declared = $this->placeholderMediaRegistry->getImagesFor($owner . '/' . $slug);

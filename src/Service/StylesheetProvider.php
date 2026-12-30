@@ -20,10 +20,10 @@ class StylesheetProvider implements BundleStylesheetProviderInterface, BundleSty
         return [
             'bundles/c975lbook/css/styles.min.css',
         ];
-        // Shapes only - the book pages' colors are the site's own, read through UiBundle's --background/--text/--primary, which the "theme" config group feeds. What a design retunes ships commented out in the app's assets/styles/themes/book.css, copied there once by the scaffold and owned by the app from then on
+        // Shapes only, colors being the site's through --background, --text and --primary, tuning left to the app's book.css
     }
 
-    // The silhouettes of this bundle's block kinds (see sass/block-thumbs.scss), for the visual picker of the back-office. A site showing them on a public page - a block showcase - contributes the same file through its own stylesheet provider, rather than every site carrying it on every page for the one that has such a page.
+    // Block kind silhouettes for the back-office picker, also usable on a public showcase through its stylesheet provider
     public function getManagementStylesheets(): array
     {
         return [

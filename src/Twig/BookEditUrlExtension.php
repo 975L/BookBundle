@@ -27,10 +27,10 @@ use EasyCorp\Bundle\EasyAdminBundle\Config\Action;
 use EasyCorp\Bundle\EasyAdminBundle\Router\AdminUrlGeneratorInterface;
 use Twig\Attribute\AsTwigFunction;
 
-// Where each section of a display page is edited, for the hover pencil UiBundle floats over an element carrying "data-block-edit-url" (see its assets/js/block-edit-overlay.js). The "focusField" query param is what opens the right tab and scrolls to the right field once on the edit screen (see UiBundle's assets/js/field-focus.js), instead of dropping the editor at the top of a form holding dozens of fields
+// Maps page sections to their edit fields for the hover pencil, "focusField" opening the right tab and field
 class BookEditUrlExtension
 {
-    // Anchor of the section on the public page => property of the form it is written in. A section whose anchor is absent here gets no pencil at all, which is what a section pointing at no field of its own deserves - a serie's list of books is written on each book's own screen, not on the serie's
+    // Section anchor to form property, unlisted anchors getting no pencil
     private const array BOOK_FIELDS = [
         'hero' => 'title',
         'resume' => 'summary',
@@ -52,7 +52,7 @@ class BookEditUrlExtension
         'characters' => 'characters',
     ];
 
-    // A person's page is their portrait, the sentences they are introduced with and what they signed - the first two standing together inside the hero, and the last being written on each book's own screen, it gets no pencil
+    // A person page's works are edited on each book, so they get no pencil
     private const array CONTRIBUTOR_FIELDS = [
         'hero' => 'name',
         'shops' => 'links',
@@ -60,7 +60,7 @@ class BookEditUrlExtension
 
     private const array STRIP_FIELDS = [
         'hero' => 'title',
-        // The panels and the page they were cut from each hold a collection of their own on the edit screen (see StripCrudController), so a section of the public page opens the very one it is drawn from. "medias" is the whole picture area, which a planche telling no role apart still draws as one gallery, and it opens the collection that gallery is read from
+        // Panels and page open their own collections, "medias" opening the gallery of planches without roles
         'medias' => 'medias',
         'cases' => 'caseMedias',
         'page' => 'pageMedias',
@@ -82,7 +82,7 @@ class BookEditUrlExtension
         return $this->urls(BookCrudController::class, $book->getId(), array_merge(self::BOOK_FIELDS, $this->declaredFields()));
     }
 
-    // The field a section the site added is written in, which is what gives it the same pencil as the bundle's own (see BookCustomizationProviderInterface::getSections()). Its own fields being held in one JSON payload, "data" is what such a section names most of the time
+    // Field a site section is written in, giving it a pencil like the bundle's own, often "data"
     /** @return array<string, string> */
     private function declaredFields(): array
     {
@@ -181,7 +181,7 @@ class BookEditUrlExtension
         }
     }
 
-    // A failure to build them is swallowed rather than left to throw: EasyAdmin resolves the dashboard these URLs are mounted under through a cache map written only when the route collection is regenerated (see AdminRouteGenerator::saveAdminRoutesInCache()), so that pool being emptied while the compiled routes stay fresh makes every generateUrl() call from a public page throw, and it stays that way until the routes are regenerated. Losing the editor's hover buttons beats 500ing the page for the only people able to fix it
+    // Swallows URL generation errors, which occur when the admin route cache is emptied, to avoid 500ing editors' pages
     /**
      * @param array<string, string> $fields
      *

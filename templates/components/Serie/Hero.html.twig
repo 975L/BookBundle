@@ -1,7 +1,7 @@
-{# <twig:c975LBook:Serie:Hero serie="{{ serie }}" [sections="{{ serie_sections(serie, book_ui_locale(serie.language)) }}"] />. Same opening as a book's, the serie's own logo standing where a book shows the serie it comes from. Carries the page's only h1 - serie/display.html.twig leaves the layout's title block empty #}
+{# Serie hero like a book's with the serie logo, carrying the only h1 #}
 {% set sections = sections|default([]) %}
 {% set anchors = sections|column('anchor') %}
-{# The editor's pencil, added only when the caller passed a url (see book/display.html.twig). The serie opens on its background image when it carries one, like a book on its own: a real <img> and a veil above it, never a background-image - a nonce style-src covers no style attribute (see Book:Hero) #}
+{# Editor pencil when a url is given, background as a real <img> since a nonce style-src blocks background-image #}
 {% set background = serie.backgrounds|first != false ? serie.backgrounds|first : '' %}
 <header class="book-hero book-page__hero{{ background ? ' book-hero--has-bg' : '' }}"{% if editUrl|default('') %} data-block-edit-url="{{ editUrl }}"{% endif %}>
     {% if background %}
@@ -20,7 +20,7 @@
 
         <h1 class="book-hero__title">{{ serie.title }}</h1>
 
-        {# Joined rather than separated by a fixed dash, the same reading as Book:Hero: a serie crediting nobody opened its line on a stray dash. The illustrator is only named when not already the author, failing which the line repeats one name twice. The number of books it holds is not said here any more: it stood over the very list printing them, and read "3 livres" through a word each site names its catalog with - one calling it "Toutes nos histoires" got "3 toutes nos histoires" (see label.books, which titles a catalog as much as it counts) #}
+        {# Joined like Book:Hero to avoid a stray dash, illustrator only if not the author, without the book count #}
         {% set illustrator = serie.illustrator and (serie.author is null or serie.illustrator.id != serie.author.id) ? serie.illustrator : null %}
         {% set credits = [serie.author, illustrator]|filter(part => part) %}
         {% if credits|length %}

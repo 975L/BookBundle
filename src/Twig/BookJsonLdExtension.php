@@ -17,7 +17,7 @@ use c975L\BookBundle\Entity\Strip;
 use c975L\BookBundle\Service\BookSnippetBuilder;
 use Twig\Attribute\AsTwigFunction;
 
-// A Twig function rather than a template of the bundle, on the model of UiBundle's contact_json_ld(): the markup belongs to the bundle, the theme to the site, and a site overriding book/display.html.twig keeps its structured data by calling the same function
+// Twig function like contact_json_ld(), so sites overriding book/display.html.twig keep structured data
 class BookJsonLdExtension
 {
     public function __construct(private readonly BookSnippetBuilder $snippetBuilder)

@@ -6,7 +6,7 @@
     {% set portrait = contributor.portraits|first %}
     {# The silhouette and not the catalog's "no-cover.webp": that picture is a book seen from the front, and it stood under the name of someone whose portrait is not uploaded yet #}
     {% set imageSrc = portrait != false ? portrait : "bundles/c975lbook/images/no-portrait.webp" %}
-    {# "ariaLabel" and no "label": the name is printed once, by the heading below - handed as a visible label it was written twice under each portrait, in the body font then in the title's (see UiBundle's Image:Link, which prints a label and reads an ariaLabel). The portrait's own alternative text, the person's name when it carries none. "ariaLabel" stays what the link is read as, the alt being what a search engine indexes the image on #}
+    {# "ariaLabel" without "label" to avoid printing the name twice, the alt being what search engines index #}
     <twig:c975LUi:Image:Link ariaLabel="{{ contributor.name }}" alt="{{ portrait.alt|default('') ?: contributor.name }}" src="{{ asset(imageSrc) }}" url="{{ contributor_path(contributor) }}" class="img-thumbnail box-shadow" width="200" height="200"/>
     <{{ level }} class="book-card__title">{{ contributor.name }}</{{ level }}>
     {# The same reading as their page's opening, under the name rather than beside it: a listing of portraits says what each of them did on the catalog #}

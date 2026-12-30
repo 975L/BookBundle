@@ -17,7 +17,7 @@ use EasyCorp\Bundle\EasyAdminBundle\Event\AfterEntityUpdatedEvent;
 use Psr\Log\LoggerInterface;
 use Symfony\Component\EventDispatcher\Attribute\AsEventListener;
 
-// A book saved in the back-office is written into the shop straight after (see BookShopPublisher) - once saved, never before: the files have to be on disk for the shop to copy them. A shop that fails is logged rather than thrown, the book itself being saved already
+// Writes a saved book into the shop after saving so files are on disk, shop failures logged rather than thrown
 class BookShopPublishSubscriber
 {
     public function __construct(

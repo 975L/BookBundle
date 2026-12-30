@@ -20,8 +20,7 @@ use Doctrine\ORM\Mapping as ORM;
 use Symfony\Bridge\Doctrine\Validator\Constraints\UniqueEntity;
 use Symfony\Component\Validator\Constraints as Assert;
 
-// Who peoples a serie, said once for the whole serie rather than retyped on every planche that character speaks in. Replaces two things that said the same thing apart: the comma-separated names a planche carried, which named a character without being able to draw one, and the cards a site composed by hand to present them - so a face uploaded here is worn by the chip of every planche at once, and the presentation read on the serie's page is the very row the planches point at
-// Held by its serie and not by the catalog: two series may people themselves with a "Papa" who is not the same person, so the slug is unique inside a serie and not across the site
+// A serie's characters, declared once and reused by every planche, the slug unique within a serie rather than across the site
 #[ORM\Entity(repositoryClass: CharacterRepository::class)]
 #[ORM\Table(name: 'book_character')]
 #[ORM\UniqueConstraint(name: 'uniq_character_serie_slug', columns: ['serie_id', 'slug'])]
@@ -51,7 +50,7 @@ class Character implements \Stringable, TranslatedRowInterface
     #[ORM\Column(type: Types::TEXT, nullable: true)]
     private ?string $presentation = null;
 
-    // What parts one serie's people into more than one row of cards - "heroes" and "villains" of the same books, told apart on the page without being two series. Left empty, a serie presents its characters as one row, which is what most do
+    // Splits a serie's characters into several rows of cards, such as heroes and villains, empty presenting one row
     #[ORM\Column(length: 50, nullable: true)]
     #[Assert\Length(max: 50)]
     private ?string $groupName = null;
@@ -79,7 +78,7 @@ class Character implements \Stringable, TranslatedRowInterface
         return (string) $this->name;
     }
 
-    // What this row says in the language being rendered, laid over the texts below and stored nowhere on the row: unmapped on purpose, Doctrine computing its changeset from the mapped properties and never from these getters, so a screen rendered in English cannot write English over the text the row was written in (see BookTranslator, the only thing that sets it)
+    // Translation laid over the texts below, unmapped so rendering another language never writes over the original
     /** @var array<string, string|null>|null */
     private ?array $translated = null;
 
@@ -203,14 +202,14 @@ class Character implements \Stringable, TranslatedRowInterface
         return $this->strips;
     }
 
-    // Lays what a language says over the texts this row was written with, for the render being built and no longer than that - only BookTranslator calls it, and only on the front, a form screen having to go on reading the row
+    // Lays a translation over the original texts for one front render only, form screens having to keep the row's text
     /** @param array<string, string|null> $values field => value */
     public function setTranslated(array $values): void
     {
         $this->translated = $values;
     }
 
-    // The text the row itself carries, whatever language is being rendered - what a language screen offers as the thing to translate, and what tells an untouched field from a written one (see BookTranslator)
+    // The row's own text whatever the rendered language, offered for translation and used to detect untouched fields
     public function getUntranslated(string $field): ?string
     {
         return match ($field) {

@@ -340,7 +340,7 @@ class BookSitemapProviderTest extends TestCase
         );
     }
 
-    // A generator that hands every url back exactly as the router built it: with no request in the stack there is no language being read, and LocalizedUrlGenerator falls through to the bare route (see ConfigBundle's LocalizedUrlGenerator::path)
+    // Without a request there is no language, so URLs keep the bare route
     private function createLocalizedUrlGenerator(UrlGeneratorInterface $urlGenerator): LocalizedUrlGenerator
     {
         return new LocalizedUrlGenerator($urlGenerator, new SiteLocales(['fr'], 'fr'), new RequestStack());

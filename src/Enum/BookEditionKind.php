@@ -10,7 +10,7 @@
 
 namespace c975L\BookBundle\Enum;
 
-// The editions a book is published in, used as the default vocabulary when no site declares its own (see c975L\BookBundle\Contract\BookCustomizationProviderInterface). A kind is stored as a plain string on c975L\BookBundle\Entity\BookEdition, so a site publishing an illustrated or a translated edition names it without the bundle having to know it
+// Default edition kinds, stored as plain strings so sites can declare their own
 enum BookEditionKind: string
 {
     case Paper = 'paper';
@@ -23,7 +23,7 @@ enum BookEditionKind: string
         return 'label.edition_' . $this->value;
     }
 
-    // What a kind the site names stands for, matched on its words: "audio" is a recording, "digital", "ebook", "epub" or "pdf" a file, anything else a printed book - the safe guess, a file being what a store sells and a printed book never handed one
+    // Meaning of a site kind from its words: "audio" a recording, "digital", "ebook", "epub" or "pdf" a file, else a printed book
     public static function of(?string $kind): self
     {
         $kind = strtolower((string) $kind);

@@ -12,7 +12,7 @@ namespace c975L\BookBundle\Tests\Assets;
 
 use PHPUnit\Framework\Attributes\Group;
 
-// assets/js/reader.js run over an album and its recording, the two driving each other - the interesting half being the loop it must not close: turning a page moves the playhead, the playhead raises "timeupdate", and "timeupdate" turns the page, the guard being a flag released on the next frame that only a scenario can put under load
+// Runs reader.js to check the page and playhead sync loop stays closed under load
 #[Group('browser')]
 class ReaderBehaviourTest extends JsCase
 {

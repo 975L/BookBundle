@@ -16,7 +16,7 @@ use c975L\ConfigBundle\Service\Export\TableExporter;
 use Doctrine\DBAL\Connection;
 use Symfony\Component\HttpFoundation\Response;
 
-// What the four export actions of a catalog screen need, as one collaborator: a serie, a book and a strip ask here for a table dump or for the rows they checked, and none of the three has to carry the connection and the two exporters it takes to serve them (see Controller\Management\Trait\TrashableCrudTrait)
+// One collaborator for the table and selection exports of the three catalog screens
 class BookCatalogExporter
 {
     public function __construct(

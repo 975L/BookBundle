@@ -43,15 +43,15 @@ abstract class Media implements \Stringable, TranslatedRowInterface
 {
     use UserTrait;
 
-    // What each subclass still repeats - its $book/$serie/$strip and its getVichMediaPath() - stays there on purpose: the inversedBy differs on each, and Doctrine's AssociationOverride, which would redeclare them per subclass, is not supported under SINGLE_TABLE, only under a MappedSuperclass. Raising the relation here would mean dropping the inversedBy and checking at doctrine:schema:validate what the owning collections make of it
+    // Subclasses keep their relation and path since inversedBy differs and AssociationOverride is unsupported under SINGLE_TABLE
 
     // The root every subclass writes under (see their getVichMediaPath), and what BookBackupPathProvider declares to ConfigBundle
     public const string MEDIA_DIRECTORY = 'medias/book';
 
-    // What an image field takes, read off the file's own bytes by the form's File constraint: the four whose stored extension UiMediaNamer decides itself, never the name the browser sent. No SVG, which runs its scripts when opened directly from the site's own origin
+    // Image types checked on the file's bytes, only those UiMediaNamer names itself, no SVG since it runs scripts on our origin
     public const array IMAGE_UPLOAD_TYPES = ['image/jpeg', 'image/png', 'image/webp', 'image/gif'];
 
-    // What a row holding anything takes (see MediaFileFieldTrait): an image, a document, a recording, a video or the pages' timecodes - what MIME_TYPES below names, without the SVG, under the names the detection gives them
+    // MIME types for a row holding any media, without SVG, under the names detection gives them
     public const array FILE_UPLOAD_TYPES = [
         ...self::IMAGE_UPLOAD_TYPES,
         'application/pdf',
@@ -67,10 +67,10 @@ abstract class Media implements \Stringable, TranslatedRowInterface
         'text/vtt',
     ];
 
-    // The names those rows go by: the bytes alone do not settle it, "<!--ftypmp42 --><svg onload=...>" being detected as a video and UiMediaNamer keeping the ".svg" it was sent under, where it runs on the site's own origin
+    // Allowed extensions, since bytes alone let an SVG pass as video and UiMediaNamer would keep ".svg", running on our origin
     public const array FILE_UPLOAD_EXTENSIONS = ['jpg', 'jpeg', 'jfif', 'png', 'webp', 'gif', 'pdf', 'epub', 'mp3', 'm4a', 'ogg', 'oga', 'wav', 'mp4', 'webm', 'vtt'];
 
-    // UiBundle's Slider and Image components read a media through the same accessors as UiBundle's own Media entity - the nine below fill that contract without adding a column, the display metadata they stand for having no home in this hierarchy. AVIF stays named here so a file already stored keeps being served as an image, where uploads and imports refuse it (FILE_UPLOAD_EXTENSIONS)
+    // Accessors matching UiBundle's Media contract for Slider and Image, AVIF still served though uploads refuse it
     private const array MIME_TYPES = [
         'avif' => 'image/avif',
         'epub' => 'application/epub+zip',
@@ -105,7 +105,7 @@ abstract class Media implements \Stringable, TranslatedRowInterface
     #[Assert\Length(max: 20)]
     private ?string $kind = null;
 
-    // 255 and no longer 100: the stored name is a path Vich builds from the media's own kind and its owner's slug (see the getVichMediaPath of each subclass), and the namer appends a uniqid and an extension to it - a book whose slug runs past fifty characters overflowed the column, the database turning the upload away mid-flush once the file had already been written to disk
+    // 255 because Vich paths include the owner slug, and long slugs overflowed 100, failing the flush after the file was written
     #[ORM\Column(length: 255, nullable: true, unique: true)]
     #[Assert\Length(max: 255)]
     private ?string $name = null;
@@ -117,28 +117,28 @@ abstract class Media implements \Stringable, TranslatedRowInterface
     #[ORM\Column(nullable: true)]
     private ?int $size = null;
 
-    // The player's whole address and no longer the id alone: it is what an editor pastes, and what the rendering hands as is to the iframe (see BookVideoNoCookieListener, which brings it back to its platform's canonical form)
+    // The player's full address as pasted, rendered as is in the iframe once canonicalized by BookVideoNoCookieListener
     #[ORM\Column(length: 255, nullable: true)]
     #[Assert\Length(max: 255)]
     #[Assert\Url(protocols: ['http', 'https'])]
     private ?string $youtubeUrl = null;
 
-    // Ticked, the pasted address is rewritten into a privacy-respecting one on save - youtube-nocookie.com for YouTube, "dnt=1" for Vimeo (see c975L\UiBundle\Video\VideoPlatform). Ticked by default: it is the only origin the site's security policy allows, and a "watch?v=" address does not embed
+    // Rewrites the address on save to a privacy-friendly one, on by default as the security policy allows only that origin
     #[ORM\Column(options: ['default' => true])]
     private bool $noCookie = true;
 
-    // The day the video went online on its platform, which its VideoObject is dated by: filled by "c975l:book:video-upload-dates" (see BookVideoUploadDatesCommand), or typed by hand where the platform gives none
+    // Publication day on the platform, for VideoObject, filled by "c975l:book:video-upload-dates" or typed by hand
     #[ORM\Column(type: Types::DATE_IMMUTABLE, nullable: true)]
     private ?\DateTimeImmutable $uploadDate = null;
 
-    // The upload declared once for the whole hierarchy: Vich reads a property off the parent classes too, so each subclass only carries the #[Vich\Uploadable] that marks it uploadable, an attribute that is not inherited
+    // Upload declared once on the parent, each subclass adding only #[Vich\Uploadable] which is not inherited
     #[Vich\UploadableField(mapping: 'block_media', fileNameProperty: 'name', size: 'size')]
     protected ?File $file = null;
 
     #[ORM\Column]
     private ?\DateTimeImmutable $updatedAt = null;
 
-    // What this row says in the language being rendered, laid over its title and stored nowhere on the row: unmapped on purpose, Doctrine computing its changeset from the mapped properties and never from these getters, so a screen rendered in English cannot write English over the title the file was given (see BookTranslator, the only thing that sets it)
+    // Translated title laid over at render, unmapped so rendering another language never writes over the original
     /** @var array<string, string|null>|null */
     private ?array $translated = null;
 
@@ -153,7 +153,7 @@ abstract class Media implements \Stringable, TranslatedRowInterface
         return (string) $this->getName();
     }
 
-    // A row exists from the moment its owner is saved (see the constructor), so nothing stops one being written with no file at all - and a template asking for the first media of a collection is handed that empty row rather than falling back on its placeholder. Not a NotBlank on $name: Vich fills it from the upload after the validation has run, so a legitimate new file would be turned away. A hosted video stands for its own file, its address being what the player reads (see BookVideo and Media::$youtubeUrl)
+    // Rows exist with no file, templates must cope, and NotBlank on $name would reject uploads since Vich fills it after validation
     #[Assert\Callback]
     public function validateFileOrAddress(ExecutionContextInterface $context): void
     {
@@ -216,7 +216,7 @@ abstract class Media implements \Stringable, TranslatedRowInterface
         return $this;
     }
 
-    // The width UiBundle's VichImageResizeListener brings an upload down to, for the subclasses opting in with VichImageResizableInterface: a hero's background, a reader's page and a video's cover at the hero's 1200px, everything else at the 800px of a block image - never enlarged, the listener capping at the file's own width
+    // Resize width for VichImageResizableInterface subclasses, 1200px for hero-type images and 800px otherwise, never enlarging
     public function getImageWidth(): int
     {
         return match ($this->kind) {
@@ -225,7 +225,7 @@ abstract class Media implements \Stringable, TranslatedRowInterface
         };
     }
 
-    // The "-highres" sibling UiBundle's VichImageResizeListener saves next to a multi-size image's stored file, read off the stored name rather than held in a column of its own, a column being a second place for the same truth. Null for a media carrying no file and for a subclass cutting no derivatives - a caller still checks the disk, a file uploaded before its subclass asked for them having none (see BookHighresExtension)
+    // The "-highres" sibling derived from the stored name, null without file or derivatives, callers still checking the disk
     public function getHighresFilename(): ?string
     {
         return $this instanceof VichMultiSizeImageInterface && null !== $this->name ? self::derivedFilename($this->name, '-highres') : null;
@@ -301,7 +301,7 @@ abstract class Media implements \Stringable, TranslatedRowInterface
         return $this;
     }
 
-    // UiBundle's Slider and Image components read a media through the same accessors as UiBundle's own Media entity - the nine below fill that contract without adding a column, the display metadata they stand for having no home in this hierarchy. This one is read off the stored name, the Slider only asking to tell a video from an image
+    // Accessor for UiBundle's Slider media contract, read off the stored name to tell video from image
     public function getMimeType(): string
     {
         $extension = strtolower(pathinfo((string) $this->name, PATHINFO_EXTENSION));
@@ -392,7 +392,7 @@ abstract class Media implements \Stringable, TranslatedRowInterface
         return $this;
     }
 
-    // Lays what a language says over the title this file was given, for the render being built and no longer than that - only BookTranslator calls it, and only on the front, a form screen having to go on reading the row
+    // Lays a translated title over the file's for one front render only, form screens having to keep the row's value
     /** @param array<string, string|null> $values field => value */
     public function setTranslated(array $values): void
     {

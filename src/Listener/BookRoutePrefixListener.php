@@ -17,7 +17,7 @@ use Symfony\Component\HttpKernel\Event\RequestEvent;
 use Symfony\Component\HttpKernel\KernelEvents;
 use Symfony\Component\Routing\RouterInterface;
 
-// Puts the configured prefixes in the router's request context so path('book_display', {slug: ...}) keeps taking the slug alone (matching is BookRoutePrefix's business). Runs before ConfigBundle's RedirectSubscriber, as the error page a "gone" row leads to still renders links
+// Sets route prefixes in the router context so path() takes only the slug, running before RedirectSubscriber for error pages
 #[AsEventListener(event: KernelEvents::REQUEST, priority: RedirectSubscriber::PRIORITY + 1)]
 class BookRoutePrefixListener
 {

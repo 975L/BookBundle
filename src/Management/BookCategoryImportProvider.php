@@ -16,7 +16,7 @@ use c975L\ConfigBundle\Management\ImportProviderInterface;
 use c975L\UiBundle\Management\BlockDataImporter;
 use Doctrine\ORM\EntityManagerInterface;
 
-// Imports a "book_category" content export (see BookCategoryExportProvider) - matches by slug, which is what a category answers at, and never by the exported id. The books filed under it come under their own kind, so a category imported alone keeps whatever the site already files under it
+// Imports "book_category" exports matched by slug, never id, keeping books already filed under it
 class BookCategoryImportProvider implements ImportProviderInterface
 {
     public const KIND = 'book_category';
@@ -73,7 +73,7 @@ class BookCategoryImportProvider implements ImportProviderInterface
             ->setHidden($item['hidden'] ?? false);
     }
 
-    // Existing Blocks have no natural key to match the imported ones against, so the whole collection is replaced - BlockRemovalListener removes the orphaned rows (and their Medias) on flush, same as SerieImportProvider
+    // Blocks have no natural key, so the collection is replaced, BlockRemovalListener removing orphans on flush
     private function replaceBlocks(BookCategory $category, array $blocksData, ?string $filesDir): void
     {
         foreach ($category->getBlocks()->toArray() as $existingBlock) {

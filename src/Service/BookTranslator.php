@@ -21,7 +21,7 @@ use c975L\BookBundle\Entity\Strip;
 use c975L\UiBundle\Contract\TranslatedRowInterface;
 use c975L\UiBundle\Service\AbstractRowTranslator;
 
-// What this catalog says in another language, one row in every language with its translations beside it as a page's are (see SiteBundle's PageTranslator), the line the catalog's index opens on included - only what a visitor reads, never a slug, an ISBN or a person's own name
+// Catalog translations, one row per language, covering only visitor text, never slugs, ISBNs or names
 class BookTranslator extends AbstractRowTranslator
 {
     // The vocabulary this bundle's rows are named with, the way Page and Product name theirs - a plain string, no foreign key ever pointing at it (see UiBundle's Translation)
@@ -37,7 +37,7 @@ class BookTranslator extends AbstractRowTranslator
 
     public const string OWNER_CONTRIBUTOR = 'book_contributor';
 
-    // A picture's own title, which is what a press cutting, a promotional visual and a document to print show under themselves (see Book:Presse, Book:Marketing and Book:Printable), and what names a drawing to colour in an app
+    // A picture's title, shown under press, marketing and printable items and naming colouring drawings in the app
     public const string OWNER_MEDIA = 'book_media';
 
     public const string OWNER_SETTINGS = 'book_settings';

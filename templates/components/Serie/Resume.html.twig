@@ -1,4 +1,4 @@
-{# <twig:c975LBook:Serie:Resume serie="{{ serie }}" [editUrl=""] />. The sentence the serie opens on, laid under the hero like a book's (see Book:Resume): neither title nor anchor, a summary being no destination to jump to #}
+{# The serie's opening sentence under the hero, like a book's, without title or anchor #}
 {% props serie, editUrl = "" %}
 {% if serie.summary %}
     <div class="book-page__lead"{% if editUrl %} data-block-edit-url="{{ editUrl }}"{% endif %}>

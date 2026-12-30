@@ -1,4 +1,4 @@
-{# <twig:c975LBook:Book:Resume book="{{ book }}" [editUrl=""] />. The sentence the book opens on, laid under the hero: neither title nor anchor, a summary being no destination to jump to - it is what is read before all the rest #}
+{# The book's opening sentence under the hero, without title or anchor, read before all sections #}
 {% props book, editUrl = "" %}
 {% if book.summary %}
     <div class="book-page__lead"{% if editUrl %} data-block-edit-url="{{ editUrl }}"{% endif %}>

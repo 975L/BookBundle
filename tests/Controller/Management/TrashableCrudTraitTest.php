@@ -20,7 +20,7 @@ use EasyCorp\Bundle\EasyAdminBundle\Attribute\AdminRoute;
 use PHPUnit\Framework\Attributes\DataProvider;
 use PHPUnit\Framework\TestCase;
 
-// The trash, the exports and the copy are written once and used by the three screens (see Trait\TrashableCrudTrait): what each screen has to name of its own, and what it would silently lose by naming it wrong
+// Checks what each of the three screens must name for the shared trash, export and copy trait
 class TrashableCrudTraitTest extends TestCase
 {
     private const array CONTROLLERS = [BookCrudController::class, SerieCrudController::class, StripCrudController::class];

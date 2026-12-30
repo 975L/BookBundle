@@ -1,6 +1,6 @@
 {# <twig:c975LBook:Book:Card book="{{ book }}" [:compact="false"]/> #}
-{# The book as a listing shows it: its cover in portrait, its summary under it, and the language it reads in - which Book:Book does not do, its thumbnail being a catalog row and not a card. What the home page collection prints (see BookCollectionSourceProvider) #}
-{# "compact": the card at a thumbnail's width, the "compact" variant of the collection block (see UiBundle's CollectionType). The summary goes with the width - three lines of prose across 190px are not read - leaving the cover, the title and the language, which is what a catalog row shows too #}
+{# Book card with portrait cover, summary and language, as printed by the home page collection #}
+{# "compact" collection card at thumbnail width, dropping the summary that would not be read #}
 {% props book, compact = false %}
 {# The prop accepts both forms, as UiBundle's components do: written compact="false", Twig hands over the string "false", which is true #}
 {% set compact = compact|default(false)|to_bool %}

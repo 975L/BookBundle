@@ -42,7 +42,7 @@ class BookFeedProvider implements FeedProviderInterface
         return $this->translator->trans('label.feed_books', [], 'book');
     }
 
-    // Nothing when the site does not serve its book pages, BookPublicUrlResolver then giving no url (see BookRoutePrefix). The books of the language the feed declares, a catalog writing its translations as rows of their own listing each book once - every language outside a request
+    // Book URLs of the feed's language, all languages outside a request, none when book pages are not served
     public function getEntries(int $limit): array
     {
         $siteUrl = $this->siteUrlResolver->siteUrl();

@@ -13,7 +13,7 @@ namespace c975L\BookBundle\Service;
 use c975L\BookBundle\Routing\BookRoutePrefix;
 use c975L\UiBundle\Contract\InternalLinkLocalizerInterface;
 
-// Rewrites this catalog's own links into the language the page around them is being read in - the counterpart of SiteBundle's PageLinkLocalizer, for the thirteen screens this bundle owns. Without it a visitor reading "/en/" is sent back into the writing language at the first click on a cover
+// Rewrites catalog links into the page's language, so "/en/" visitors are not sent back to the writing language
 class BookLinkLocalizer implements InternalLinkLocalizerInterface
 {
     // The routes this bundle answers both bare and localised, and whether a slug follows their first segment - their prefix read off BookPublicUrlResolver::ROUTE_PREFIXES at each call, an editor naming it
@@ -53,7 +53,7 @@ class BookLinkLocalizer implements InternalLinkLocalizerInterface
         return $this->localizePath($value);
     }
 
-    // The resolver holds the whole rule - the prefix handed to the router rather than left to a request, the language being read, the twin, the fallback - so a stored link reads the way a template's own "book_path" does, a block rendered with no request around it included
+    // Resolves stored links like "book_path" does, even for blocks rendered without a request
     private function localizePath(string $path): string
     {
         foreach (self::SLUGGED as $route => $slugged) {

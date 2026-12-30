@@ -14,7 +14,7 @@ use c975L\BookBundle\Repository\BookReleaseAlertRepository;
 use Doctrine\ORM\Mapping as ORM;
 use Symfony\Component\Validator\Constraints as Assert;
 
-// One visitor waiting on one book or one planche coming out, never both. Held against the book and not against an edition: a book is published once, in every format at once, where ShopBundle's stock alert waits on the item that ran out
+// One visitor waiting for one book or one planche, held against the book and not an edition since all formats publish at once
 #[ORM\Entity(repositoryClass: BookReleaseAlertRepository::class)]
 #[ORM\Table(name: 'book_release_alert')]
 #[ORM\UniqueConstraint(name: 'uniq_release_alert_book_email', columns: ['book_id', 'email'])]
@@ -51,11 +51,11 @@ class BookReleaseAlert
     #[Assert\Length(max: 16)]
     private string $token;
 
-    // Read by the purge: a book announced and never published leaves its waiting list behind, and an address kept for a parution that never comes is an address kept for nothing (see BookReleaseAlertService::PENDING_RETENTION_MONTHS)
+    // Used by the purge, since a book announced but never published would keep addresses for nothing
     #[ORM\Column]
     private \DateTimeImmutable $createdAt;
 
-    // How many times the parution e-mail was tried on this address and refused. An address refused for good sat at the head of the queue for ever, filling every run's batch and serving nobody behind it: counted here, the row goes last and is eventually let go (see BookReleaseAlertService::MAX_ATTEMPTS)
+    // Failed release email attempts, so a permanently refused address goes last and is eventually dropped instead of blocking the queue
     #[ORM\Column(options: ['default' => 0])]
     private int $attempts = 0;
 
@@ -141,7 +141,7 @@ class BookReleaseAlert
         return $this;
     }
 
-    // Somebody subscribing again, from another browser or in another language: the unique constraint on (book, email) leaves no second row to create, and the wait starts over rather than aging towards the purge
+    // On resubscription the unique (book, email) row is reused and the wait restarts instead of ageing towards the purge
     public function renew(string $locale): self
     {
         $this->locale = $locale;

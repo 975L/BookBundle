@@ -13,10 +13,10 @@ namespace c975L\BookBundle\Management;
 use c975L\BookBundle\Routing\BookRoutePrefix;
 use c975L\ConfigBundle\Management\UrlMetadataProviderInterface;
 
-// Lists the catalog's four indexes in "Descriptions d'urls" (c975l:url-metadata:sync), the only pages of this bundle no entity speaks for - a book, a serie, a person and a planche each say their own from their columns, and a row written for them would never be read (see UrlMetadataResolver)
+// Lists the four catalog indexes in c975l:url-metadata:sync, the only pages no entity describes
 class UrlMetadataProvider implements UrlMetadataProviderInterface
 {
-    // One listing per family, named by the ConfigBundle entry carrying its first segment. The pages of a single entry are left out: they are the entities above, and the series are read under the very segment of the index listing them (see BookRoutePrefix::PREFIXES)
+    // One listing per family named by its prefix entry, single entry pages left to their entities
     private const array LISTINGS = [
         'book-route-books',
         'book-route-series',
@@ -31,7 +31,7 @@ class UrlMetadataProvider implements UrlMetadataProviderInterface
     ) {
     }
 
-    // A family whose prefix the site emptied serves no page at all, so nothing is declared for it - the prefixes are read at sync time, and a renamed one simply adds the new url and reports the former as orphaned, for the back office to remove by hand
+    // Families with an emptied prefix declare nothing, renamed ones adding a url and reporting the old as orphaned
     public function getUrlMetadataPaths(): array
     {
         $paths = [];

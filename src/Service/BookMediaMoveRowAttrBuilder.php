@@ -15,7 +15,7 @@ use Symfony\Component\Routing\Generator\UrlGeneratorInterface;
 use Symfony\Component\Security\Csrf\CsrfTokenManagerInterface;
 use Symfony\Contracts\Translation\TranslatorInterface;
 
-// The attributes UiBundle's ea-sortable.js reads to drag a file from one collection to another - from the flipbook to the pages, from an edition to the book. Same shape as BlockMoveRowAttrBuilder, whose mechanism this is: the collections of one group swap their rows, and the group names the address that moves them
+// Attributes for ea-sortable.js to drag files between collections of one group, like BlockMoveRowAttrBuilder
 class BookMediaMoveRowAttrBuilder
 {
     public const string ROUTE = 'management_book_media_move';

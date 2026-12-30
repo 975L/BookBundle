@@ -21,7 +21,7 @@ use Symfony\Component\Console\Attribute\AsCommand;
 use Symfony\Component\Console\Style\SymfonyStyle;
 use Vich\UploaderBundle\FileAbstraction\ReplacingFile;
 
-// Drawings to colour laid on their books from a manifest, the way an editor would one by one: the PNG uploaded, its crayons read off its illustration, its day set. Each drawing comes out with its book's documents to print, never before the manifest's "notBefore". Run again, it uploads nothing twice: a drawing already on its book, known by its fingerprint, only gets its title, day and crayons again. Manifest: {"notBefore": "2027-01-06", "colorings": [{"book": 1 or "slug", "file": "Ecran/x.png", "source": "Images/Page-0.jpg", "title": "item-1", "kind": "small", "publishedOn": "2027-01-13"}]}, paths relative to it, "source", "title", "kind" (the level, as for documents to print) and "publishedOn" optional
+// Lays colouring drawings on books from a manifest, set to their day, rerunning never re-uploading a drawing with a known fingerprint
 #[AsCommand(name: 'c975l:book:colorings:import', description: 'Adds the drawings to colour a JSON manifest lists to their books, each out with its book\'s documents to print. Lists them without writing with --dry-run.')]
 class BookColoringsImportCommand extends AbstractBookManifestImportCommand
 {
@@ -63,7 +63,7 @@ class BookColoringsImportCommand extends AbstractBookManifestImportCommand
         return true;
     }
 
-    // One drawing on its book, created or brought up to date, flushed on its own so a failure further down keeps what is done. Null for a book or a file not found or a level the site doesn't name, throws on a day misspelt
+    // Creates or updates one drawing, flushed alone to keep prior work, null for unknown book, file or level, throws on a bad date
     /** @param array<mixed> $entry */
     protected function import(array $entry, string $directory, bool $dryRun): ?string
     {

@@ -11,6 +11,7 @@
 namespace c975L\BookBundle\Tests\Controller;
 
 use c975L\BookBundle\Controller\StripController;
+use c975L\BookBundle\Entity\Serie;
 use c975L\BookBundle\Entity\Strip;
 use c975L\BookBundle\Service\BookTranslatedLocales;
 use c975L\BookBundle\Service\BookTranslator;
@@ -55,6 +56,17 @@ class StripControllerTest extends TestCase
         $response = $this->createController($stripService)->display('003', new Request());
 
         $this->assertSame('/strip/replique-3', $response->headers->get('Location'));
+    }
+
+    // A planche told in a serie set aside is off the site with it
+    public function testAPlancheOfAHiddenSerieIsNotFound(): void
+    {
+        $strip = new Strip()->setSlug('item-1')->setSerie(new Serie()->setHidden(true));
+        $stripService = $this->createStub(StripServiceInterface::class);
+        $stripService->method('findOneBySlug')->willReturn($strip);
+
+        $this->expectException(NotFoundHttpException::class);
+        $this->createController($stripService)->display('item-1', new Request());
     }
 
     // The controller around a strip service, the generator printing the slug it is handed

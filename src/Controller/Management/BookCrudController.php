@@ -94,7 +94,7 @@ class BookCrudController extends AbstractCrudController
         createIndexQueryBuilder as private trashableIndexQueryBuilder;
     }
 
-    // The two actions of the trash are posted by their row button, their token travelling in the url it posts to (see trashActionUrl()) - a confirmation modal only holds a click back, never a request forged elsewhere
+    // Trash actions are posted with their token in the url, since a confirmation modal does not stop forged requests
     public const string RESTORE_CSRF_TOKEN = 'book_book_restore';
     public const string DELETE_PERMANENTLY_CSRF_TOKEN = 'book_book_delete_permanently';
     public const string DUPLICATE_CSRF_TOKEN = 'book_book_duplicate';
@@ -154,14 +154,14 @@ class BookCrudController extends AbstractCrudController
 
     public function configureFields(string $pageName): iterable
     {
-        // The very same edit screen, opened on another language: what that language says of this row, and nothing else. A number, a slug, an ISBN, a date and a sales link are the same in every language and are written on the screen the row was written on (see ContentLocaleScreen)
+        // Same edit screen in another language, showing only translatable text, not numbers, slugs, ISBNs, dates or links
         $contentLocale = Crud::PAGE_EDIT === $pageName ? $this->contentLocale() : null;
         if (null !== $contentLocale) {
             return [...$this->translationFields($contentLocale), ...$this->mediaTranslationFields($contentLocale)];
         }
 
         $entity = $this->adminContextProvider->getContext()?->getEntity()?->getInstance();
-        // The book being edited, null on the "new" screen: its id is carried by the file collections so their rows can be swapped by drag-and-drop (see BookMediaMoveRowAttrBuilder), and its images say which slots are already filled
+        // The book being edited, null on "new", its id enabling row swaps between collections and images showing filled slots
         $book = $entity instanceof Book ? $entity : null;
         $bookId = $book?->getId();
 
@@ -210,7 +210,7 @@ class BookCrudController extends AbstractCrudController
                 ])
                 ->setCrudController(SerieCrudController::class)
                 ->autocomplete(),
-            // What the book is about, where the serie above says what it belongs to: as many as it deserves, none being just as valid (see Entity\BookCategory). Hidden from the index, where a row of tags would take the width the title needs
+            // Topics of the book, as many as fit or none, hidden from the index where tags would crowd out the title
             AssociationField::new('categories')
                 ->setLabel(t('label.categories', [], 'book'))
                 ->setHelp(t('label.categories-help', [], 'book'))
@@ -243,14 +243,14 @@ class BookCrudController extends AbstractCrudController
 
                     return sprintf('%s (%s)', $value->getTitle(), $value->getLanguage());
                 }),
-            // The book replacing this one: a newly illustrated, revised or recomposed version comes out as a book of its own, with its ISBN and its page (see Book::$newerVersion) - filled in, this book leaves the catalog and is reached from the one replacing it
+            // The book replacing this one, a new version having its own ISBN and page while this one leaves the catalog
             AssociationField::new('newerVersion')
                 ->setLabel(t('label.newer_version', [], 'book'))
                 ->setHelp(t('label.newer_version-help', [], 'book'))
                 ->hideOnIndex()
                 ->setFormTypeOption('query_builder', $this->versionQueryBuilder())
                 ->formatValue(fn ($value) => $value instanceof Book ? $value->getTitle() : null),
-            // The two ends of the same link: it is unique and reads from either side, and filling it here saves opening the other book to say what this one replaces - a single choice over the collection holding it, through the entity's getter and setter (see Book::$previousVersions)
+            // Unique link editable from either side, a single choice over the previousVersions collection
             Field::new('previousVersion')
                 ->setLabel(t('label.previous_version', [], 'book'))
                 ->setHelp(t('label.previous_version-help', [], 'book'))
@@ -276,7 +276,7 @@ class BookCrudController extends AbstractCrudController
     private function creditFields(): array
     {
         return [
-            // Author and illustrator, picked among the people the site records rather than retyped on each book: the site each is read on travels with them, and a spelling apart no longer makes a second author (see Entity\Contributor). Left empty, a book in a serie credits whoever the serie does (see Book::getEffectiveAuthor())
+            // Author and illustrator picked from recorded people to avoid duplicates, empty meaning the serie's apply
             FormField::addFieldset(t('label.author', [], 'book'))
                 ->hideOnIndex(),
             AssociationField::new('author')
@@ -291,7 +291,7 @@ class BookCrudController extends AbstractCrudController
                 ->setHelp(t('label.illustrator-help', [], 'book'))
                 ->autocomplete(),
 
-            // Everyone else the book credits - the voice that read it, the pen that carried it into another language - one row per part rather than one field per role: a catalog crediting a colourist names it in its own vocabulary and no column is added to it (see BookContributorType)
+            // Every other contributor, one row per role, so new roles need no new column
             FormField::addFieldset(t('label.book_contributors', [], 'book'))
                 ->hideOnIndex(),
             CollectionField::new('contributors')
@@ -307,7 +307,7 @@ class BookCrudController extends AbstractCrudController
         ];
     }
 
-    // The "page" tab: the very sections a book's page lays out, in the order it prints them (see BookSectionsExtension) - the header it opens on, its videos, its versions, then what comes under them. The images and files the public page is built from, each collection carrying the book's id so its rows can be swapped by drag-and-drop: where a file or a platform is written is where it is read
+    // The "page" tab mirrors the book page sections in order, each collection carrying the book id so rows can be swapped
     private function pageFields(?Book $book, ?int $bookId): array
     {
         return [
@@ -324,7 +324,7 @@ class BookCrudController extends AbstractCrudController
     private function heroFields(?Book $book, ?int $bookId): array
     {
         return [
-            // Header - three fields rather than one collection asking which of the three a file is: the field it is dropped on is what says so (see Book::addCover() and its two siblings). Each holds one image only, hence allowAdd() closed as soon as it is there (see isEmpty()): a book has one cover, and "Add an item" under the one already laid invited a second nothing would have shown
+            // Header images in three fields, each setting the role and holding one image, adding disabled once filled
             FormField::addFieldset(t('label.hero', [], 'book'))
                 ->hideOnIndex(),
             CollectionField::new('covers')
@@ -363,7 +363,7 @@ class BookCrudController extends AbstractCrudController
                 ->allowDelete()
                 ->setFormTypeOption('by_reference', false)
                 ->setFormTypeOption('row_attr', $this->mediaMoveRowAttrBuilder->build($bookId, BookMediaMoveRowAttrBuilder::TARGET_FLIPBOOK)),
-            // The pages: what the page runs through a slider, after the hero's backdrop. Named by the verb of its section, like the others: the edit screen reads in the page's order and under the same words (see BookSectionsExtension::book()) - the field itself keeps the name of what is dropped in it, pages
+            // Slider pages after the hero backdrop, the field named after its content and the section after its verb
             FormField::addFieldset(t('label.read', [], 'book'))
                 ->hideOnIndex(),
             CollectionField::new('pages')
@@ -382,7 +382,7 @@ class BookCrudController extends AbstractCrudController
     private function gestureFields(?Book $book): array
     {
         return [
-            // "Listen" - the book's recording and the apps it is followed on, in the page's order. The files themselves are the book's audio medias: they belong to the book and not to its audio edition, which only says the ISBN it comes out under
+            // "Listen" holds the recording and follow apps, the audio files belonging to the book, not to its audio edition
             FormField::addFieldset(t('label.podcasts', [], 'book'))
                 ->hideOnIndex(),
             CollectionField::new('audios')
@@ -450,7 +450,7 @@ class BookCrudController extends AbstractCrudController
                 ->allowAdd()
                 ->allowDelete()
                 ->setFormTypeOption('by_reference', false),
-            // The safety net: a platform kind a site declared itself belongs to none of the three gestures above, and its row would open nowhere (see Book::getOtherLinks()). The fieldset is only written when such a row exists
+            // Safety net for platform kinds the site declared that fit no gesture, the fieldset shown only when such rows exist
             ...($book?->getOtherLinks()->isEmpty() ?? true ? [] : [
                 FormField::addFieldset(t('label.links', [], 'book'))
                     ->hideOnIndex(),
@@ -470,10 +470,10 @@ class BookCrudController extends AbstractCrudController
     private function editionFields(): array
     {
         return [
-            // Editions - what the book comes out under and nothing more: the ISBN, the size, the pagination, the date. Its files and its platforms belong to the book, under the gesture they serve (see BookEditionType). Another version of the text is no edition: it is a book apart, named above by "Replaced by"
+            // Editions hold only ISBN, size, pages and date, files and platforms belonging to the book, new text versions being separate books
             FormField::addFieldset(t('label.editions', [], 'book'))
                 ->hideOnIndex(),
-            // The marker laid on the row is what BookGuidedProjectProvider's tour points at, a collection printing no field id of its own. Labelled by the fieldset it is alone in, which would otherwise print the same word twice
+            // Row marker targeted by BookGuidedProjectProvider's tour, labelled by its fieldset to avoid printing the word twice
             CollectionField::new('editions')
                 ->setLabel(false)
                 ->setHelp(t('label.editions-help', [], 'book'))
@@ -550,14 +550,14 @@ class BookCrudController extends AbstractCrudController
         ];
     }
 
-    // Is an image slot still free? Read on the row as it stands in database: the "Add" link comes back on saving a removal, not on the click of the trash - laying another file on the existing row stays the gesture replacing an image
+    // Whether the image slot is free per the database row, so "Add" returns only after saving a removal
     /** @param Collection<int, mixed>|null $medias */
     private static function isEmpty(?Collection $medias): bool
     {
         return null === $medias || $medias->isEmpty();
     }
 
-    // What this site adds to a book and no other site has, rendered from the form type it declares - a site declaring none gets no field at all (see c975L\BookBundle\Contract\BookCustomizationProviderInterface)
+    // Site-specific book fields rendered from the form type it declares, none for sites declaring none
     /** @return list<BookDataField> */
     private function dataFields(): array
     {
@@ -629,7 +629,7 @@ class BookCrudController extends AbstractCrudController
         ;
     }
 
-    // The versions gesture beside the copy one, and they are not the same: duplicating makes two identical, independent books, publishing a new version sets aside what came out so far and leaves the book - its address, its ratings, its translations - free to take the new text
+    // Publishing a new version, unlike duplicating, archives what was published and frees the book for the new text
     #[\Override]
     public function configureActions(Actions $actions): Actions
     {
@@ -684,13 +684,13 @@ class BookCrudController extends AbstractCrudController
         ;
     }
 
-    // The two faces of the versions gesture keep their column between the copy and the trash - only one of the two shows per row - and the preview of the drawings follows them. No #[\Override]: the redefined method comes from a trait, which PHP considers declared in this very class
+    // Keeps the versions actions' column between copy and trash, no #[\Override] since a trait's method counts as this class's
     protected function extraIndexActions(): array
     {
         return ['publishVersion', 'publishVersionDone', 'previewColorings'];
     }
 
-    // Sets aside what the book published so far: a twin book is born, takes the released editions with their files and their platforms, and names this one as the version replacing it. The book itself does not move address - it is the one outside links carry and it must lead to the most recent text - and starts again with editions to fill (see BookVersionPublisher)
+    // Archives the published content into a twin naming this book as replacement, this one keeping its url and empty editions
     #[AdminRoute('/{entityId}/publish-version', options: ['methods' => ['POST']])]
     public function publishVersion(AdminContext $context, Request $request): Response
     {
@@ -710,7 +710,8 @@ class BookCrudController extends AbstractCrudController
 
         $title = $this->versionPublisher->setAside($book, $this->translator->trans('label.previous_version_suffix', [], 'book'));
 
-        $this->addFlash('success', $this->translator->trans('flash.version_published', ['%title%' => $title], 'book'));
+        // EasyAdmin prints a flash raw
+        $this->addFlash('success', $this->translator->trans('flash.version_published', ['%title%' => htmlspecialchars($title)], 'book'));
 
         return $this->redirect(
             $this->adminUrlGenerator
@@ -741,7 +742,7 @@ class BookCrudController extends AbstractCrudController
             ->generateUrl();
     }
 
-    // The titles printed under a book's press cuttings, promotional visuals, documents to print and drawings to colour, through the types they are always edited with - neither "+" nor bin, a file taken away there leaving every language at once
+    // Titles of press cuttings, visuals, documents and drawings, without add or delete since removing applies to every language
     /** @return list<FieldInterface> */
     private function mediaTranslationFields(string $locale): array
     {

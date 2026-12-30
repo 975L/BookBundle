@@ -15,7 +15,7 @@ use c975L\BookBundle\Repository\SerieRepository;
 use c975L\ConfigBundle\Management\ExportProviderInterface;
 use c975L\UiBundle\Management\BlockDataExporter;
 
-// Serializes the series (their covers, their logos and their editorial blocks, real files bundled in the archive) into the shape ContentExporter/SerieImportProvider expect - the books and the strips they hold travel under their own kinds, each naming its serie by slug
+// Serializes series with covers, logos, blocks and files, books and strips travelling separately by slug
 class SerieExportProvider implements ExportProviderInterface
 {
     public function __construct(
@@ -36,7 +36,7 @@ class SerieExportProvider implements ExportProviderInterface
         return $this->serialize($this->serieRepository->findBy([]));
     }
 
-    // The rows an admin checked on the catalog's index, serialized exactly as the whole catalog is - what the "export selection" action of the crud screen hands to ContentExporter (see Controller\Management\Trait\TrashableCrudTrait::exportSelection())
+    // Serializes the checked rows like the full catalog, for the "export selection" action
     /** @param list<int> $ids */
     public function serializeIds(array $ids): array
     {

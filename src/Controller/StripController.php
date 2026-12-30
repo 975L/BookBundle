@@ -43,7 +43,7 @@ class StripController extends AbstractController
     ) {
     }
 
-    // The series telling planches, and not the planches themselves: a planche is read inside its serie, which lists them whole (see SerieController::display()). Listing them here as well served the same set at two addresses as soon as a site had but one such serie
+    // Lists strip series rather than planches, which are read inside their serie, avoiding one set at two addresses
     #[Route(
         '/{_locale}/{strips_prefix}',
         name: 'strip_index_localized',
@@ -75,7 +75,7 @@ class StripController extends AbstractController
         ));
     }
 
-    // The slug is resolved here rather than by the router's own converter: an url naming no planche falls back on the number it may carry, or on the slug it begins, instead of stopping at a 404 (see fallbackRedirect())
+    // Resolves the slug here so an unknown planche url can fall back on its number or slug start instead of a 404
     #[Route(
         '/{_locale}/{strip_prefix}/{slug}',
         name: 'strip_display_localized',
@@ -97,7 +97,7 @@ class StripController extends AbstractController
     {
         $strip = $this->stripService->findOneBySlug($slug);
 
-        // No planche carries that slug: it may be a numbered url of the site's former life ("/replique/003"), one a reader was handed, or a link cut short - the slug is tried first, so a planche actually named "003" is served rather than redirected
+        // No planche has this slug, tried before legacy numbered or truncated urls so a slug like "003" is still served
         if (null === $strip) {
             return $this->fallbackRedirect($slug);
         }
@@ -107,8 +107,8 @@ class StripController extends AbstractController
             throw new GoneHttpException();
         }
 
-        // A planche set aside by its editor is off the site for as long as the box is ticked (see BookController::display() for why 404 and not 410)
-        if ($strip->isHidden()) {
+        // A planche set aside by its editor, or told in a serie set aside, is off the site for as long as the box is ticked (see BookController::display() for why 404 and not 410)
+        if (!$strip->isShownInCatalog()) {
             throw $this->createNotFoundException();
         }
 
@@ -143,8 +143,7 @@ class StripController extends AbstractController
         ));
     }
 
-    // SHORTCUT
-    // The short link a planche is shared with, one letter and its number ("/s3"): the letter is the site's own - "r" where the planches are replies - and left empty, no such url is served (see BookRoutePrefix)
+    // Short link of one letter and the planche number (/s3), no url served when the letter setting is empty
     #[Route(
         '/{strip_shortcut}{number}',
         name: 'strip_shortcut',

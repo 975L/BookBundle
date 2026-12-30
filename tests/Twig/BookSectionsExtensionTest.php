@@ -268,7 +268,7 @@ class BookSectionsExtensionTest extends TestCase
         $this->assertSame('label.strips@book/fr', $extension->serie($serie)[0]['label']);
     }
 
-    // A serie with nothing to list yet offers no section at all: its summary is not one - it is the sentence the page opens on, laid under the hero as a book's is - and an anchor to an empty shelf points at nothing
+    // An empty serie offers no section, its summary being a lead sentence
     public function testASerieOffersItsBooksOnlyOnceItHasSome(): void
     {
         $serie = new Serie();
@@ -307,7 +307,7 @@ class BookSectionsExtensionTest extends TestCase
         $this->assertContains('characters', array_column($this->extension($this->translator())->serie($serie), 'anchor'));
     }
 
-    // The book's recording is listened to and downloaded in the "Listen" card, which already holds the podcast apps. It belongs to the book, its edition saying only the ISBN it comes out under (see BookEditionType)
+    // The recording lives in the "Listen" card, belonging to the book, not the edition
     public function testTheRecordingIsListenedToInTheListeningCard(): void
     {
         $book = new Book()->setPublished(new \DateTimeImmutable('-1 day'));

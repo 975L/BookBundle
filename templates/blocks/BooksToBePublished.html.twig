@@ -1,4 +1,4 @@
-{# Adapter for the dynamic Block system - the books waiting for their date are resolved live (see BookBlockExtension), the block itself only storing what to show and the head it shows it under. Nothing scheduled, no section at all: its head would announce books that are not coming #}
+{# Block adapter resolving upcoming books live, printing no section when nothing is scheduled #}
 {% set books = book_block_to_be_published(max ?? null, random ?? false) %}
 {% if books is not empty %}
     {# The cards' titles rank under the head this section draws, or straight under the page's <h1> when it draws none - the same rule as UiBundle's Collection block #}

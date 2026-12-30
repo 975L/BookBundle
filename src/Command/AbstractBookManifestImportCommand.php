@@ -20,7 +20,7 @@ use Symfony\Component\Console\Input\InputOption;
 use Symfony\Component\Console\Output\OutputInterface;
 use Symfony\Component\Console\Style\SymfonyStyle;
 
-// What the imports laying files on their books from a JSON manifest share: the manifest read, its entries written one by one and listed, those left out named, the book found by its number or slug and the level checked against the site's (see BookColoringsImportCommand, BookPrintablesImportCommand)
+// Shared by the imports laying files on books from a JSON manifest: reading, writing and listing entries, finding the book and level
 abstract class AbstractBookManifestImportCommand extends Command
 {
     public function __construct(

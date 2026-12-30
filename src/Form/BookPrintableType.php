@@ -17,7 +17,7 @@ use Symfony\Component\Form\Extension\Core\Type\ChoiceType;
 use Symfony\Component\Form\Extension\Core\Type\DateType;
 use Symfony\Component\Form\FormBuilderInterface;
 
-// A document to print: a rank, a title and the file like every file a book owns, plus the day it comes out and the level it is grouped under on a site naming some (see BookCustomizationProviderInterface::getPrintableKinds())
+// A printable document with rank, title, file, release day and level
 class BookPrintableType extends BookOwnedMediaType
 {
     public function __construct(

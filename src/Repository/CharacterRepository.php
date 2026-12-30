@@ -23,11 +23,8 @@ class CharacterRepository extends ServiceEntityRepository
         parent::__construct($registry, Character::class);
     }
 
-    /**
-     * Who peoples one serie, in the order their cards are presented - what the serie's page reads, and what a planche's screen offers to pick from.
-     *
-     * @return Character[]
-     */
+    // Who peoples one serie, in the order their cards are presented - what the serie's page reads, and what a planche's screen offers to pick from.
+    /** @return Character[] */
     public function findBySerie(Serie $serie): array
     {
         return $this->createQueryBuilder('c')

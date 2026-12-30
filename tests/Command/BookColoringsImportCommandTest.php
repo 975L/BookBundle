@@ -25,7 +25,7 @@ use Symfony\Component\Console\Tester\CommandTester;
 use Symfony\Component\Filesystem\Filesystem;
 use Symfony\Contracts\Translation\TranslatorInterface;
 
-// Drawings laid on their books from a manifest, at a level the site names: out with the book's documents to print and never before its first day, read again without uploading twice, written only when asked
+// Drawings imported from a manifest, never before the first day, re-runs uploading nothing twice, writing only when asked
 class BookColoringsImportCommandTest extends TestCase
 {
     private string $directory;

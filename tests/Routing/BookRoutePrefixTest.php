@@ -65,7 +65,7 @@ class BookRoutePrefixTest extends TestCase
         $this->assertFalse($this->prefix(['book-route-series' => ' / '])->isEnabled('book-route-series'));
     }
 
-    // Eleven pairs, and no two of them naming the same thing: two families sharing an entry would serve one another's pages, and two route parameters bearing the same name would overwrite each other in the router's context (see BookRoutePrefixListener)
+    // Prefix pairs must be distinct, or families would share pages or overwrite route parameters
     public function testEachFamilyCarriesAnEntryAndAParameterOfItsOwn(): void
     {
         $this->assertCount(11, BookRoutePrefix::PREFIXES);

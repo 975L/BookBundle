@@ -17,7 +17,7 @@ use PHPUnit\Framework\TestCase;
 use Symfony\Component\HttpFoundation\Request;
 use Symfony\Component\HttpFoundation\RequestStack;
 
-// Book::getTranslation() walks the children of a book alone, so it answers from the original and answers nothing from a translation - the language switch was there on the French page and gone from the English one
+// The language switch must work from translations too, which getTranslation() misses
 class BookTranslationExtensionTest extends TestCase
 {
     public function testTheOriginalOffersItsTranslations(): void

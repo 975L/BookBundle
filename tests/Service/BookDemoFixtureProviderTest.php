@@ -297,7 +297,7 @@ class BookDemoFixtureProviderTest extends TestCase
         }
     }
 
-    // The dataset says itself in every language the site declares, its catalogue keys read a second time - the series and the books filed under them, a planche left out, what it says being in its drawing, written in one language alone
+    // Catalog strings are read again per language, planches excluded as their text is in the drawing
     public function testTheSecondPassWritesEveryLanguageOfTheCatalog(): void
     {
         $translator = $this->createStub(TranslatorInterface::class);

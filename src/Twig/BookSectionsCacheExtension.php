@@ -15,7 +15,7 @@ use Twig\Attribute\AsTwigFunction;
 // What book/display.html.twig needs to hold a book's sections in the cache (see book/_sections.html.twig): how long the entry may live, and whether every section the site declares can be held at all
 class BookSectionsCacheExtension
 {
-    // Until the next midnight: five sections compare a date with today's (the publication in Informations, Shops and Podcasts, the end of a crowdfunding, the day of a document to print), so a page cached on the eve still has to say the book is out the next morning
+    // Cached until midnight since five sections compare dates with today
     #[AsTwigFunction('book_sections_cache_ttl')]
     public static function ttl(?\DateTimeImmutable $now = null): int
     {
@@ -24,7 +24,7 @@ class BookSectionsCacheExtension
         return max(60, $now->modify('tomorrow')->getTimestamp() - $now->getTimestamp());
     }
 
-    // False as soon as one section declares "cache" => false, or carries a "template" without "cache" => true (see BookCustomizationProviderInterface::getSections()): a fragment of the site's own may print something of one visitor, a form and its csrf token say, which would be served to every other one - so it is held only when the site says it can be
+    // False if any section sets "cache" => false or has a "template" without "cache" => true, which may print visitor data
     /** @param iterable<array<string, mixed>> $sections */
     #[AsTwigFunction('book_sections_cacheable')]
     public static function cacheable(iterable $sections): bool

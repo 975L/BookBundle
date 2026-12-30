@@ -41,7 +41,7 @@ class Strip implements HasBlocksInterface, TrashableInterface, \Stringable, Tran
     use ModificationTrait;
     use UserTrait;
 
-    // The roles the back-office gives a field of their own (see getPageMedias() and getCaseMedias()). Everything else falls to getOtherMedias(), which is what keeps a media editable whatever role it carries - so a role with no field of its own, the card and the thumbnail among them, is still reachable and can still be given from there
+    // Roles with their own back-office field, all others falling to getOtherMedias() so every media stays editable
     private const array OWN_COLLECTION_KINDS = [
         StripMediaKind::Page->value,
         StripMediaKind::Panel->value,
@@ -63,7 +63,7 @@ class Strip implements HasBlocksInterface, TrashableInterface, \Stringable, Tran
     #[ORM\Column(nullable: true)]
     private ?int $number = null;
 
-    // Who speaks in the planche, pointing at the serie's own people rather than naming them again as text - a name could not be misspelled into a second character, and renaming one renames it on every planche at once (see Character)
+    // Speakers as the serie's own characters, so renaming one applies to every planche
     #[ORM\ManyToMany(targetEntity: Character::class, inversedBy: 'strips')]
     #[ORM\JoinTable(name: 'book_strip_character')]
     #[ORM\OrderBy(['position' => \SortDirection::Ascending, 'id' => \SortDirection::Ascending])]
@@ -90,7 +90,7 @@ class Strip implements HasBlocksInterface, TrashableInterface, \Stringable, Tran
     private Collection $blocks;
 
     #[Assert\Valid]
-    // The id breaks the ties: the position is typed in the back-office, so nothing makes it unique, and on the rows sharing one the database is free to order as it likes - a planche whose panels shared a position was read in one order on a page load and in another on the next
+    // The id breaks ties since typed positions are not unique and the database order would vary between loads
     #[ORM\OneToMany(targetEntity: StripMedia::class, mappedBy: 'strip', orphanRemoval: true, cascade: ['persist', 'remove'])]
     #[ORM\OrderBy(['position' => \SortDirection::Ascending, 'id' => \SortDirection::Ascending])]
     private Collection $medias;
@@ -107,7 +107,7 @@ class Strip implements HasBlocksInterface, TrashableInterface, \Stringable, Tran
         return (string) $this->title;
     }
 
-    // What this row says in the language being rendered, laid over the texts below and stored nowhere on the row: unmapped on purpose, Doctrine computing its changeset from the mapped properties and never from these getters, so a screen rendered in English cannot write English over the text the row was written in (see BookTranslator, the only thing that sets it)
+    // Translation laid over the texts below, unmapped so rendering another language never writes over the original
     /** @var array<string, string|null>|null */
     private ?array $translated = null;
 
@@ -174,11 +174,8 @@ class Strip implements HasBlocksInterface, TrashableInterface, \Stringable, Tran
         return $this;
     }
 
-    /**
-     * The characters as pairs of displayed name and url slug - the shape the row of chips and the structured data have always read, kept so the relation could replace the text field under them without either being rewritten.
-     *
-     * @return array<int, array{name: string, slug: string}>
-     */
+    // Characters as name and slug pairs, the shape the chips and structured data already expect
+    /** @return array<int, array{name: string, slug: string}> */
     public function getCharactersList(): array
     {
         $list = [];
@@ -232,7 +229,7 @@ class Strip implements HasBlocksInterface, TrashableInterface, \Stringable, Tran
         return null !== $this->published && $this->published->format('Ymd') > new \DateTimeImmutable()->format('Ymd');
     }
 
-    // Whether the site still shows it at all, the date left out: StripRepository::publishedQueryBuilder()'s conditions, gathered for what has to answer them in PHP (see BookReleaseAlertRepository::findReleased())
+    // Whether the site still shows it regardless of date, mirroring publishedQueryBuilder() for PHP checks
     public function isShownInCatalog(): bool
     {
         return !$this->isDeleted()
@@ -258,11 +255,8 @@ class Strip implements HasBlocksInterface, TrashableInterface, \Stringable, Tran
         return $this->medias;
     }
 
-    /**
-     * The medias playing one role, in the order they are shown - what the page reads to tell the panels from the page they were cut from (see StripMediaKind and Strip:Medias).
-     *
-     * @return Collection<int, StripMedia>
-     */
+    // The medias playing one role, in the order they are shown - what the page reads to tell the panels from the page they were cut from (see StripMediaKind and Strip:Medias).
+    /** @return Collection<int, StripMedia> */
     public function getMediasByKind(string $kind): Collection
     {
         return $this->medias->filter(
@@ -270,7 +264,7 @@ class Strip implements HasBlocksInterface, TrashableInterface, \Stringable, Tran
         );
     }
 
-    // What stands for the planche in a listing, read by role and not by rank: since the roles, the first media of the collection is no longer the one meant to represent it, and a wall of thumbnails would show a panel instead of the planche. A different order from the one the share image goes by (see getShareMedia()), which reaches for the whole page first
+    // Listing image chosen by role, not rank, in a different order from getShareMedia() which prefers the whole page
     public function getThumbnailMedia(): ?StripMedia
     {
         foreach ([StripMediaKind::Thumbnail->value, StripMediaKind::Card->value] as $kind) {
@@ -286,7 +280,7 @@ class Strip implements HasBlocksInterface, TrashableInterface, \Stringable, Tran
         return $media instanceof StripMedia ? $media : null;
     }
 
-    // What a share shows - the page, the feed and the social posts alike: the whole page where the planche is a drawing, the square card where it is words, and only failing both whatever the planche carries first
+    // Share image: the whole page for drawings, the square card for texts, else the first media
     public function getShareMedia(): ?StripMedia
     {
         foreach ([StripMediaKind::Page->value, StripMediaKind::Card->value] as $kind) {
@@ -302,7 +296,7 @@ class Strip implements HasBlocksInterface, TrashableInterface, \Stringable, Tran
         return $media instanceof StripMedia ? $media : null;
     }
 
-    // The four views below are what the back-office binds a field to, one per role, the way a book's links are split by group (see Book::getBuyLinks()): getMediasByKind() takes an argument, so a form cannot bind it. Each adder writes the role its own field stands for - an editor picks the collection, never the value - and every one of them delegates to addMedia(), which is what owns the relation
+    // One view and adder per role for back-office fields, each adder setting its role and delegating to addMedia()
 
     /** @return Collection<int, StripMedia> */
     public function getPageMedias(): Collection
@@ -336,11 +330,8 @@ class Strip implements HasBlocksInterface, TrashableInterface, \Stringable, Tran
         return $this->removeMedia($media);
     }
 
-    /**
-     * What none of the three collections above claims: a planche imported before the roles existed and carrying none, and the roles no field of its own shows - the square card a listing is given and the thumbnail an import writes. Read against the three and not against the enum: a role the back-office does not split out is a valid one all the same, and one left out of here would be editable from nowhere at all.
-     *
-     * @return Collection<int, StripMedia>
-     */
+    // Medias not claimed by the three collections, including roleless imports, cards and thumbnails, else editable nowhere
+    /** @return Collection<int, StripMedia> */
     public function getOtherMedias(): Collection
     {
         return $this->medias->filter(
@@ -379,14 +370,14 @@ class Strip implements HasBlocksInterface, TrashableInterface, \Stringable, Tran
         return $this;
     }
 
-    // Lays what a language says over the texts this row was written with, for the render being built and no longer than that - only BookTranslator calls it, and only on the front, a form screen having to go on reading the row
+    // Lays a translation over the original texts for one front render only, form screens having to keep the row's text
     /** @param array<string, string|null> $values field => value */
     public function setTranslated(array $values): void
     {
         $this->translated = $values;
     }
 
-    // The text the row itself carries, whatever language is being rendered - what a language screen offers as the thing to translate, and what tells an untouched field from a written one (see BookTranslator)
+    // The row's own text whatever the rendered language, offered for translation and used to detect untouched fields
     public function getUntranslated(string $field): ?string
     {
         return match ($field) {

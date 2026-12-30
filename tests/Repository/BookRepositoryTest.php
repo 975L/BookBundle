@@ -103,7 +103,7 @@ class BookRepositoryTest extends TestCase
         $this->assertStringContainsString('serie IS NULL OR serie.hidden = false', $this->dql);
     }
 
-    // The block listing the books to print from reads the catalog's own rules, and only the books holding a document out today, a row saved without its file left out - its documents joined whole so its thumbnail costs no query per book, the filter an EXISTS that neither crosses them nor leaves the collection holding part of its rows
+    // Printable listing uses catalog rules, filtering by EXISTS and joining documents whole
     public function testTheBooksHoldingADocumentToPrintFollowTheCatalog(): void
     {
         $this->createRepository()->findAllWithPrintables();

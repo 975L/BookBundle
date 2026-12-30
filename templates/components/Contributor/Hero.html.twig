@@ -1,4 +1,4 @@
-{# <twig:c975LBook:Contributor:Hero contributor="{{ contributor }}" [editUrl=""] />. Same opening as a serie's, the portrait standing where a serie shows its cover, and the only hero carrying its own summary: a person is introduced right beside their portrait, where a book keeps its blurb for a block under the hero. Carries the page's only h1 - contributor/display.html.twig leaves the layout's title block empty. The page opens on a background image when one is uploaded: a real <img> and a veil above it, never a background-image - a nonce style-src covers no style attribute (see Book:Hero) #}
+{# Contributor page hero with portrait, summary and only h1, background as <img> since CSP covers no style attribute #}
 {% props contributor, editUrl = "" %}
 {% set background = contributor.backgrounds|first != false ? contributor.backgrounds|first : '' %}
 <header class="book-hero book-page__hero{{ background ? ' book-hero--has-bg' : '' }}"{% if editUrl %} data-block-edit-url="{{ editUrl }}"{% endif %}>
@@ -19,7 +19,7 @@
             <p class="book-hero__roles">{{ contributor.roles|map(role => book_role_label(role))|join(' · ') }}</p>
         {% endif %}
 
-        {# The sentences they are introduced with, unfolded whole: the number of books they signed used to stand here, and it said "6 livres" over the very list printing them - a site naming its catalog "Toutes nos histoires" read "6 toutes nos histoires". A div rather than a p, the field being written in a rich text editor whose own blocks stand #}
+        {# Full biography in a div since the rich editor writes blocks, without the old book count #}
         {% if contributor.summary %}
             <div class="book-hero__summary">{{ contributor.summary|sanitize_html('c975l.rich') }}</div>
         {% endif %}

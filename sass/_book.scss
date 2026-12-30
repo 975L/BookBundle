@@ -1,10 +1,16 @@
+// (c) 2026: 975L <contact@975l.com>
+// (c) 2026: Laurent Marquet <laurent.marquet@laposte.net>
+//
+// This source file is subject to the MIT license that is bundled
+// with this source code in the file LICENSE.
+
 // The step the hero stops stacking and lays the text beside the cover
 $book-bp-wide: 768px;
 
 // The step the summary of anchors leaves the top of the page for a column of its own - the same one UiBundle's own .toc switches at, the two being one layout
 $book-bp-column: 1200px;
 
-// The two steps a row of series widens at. Restated here rather than imported: UiBundle's $page-section-bp-sm/-lg live in its own sheet, which sass cannot reach across a package - and the values must be those, so every block of a page reflows at the same width (see UiBundle's sass/_page-sections.scss)
+// Breakpoints copied from UiBundle's sass since they cannot be imported, so blocks reflow together
 $book-bp-row-2: 621px;
 $book-bp-row-3: 1025px;
 
@@ -13,7 +19,7 @@ $book-bp-row-3: 1025px;
 // Mobile first: one column, the hero, then the sections - which is also the source order, so nothing is reordered for a phone
 .book-page {
     display: grid;
-    // An explicit minmax(0, 1fr) rather than the implicit "auto" track: an auto track is sized on its content's max-content, and a hero laying its cover beside an unwrapped row of buttons then made the whole page 926px wide on a 390px screen
+    // minmax(0, 1fr), since an auto track sized on max-content made the page 926px wide on mobile
     grid-template-columns: minmax(0, 1fr);
     gap: var(--book-column-gap);
     // The measure the site declares for its sections, the one all its other pages use: without it a grid of cards spread across the whole template while a book page stayed in the column
@@ -21,7 +27,7 @@ $book-bp-row-3: 1025px;
     margin-inline: auto;
 }
 
-// UiBundle leaves room above every "toc-target" for the bar of chips resting over it (see its sass/_toc.scss). No page of this bundle carries that bar any more - the hero offers the same sections as a row of buttons - so a jump from one of those buttons landed 4rem below the title it aimed at, on the very phone the bar was dropped for. The room is only kept for a site adding a summary of its own
+// Drops UiBundle's toc-target top room, except for sites adding their own summary bar
 .book-page:not(:has(> .book-page__toc)) .toc-target {
     scroll-margin-top: var(--toc-sticky-top);
 }
@@ -33,14 +39,14 @@ $book-bp-row-3: 1025px;
     min-width: 0;
 }
 
-// The run of composed blocks reads here exactly as it reads on a Page. UiBundle draws ".blocks" as "display: contents", so under the flex column above each block became a flex item of it - and SiteBundle gives every <section> of a page "margin: 1em auto" (its sass/_containers.scss). Harmless in a block flow, where an auto inline margin computes to 0 and the section fills its parent; in a flex container that same margin eats the free space, suppresses the stretch and leaves the block shrunk to its own content and centered, which is how a grid of thumbnails came out two to the row in a column wide enough for six. A box of its own puts the run back in a block flow, the blocks then keeping the vertical rhythm each of them declares (see UiBundle's --section-space) rather than the column's gap
+// Restores block flow for composed blocks, since flex and section auto margins shrank them
 .book-page__sections > .blocks {
     display: block;
 }
 
-// The same auto margin, on the sections this bundle writes itself: a listing of books or of planches carries no measure of its own and is meant to fill the column, where it was left shrunk to its content and centered - a shelf of covers came out two to the row in a column wide enough for four. The ones that DO carry a measure are left out by name: a "book_section" is text, and its "max-width" and its auto margins are what center it at a reading width (see .book-section below)
+// Resets the auto margin on listing sections so they fill the column, except text sections that use it to center
 .book-page__sections > section:not(.book-section) {
-    // Same gutters the blocks below are laid in (UiBundle's ".section-wrap"), so a shelf of covers and a grid of pictures start on the same left edge and are drawn at the same width - without them the listing sat on the whole measure and fitted one column more than every other listing of the site. Border-box restated for the same reason that component restates it: neither bundle sets it globally, and the gutters would otherwise add to the measure
+    // Same gutters as UiBundle's ".section-wrap" so listings align with other blocks, border-box restated
     box-sizing: border-box;
     margin-inline: 0;
     padding-inline: var(--section-wrap-gutter, clamp(20px, 5vw, 64px));
@@ -48,21 +54,20 @@ $book-bp-row-3: 1025px;
 
 // SECTION FORMS
 
-// Mobile first: one column, every section the width of the screen. What a section carries decides its form, not
-// its contents - see the three modifiers below, set by templates/book/_section.html.twig
+// Mobile first: one column, every section the width of the screen. What a section carries decides its form, not its contents - see the three modifiers below, set by templates/book/_section.html.twig
 .book-page__grid {
     display: grid;
     gap: var(--book-grid-gap);
 }
 
-// A section of a book page is a panel, not one tile of a row: --card-width (380px, a card standing three abreast) left every section as a narrow column floating in the middle, and the auto margin is what holds it centered. A collection's items are left out, being tiles of its own grid: they keep the measure their variant asks for (UiBundle, --card-width and its steps), and it is written as ":not()" rather than a rule of its own, which would have to name a width and so clobber whichever step the variant picked
+// Book sections fill the width instead of --card-width, collection items keeping their own via ":not()"
 .book-page__sections .card:not(:where(.collection-grid *)),
 .book-page__grid > .card {
     width: 100%;
     margin: 0 auto;
 }
 
-// LEAD - the sentence a book opens on, under the hero and outside the sections grid: neither title nor anchor, keeping the gap the sections have between them rather than being pulled up to the hero. Read flush rather than centered, "Serie:Resume" and "Book:Resume" both handing their summary to a Readmore: the lead is a paragraph, and a centered paragraph is followed line by line instead of at a glance
+// Lead sentence under the hero, no title or anchor, flush left since centered paragraphs read poorly
 .book-page__lead {
     max-width: var(--book-text-measure);
     margin-inline: auto;
@@ -107,7 +112,7 @@ $book-bp-row-3: 1025px;
     object-fit: contain;
 }
 
-// SLIDER - the pages: what a reader comes to leaf through, so no frame around them and a notch larger than the other medias. The box follows the picture, its height computed on its width by the slider, so the width is what is bounded - a height ceiling left the arrows beside the picture
+// Page slider unframed and larger, bounding width since a height ceiling misplaced the arrows
 .book-section--slider .slider {
     width: 100%;
     max-width: min(100%, var(--book-slider-max-width));
@@ -118,10 +123,7 @@ $book-bp-row-3: 1025px;
     object-fit: contain;
 }
 
-// TEXT - prose carries no frame: a summary and a serie read on the page itself, right under the hero, where a
-// panel around them only draws a box around a paragraph. Read at the measure of a paragraph whatever the width
-// the section is given: a summary set across 1142px is a line nobody follows to its end
-// The width is stated rather than left to the computation: a frameless <section> was sized on its content and fell to 69px in a column of 559, where the card already carried its width: 100%
+// Prose sections are frameless at paragraph width, with explicit width since they shrank to 69px
 .book-section--text,
 .book-section--framed {
     width: 100%;
@@ -151,7 +153,7 @@ $book-bp-row-3: 1025px;
     box-shadow: var(--book-lead-shadow);
 }
 
-// A shelf of covers, laid on the picture grid UiBundle sizes once for every bundle (--card-grid-min and --card-grid-gap, its sass/_tokens.scss): what is stated is the smallest a track may be, the grid sharing the rest of the measure between as many as fit - two to the row on a phone, a phone's size on a tablet, the wider track on a computer. The fallbacks are those tokens' phone values, for a site without UiBundle. A grid rather than the flex row ".cards" gives it, so the last row lines up in the same columns as the ones above it
+// Cover shelf on UiBundle's picture grid, with phone fallbacks, so rows align in columns
 .book-cards {
     display: grid;
     grid-template-columns: repeat(auto-fill, minmax(min(100%, var(--card-grid-min, min(150px, calc(50% - 6px)))), 1fr));
@@ -163,7 +165,7 @@ $book-bp-row-3: 1025px;
     width: 100%;
 }
 
-// PRINTABLES - documents to print, on columns of a fixed width wider than a cover's, a landscape page reading at a card's width: auto-fit drops the empty ones, so a few documents sit centred instead of on the left of a wide grid
+// Printables in fixed wider columns, auto-fit centring a few documents
 .book-printables {
     display: grid;
     grid-template-columns: repeat(auto-fit, min(100%, var(--book-printable-min)));
@@ -230,20 +232,20 @@ $book-bp-row-3: 1025px;
     }
 }
 
-// The people a catalog credits are the exception: they are a handful and not a shelf, so three portraits laid in the columns of a wide grid read as a listing that failed to fill (see Contributor:Contributors). They keep the flex row, which centers what it holds
+// Contributors keep a centered flex row, being too few for a grid
 .book-cards--centered {
     display: flex;
     justify-content: center;
 }
 
-/* LISTING BLOCKS - the section a "book_series", "book_books", "book_contributors", "book_to_be_published", "book_printables" or "book_serie_strips" block draws around its grid, under the head its editor typed (see templates/components/Listing/Section.html.twig) */
+// Listing block sections around their grid under the editor's head
 
-// Cancels SiteBundle's page-wide "section { margin: 1em auto }", which parts two flats meant to touch. Vertical only: the shorthand's "0" would also drop the horizontal "auto" a centered section reads, and beat the negative margins a colored flat breaks out of the measure with. Same rule, same reason, as UiBundle's own page sections (sass/_page-sections.scss), which names the kinds that bundle ships and cannot name this one's
+// Cancels SiteBundle's vertical section margin, keeping the horizontal auto for centering and colored flats
 main :is(.blocks, .block-animation, .block-editable) > .book-listing {
     margin-block: 0;
 }
 
-// The shared rhythm, on the top edge only: a block owns the room above it and declares nothing below, so any two blocks are parted by exactly one step. Read through --section-space, the one property UiBundle writes the whole page's rhythm on, so a site retunes both at once; the fallback restates its value, this sheet having no access to the sass variable holding it
+// One --section-space step above each block only, so sites retune the whole rhythm at once
 .book-listing {
     padding-top: var(--section-space, clamp(48px, 8vw, 84px));
 }
@@ -253,7 +255,7 @@ main :is(.blocks, .block-animation, .block-editable) > .book-listing {
     padding-top: 0;
 }
 
-// Only on a flat: the step above a block belongs to the block itself, but a colored band paints down to its own edge, and without a bottom padding of its own the last row of covers would sit flush against that edge
+// Bottom padding only on colored flats, so the last row does not touch the band edge
 .book-listing.section--bg-muted,
 .book-listing.section--bg-primary,
 .book-listing.section--bg-dark {
@@ -320,7 +322,7 @@ main :is(.blocks, .block-animation, .block-editable) > .book-listing {
 }
 
 .serie-tile__text {
-    // Two lines and no more, a tile being entered on its title: the clamp draws the ellipsis a cut-off sentence needs, its "-webkit-box" surviving the flex container above since blockification only touches an inline-level display, and the height ceiling under it is the fallback wherever neither property is honoured
+    // Clamps tile titles to two lines, with a height ceiling as fallback
     display: -webkit-box;
     -webkit-box-orient: vertical;
     -webkit-line-clamp: var(--book-serie-tile-text-lines);
@@ -364,7 +366,7 @@ main :is(.blocks, .block-animation, .block-editable) > .book-listing {
     text-align: start;
 }
 
-// A phone reads the tiles edge to edge: they are pictures, and the page's gutters around them make three stamps of what the design gives the whole width to. Broken out of the wrap the listing lays them in, and their corners squared off with it - there is no card left to round once the tile touches both edges
+// Edge-to-edge square tiles on phones, broken out of the gutters
 @media (max-width: #{$book-bp-row-2 - 1px}) {
     .serie-tiles {
         margin-inline: calc(-1 * var(--section-wrap-gutter, clamp(20px, 5vw, 64px)));
@@ -397,7 +399,7 @@ main :is(.blocks, .block-animation, .block-editable) > .book-listing {
     }
 }
 
-// The row of tiles widens with the page, at the two steps every other block reflows at. The vignettes stay three across at every width: they are the quiet half of the row, and a fourth column would make them a listing of their own
+// Tiles widen at the shared breakpoints, vignettes staying three across
 @media (min-width: $book-bp-row-2) {
     .serie-tiles {
         grid-template-columns: repeat(2, minmax(0, 1fr));
@@ -449,7 +451,7 @@ main :is(.blocks, .block-animation, .block-editable) > .book-listing {
     }
 }
 
-// The paragraph opening a listing: on the measure the head above it is laid on, so the two read as one block of text over the grid, and in the quieter color a section's body copy takes inside a colored flat
+// Listing intro at head measure, in the body color used inside colored flats
 .book-listing__intro {
     max-width: var(--section-head-max-width, 640px);
     margin: 0 0 1.5rem;
@@ -488,8 +490,7 @@ main :is(.blocks, .block-animation, .block-editable) > .book-listing {
     margin-inline: auto;
 }
 
-// The slider is measured on the text it usually sits with (--reading-max-width); inside a media section it sits
-// with nothing, and two different measures in one card read as a mistake
+// Slider in a media section uses the text measure to avoid two widths in one card
 .book-section--media .slider {
     width: 100%;
     max-width: 100%;
@@ -509,7 +510,7 @@ main :is(.blocks, .block-animation, .block-editable) > .book-listing {
     width: 100%;
 }
 
-// The box goes to the container and not to the <iframe>, so the consent screen and the player replacing it fill the same 16/9 and the card never jumps (see Book:Video and UiBundle's assets/js/video-iframe.js). No height ceiling, that one having been cut for files shot in portrait
+// Box on the container so consent screen and player share 16/9 without jumping, no height cap for portrait
 .book-section .video-iframe-consent {
     max-width: 100%;
     margin-inline: auto;
@@ -535,9 +536,7 @@ main :is(.blocks, .block-animation, .block-editable) > .book-listing {
     gap: 1rem;
 }
 
-// LINKS - a row of platforms, wrapping rather than stretching: four icons never justify a panel the height of a screen
-// The tiles are aligned on their top and bottom edges rather than on their middles, so a label wrapping onto a
-// second line raises its whole row instead of leaving the row staggered
+// Platform links wrap, aligned top and bottom so two-line labels raise the whole row
 .book-section .flex-center {
     display: flex;
     flex-wrap: wrap;
@@ -582,10 +581,7 @@ main :is(.blocks, .block-animation, .block-editable) > .book-listing {
     margin-inline: auto;
 }
 
-// Every platform is the same tile whatever the mark it carries, so the row reads as a row of buttons rather
-// than as logos of assorted heights. The paragraph Image:Link wraps each one in is only a carrier from here
-// on, the link itself being the tile. The content hangs from the top edge rather than sitting in the middle:
-// centered, a name running onto a second line pushed its own mark up, and the row's logos stopped lining up
+// Every platform is an identical tile with content top-aligned so logos stay level
 .book-section .flex-center p {
     display: flex;
     margin: 0;
@@ -615,7 +611,7 @@ main :is(.blocks, .block-animation, .block-editable) > .book-listing {
     color: var(--book-link-tile-color);
 }
 
-// The site's own shop among the bookshops: the same tile, filled with the site color rather than the pale plate of the others. The container is only there to name it - erased from the layout, its paragraph is what the row aligns
+// The site shop tile filled with the site color, its container erased from layout
 .book-section .flex-center .book-tile--own {
     display: contents;
 }
@@ -638,14 +634,12 @@ main :is(.blocks, .block-animation, .block-editable) > .book-listing {
     filter: var(--book-link-tile-own-mark-filter);
 }
 
-// Image:Link parts its mark from its label with a line break, which the flex column now does - left in place
-// it would only be one more empty item for the gap to space out
+// Removes the line break in Image:Link, which flex makes an empty item
 .book-section .flex-center p br {
     display: none;
 }
 
-// The mark is given a square of its own rather than its natural height: a wide logo and a tall one would
-// otherwise make two tiles of two different sizes out of the same rule above
+// The mark is given a square of its own rather than its natural height: a wide logo and a tall one would otherwise make two tiles of two different sizes out of the same rule above
 .book-section .flex-center p .img {
     width: var(--book-link-tile-icon-size);
     height: var(--book-link-tile-icon-size);
@@ -653,9 +647,7 @@ main :is(.blocks, .block-animation, .block-editable) > .book-listing {
     margin: 0;
 }
 
-// The label's own margin is dropped: UiBundle sets 20px under an image, which is the room a caption needs on a
-// page and half the height of a tile here - the gap above is the tile's, and that margin was also what pushed
-// the longest name past the bottom edge. Capped at the lines the token allows, at the line-height set just below
+// Drops UiBundle's image margin that pushed long names out, capping lines at the token
 .book-section .flex-center p .img-below,
 .book-section .flex-center p .img-above {
     flex: none;
@@ -669,7 +661,7 @@ main :is(.blocks, .block-animation, .block-editable) > .book-listing {
 }
 
 @media (min-width: $book-bp-column) {
-    // Two columns only where there is a summary of anchors to stand in the first one. A page with none - a planche, a serie - laid its whole content in that first column and left the second empty, the sections reading in a 260px gutter beside a blank half-page
+    // Two columns only with an anchor summary, else content sat in a narrow gutter
     .book-page:has(> .book-page__toc) {
         grid-template-columns: var(--toc-column-width) minmax(0, 1fr);
         align-items: start;
@@ -700,8 +692,7 @@ main :is(.blocks, .block-animation, .block-editable) > .book-listing {
 
 // HERO
 
-// The page's opening laid over a picture of the book itself: the image is a real <img> and the veil a real element, both taken out of the flow behind the text - a CSS background-image would need a style attribute no CSP nonce covers
-// A page whose first element is its hero - a person's, which carries no trail above it - printed it against the bar of a site whose navbar is fixed: nothing else was there to hold it off, the body only making room for the bar's own height (see SiteBundle, body.navbar-fixed)
+// Hero over a real <img> and veil since CSP nonces cannot cover style attributes, with room under fixed navbars
 .book-page > .book-page__hero:first-child {
     margin-block-start: var(--book-hero-margin-block-start);
 }
@@ -749,8 +740,7 @@ main :is(.blocks, .block-animation, .block-editable) > .book-listing {
     height: auto;
 }
 
-// The same cover, when the book also carries its fourth: UiBundle's flip card paints the object, this only sizes it and undoes the frame it comes with.
-// Two classes deep on purpose: ".flip-card" declares its own width and margin from the card tokens, and a single class would win or lose on the order the two stylesheets happen to load in
+// Sizes the flip card cover pair, two classes deep to win regardless of stylesheet order
 .book-hero .book-hero__cover-flip {
     flex: none;
     width: var(--book-cover-width);
@@ -758,7 +748,7 @@ main :is(.blocks, .block-animation, .block-editable) > .book-listing {
     margin: 0;
 }
 
-// A cover is printed to its own edge: the outline, the padding and the paper a flip card's face is drawn with would frame it, where the shadow and the corners belong to the image itself (see .book-hero__cover above)
+// Removes the flip card frame since a cover prints to its edge, shadow and corners staying on the image
 .book-hero .book-hero__cover-flip .flip-card-face {
     border: 0;
     padding: 0;
@@ -783,8 +773,7 @@ main :is(.blocks, .block-animation, .block-editable) > .book-listing {
 
 // The serie's emblem, above its title on its own page (see Serie:Hero, the only place it is printed)
 .book-hero__logo {
-    // The hero's body is a flex column, whose items stretch by default: a stretched <img> takes the whole width of the
-    // column, and the height below then squashed it to 48px - the logo was painted 216x48 out of an 832x1248 file
+    // Flex stretched the logo to column width and squashed it to 48px high
     align-self: start;
     // A height rather than a max-height: the tag carries a "height" attribute, a presentational hint no max-height overrides
     height: var(--book-hero-logo-height);
@@ -862,7 +851,7 @@ main :is(.blocks, .block-animation, .block-editable) > .book-listing {
 }
 
 @media (min-width: $book-bp-wide) {
-    // Only a hero carrying a cover reads as two columns, text set beside a picture. A planche has none: laid out in a row, its title and its date would be pushed against the left edge of a page whose planche, below, is centered
+    // Only a hero with a cover uses two columns, else a planche's title would hug the left
     .book-hero:has(.book-hero__cover, .book-hero__cover-flip) {
         flex-direction: row;
         align-items: flex-start;
@@ -954,13 +943,12 @@ main :is(.blocks, .block-animation, .block-editable) > .book-listing {
     margin-block-start: var(--book-strip-card-text-space);
 }
 
-// A card carrying words has no shape of its own, so it is given a floor - one showing a drawing takes the shape of the drawing.
-// A minimum height and not a ratio: "aspect-ratio" sets the height from the width, and a longer dialogue overflowed under the card instead of growing it - here the card starts from that floor and grows with what it carries
+// Text cards get a min-height floor, not an aspect-ratio, so long dialogues grow the card
 .strip-card--text {
     min-height: var(--book-strip-card-min-height);
 }
 
-// Three abreast in the box holding the listing, whatever it is: the measure is taken on the parent and not on the page, the step subtracted being the row's own (UiBundle, --cards-gap). Two classes deep, and on the row rather than on the card, ".book-page__sections .card" stretching a card to the whole column
+// Three cards per row measured on the parent, two classes deep to beat section card width
 .cards .strip-card {
     width: calc((100% - 2 * var(--cards-gap, 20px)) / 3);
     min-width: min(100%, var(--book-strip-card-min-width));
@@ -972,8 +960,7 @@ main :is(.blocks, .block-animation, .block-editable) > .book-listing {
     margin-inline: auto;
 }
 
-// A card of words stands alone there: the drawing it used to be aligned on is no longer printed under it, being the same reply set in an image (see strip/display.html.twig), so the card takes back the square shape it has in the listing rather than the drawing's width
-// A floor and not a fixed height, for the same reason as ".strip-card--text" above: a longer dialogue grows the card instead of overflowing it
+// A text card is square like in the listing, with a floor so long dialogues grow it
 .book-page__sections .strip-card--text.strip-card--full {
     width: min(100%, var(--book-strip-card-full-size));
     min-height: var(--book-strip-card-full-size);
@@ -1009,7 +996,7 @@ main :is(.blocks, .block-animation, .block-editable) > .book-listing {
     font-weight: inherit;
 }
 
-// One block per turn of the dialogue, whatever the editor wrote it with - Trix parts its lines with a <div> where an imported text uses a <p>, and a rule naming the tag would space one and not the other. The first carries no margin, the ones after are parted from what they answer
+// One block per dialogue turn whatever the tag, first without margin
 .strip-card__text > * {
     margin: 0;
 }
@@ -1018,7 +1005,7 @@ main :is(.blocks, .block-animation, .block-editable) > .book-listing {
     margin-block-start: var(--book-strip-card-text-gap);
 }
 
-// The sections a planche is read in turn, each opening on its own heading: the panels, the whole page they were cut from, and the transcription under them (see Strip/Medias.html.twig and Strip/Summary.html.twig)
+// Planche panels, whole page and transcription sections each open on their own heading
 .strip-cases,
 .strip-page,
 .strip-transcription {
@@ -1040,8 +1027,7 @@ main :is(.blocks, .block-animation, .block-editable) > .book-listing {
     text-align: center;
 }
 
-// The face a character wears in the row a planche carries, where a serie uploaded one - sized here rather than by the markup, the uploaded file being of whatever size it was drawn at
-// Block and not inline: the picture sat on a text baseline, whose descender space parted it from the name under it by more than the gap declared here
+// Character face sized here, displayed block to avoid the baseline descender gap
 .strip-character {
     display: block;
     width: var(--book-strip-character-size);
@@ -1051,19 +1037,19 @@ main :is(.blocks, .block-animation, .block-editable) > .book-listing {
     border-radius: var(--book-strip-character-radius);
 }
 
-// The name reads right under the face rather than a line away: the label a linked picture carries is spaced by UiBundle's own "span.img-below", whose 20px is what parted them - restated here on both classes, so the rule wins on specificity rather than on the order the stylesheets happen to load in
+// Name right under the face, overriding UiBundle's span.img-below margin with two classes
 .img-below.strip-character__name {
     margin-top: var(--book-strip-character-label-gap);
     // Its own, the paragraph's having been zeroed just below
     line-height: var(--book-strip-character-label-line-height);
 }
 
-// The break the markup writes between a picture and its label (see UiBundle's Image/Link.html.twig): it parts an inline picture from its name, but the face above is a block of its own, so all it adds here is an empty line between the two
+// Hides the markup line break, which only adds an empty line under the block face
 .strip-character + br {
     display: none;
 }
 
-// The paragraph the picture and its name sit in adds its own band above and below the pair - and its line box, which the face and the name are laid inside of as blocks, still reserved the height of a line of text between them
+// Removes the paragraph margins and line box around the face and name
 .flex-center > p:has(.strip-character) {
     margin-block: 0;
     line-height: 0;
@@ -1080,7 +1066,7 @@ main :is(.blocks, .block-animation, .block-editable) > .book-listing {
     position: relative;
 }
 
-// Under the planche and no longer over it: an arrow laid across a drawing had no room to name where it led, and across a planche that is only words it sat on them. Centred rather than pushed to the edges: the planche above is centred too, and a lone link then keeps the same place as a pair
+// Navigation arrows under the planche, centred, so they have room and a lone link sits the same
 .strip-nav-row {
     display: flex;
     flex-wrap: wrap;
@@ -1158,7 +1144,7 @@ main :is(.blocks, .block-animation, .block-editable) > .book-listing {
     }
 }
 
-// READER - a page fades into the next rather than sliding, whether the voice or a finger turns it: a slide pulls the eye sideways at every page of a bedtime story. Only the animation's name changes, UiBundle's slider keeping its timing and its classes
+// Reader pages fade instead of slide, keeping UiBundle's timing and classes
 .book-reader .slider-item:is(.slide-in-right, .slide-in-left) {
     animation-name: bookReaderFadeIn;
 }

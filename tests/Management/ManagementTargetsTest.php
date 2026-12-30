@@ -39,7 +39,7 @@ class ManagementTargetsTest extends ManagementTargetsTestCase
         ];
     }
 
-    // The categories and the listening pages are the families a fresh install serves no page for (see config/configs.json): their entries are filled in here, so the routes they name are checked like every other
+    // Fills the categories and listening prefixes, empty on fresh installs, so their routes are checked
     private const array OPT_IN_PREFIXES_ENABLED = ['book-route-categories' => 'categories', 'book-route-listen' => 'ecouter'];
 
     // One category, for the same reason as the serie below: an empty repository would leave its index as the only linkable target

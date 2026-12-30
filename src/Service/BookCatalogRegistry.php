@@ -14,7 +14,7 @@ use c975L\BookBundle\Contract\BookCatalogProviderInterface;
 use c975L\BookBundle\Entity\Book;
 use c975L\ConfigBundle\Service\ConfigServiceInterface;
 
-// The one site's answer, not a merge of several: which rows the catalog page lists is one decision, and two providers answering it would leave the page listing whichever was registered first without saying so
+// Only one provider answers which rows the catalog lists, rather than an order-dependent merge
 class BookCatalogRegistry
 {
     /** @param iterable<BookCatalogProviderInterface> $providers */
@@ -39,7 +39,7 @@ class BookCatalogRegistry
         return null;
     }
 
-    // The word the site gives its catalog, null for a site keeping the bundle's own. Read from the back office when no provider answers: renaming "Livres" into "Les histoires" is a word and not a rule, and it must not ask for a class
+    // Site's name for the catalog, null to keep the default, set from the back office without writing a class
     public function getTitle(): ?string
     {
         foreach ($this->providers as $provider) {

@@ -1,4 +1,4 @@
-{# <twig:c975LBook:Contributor:Shops contributor="{{ contributor }}" [section="{{ section }}"] [editUrl=""] />. Where the books someone signed are bought: the very card a book's page prints, the same tiles read from the same vocabulary (see Book:Shops) - what changes is that each address is the person's own page at the store, not one book's. The site's own shop comes at the head of the row and carries the site color, as it does on a book's page: it is the same books everywhere, but it is here the publisher sells them himself #}
+{# Contributor's store pages in the Book:Shops card, the site's own shop first in the site color #}
 {% props contributor, section = {}, editUrl = "" %}
 {% set section = {anchor: 'shops', label: 'label.contributor_buy'|trans({}, 'book')}|merge(section) %}
 {% set links = contributor.links %}

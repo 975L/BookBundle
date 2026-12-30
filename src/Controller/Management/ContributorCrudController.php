@@ -68,7 +68,7 @@ class ContributorCrudController extends AbstractCrudController
         deleteEntity as private trashableDeleteEntity;
     }
 
-    // The two actions of the trash are posted by their row button, their token travelling in the url it posts to (see trashActionUrl()) - a confirmation modal only holds a click back, never a request forged elsewhere
+    // Trash actions are posted with their token in the url, since a confirmation modal does not stop forged requests
     public const string RESTORE_CSRF_TOKEN = 'book_contributor_restore';
     public const string DELETE_PERMANENTLY_CSRF_TOKEN = 'book_contributor_delete_permanently';
     public const string DUPLICATE_CSRF_TOKEN = 'book_contributor_duplicate';
@@ -107,7 +107,7 @@ class ContributorCrudController extends AbstractCrudController
     // A declaration of fields, one line per field: its length says how much the screen shows, not how much the method decides
     public function configureFields(string $pageName): iterable
     {
-        // The very same edit screen, opened on another language: what that language says of this row, and nothing else. A number, a slug, an ISBN, a date and a sales link are the same in every language and are written on the screen the row was written on (see ContentLocaleScreen)
+        // Same edit screen in another language, showing only translatable text, not numbers, slugs, ISBNs, dates or links
         $contentLocale = Crud::PAGE_EDIT === $pageName ? $this->contentLocale() : null;
         if (null !== $contentLocale) {
             return $this->translationFields($contentLocale);
@@ -211,7 +211,7 @@ class ContributorCrudController extends AbstractCrudController
         ];
     }
 
-    // One portrait and one background only: "Add an item" under the one already laid invited a second nothing would have shown. Read on the row as it stands in database, so the link comes back on saving a removal - laying another file on the existing row stays the gesture replacing an image
+    // One portrait and one background, "Add" returning only after a removal is saved
     /** @param Collection<int, mixed>|null $medias */
     private static function isEmpty(?Collection $medias): bool
     {
@@ -236,7 +236,7 @@ class ContributorCrudController extends AbstractCrudController
         ;
     }
 
-    // Saves a new order for the people, as the drag and drop asks (see contributor_crud_index.html.twig and UiBundle's assets/js/ea-index-sort.js). The ids received are read back from database rather than taken on trust
+    // Saves the dragged order of people, the received ids being read back from the database rather than trusted
     #[AdminRoute(path: '/reorder', options: ['methods' => ['POST']])]
     public function reorder(Request $request, EntityManagerInterface $entityManager): JsonResponse
     {
@@ -267,7 +267,7 @@ class ContributorCrudController extends AbstractCrudController
         return new JsonResponse(['positions' => $positions]);
     }
 
-    // The index switch goes through here and not through the form: the refusal has to answer with an error, which is what puts the switch back and greys it out (see EasyAdmin's assets/js/field-boolean.js), a 200 leaving the row saying the person was hidden when they were not
+    // The index switch goes through here so a refusal returns an error that reverts it, where a 200 would show a false state
     protected function ajaxEdit(EntityDto $entityDto, ?string $propertyName, bool $newValue): AfterCrudActionEvent
     {
         $contributor = $entityDto->getInstance();
@@ -279,7 +279,7 @@ class ContributorCrudController extends AbstractCrudController
         return parent::ajaxEdit($entityDto, $propertyName, $newValue);
     }
 
-    // Refused for the very reason the trash is (see deleteEntity below): the books and the series crediting them would stay on the site, each naming someone whose own page has just started answering 404 - which the "urls-book" health check reports as a broken link. The switch is put back rather than the save refused, so the edit form shows what was actually stored - the index switch is refused earlier, in ajaxEdit() above
+    // Refused like trashing, as credited books would name a hidden person whose page 404s, the switch being reset rather than save refused
     public function updateEntity(EntityManagerInterface $entityManager, mixed $contributor): void
     {
         if ($contributor instanceof Contributor && $contributor->isHidden() && $contributor->holdsVisibleContent()) {
@@ -290,7 +290,7 @@ class ContributorCrudController extends AbstractCrudController
         $this->trashableUpdateEntity($entityManager, $contributor);
     }
 
-    // The autocompletion of the author and illustrator fields of a book reads this very query (see BookCrudController), and a hidden person must not be creditable there: their public page answers 404. Narrowed to that request alone, as the back-office index has to keep showing them
+    // The book author and illustrator autocomplete must exclude hidden people, the back-office index still listing them
     public function createIndexQueryBuilder(
         SearchDto $searchDto,
         EntityDto $entityDto,
@@ -306,7 +306,7 @@ class ContributorCrudController extends AbstractCrudController
         return $queryBuilder;
     }
 
-    // Refused while a book or a serie still credits them - what credits them would otherwise keep naming someone the catalog has lost, and the foreign key would refuse the day they are removed for good. Trashed rows count just as much: they name them too. Once past that, the trait trashes or removes for good (see Trait\TrashableCrudTrait::deleteEntity())
+    // Refused while a book or serie, trashed included, still credits them, then the trait trashes or removes
     public function deleteEntity(EntityManagerInterface $entityManager, mixed $contributor): void
     {
         if ($contributor->holdsContent()) {

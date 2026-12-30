@@ -15,7 +15,7 @@ use c975L\BookBundle\Repository\StripRepository;
 use c975L\ConfigBundle\Management\ExportProviderInterface;
 use c975L\UiBundle\Management\BlockDataExporter;
 
-// Serializes the strips (their plates, their blocks, real files bundled in the archive) into the shape ContentExporter/StripImportProvider expect - the serie a strip belongs to travels under its own kind, named here by slug so the two can be imported in any order
+// Serializes strips with plates, blocks and files for export, the serie referenced by slug so import order does not matter
 class StripExportProvider implements ExportProviderInterface
 {
     public function __construct(
@@ -36,7 +36,7 @@ class StripExportProvider implements ExportProviderInterface
         return $this->serialize($this->stripRepository->findBy([]));
     }
 
-    // The rows an admin checked on the catalog's index, serialized exactly as the whole catalog is - what the "export selection" action of the crud screen hands to ContentExporter (see Controller\Management\Trait\TrashableCrudTrait::exportSelection())
+    // Serializes the checked rows like the full catalog, for the "export selection" action
     /** @param list<int> $ids */
     public function serializeIds(array $ids): array
     {

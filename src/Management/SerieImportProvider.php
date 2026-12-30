@@ -19,7 +19,7 @@ use c975L\ConfigBundle\Management\ImportProviderInterface;
 use c975L\UiBundle\Management\BlockDataImporter;
 use Doctrine\ORM\EntityManagerInterface;
 
-// Imports a "book_serie" content export (see SerieExportProvider) - matches by slug, which is what a serie answers at, and never by the exported id. The books and the strips it holds come under their own kinds, so a serie imported alone keeps whatever the site already hangs off it
+// Imports "book_serie" exports by slug, never id, keeping books and strips already attached
 class SerieImportProvider implements ImportProviderInterface
 {
     public const KIND = 'book_serie';
@@ -113,7 +113,7 @@ class SerieImportProvider implements ImportProviderInterface
             ->setHidden($item['hidden'] ?? false);
     }
 
-    // Who peoples the serie, matched by slug - the one key a character keeps between two environments (see SerieExportProvider::exportCharacters()). Absent from an archive written before they were rows of their own, which then leaves whatever the site already holds
+    // Characters matched by slug, older archives without them leaving existing ones
     private function fillCharacters(Serie $serie, array $charactersData): array
     {
         $written = [];
@@ -158,7 +158,7 @@ class SerieImportProvider implements ImportProviderInterface
         );
     }
 
-    // Existing Blocks have no natural key to match the imported ones against, so the whole collection is replaced - BlockRemovalListener removes the orphaned rows (and their Medias) on flush, same as PageImportProvider
+    // Blocks have no natural key, so the collection is replaced, BlockRemovalListener removing orphans on flush
     private function replaceBlocks(Serie $serie, array $blocksData, ?string $filesDir): void
     {
         foreach ($serie->getBlocks()->toArray() as $existingBlock) {

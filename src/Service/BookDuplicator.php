@@ -37,7 +37,7 @@ use Symfony\Component\String\Slugger\SluggerInterface;
 use Symfony\Contracts\Translation\TranslatorInterface;
 use Vich\UploaderBundle\FileAbstraction\ReplacingFile;
 
-// Builds the copy of a serie, a book, a strip or a person with everything that belongs to it - its files, its platform links, its blocks - as an unsaved graph the caller persists in one go (see the duplicate() action of each CRUD controller), what each row says in the site's other languages following on that flush (see TranslationCopier). A serie's books and strips are deliberately left out: they belong to the serie they were published in, and duplicating one is its own decision, taken book by book
+// Builds unsaved copies with files, links and blocks, translations copied on flush, a serie's books not duplicated
 class BookDuplicator
 {
     public function __construct(
@@ -55,7 +55,7 @@ class BookDuplicator
     ) {
     }
 
-    // Copies the person, their portrait, their background and their blocks - not what they signed, which stays credited to the original: a copy is a new person the editor then names, never a second author of the same books
+    // Copies a person without their credits, a copy being a new person rather than a second author
     public function duplicateContributor(Contributor $source): Contributor
     {
         $now = new \DateTimeImmutable();
@@ -149,7 +149,7 @@ class BookDuplicator
         return $copy;
     }
 
-    // Copies the book with its files, its platform links, its press, its videos, its marketing, its documents to print and its blocks - it stays in the same serie, and keeps pointing at the same original when it is a translation. The versions are not copied over: a duplicate is a new book, which the editor then qualifies - a new version is published by its own gesture, the only one chaining books one behind the other (see BookVersionPublisher)
+    // Copies a book with files, links and blocks, same serie and original, but not versions which have their own gesture
     public function duplicateBook(Book $source): Book
     {
         $now = new \DateTimeImmutable();
@@ -277,7 +277,7 @@ class BookDuplicator
         return $copy;
     }
 
-    // The file itself, copied into the class it belongs to: a page, a video, a press cutting and a promotional visual are the same table and the same copy, only the class changes (see Media and its children)
+    // Copies a file into the same Media subclass, every media kind sharing one table and one copy
     /**
      * @template T of Media
      *
@@ -294,7 +294,7 @@ class BookDuplicator
             ->setNoCookie($source->isNoCookie())
             ->setYoutubeUrl($source->getYoutubeUrl());
 
-        // The name is left to Vich to fill: it is the file's own path, and the namer appends a uniqid to it, so the copy ends up with a file of its own rather than sharing the source's (see UiMediaNamer). ReplacingFile and not a plain File - the upload only runs for an UploadedFile or a ReplacingFile, and would silently be skipped otherwise
+        // Name left to Vich so the copy gets its own file, ReplacingFile since a plain File upload is silently skipped
         $name = $source->getName();
         if (null !== $name && is_file($path = $this->projectDir . '/public/' . $name)) {
             $copy->setFile(new ReplacingFile($path));

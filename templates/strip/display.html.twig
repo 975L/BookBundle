@@ -3,23 +3,23 @@
 {# Defines specific variables #}
 {% set isPublished = strip.published is not null and strip.published|date("U") < "now"|date("U") %}
 {% set title = strip.title %}
-{# A planche's summary is often its reply alone, a line too short to describe the page (ConfigBundle's ContentQualityAnalyzer::DESCRIPTION_MIN_LENGTH, 50): it is then said inside a sentence naming the planche and the site. Its paragraphs are parted by a space, stripped they would glue #}
+{# A summary under DESCRIPTION_MIN_LENGTH, 50, is wrapped in a sentence, paragraphs spaced so they do not glue #}
 {% set summaryText = strip.summary|default('')|replace({'</p>': ' '})|striptags|trim %}
-{# A planche still to come is announced without giving itself away: neither its reply nor its drawing reach the metas, which fall back on the url's own, and it stays out of search engines until it is out #}
+{# An upcoming planche reveals neither reply nor drawing in its metas, and stays out of search engines #}
 {% set summarySocialNetwork = not isPublished ? null : (summaryText|length >= 50 ? strip.summary : ('text.meta_strip'|trans({'%title%': strip.title, '%site%': config('site-name'), '%summary%': summaryText}, 'book'))|trim) %}
 {# What a share shows, read by role and no longer by rank (see Strip::getShareMedia()) #}
 {% set ogImage = isPublished ? absolute_url(asset(strip.shareMedia ?: "bundles/c975lbook/images/no-cover.webp")) : null %}
 {% set robots = isPublished ? null : 'noindex, follow' %}
 {% set language = strip.serie ? strip.serie.language : null %}
 
-{# Editor-only: the pencil UiBundle floats over anything carrying "data-block-edit-url" (see its assets/js/block-edit-overlay.js), leading to the very field the section is written in. Gated on the very role the edit screen asks for (see configureCrud()), the same one the blocks below go by: a pencil leading to a 403 would be worse than no pencil #}
+{# Editor-only pencil to the section's field, gated on the edit screen's role so it never leads to a 403 #}
 {% set editUrls = is_granted(config('site-role-editor')) ? strip_edit_urls(strip) : {} %}
 
 {# The hero carries the page's only h1, above the planche itself #}
 {% block heading %}{% endblock %}
 
 {% block content %}
-    {# Same skeleton as a book's page, with one difference the planche asks for: what stays on screen is the way to the next one, not a summary of sections - a planche has one picture and a line or two around it #}
+    {# Same skeleton as a book page, keeping the way to the next planche on screen instead of a section summary #}
     <div class="book-page" lang="{{ language }}"{% if editUrls %} data-controller="blockEditOverlay" data-edit-label="{{ 'label.edit'|trans({}, 'ui') }}"{% endif %}>
         {% if isPublished %}
             {# Where the planche sits, and the way back out of it - the arrows below only lead sideways #}
@@ -28,14 +28,13 @@
             <twig:c975LBook:Strip:Hero strip="{{ strip }}" editUrl="{{ editUrls.hero|default('') }}"/>
 
             <div class="book-page__sections">
-                {# The very card the listing shows, uncut and leading nowhere - it is the page it would lead to. What the site reads a planche for decides the page (setting "book-strip-card"): the card alone when it is the words, the drawing with the words under it otherwise #}
+                {# The listing's card, uncut and unlinked, the "book-strip-card" setting choosing card alone or drawing with words #}
                 {% set textFirst = 'text' == config('book-strip-card')|default('image') and strip.summary is not null %}
 
                 {# The card and the drawing held together, the arrows to the neighbouring planches laid over the pair: whichever of the two comes first, they flank what the page is read for #}
                 <div class="strip-viewer">
                     {% if textFirst %}
-                        {# A planche read for its words says everything it has to say in the card: its medias are the same reply set in an image, kept as the page's share image and no longer printed under the words they repeat - a picture of a text being neither selectable, nor readable to a screen reader, nor translatable #}
-                        {# Its pencil goes with it: the medias stay editable from the planche's own back-office screen #}
+                        {# A word planche says everything in the card, its images kept only for sharing since a picture of text is not readable; the medias stay editable from the back office #}
                         {% if editUrls.summary|default('') %}<div class="block-editable" data-block-edit-url="{{ editUrls.summary }}">{% endif %}
                         <twig:c975LBook:Strip:Card card="{{ strip }}" display="text" :linked="false"/>
                         {% if editUrls.summary|default('') %}</div>{% endif %}
@@ -43,7 +42,7 @@
                         {# One pencil per collection rather than one over the whole picture area: the component places them itself, each section leading to the very collection it is drawn from #}
                         <twig:c975LBook:Strip:Medias strip="{{ strip }}" editUrl="{{ editUrls.medias|default('') }}" casesEditUrl="{{ editUrls.cases|default('') }}" pageEditUrl="{{ editUrls.page|default('') }}"/>
 
-                        {# The words under the drawing, as a section of their own and no longer as the listing's card: a card summarizes a planche the visitor has yet to open, where this is the transcription of the one being read - selectable, searchable, and the only version of it a screen reader can say #}
+                        {# Transcription under the drawing as its own section, the only version screen readers can say #}
                         {% if strip.summary is not null %}
                             <twig:c975LBook:Strip:Summary summary="{{ strip.summary }}" heading="h2" language="{{ language }}" editUrl="{{ editUrls.summary|default('') }}"/>
                         {% endif %}
@@ -51,7 +50,7 @@
 
                 </div>
 
-                {# Under the planche and no longer laid over it: an arrow flanking a drawing had no room to say where it led, and over a planche that is only words it read across them. The row names both neighbours, and is where a reader looks once the planche is read #}
+                {# Under the planche, not over it, naming both neighbours without arrows crossing text-only drawings #}
                 <nav class="strip-nav-row" aria-label="{{ 'label.strips'|trans({}, 'book', book_ui_locale(language)) }}">
                     <twig:c975LBook:Strip:Previous previousNext="{{ previousNext }}" language="{{ language }}"/>
                     <twig:c975LBook:Strip:Next previousNext="{{ previousNext }}" language="{{ language }}"/>
@@ -70,9 +69,9 @@
         {% elseif strip.published is not null %}
             {# A planche dated ahead announces itself in UiBundle's hero - where it sits, its title, its day, and the two ways on - while neither its reply nor its drawing show before that day #}
             {% set uiLocale = book_ui_locale(language) %}
-            {# A link rather than a form, as on a book's page: a form needs a session and a csrf token, which a cached page must never carry (see BookReleaseAlertController). Left out where the alert page would answer 404 - a planche of a serie set aside #}
+            {# Link, not a form, since cached pages cannot carry session or CSRF, omitted when the alert page would 404 #}
             {% set alertUrl = strip.shownInCatalog ? localized_path('book_release_alert_strip_new', {'id': strip.id}) : '' %}
-            {# To its serie, which holds the listing of planches; to the index of planche series when it has none and the site serves it - the "book-route-strips" setting emptied, that route answers nothing (see BookRoutePrefix) #}
+            {# Links to the serie, else the planche series index, which answers nothing if "book-route-strips" is emptied #}
             {% if strip.serie and serie_path(strip.serie) %}
                 {% set backLabel = 'label.strip_read_serie'|trans({'%serie%': strip.serie.title}, 'book', uiLocale) %}
                 {% set backUrl = serie_path(strip.serie) %}

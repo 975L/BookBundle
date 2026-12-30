@@ -10,8 +10,7 @@
 
 namespace c975L\BookBundle\Enum;
 
-// What a link leads to, which is the card a book's page prints it in - the stores together, the podcasts together
-// "epub" names the shops card and not a format: the site's own shop stands there beside the digital bookshops, and it is the same gesture for a reader - buying the book (see BookLinkKind::Shop)
+// The card a link prints in on the book page, the shop one including the site's own shop beside digital bookshops
 enum BookLinkGroup: string
 {
     case Epub = 'epub';

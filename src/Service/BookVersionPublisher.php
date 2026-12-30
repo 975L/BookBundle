@@ -21,7 +21,7 @@ use c975L\UiBundle\Service\UniqueSlug;
 use Doctrine\ORM\EntityManagerInterface;
 use Symfony\Component\String\Slugger\SluggerInterface;
 
-// Publishing a new version of a book: the book keeps its address and its identity - its id, its slug, its readers' ratings, its blocks, its translations - and a twin takes the version being set aside, with its ISBN, its date, its files and its platforms. The twin only leaves the catalog: it keeps its page, its ISBN and its place in the sitemap, and is reached from the book replacing it (see Book::$newerVersion). The gesture sits here rather than in the screen or in a command, because it serves both: splitting an already published catalog, and publishing a new version of an existing book
+// Publishes a new version, the book keeping its address and identity while a twin takes the old version
 class BookVersionPublisher
 {
     // What the twin's slug carries on top of the book's. An English word because the bundle knows no site's language, and editable anyway: the slug is a field the editor corrects
@@ -40,7 +40,7 @@ class BookVersionPublisher
     ) {
     }
 
-    // Sets aside what the book published so far, in one transaction: a twin is born under the book's title and the suffix given, takes the released editions and the pages of the text as it came out, and names the book as the version replacing it; the book keeps its address and starts again with editions to fill. With $withdraw the twin's editions go out of print, taken off sale everywhere the catalog sends them. Its title is returned
+    // In one transaction, moves released editions and pages to a twin replaced by this book, optionally withdrawing them
     public function setAside(Book $book, string $suffix, bool $withdraw = false): string
     {
         return $this->entityManager->wrapInTransaction(function () use ($book, $suffix, $withdraw): string {
@@ -69,7 +69,7 @@ class BookVersionPublisher
                 }
             }
 
-            // Apple Books files one book per ISBN: its link names the edition gone to the twin, and kept here it would have the new one delivered over the old (see AppleBooksDelivery). AppleBooksLinker puts the new one's
+            // Removes the Apple Books link, which names the moved ISBN and would deliver the new book over the old
             $appleLink = $book->getLink(BookLinkKind::EpubApple->value);
             if ($appleLink instanceof BookLink) {
                 $book->removeLink($appleLink);
@@ -86,7 +86,7 @@ class BookVersionPublisher
         });
     }
 
-    // The twin carrying the version set aside: the same book, the same number, the same language, the same people credited. No blocks, no reader ratings - those belong to the page being kept, which is the one outside links reach - and of the translations only the summary's, the one text copied over as it stands (see TranslationCopier). The title is the one the editor writes, in the book's language: the bundle presumes no reason for the replacement - original edition, unillustrated text, second edition - and that title is what names the cross link from one version to the other (see Book/Hero.html.twig)
+    // Twin with same book data but no blocks or ratings, only the summary translation and an editor-written title
     public function createPreviousVersion(Book $book, string $title, ?string $slug = null): Book
     {
         $now = new \DateTimeImmutable();
@@ -140,13 +140,13 @@ class BookVersionPublisher
         );
     }
 
-    // Moves an edition onto another book: it is what carries the ISBN and the release date of the text as it came out. Its files and its platforms do not follow it - they belong to the book, and the pages are what leave with it (see moveMedias()). Written on the owning side only, never through removeEdition(): the editions collection is "orphanRemoval: true" (see Book::$editions), and taking a row out of it schedules it for deletion - reattaching it elsewhere in the same unit of work does not undo that. The target book must therefore already exist in database
+    // Moves an edition on the owning side only, since orphanRemoval would delete it, so the target must already exist
     public function moveEdition(BookEdition $edition, Book $target): void
     {
         $edition->setBook($target);
     }
 
-    // What the version set aside takes with it: the pages leafed through and the flipbook animating them. They tell the text as it came out, and the book staying behind gets its own - the recording does not move, the text being the same from one version to the other. The owning side only, like moveEdition(): a book's collections are "orphanRemoval: true", and taking a row out of one schedules it for deletion
+    // Moves pages and flipbook to the twin, not the recording, on the owning side only due to orphanRemoval
     /** @param list<string> $kinds */
     public function moveMedias(Book $source, Book $target, array $kinds): int
     {

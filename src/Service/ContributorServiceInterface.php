@@ -23,11 +23,8 @@ interface ContributorServiceInterface
      */
     public function findAll(?int $number = null): array;
 
-    /**
-     * Every person, 10 per page.
-     *
-     * @return Pagination<Contributor>
-     */
+    // Every person, 10 per page.
+    /** @return Pagination<Contributor> */
     public function findAllPaginated(InputBag $query): Pagination;
 
     /**

@@ -15,7 +15,7 @@ use Symfony\Component\EventDispatcher\Attribute\AsEventListener;
 use Symfony\Component\HttpFoundation\File\File;
 use Vich\UploaderBundle\Event\Event;
 
-// Stamps a drawing to colour with the hash of its bytes right before it is stored: Vich fires this for every upload, the form's as the import's and the duplicator's, so a replaced drawing always says so, and a title or a day edited alone never does
+// Hashes a colouring drawing before storage, so replacements show while title or date edits do not
 #[AsEventListener(event: 'vich_uploader.pre_upload', method: 'onPreUpload')]
 class BookColoringFingerprintListener
 {

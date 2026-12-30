@@ -31,7 +31,7 @@ use Symfony\Component\Console\Style\SymfonyStyle;
 use Symfony\Component\String\Slugger\AsciiSlugger;
 use Vich\UploaderBundle\FileAbstraction\ReplacingFile;
 
-// One planche written from a manifest, the way the back-office would: found in its serie by its number or created, its texts, day and characters set, its page and panels uploaded, visible from its day on, a character the serie does not hold left out. Run again, it brings the same planche up to date, its medias replaced only when the manifest names files. Manifest: {"serie": "slug", "number": 11, "title": "item-1", "published": "2026-12-03", "summary": "<p>…</p>", "characters": ["item-2"], "sourceUrl": "https://…", "page": "011-page1.jpg", "panels": ["011-Cases-page1.jpg"]}, file paths relative to it, all but "serie", "number", "title" and "published" optional; the last line printed is "STRIP <id> <address>"
+// Writes one planche from a JSON manifest, creating or updating it by serie and number, medias replaced only if files are named
 #[AsCommand(name: 'c975l:book:strip:publish', description: 'Creates or updates the planche a JSON manifest describes, visible from its day on, and prints its address. Shows it without writing with --dry-run.')]
 class StripPublishCommand extends Command
 {
@@ -64,7 +64,7 @@ class StripPublishCommand extends Command
         }
         ['manifest' => $manifest, 'serie' => $serie, 'published' => $published] = $read;
 
-        // Every file checked before anything is written, a missing one leaving a planche without its page, and a planche in the trash refused rather than updated where nobody sees it; a character the serie does not hold is only left out, never created under a name that may be misspelt
+        // Checks every file before writing, refuses a trashed planche and skips unknown characters rather than create a misspelt one
         $characters = $this->characters($serie, $manifest['characters'] ?? []);
         $files = $this->files(\dirname($path), $manifest);
         if ([] !== $files['missing']) {

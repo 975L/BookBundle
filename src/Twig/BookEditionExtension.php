@@ -16,7 +16,7 @@ use c975L\BookBundle\Service\BookCustomizationRegistry;
 use Symfony\Contracts\Translation\TranslatorInterface;
 use Twig\Attribute\AsTwigFunction;
 
-// How an edition, and the part someone takes in a book, name themselves on a page. The kind stored is the site's own word ("illustrated_paper"), whose label only the vocabulary knows (see c975L\BookBundle\Contract\BookCustomizationProviderInterface) - a template guessing a translation key off the kind would print the key itself for every edition the bundle does not ship
+// Labels editions and roles from the site's vocabulary, since guessing translation keys would print keys
 class BookEditionExtension
 {
     public function __construct(

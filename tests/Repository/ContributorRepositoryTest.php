@@ -38,7 +38,7 @@ class ContributorRepositoryTest extends TestCase
         $this->assertStringContainsString('ib.isDeleted = false AND ib.hidden = false AND ib.newerVersion IS NULL', $this->dql);
     }
 
-    // What a person signed is joined whole and filtered when read (see Contributor::getBooks() and getSeries()): a join filtering a collection would leave it holding part of its rows for the rest of the request
+    // A person's works are joined whole and filtered on read, to keep collections complete
     public function testAPersonPageJoinsTheirWorksWhole(): void
     {
         $this->result = [new Contributor()];
@@ -77,7 +77,7 @@ class ContributorRepositoryTest extends TestCase
         }
     }
 
-    // The bug this page was rebuilt for: five collections joined into one query crossed one another row by row, sixty books and six hundred covers turning into billions of rows MariaDB gave up writing. Each is filled on its own, so none ever multiplies another
+    // Collections loaded one by one, since a single joined query exploded into billions of rows
     public function testAPersonPageNeverCrossesTwoCollectionsInOneQuery(): void
     {
         $this->result = [new Contributor()];
@@ -91,7 +91,7 @@ class ContributorRepositoryTest extends TestCase
         }
     }
 
-    // The parts printed under each name are read from four collections and from the credits: joined above for the filter only, they are filled here in one query each, where a listing otherwise asked for them person by person (see Contributor::getRoles())
+    // Role names filled in one query per collection instead of per person
     public function testAListingFillsWhatThePartsUnderEachNameAreReadFrom(): void
     {
         $this->result = [new Contributor()];

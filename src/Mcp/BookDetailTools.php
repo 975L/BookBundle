@@ -21,7 +21,7 @@ use c975L\BookBundle\Service\BookCustomizationRegistry;
 use Doctrine\ORM\EntityManagerInterface;
 use Mcp\Server\Exception\ToolCallException;
 
-// The rest of a book's sheet, as its screen writes it: age, people, credits, links, editions, videos, crowdfunding and the version it replaces; an edition's price and deleting an edition or a video left to an administrator
+// The rest of a book sheet as its screen writes it, edition prices and edition or video deletion reserved to an administrator
 class BookDetailTools
 {
     public function __construct(

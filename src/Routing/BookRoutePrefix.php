@@ -14,7 +14,7 @@ use c975L\ConfigBundle\Service\ConfigServiceInterface;
 use Symfony\Component\Routing\Attribute\AsRoutingConditionService;
 use Symfony\Contracts\Service\ResetInterface;
 
-// The first segment of each public route, edited in the back office and read at each request rather than baked into the router's cache - a site serves the catalog in its own language ("livres", "books", "libros"), and the change applies straight away with no cache to clear. Same shape as GalleryBundle's own GalleryRoutePrefix, with one difference that matters: an empty value here turns the pair off instead of falling back to a default. A site whose books are read under its own routes - as numbered "histoires", say - would otherwise serve every book at two addresses competing for the same search result
+// Route first segments edited in back office and read per request, an empty value disabling the pair instead of a default
 #[AsRoutingConditionService(alias: self::ALIAS)]
 class BookRoutePrefix implements ResetInterface
 {
@@ -23,7 +23,7 @@ class BookRoutePrefix implements ResetInterface
     // The condition of every listening route, the pages and their JSON alike: one copy, so neither is served without the other (see ListenController and ListenJsonController)
     public const string LISTEN_CONDITION = "service('" . self::ALIAS . "').matches('book-route-listen', params['listen_prefix'])";
 
-    // slug of the ConfigBundle entry => name of the route parameter carrying it. One pair per family, the index and the page of a single entry being named apart ("/livres" and "/livre/{slug}") - except the series, read under the very segment of the index listing them ("/series/{slug}", "/strips/{slug}"), so a serie's page sits below its own index rather than beside it (see SerieController). The last two are not segments but short links - one letter and a number, "/b3", the way a book is handed over on a social network
+    // Prefix config slug to route parameter, one pair per family except series under their index, plus two short links
     public const array PREFIXES = [
         'book-route-books' => 'books_prefix',
         'book-route-book' => 'book_prefix',
@@ -47,13 +47,13 @@ class BookRoutePrefix implements ResetInterface
     ) {
     }
 
-    // Empty when the entry is unset or blank, which is what a site says when its books are read elsewhere - the routes then match nothing at all. Read once per request, the listener and every route condition asking for it
+    // Empty when unset, so the routes match nothing, read once per request
     public function get(string $slug): string
     {
         return $this->prefixes[$slug] ??= trim((string) $this->configService->get($slug), " \t\n\r\0\x0B/");
     }
 
-    // What the routes' condition calls: any other first segment simply doesn't match, and the router carries on with the rest of the site's routes - without that check, "/{book_prefix}/{slug}" would swallow every two-segment url of the site
+    // Route condition check, without which "/{book_prefix}/{slug}" would swallow every two-segment url
     public function matches(string $slug, mixed $segment): bool
     {
         $prefix = $this->get($slug);

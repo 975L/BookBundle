@@ -29,7 +29,7 @@ use EasyCorp\Bundle\EasyAdminBundle\Router\AdminUrlGeneratorInterface;
 use Symfony\Component\DependencyInjection\Attribute\Autowire;
 use Symfony\Contracts\Translation\TranslatorInterface;
 
-// The files this bundle's own rows declare: the covers, videos, press, marketing and to-print files of a book, plus a serie's, a strip's and a contributor's own pictures. Everything the check does is in the parent (see UiBundle's AbstractDeclaredFilesHealthCheckProvider), this only names what to look for
+// Declares files of books, series, strips and contributors for the parent health check
 class BookFilesHealthCheckProvider extends AbstractDeclaredFilesHealthCheckProvider
 {
     // Named here rather than restated as a literal wherever a row of this kind is picked out

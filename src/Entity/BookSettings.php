@@ -20,7 +20,7 @@ use Doctrine\Common\Collections\Collection;
 use Doctrine\DBAL\Types\Types;
 use Doctrine\ORM\Mapping as ORM;
 
-// The catalog's index has no entity of its own to hang its blocks on, the way a book, a serie and a category page have - this is that entity, and nothing else: a single row, holding what the editor composed above the listing (see ShopBundle's ShopSettings, which the shop's index is composed with)
+// Single-row entity holding the blocks composed above the catalog index listing
 #[ORM\Entity(repositoryClass: BookSettingsRepository::class)]
 #[ORM\Table(name: 'book_settings')]
 class BookSettings implements \Stringable, HasBlocksInterface, TranslatedRowInterface
@@ -36,7 +36,7 @@ class BookSettings implements \Stringable, HasBlocksInterface, TranslatedRowInte
     #[ORM\Column(type: Types::TEXT, nullable: true)]
     private ?string $intro = null;
 
-    // What the catalog's index says above its listing - composed in the back office with UiBundle's kinds, the same way a book, a serie and a category page are. The id breaks the ties, a position being typed in the back office and two blocks free to share one
+    // Blocks above the catalog index listing, the id breaking ties between equal positions
     #[ORM\ManyToMany(targetEntity: Block::class, cascade: ['persist', 'remove'])]
     #[ORM\JoinTable(name: 'book_settings_block')]
     #[ORM\OrderBy(['position' => \SortDirection::Ascending, 'id' => \SortDirection::Ascending])]
@@ -53,7 +53,7 @@ class BookSettings implements \Stringable, HasBlocksInterface, TranslatedRowInte
         return 'books';
     }
 
-    // What this row says in the language being rendered, laid over the texts below and stored nowhere on the row: unmapped on purpose, Doctrine computing its changeset from the mapped properties and never from these getters, so a screen rendered in English cannot write English over the text the row was written in (see BookTranslator, the only thing that sets it)
+    // Translation laid over the texts below, unmapped so rendering another language never writes over the original
     /** @var array<string, string|null>|null */
     private ?array $translated = null;
 
@@ -75,14 +75,14 @@ class BookSettings implements \Stringable, HasBlocksInterface, TranslatedRowInte
         return $this;
     }
 
-    // Lays what a language says over the texts this row was written with, for the render being built and no longer than that - only BookTranslator calls it, and only on the front, a form screen having to go on reading the row
+    // Lays a translation over the original texts for one front render only, form screens having to keep the row's text
     /** @param array<string, string|null> $values field => value */
     public function setTranslated(array $values): void
     {
         $this->translated = $values;
     }
 
-    // The text the row itself carries, whatever language is being rendered - what a language screen offers as the thing to translate, and what tells an untouched field from a written one (see BookTranslator)
+    // The row's own text whatever the rendered language, offered for translation and used to detect untouched fields
     public function getUntranslated(string $field): ?string
     {
         return match ($field) {

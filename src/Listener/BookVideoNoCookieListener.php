@@ -17,8 +17,7 @@ use Doctrine\ORM\Event\PrePersistEventArgs;
 use Doctrine\ORM\Event\PreUpdateEventArgs;
 use Doctrine\ORM\Events;
 
-// A video's address is brought back to its platform's canonical form once, before reaching the database - what UiBundle does for its video blocks, with the same checkbox and the same rendering that never has to care (see c975L\UiBundle\Listener\BlockVideoNoCookieListener)
-// Whatever form was pasted - the address bar, a share link, a player address - what is stored is the address the site's security policy allows, and it is the one the template hands to the iframe
+// Canonicalizes video addresses before storage, so the stored address is one the security policy allows in the iframe
 #[AsDoctrineListener(event: Events::prePersist)]
 #[AsDoctrineListener(event: Events::preUpdate)]
 class BookVideoNoCookieListener

@@ -28,7 +28,7 @@ use c975L\ConfigBundle\Management\ImportProviderInterface;
 use c975L\UiBundle\Management\BlockDataImporter;
 use Doctrine\ORM\EntityManagerInterface;
 
-// Imports a "book_book" content export (see BookExportProvider) - matches by slug, which is what a book answers at, and never by the exported id. Every child row is written over rather than dropped and built anew, each on the one natural key it has: a version by its kind, a platform by the version and the kind it sells for, a file by the name it is served under. That is what keeps a re-import from rewriting the whole catalog on disk, and what a version's files depend on - dropping a version takes them with it (see BookEdition::$medias)
+// Imports "book_book" exports by slug, updating child rows on their natural keys so re-imports do not rewrite files
 class BookImportProvider implements ImportProviderInterface
 {
     public const KIND = 'book_book';
@@ -122,7 +122,7 @@ class BookImportProvider implements ImportProviderInterface
         $this->fillBookCategories($book, $item, $categories);
     }
 
-    // What the book is about, replaced whole rather than merged: an archive says which categories the book carries, and one taken off it there must come off it here too. Absent from an archive written before they existed, and read there as none
+    // Categories replaced whole, an older archive without them meaning none
     /** @param array<string, \c975L\BookBundle\Entity\BookCategory> $categories */
     private function fillBookCategories(Book $book, array $item, array &$categories): void
     {
@@ -156,7 +156,7 @@ class BookImportProvider implements ImportProviderInterface
             ->setIllustrator($this->contributorResolver->resolve($item['illustrator'] ?? null, $item['illustratorWebsite'] ?? null, $contributors));
     }
 
-    // The parts held by a row, written over on the pair they are named by - the person and the role, which is what names one credit within its book. A credit the archive no longer holds is dropped, the row saying nothing on its own
+    // Credits written by person and role, those absent from the archive being dropped
     /** @param array<string, \c975L\BookBundle\Entity\Contributor> $contributors */
     private function syncContributors(Book $book, array $creditsData, array &$contributors): void
     {
@@ -181,7 +181,7 @@ class BookImportProvider implements ImportProviderInterface
         }
     }
 
-    // One credit of the archive written onto the book, the pair naming it answering back so the parts no longer held can be dropped; null when the row names nobody or no part, the pair being the only key it has
+    // Writes one credit and returns its key for pruning, null when person or role is missing
     /**
      * @param array<string, BookContributor>                      $existing
      * @param array<string, \c975L\BookBundle\Entity\Contributor> $contributors
@@ -237,7 +237,7 @@ class BookImportProvider implements ImportProviderInterface
             ->setHidden($item['hidden'] ?? false);
     }
 
-    // Existing Blocks have no natural key to match the imported ones against, so the whole collection is replaced - BlockRemovalListener removes the orphaned rows (and their Medias) on flush, same as PageImportProvider
+    // Blocks have no natural key, so the collection is replaced, BlockRemovalListener removing orphans on flush
     private function replaceBlocks(Book $book, array $blocksData, ?string $filesDir): void
     {
         foreach ($book->getBlocks()->toArray() as $existingBlock) {
@@ -261,7 +261,7 @@ class BookImportProvider implements ImportProviderInterface
         $book->addLink($link);
     }
 
-    // The versions written over on their kind, which is what names one within its book. A version the archive no longer holds is dropped last, after the files have been re-bound: dropping it takes whatever still hangs off it (see BookEdition::$medias)
+    // Versions updated by kind, absent ones dropped last after files are re-bound, since dropping takes their medias
     /** @return array<string, BookEdition> keyed by kind, for the files and the platforms to name theirs */
     private function syncEditions(Book $book, array $editionsData): array
     {
@@ -309,7 +309,7 @@ class BookImportProvider implements ImportProviderInterface
         return $edition;
     }
 
-    // The files each edition is sold as, written over on their name like the book's own and bound back to their kind, at the price and the reading aloud the archive gives them - an archive predating them leaves them alone
+    // Edition files updated by name and re-bound to kind with price and read-aloud, older archives leaving them alone
     /** @return list<array{0: \c975L\BookBundle\Entity\Media, 1: array}> */
     private function syncEditionFiles(Book $book, array $item): array
     {
@@ -348,7 +348,7 @@ class BookImportProvider implements ImportProviderInterface
      */
     private function syncMedias(Book $book, array $item): array
     {
-        // An archive saying nothing of a family leaves it alone where one carrying it empty empties it, the two reading the same through a "?? []" - and each family is written out rather than looped over, the collections being of four different types one array would flatten past the generics
+        // A missing family is left alone while an empty one empties it, so each is handled explicitly
         $written = [];
 
         if (array_key_exists('medias', $item)) {
@@ -402,7 +402,7 @@ class BookImportProvider implements ImportProviderInterface
         }
     }
 
-    // The book this one translates, taken from what the run has just written first and from the site's own catalog otherwise - null for an archive naming a book neither holds, which is what a partial selection carries
+    // The translated book, from this run first then the catalog, null if neither holds it
     /** @param array<string, Book> $books */
     private function linkTranslation(Book $book, ?string $slug, array $books): void
     {

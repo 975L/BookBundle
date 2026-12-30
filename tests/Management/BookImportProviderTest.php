@@ -285,7 +285,7 @@ class BookImportProviderTest extends TestCase
         return $book;
     }
 
-    // The categories a book names are matched by slug and created on the fly where the site doesn't hold them yet, so the two kinds import in whichever order the archive lists them (see BookCategoryResolver)
+    // Missing categories are created by slug, so import order does not matter
     public function testImportFilesTheBookUnderTheCategoriesItNames(): void
     {
         $persisted = [];

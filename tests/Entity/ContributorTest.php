@@ -86,7 +86,7 @@ class ContributorTest extends TestCase
         $this->assertSame([], new Contributor()->getRoles());
     }
 
-    // The word under their name answers to the same rule as the list it stands above (see getBooks()): someone whose only signed book is in the trash is called nothing, rather than "author" over an empty page
+    // No role label for someone whose only book is trashed, rather than "author" over an empty page
     public function testWhatIsOffTheSiteNamesNoPart(): void
     {
         $contributor = new Contributor();

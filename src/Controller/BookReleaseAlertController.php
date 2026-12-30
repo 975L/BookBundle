@@ -27,7 +27,7 @@ use Symfony\Component\RateLimiter\RateLimiterFactoryInterface;
 use Symfony\Component\Routing\Attribute\Route;
 use Symfony\Contracts\Translation\TranslatorInterface;
 
-// A page of its own rather than a form on the page of the book or the planche, for the same reason ShopBundle's stock alert is one: the sheet's html is handed to a shared cache per fragment, where a form needs a session, a csrf token and a Set-Cookie - the three things that must never travel with a cached page
+// Separate page rather than a form on the book page, since cached HTML must never carry a session, CSRF token or cookie
 class BookReleaseAlertController extends AbstractController
 {
     private const string SESSION_KEY = 'book_release_alert_started_at';
@@ -45,7 +45,7 @@ class BookReleaseAlertController extends AbstractController
 
     // SUBSCRIBE
     #[Cache(maxage: 0, public: false, mustRevalidate: true)]
-    // Twinned like the book's own page: the language the book is read in carries over to this page, to the message it answers with and to the language the subscription is stored in (see BookReleaseAlertService::subscribe)
+    // Localised like the book page: the language carries to this page, its message and the stored subscription
     #[Route(
         '/{_locale}/book/release-alert/{id:book}',
         name: 'book_release_alert_new_localized',
@@ -74,7 +74,7 @@ class BookReleaseAlertController extends AbstractController
         return $this->handle(
             $request,
             $bookPath,
-            // Two ways of being refused, and they do not say the same thing to the visitor: the book is already out, or the catalog no longer carries it - a serie set aside or a newer edition, neither of which the 404 above catches
+            // Two distinct refusals: the book is already out, or the catalog dropped it, neither caught by the 404 above
             fn (string $email): string => $this->outcome($this->releaseAlertService->subscribe($book, $email, $request->getLocale()), $book->isToBePublished(), ''),
             $book,
             ['book' => $book],
@@ -122,7 +122,7 @@ class BookReleaseAlertController extends AbstractController
     {
         $form = $this->createForm(BookReleaseAlertType::class);
 
-        // Checked before handleRequest(), which is then skipped entirely so the bot gets the same answer and no hint; a submission with no timed display (a second tab, a session expired while the visitor typed) is shown back filled and never run - the same reading as ShopBundle's stock alert
+        // Checked before handleRequest so bots get no hint, a submission without timed display being shown back filled, never run
         [$untimed, $suspicious] = $this->classifySubmission($request, $form->getName());
 
         if (!$suspicious) {
@@ -208,7 +208,7 @@ class BookReleaseAlertController extends AbstractController
     )]
     public function unsubscribe(BookReleaseAlert $releaseAlert): Response
     {
-        // A button rather than the link doing it on sight: the mail gateways that walk every address of a message before it is read - Outlook's Safe Links, an antivirus - would otherwise unsubscribe the visitor minutes after the acknowledgement carrying that very link reached them
+        // A button, not a link acting on sight, since mail scanners like Safe Links would unsubscribe visitors by following it
         return $this->render('@c975LBook/release_alert/unsubscribe.html.twig', [
             'releaseAlert' => $releaseAlert,
         ]);

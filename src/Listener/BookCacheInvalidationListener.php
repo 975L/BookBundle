@@ -32,7 +32,7 @@ use Doctrine\ORM\Event\PostUpdateEventArgs;
 use Doctrine\ORM\Event\PreRemoveEventArgs;
 use Doctrine\ORM\Events;
 
-// Drops the cached renders of this bundle's blocks whenever the catalog they read changes - a book published, a serie renamed, a planche put online, a person credited, a cover replaced, an edition's channels ticked (see GooglePlayFeed::ebooks()) - postPersist as much as postUpdate, a book added to a cached listing being an INSERT. Each event only marks the catalog changed, the tag being dropped once at postFlush: a book saved with its links and credits is one flush, not one invalidation per row
+// Invalidates block caches on catalog changes including inserts, marking per event and dropping the tag once at postFlush
 #[AsDoctrineListener(event: Events::postPersist)]
 #[AsDoctrineListener(event: Events::postUpdate)]
 #[AsDoctrineListener(event: Events::preRemove)]
@@ -81,7 +81,7 @@ class BookCacheInvalidationListener
         }
     }
 
-    // Media covers the covers, the portraits and the planches' own files alike, every one of them being a subclass of it (see Entity\Media): a cover replaced changes every listing showing it. The rows a book's page alone prints count too, its sections being held under the same tag (see book/_sections.html.twig): its links, its credits, its characters, and the translations of the catalog (see BookTranslator, every owner type of which starts with "book_"). A "book-*" setting turns a family of pages on or off, which the cached menu entries depend on (see Management\LinkableRouteProvider), or changes what a section says
+    // Covers all Media subclasses and page-only rows such as links, credits and translations, plus "book-*" settings affecting menus
     private function mark(object $entity): void
     {
         $this->changed = $this->changed || match (true) {

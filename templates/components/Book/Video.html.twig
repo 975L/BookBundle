@@ -1,5 +1,5 @@
 {# <twig:c975LBook:Book:Video video="{{ video }}" [language="fr"] /> #}
-{# One of the book's own videos, played from wherever it is held: a file uploaded here, or a YouTube identifier behind the consent gate. Its own title is what names it, the generic word standing in for one nobody typed #}
+{# One of the book's videos, a hosted file or YouTube behind consent, named by its title or a generic word #}
 {# A row being neither prints nothing at all: a caption on its own is a name with nothing under it #}
 {% if null != video and (video.youtubeUrl or video.name) %}
     {# The title the editor wrote, and nothing in its place: "Video" under a video says nothing the image does not say already #}
@@ -17,7 +17,7 @@
     {% if caption %}
         <p class="text text-center text-muted">{{ caption }}</p>
     {% endif %}
-    {# The platform itself, for whoever wants to subscribe, read the comments or go full screen: the page it opens the video on, read on the player's address above (see UiBundle, VideoExtension::toWatchUrl()) #}
+    {# Link to the video on its platform, built from the player address #}
     {% if video.youtubeUrl %}
         <twig:c975LUi:Button:Button type="secondary" label="{{ 'label.watch_on_youtube'|trans({}, 'book', book_ui_locale(language|default(null))) }}" url="{{ video.youtubeUrl|video_watch_url }}" target="_blank"/>
     {% endif %}

@@ -14,7 +14,7 @@ use c975L\BookBundle\Entity\Media;
 use c975L\ConfigBundle\Management\BackupPath;
 use c975L\ConfigBundle\Management\BackupPathProviderInterface;
 
-// Where the covers, pages, press clippings, marketing files and documents to print land, the only content of this bundle neither a git clone nor a database dump brings back - ConfigBundle backs up nothing it wasn't declared, so staying silent here means a catalog backed up nowhere
+// Declares uploaded files to ConfigBundle backup, since neither git nor database dumps bring them back
 class BookBackupPathProvider implements BackupPathProviderInterface
 {
     // A single root rather than one path per kind: the subclasses of Media all write under it (see their getVichMediaPath), and the collector drops any path nested in another already declared

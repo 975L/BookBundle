@@ -32,7 +32,7 @@ class BookBlockExtension
     ) {
     }
 
-    // Shuffling happens before the maximum applies, so "4 series at random" draws from the whole catalog and not from its first four - the maximum is then applied here rather than by the query, which would have cut the catalog down before the draw. A block asking for it declines its own cache entry (see BookBlockCacheTagProvider), so a new draw is made at every render, and named series are read in the very order they were typed rather than the catalog's own (see SeriesBlockType) and whatever their language, the others keeping the one being read (see inLanguage())
+    // Shuffles before applying the maximum so the draw covers the whole catalog, such blocks skipping the cache
     #[AsTwigFunction('book_block_series')]
     public function getSeries(?int $max = null, bool $random = false, ?string $serieSlugs = null): array
     {
@@ -52,7 +52,7 @@ class BookBlockExtension
         return $this->translated($this->draw($this->categoryService->findWithBooks(), $max, $random));
     }
 
-    // Narrowed down to one category when the block names one, the whole catalog otherwise - the slug is what the block stores, its data being JSON and holding no entity (see BooksBlockType). Either way the books are those of the language being read (see catalog())
+    // One category's books by slug, else the whole catalog, in the language being read
     #[AsTwigFunction('book_block_books')]
     public function getBooks(?int $max = null, bool $random = false, ?string $categorySlug = null): array
     {
@@ -88,7 +88,7 @@ class BookBlockExtension
         return $this->translated($this->draw($this->inLanguage($this->bookService->findAllWithPrintables()), $max, $random));
     }
 
-    // One serie, or several separated by commas - the maximum then applies to each of them rather than to the row, so a block naming two series shows as many planches of one as of the other (see SerieStripsBlockType)
+    // One or several comma-separated series slugs, the maximum applying to each serie, not to the row
     #[AsTwigFunction('book_block_serie_strips')]
     public function getSerieStrips(string $serieSlug, ?int $max = null, bool $random = false): array
     {
@@ -111,7 +111,7 @@ class BookBlockExtension
         return $this->translated($strips);
     }
 
-    // The language being read laid over whatever a block is about to show: these are the very rows a page of the site draws its rails from, and without this a book rail on "/en/" stayed in the writing language while everything around it turned (see BookTranslator::apply)
+    // Applies translations to the block's rows, otherwise book rails on "/en/" stay in the writing language
     /**
      * @param list<object> $rows
      *
@@ -124,7 +124,7 @@ class BookBlockExtension
         return $rows;
     }
 
-    // The catalog in the language being read, a book and its translation being two rows a listing would otherwise show side by side - the whole catalog when nothing is written in it yet, rather than an empty section
+    // Catalog in the read language to avoid showing a book twice, whole catalog when nothing is written in it
     private function catalog(?int $number): array
     {
         $language = $this->language();
@@ -157,7 +157,7 @@ class BookBlockExtension
         return $this->requestStack->getCurrentRequest()?->getLocale();
     }
 
-    // The slugs a block names, read off the one text field holding them - the same shape as the single slug the other kinds store, block data being JSON and holding no entity (see SerieStripsBlockType, BooksBlockType)
+    // Slugs named by a block, read from its single text field since block data is JSON with no entity
     /** @return string[] */
     private function slugs(?string $value): array
     {
@@ -168,7 +168,7 @@ class BookBlockExtension
         return array_values(array_unique(array_filter(array_map(trim(...), explode(',', $value)), static fn (string $slug): bool => '' !== $slug)));
     }
 
-    // The named rows, in the order they were named and not the one the catalog hands them back in - every serie of this site sits at position 0, so that order is arbitrary. A slug naming nothing is simply absent, which is what makes a typo visible rather than silently showing the whole catalog
+    // Rows in the order named, unknown slugs left out so typos are visible
     /**
      * @param string[] $slugs
      *

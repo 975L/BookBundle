@@ -24,7 +24,7 @@ use Symfony\Component\Validator\Constraints as Assert;
 use Symfony\Component\Validator\Validation;
 use Symfony\Component\Validator\Validator\ValidatorInterface;
 
-// UiBundle's Slider reads every media through the accessors its own entity carries - a media of this hierarchy answering none of them takes the page down, so the whole contract is checked here rather than the fields one by one
+// Checks the whole accessor contract of UiBundle's Slider, since a missing one breaks the page
 class MediaTest extends TestCase
 {
     public function testAMediaReadsItsMimeTypeOffItsName(): void
@@ -34,7 +34,7 @@ class MediaTest extends TestCase
         $this->assertSame('application/epub+zip', new BookMedia()->setName('medias/book/book.epub')->getMimeType());
     }
 
-    // A hero's background, a reader's page and a video's cover are brought down to the hero's width, every other picture to a block image's - through UiBundle's resize pipeline, which the image subclasses opt into
+    // Hero, reader and video covers resized to hero width, others to block width
     public function testAnImageIsResizedToTheWidthItsKindCallsFor(): void
     {
         $this->assertInstanceOf(VichImageResizableInterface::class, new BookMedia());
@@ -105,7 +105,7 @@ class MediaTest extends TestCase
         $this->assertNotNull(new BookMedia()->getUpdatedAt());
     }
 
-    // Carrying a date is what makes an empty row writable, so nothing but the validation stops one: a template asking for the first media of a collection is handed that empty row instead of falling back on its placeholder
+    // Only validation stops empty dated rows, which templates would take instead of their placeholder
     public function testARowWithNoFileAtAllIsRefused(): void
     {
         $violations = $this->validator()->validate(new BookMedia());
@@ -127,7 +127,7 @@ class MediaTest extends TestCase
         $this->assertCount(0, $this->validator()->validate(new BookVideo()->setYoutubeUrl('https://www.youtube.com/watch?v=abc')));
     }
 
-    // The constraint above only reaches the form through the collections carrying the rows: without Valid on each, an empty entry is validated by nobody. Read off the attributes rather than by validating an owner, whose UniqueEntity asks for the Doctrine services a unit test has none of
+    // Without Valid on each collection, empty entries are never validated
     public function testEveryCollectionOfMediasIsCascadedInto(): void
     {
         $owners = [

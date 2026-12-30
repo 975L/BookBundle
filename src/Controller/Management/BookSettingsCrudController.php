@@ -34,7 +34,7 @@ use Symfony\Component\HttpFoundation\Response;
 
 use function Symfony\Component\Translation\t;
 
-// The catalog's index composed in the back office: one screen editing one row, which holds the blocks the index prints above its listing. There is nothing to list, so the index action never shows a table - it opens that row, creating it the first time anyone comes here (see ShopBundle's ShopSettingsCrudController, which the shop's index is composed with)
+// Single-row screen holding the catalog index blocks, the index action opening it and creating it on first visit
 class BookSettingsCrudController extends AbstractCrudController
 {
     use ContentLocaleCrudTrait;
@@ -104,7 +104,7 @@ class BookSettingsCrudController extends AbstractCrudController
                 ->allowAdd()
                 ->allowDelete()
                 ->setFormTypeOption('by_reference', false)
-                // The sortable's own attributes, plus the one the guided project points at when it walks the user down to the blocks: the entries are numbered by the collection, so no id inside is stable enough to name (see BookGuidedProjectProvider)
+                // Sortable attributes plus the guided project's anchor, since collection entry ids are not stable
                 ->setFormTypeOption('row_attr', ['data-book-settings-blocks' => '1', ...$this->blockMoveRowAttrBuilder->build(BookBlockOwnerResolver::TYPE_SETTINGS, $entity instanceof BookSettings ? $entity->getId() : null)]),
         ];
     }
@@ -123,6 +123,7 @@ class BookSettingsCrudController extends AbstractCrudController
 
         return $actions
             ->add(Crud::PAGE_EDIT, $viewOnSiteAction)
+            ->setPermission(Action::INDEX, $role)
             ->setPermission(Action::EDIT, $role)
             ->setPermission('viewOnSite', $role)
             // Nothing to add, nothing to delete, and no detail beyond what edit already shows

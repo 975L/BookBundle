@@ -13,18 +13,7 @@ namespace c975L\BookBundle\Email;
 use c975L\UiBundle\Contract\EmailTemplateProviderInterface;
 use Symfony\Contracts\Translation\TranslatorInterface;
 
-/**
- * The e-mails this bundle sends on its own account, as templates an admin composes rather than Twig files nobody
- * but a developer can touch.
- *
- * Two per kind, a book or a planche, and they are the two halves of one promise: the first acknowledges the
- * subscription and carries the way out of it, the second says it is out. Nothing else is ever sent to that address,
- * which is what keeps the waiting list a service the visitor asked for rather than a mailing list.
- *
- * Every sentence is read from the "book" catalogue, which is the one place the default wording lives: what
- * c975l:ui:email-templates:ensure seeds, what EmailTemplateRenderer falls back on if the row is deleted, and what a
- * translator writes for a language this bundle does not ship. An admin's rewriting happens after, on the row.
- */
+// Admin-editable email templates, two per kind, subscription acknowledgement and release, nothing else ever sent
 class BookEmailTemplateProvider implements EmailTemplateProviderInterface
 {
     // The acknowledgement, sent the moment somebody subscribes: it carries the unsubscribe link, which the parution e-mail cannot - by then the row is gone, and that message is the last one
@@ -38,7 +27,7 @@ class BookEmailTemplateProvider implements EmailTemplateProviderInterface
 
     public const string STRIP_RELEASED = 'strip_released';
 
-    // The languages this bundle ships a book catalogue for. Listed rather than read from kernel.enabled_locales: the translator answers every locale by falling back on the default one, so iterating a site's languages would seed a Spanish row holding French sentences
+    // Listed rather than read from kernel.enabled_locales, since the translator's fallback would seed untranslated sentences
     private const array LOCALES = ['fr', 'en', 'es'];
 
     public function __construct(
@@ -93,14 +82,14 @@ class BookEmailTemplateProvider implements EmailTemplateProviderInterface
         return ['text', null, null, $this->trans($key, $locale, $parameters), null, null];
     }
 
-    // Same sentence, kept as markup: the anchor comes from the parameter and not from the catalogue, so a translator writes prose and never html - and the placeholder values an html block carries are escaped at render time (see EmailTemplateRenderer::contentFor())
+    // The anchor comes from the parameter so translators write no HTML, placeholder values being escaped at render time
     /** @return array{0: string, 1: ?string, 2: ?string, 3: ?string, 4: ?string, 5: ?string} */
     private function html(string $key, string $locale, array $parameters = []): array
     {
         return ['html', null, null, $this->trans($key, $locale, $parameters), null, null];
     }
 
-    // A catalogue parameter becomes the "{{ name }}" an EmailTemplate block substitutes: the two placeholder syntaxes have to meet somewhere, and an admin editing that sentence in the back-office sees the one the editor documents
+    // Turns a catalogue parameter into the "{{ name }}" placeholder EmailTemplate blocks use, as admins see it in the editor
     private function trans(string $key, string $locale, array $parameters = []): string
     {
         return $this->translator->trans($key, $parameters, 'book', $locale);

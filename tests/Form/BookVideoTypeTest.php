@@ -19,7 +19,7 @@ use Symfony\Component\Form\Extension\Core\Type\TextType;
 use Symfony\Component\Form\Extension\Core\Type\UrlType;
 use Symfony\Component\Form\FormBuilderInterface;
 
-// A video of a book is hosted as readily as it is uploaded, exactly as a presse row is: Book:Video prints the player of a row naming an address, so the form has to let that address be pasted - whatever its form, the rewriting box being ticked in advance (see BookVideoNoCookieListener)
+// Videos can be linked as well as uploaded, so the form accepts the address
 class BookVideoTypeTest extends TestCase
 {
     /** @var array<string, array{type: ?string, options: array<string, mixed>}> */

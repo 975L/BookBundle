@@ -64,7 +64,7 @@ class BookContributorTest extends TestCase
         $this->assertSame('label.role_narrator', BookContributorRole::Narrator->label());
     }
 
-    // The same person twice under the same part is what the book_contributor_role constraint refuses, and the database refusing it is a 500 with the whole screen lost: the message has to be raised before the flush. Read off the attribute rather than by validating the book, whose UniqueEntity asks for the Doctrine services a unit test has none of (see MediaTest)
+    // Duplicate contributor and role must fail validation before flush, or the database answers 500
     public function testTheSamePersonTwiceUnderTheSamePartIsRefused(): void
     {
         $person = new Contributor()->setName('Lily Mitchell');

@@ -17,7 +17,7 @@ use Symfony\Component\Validator\Constraints as Assert;
 use Symfony\Component\Validator\Context\ExecutionContextInterface;
 use Vich\UploaderBundle\Mapping\Attribute as Vich;
 
-// A document a reader prints from a book's page - a colouring page, an activity sheet, a pattern. Always a PDF, whose first page UiBundle's VichPdfThumbnailListener turns into the thumbnail the page shows, and never resized: it is printed at the size it was drawn. Its kind, a word of the site's, is the level or the family it is grouped under (see BookCustomizationProviderInterface::getPrintableKinds())
+// A printable PDF from a book page, never resized, thumbnailed from its first page and grouped by a site-defined level
 #[ORM\Entity]
 #[Vich\Uploadable]
 class BookPrintable extends Media implements VichMediaNamableInterface

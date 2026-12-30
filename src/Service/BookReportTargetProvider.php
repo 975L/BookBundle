@@ -15,7 +15,7 @@ use c975L\UiBundle\Model\ReportTarget;
 
 use function Symfony\Component\Translation\t;
 
-// Offers the books to visitors' reports under the word their reviews are filed under, a book being named and found exactly as the review form finds it (see BookFavoriteItemProvider): a book nobody may reach is reported on by nobody either
+// Offers books to visitor reports like reviews do, unreachable books not being reportable
 class BookReportTargetProvider implements ReportTargetProviderInterface
 {
     public function __construct(

@@ -24,7 +24,7 @@ use Symfony\Component\Filesystem\Filesystem;
 use Symfony\Contracts\Translation\TranslatorInterface;
 use Vich\UploaderBundle\FileAbstraction\ReplacingFile;
 
-// Documents laid on their books from a manifest, at a level the site names: uploaded once, known again by the bytes of their stored file, replaced in their slot when those change, written only when asked
+// Documents imported once, matched by file bytes, replaced on change, writing only when asked
 class BookPrintablesImportCommandTest extends TestCase
 {
     private const string PDF = "%PDF-1.4\nitem-1";

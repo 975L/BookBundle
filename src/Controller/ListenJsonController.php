@@ -41,7 +41,7 @@ use Symfony\Component\Routing\Generator\UrlGeneratorInterface;
 use Symfony\Contracts\Translation\TranslatorInterface;
 use Vich\UploaderBundle\Templating\Helper\UploaderHelperInterface;
 
-// The listening pages as data, for whatever plays them outside a browser: the very books ListenController lists and the very files its page hands the Reader, nothing more. Behind the same "book-route-listen" entry, so a site not serving the listening pages serves no JSON either
+// JSON of the listening pages for non-browser players, behind the same "book-route-listen" entry
 class ListenJsonController extends AbstractController
 {
     public function __construct(
@@ -65,7 +65,7 @@ class ListenJsonController extends AbstractController
     ) {
     }
 
-    // INDEX. One answer holds every book and its files, a list of urls being light: the reader asks once, then plays with no further call. No redirection to the asked language: the unprefixed url answers in it, hence the Vary
+    // Index of every book and file in one answer, no redirect to the asked language, hence the Vary header
     #[Route(
         '/{_locale}/{listen_prefix}.{_format}',
         name: 'book_listen_json_localized',
@@ -130,14 +130,14 @@ class ListenJsonController extends AbstractController
             'books' => $books,
         ]);
 
-        // Answers 304 to a reader already holding this very answer. On its content and not on the books' dates: a book taken off the list changes no date. Weak, the server's compression rewriting a strong one on its way out. Left private: the bare url also reads its language from the session, which no Vary tells a shared cache
+        // 304 based on content since delisting changes no date, weak ETag as compression rewrites strong ones, kept private for session locale
         $response->setEtag(hash('xxh128', (string) $response->getContent()), true);
         $response->isNotModified($request);
 
         return $this->negotiator->vary($request, $response);
     }
 
-    // What the listening page hands its player (see listen/display.html.twig): the pages and their timecodes go together or not at all, a few pages to leaf through before buying being no book to follow along. Then what the book's own page says of it - its fourth cover, its informations, its videos - and where its listens are counted
+    // Data for the player, pages and timecodes going together or not at all, plus the book's details and listen counter
     /**
      * @param list<Media> $audios
      *
@@ -189,7 +189,7 @@ class ListenJsonController extends AbstractController
         ];
     }
 
-    // The fields of the site's own a book carries (see Book::$data) that the site lists in "book-listen-data" - what its pages already print, "idea" for the child a story was written for. None by default: those fields are the site's, and nothing says they are all meant to be read
+    // Site-specific book fields listed in "book-listen-data", none by default since nothing says they are all public
     /** @return array<string, scalar> */
     private function data(Book $book): array
     {
@@ -201,7 +201,7 @@ class ListenJsonController extends AbstractController
         );
     }
 
-    // Who made the book, each with the part they took, as its informations list them (see components/Book/Informations.html.twig): the author and the illustrator, the serie's standing for a book naming none of its own, then everyone else it credits
+    // The book's contributors with their roles, author and illustrator falling back to the serie's
     /** @return list<array{role: string, name: string}> */
     private function credits(Book $book, string $locale): array
     {
@@ -220,7 +220,7 @@ class ListenJsonController extends AbstractController
         return $credits;
     }
 
-    // The book's videos, wherever each is held: the player's address as stored (already its privacy-respecting form, see BookVideoNoCookieListener) and the uploaded file's, both when the row holds both, for a reader to play the file and the site its player
+    // Book videos, with the privacy-friendly player address and the uploaded file's, both when both exist
     /** @return list<array{title: ?string, youtube: ?string, url: ?string}> */
     private function videos(Book $book): array
     {
@@ -236,7 +236,7 @@ class ListenJsonController extends AbstractController
         return $videos;
     }
 
-    // The drawings a child may colour today, as stored, with the level they are grouped under: the app cuts them into zones itself, and keeps the colours given under the fingerprint so a replaced drawing never gets another's. A row holding no file is left out
+    // Drawings colourable today with their level, the app caching colours under the fingerprint, rows without a file left out
     /** @return list<array{title: ?string, url: string, fingerprint: ?string, palette: list<string>, kind: ?string}> */
     private function colorings(Book $book): array
     {
@@ -266,7 +266,7 @@ class ListenJsonController extends AbstractController
         return $openings;
     }
 
-    // The book's own page in the language asked, absolute like the files - null where the site serves no book pages (see BookPublicUrlResolver::resolveLocalizedPath()), and null for a book whose url cannot be built rather than no answer for the others
+    // Absolute book page URL in the asked language, null if pages are not served or the url cannot be built
     private function page(Book $book): ?string
     {
         try {
@@ -286,7 +286,7 @@ class ListenJsonController extends AbstractController
         return null === $path ? null : $this->urlHelper->getAbsoluteUrl($path);
     }
 
-    // The "-highres.webp" its upload produced beside the stored file, for a tablet's wider screen - null where there is none worth the download (see BookHighresExtension::highres()), the stored file then being shown
+    // The upload's "-highres.webp" for tablets, null when not worth it, the stored file being shown instead
     private function highres(?Media $media): ?string
     {
         $highres = $this->highresExtension->highres($media);

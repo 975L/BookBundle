@@ -1,5 +1,15 @@
 [
     {
+        "date": "2026-12-30",
+        "description": [
+            {
+                "en": "Books: a planche whose serie is hidden can no longer be opened from its address, as the serie itself.",
+                "fr": "Livres : une planche dont la série est masquée ne s'ouvre plus par son adresse, comme la série elle-même.",
+                "es": "Libros: una lámina cuya serie está oculta ya no se abre desde su dirección, como la propia serie."
+            }
+        ]
+    },
+    {
         "date": "2026-12-28",
         "description": [
             {

@@ -13,7 +13,7 @@ namespace c975L\BookBundle\Service;
 use c975L\BookBundle\Entity\Strip;
 use c975L\ConfigBundle\Service\SiteLocales;
 
-// Which languages each screen of the catalog really answers in - the one thing every localised url of this bundle is gated on (see LocalizedRouteNegotiator). The whole answer lives here rather than in five controllers, so translating the catalog is a change to this file and to nothing else
+// Single place deciding which languages each catalog screen answers in
 class BookTranslatedLocales
 {
     public function __construct(
@@ -36,7 +36,7 @@ class BookTranslatedLocales
         return $this->siteLocales->all();
     }
 
-    // A planche answers only in the languages it was really written in: it is a line of dialogue, the whole of it being its text, so a French one under "/en" would be French content under an English address and hreflang
+    // A planche answers only in its written languages, since translating its URL would serve French under "/en"
     /** @return list<string> */
     public function forStrip(Strip $strip): array
     {

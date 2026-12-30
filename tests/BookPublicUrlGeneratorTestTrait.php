@@ -17,10 +17,10 @@ use Symfony\Component\Routing\RequestContext;
 use Symfony\Component\Routing\Route;
 use Symfony\Component\Routing\RouteCollection;
 
-// Shared by every test constructing a real BookPublicUrlResolver - a real UrlGenerator over the same route shapes as BookController, SerieController and StripController, so tests exercise the actual routing rather than a hand-duplicated string
+// Shared builder of a real BookPublicUrlResolver over the controllers' route shapes, testing actual routing
 trait BookPublicUrlGeneratorTestTrait
 {
-    // The prefixes a fresh install carries, one per ConfigBundle entry of BookRoutePrefix::PREFIXES - "book-route-categories" is left out on purpose, a fresh install serving no category page until the site says under which word it wants them (see config/configs.json)
+    // Fresh install prefixes, without "book-route-categories" since category pages are off until named
     private const array DEFAULT_ROUTE_PREFIXES = [
         'book-route-books' => 'livres',
         'book-route-book' => 'livre',

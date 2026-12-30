@@ -18,10 +18,10 @@ use c975L\ConfigBundle\Service\SiteLocales;
 use Symfony\Component\Routing\Exception\ExceptionInterface as RoutingExceptionInterface;
 use Symfony\Component\Routing\Generator\UrlGeneratorInterface;
 
-// Builds the canonical public url of an index, a book, a serie or a strip - the single place this bundle's public urls are spelled, so BookSitemapProvider (and anything checking those urls later) can't drift from the routes themselves. Same shape as SiteBundle's PagePublicUrlResolver, with a route name instead of an entity: three families share these routes where a Page has but one. The path is generated through the router rather than hand-built, so a renamed route can never leave a stale url behind in the sitemap. The configured prefix is passed to the generator here instead of being read from the request context (BookRoutePrefixListener's job): this runs from a cron command, where there is no request to carry it - and the host comes from "site-url" for that very same reason
+// Single builder of public URLs via the router, passing prefix and "site-url" host since cron has no request
 class BookPublicUrlResolver
 {
-    // Public route => the ConfigBundle entry carrying its first segment, the route parameter it fills being BookRoutePrefix::PREFIXES's own. Public: BookLinkLocalizer recognises this bundle's own urls by the very same map, and a copy of it there would be a second place to keep a route in
+    // Public route to the config entry of its first segment, public because BookLinkLocalizer uses the same map
     public const array ROUTE_PREFIXES = [
         'book_index' => 'book-route-books',
         'book_display' => 'book-route-book',
@@ -62,7 +62,7 @@ class BookPublicUrlResolver
         return null === $siteUrl || null === $path ? null : $siteUrl . $path;
     }
 
-    // The local part of that url, without the host - null when the family's prefix is empty, which is how a site says its books are read elsewhere (see BookRoutePrefix): the routes then match nothing, and an url pointing at them would be a dead link
+    // URL path without host, null when the family prefix is empty since a link would be dead
     public function resolvePath(string $route, array $parameters = []): ?string
     {
         $slug = self::ROUTE_PREFIXES[$route] ?? throw new \InvalidArgumentException(sprintf('The route "%s" is not one of this bundle\'s public routes.', $route));
@@ -78,7 +78,7 @@ class BookPublicUrlResolver
         );
     }
 
-    // The same path in the language the page around it is read in, which is what a template links with - resolvePath() staying the canonical url a sitemap, a hreflang group and a JSON-LD node declare (see LocalizedUrlGenerator::path)
+    // Path in the page's language for templates, resolvePath() staying canonical for sitemap, hreflang and JSON-LD
     /** @param array<string, mixed> $parameters */
     public function resolveLocalizedPath(string $route, array $parameters = []): ?string
     {
@@ -92,7 +92,7 @@ class BookPublicUrlResolver
         return $this->localizedUrlGenerator->path($route, [BookRoutePrefix::PREFIXES[$slug] => $prefix, ...$parameters]);
     }
 
-    // One absolute url per language the page answers in, for a sitemap's alternates - empty wherever a group would name itself alone, as PagePublicUrlResolver::alternatesFor(), and asked of the router directly, a cron command holding no request
+    // Absolute URL per language for sitemap alternates, empty if only itself, asked of the router since cron has no request
     /**
      * @param array<string, mixed> $parameters
      * @param list<string>         $locales

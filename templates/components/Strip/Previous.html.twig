@@ -1,5 +1,5 @@
 {# <twig:c975LBook:Strip:Previous previousNext="{{ previousNext }}" language="{{ language }}"/> - one half of the row under the planche (see Strip:Next for the other) #}
-{# The neighbour is named beside the glyph rather than by the label alone: the row reads under the planche and no longer over it, so there is room to say where the click lands - and a planche that is only words, a reply or a gag, no longer carries an arrow laid across them #}
+{# Neighbour named beside the glyph, under the planche, so no arrow is laid across text-only planches #}
 {% if previousNext.previous is not null %}
     <a href="{{ book_path('strip_display', {'slug': previousNext.previous.slug}) }}"
         rel="prev"

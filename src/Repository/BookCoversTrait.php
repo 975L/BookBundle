@@ -17,7 +17,7 @@ use c975L\BookBundle\Enum\BookMediaKind;
 // The covers a listing of books prints, shared by the catalog, the page of a serie and the page of a person
 trait BookCoversTrait
 {
-    // One query for the whole list, reading the cover alone of a book holding one and every file of a book holding none, its first image standing in (see BookSectionsExtension::cover()). Handed to the books apart from their medias, a filtered join leaving that collection holding part of its rows
+    // One query for covers, falling back to the first image, handed apart since a filtered join would leave collections partial
     /**
      * @param Book[] $books
      *

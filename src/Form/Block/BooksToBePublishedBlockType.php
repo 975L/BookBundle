@@ -12,7 +12,7 @@ namespace c975L\BookBundle\Form\Block;
 
 use Symfony\Component\Form\FormBuilderInterface;
 
-// The data sub-form of the "book_to_be_published" kind - the head it shares with every other listing is in AbstractBookListingBlockType. No "display more" here: nothing is published yet, so there is no catalog page these books lead to
+// Data sub-form of "book_to_be_published", without "display more" since no catalog page lists these books
 class BooksToBePublishedBlockType extends AbstractBookListingBlockType
 {
     public function buildForm(FormBuilderInterface $builder, array $options): void

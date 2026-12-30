@@ -12,7 +12,7 @@ namespace c975L\BookBundle\Tests\Templates;
 
 use PHPUnit\Framework\TestCase;
 
-// A component's docblock is the call a consuming site copies. Written compact="false", Twig hands the component the string "false", which is true: whoever follows the docblock gets the opposite of what it asks for. The expression form, :compact="false", is the one that passes a boolean
+// compact="false" passes a truthy string, only :compact="false" passes a boolean
 class BooleanPropDocblockTest extends TestCase
 {
     private const string COMPONENTS = __DIR__ . '/../../templates/components';
@@ -45,11 +45,8 @@ class BooleanPropDocblockTest extends TestCase
         $this->assertGreaterThan(0, $checked, 'No boolean prop was checked - the components moved, or none declares one any more.');
     }
 
-    /**
-     * Every component template of the bundle.
-     *
-     * @return string[]
-     */
+    // Every component template of the bundle.
+    /** @return string[] */
     private function componentTemplates(): array
     {
         $paths = [];
@@ -65,9 +62,7 @@ class BooleanPropDocblockTest extends TestCase
         return $paths;
     }
 
-    /**
-     * The example call the template opens on, if it holds one - what a site copies to call the component.
-     */
+    // The example call the template opens on, if it holds one - what a site copies to call the component.
     private function docblock(string $template): ?string
     {
         if (1 !== preg_match('/\{#\s*(<twig:.*?)#\}/s', $template, $matches)) {
@@ -77,11 +72,8 @@ class BooleanPropDocblockTest extends TestCase
         return $matches[1];
     }
 
-    /**
-     * The props whose default is a boolean, read from the declaration itself: a boolean prop added tomorrow is checked without touching this test.
-     *
-     * @return string[]
-     */
+    // The props whose default is a boolean, read from the declaration itself: a boolean prop added tomorrow is checked without touching this test.
+    /** @return string[] */
     private function booleanProps(string $template): array
     {
         if (1 !== preg_match('/\{%\s*props\s*(.+?)%\}/s', $template, $matches)) {

@@ -33,7 +33,7 @@ use c975L\UiBundle\Entity\Block;
 use c975L\UiBundle\Service\BlockFocusUrl;
 use EasyCorp\Bundle\EasyAdminBundle\Router\AdminUrlGeneratorInterface;
 
-// Resolves, for UiBundle's front-end "Edit this block" hover button, the EasyAdmin edit URL of the Book, Serie, Strip, Contributor, BookCategory or catalog index owning a given Block - so the blocks composed at the foot of a display page hover the same pencil as the sections above them (see BookEditUrlExtension for those)
+// Gives the EasyAdmin edit URL of the block owner, so blocks show the same front-end pencil as sections above
 class BookBlockEditUrlProvider implements BlockEditUrlProviderInterface
 {
     public function __construct(

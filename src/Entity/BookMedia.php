@@ -15,7 +15,7 @@ use c975L\UiBundle\Contract\VichMultiSizeImageInterface;
 use Doctrine\ORM\Mapping as ORM;
 use Vich\UploaderBundle\Mapping\Attribute as Vich;
 
-// Resized and converted to webp on upload, at the width its kind calls for (see Media::getImageWidth), with a "-highres.webp" beside it that the pages' zoom and the apps' tablets open (see UiBundle's VichImageResizeListener)
+// Resized to webp on upload at the width of its kind, with a "-highres.webp" for page zoom and app tablets
 #[ORM\Entity]
 #[Vich\Uploadable]
 class BookMedia extends Media implements VichMultiSizeImageInterface, VichMediaNamableInterface

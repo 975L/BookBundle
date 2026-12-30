@@ -81,7 +81,7 @@ class BookBlockEditUrlProviderTest extends TestCase
         $this->assertSame([13 => 'BookSettingsCrudController/1/13'], $urls);
     }
 
-    // The four classes the provider hands BlockFocusUrl - ManagementTargetsTest cannot reach them, its test case walking a provider only by the five management interfaces this one implements none of, and EasyAdmin throws on the public page rather than in the back office when handed a class that is no longer a CRUD controller
+    // Checks the classes handed to BlockFocusUrl, since a non-CRUD class would break the public page
     public function testEveryFamilyNamesACrudController(): void
     {
         foreach ([BookCrudController::class, SerieCrudController::class, StripCrudController::class, BookSettingsCrudController::class] as $controller) {

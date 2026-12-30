@@ -37,7 +37,7 @@ class MediaRepository extends ServiceEntityRepository
         ;
     }
 
-    // Every document this bundle serves as a PDF, whatever the entity holding it - read by BookPdfDocumentSource, which hands them to UiBundle's thumbnail check. Matched on the stored name rather than on a column of its own: it is the very path the file is served under, and the only thing saying what the file is
+    // Every PDF of this bundle for the thumbnail check, matched on the stored name which alone tells the type
     /** @return Media[] */
     public function findPdfs(): array
     {
@@ -49,32 +49,4 @@ class MediaRepository extends ServiceEntityRepository
             ->getResult()
         ;
     }
-
-    /*     public function findByEntity(string $entityType, int $entityId): array
-        {
-            return $this->createQueryBuilder('m')
-                ->andWhere('m.entityType = :entityType')
-                ->andWhere('m.entityId = :entityId')
-                ->setParameter('entityType', $entityType)
-                ->setParameter('entityId', $entityId)
-                ->orderBy('m.category', \SortDirection::Ascending)
-                ->addOrderBy('m.createdAt', \SortDirection::Descending)
-                ->getQuery()
-                ->getResult();
-        }
-
-        public function findByEntityAndCategory(string $entityType, int $entityId, string $category): array
-        {
-            return $this->createQueryBuilder('m')
-                ->andWhere('m.entityType = :entityType')
-                ->andWhere('m.entityId = :entityId')
-                ->andWhere('m.category = :category')
-                ->setParameter('entityType', $entityType)
-                ->setParameter('entityId', $entityId)
-                ->setParameter('category', $category)
-                ->orderBy('m.createdAt', \SortDirection::Descending)
-                ->getQuery()
-                ->getResult();
-        }
-     */
 }

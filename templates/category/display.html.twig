@@ -5,7 +5,7 @@
 {% set summarySocialNetwork = category.summary %}
 
 {% block content %}
-    {# Editor-only: the pencil UiBundle floats over anything carrying "data-block-edit-url" (see its assets/js/block-edit-overlay.js), leading to the screen the category is written on. Gated on the very role that screen asks for (see configureCrud()) #}
+    {# Editor-only pencil to the category screen, gated on the screen's role #}
     {% set editUrl = is_granted(config('site-role-editor')) ? book_category_edit_url(category) : null %}
 
     <div class="book-page"{% if editUrl %} data-controller="blockEditOverlay" data-edit-label="{{ 'label.edit'|trans({}, 'ui') }}"{% endif %}>

@@ -15,7 +15,7 @@ use c975L\BookBundle\Repository\BookCategoryRepository;
 use c975L\ConfigBundle\Management\ExportProviderInterface;
 use c975L\UiBundle\Management\BlockDataExporter;
 
-// Serializes the categories and their editorial blocks into the shape ContentExporter/BookCategoryImportProvider expect - the books filed under them travel under their own kind, each naming its categories by slug (see BookExportProvider)
+// Serializes categories and blocks for export, books travelling separately and naming categories by slug
 class BookCategoryExportProvider implements ExportProviderInterface
 {
     public function __construct(
@@ -31,11 +31,11 @@ class BookCategoryExportProvider implements ExportProviderInterface
 
     public function exportAll(): array
     {
-        // findBy([]) rather than findAll(), which hides the trash (see BookCategoryRepository): the archive is a faithful copy, a category exported out of the trash coming back to the trash rather than onto the site
+        // findBy([]) includes trashed rows that findAll() hides, so the archive restores them to the trash
         return $this->serialize($this->categoryRepository->findBy([]));
     }
 
-    // The rows an admin checked on the index, serialized exactly as the whole list is - what the "export selection" action of the crud screen hands to ContentExporter (see Controller\Management\Trait\TrashableCrudTrait::exportSelection())
+    // Serializes the checked rows like the full list, for the "export selection" action
     /** @param list<int> $ids */
     public function serializeIds(array $ids): array
     {

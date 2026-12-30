@@ -22,7 +22,7 @@ use c975L\BookBundle\Service\StripServiceInterface;
 use c975L\ConfigBundle\Management\SitemapProviderInterface;
 use Symfony\Contracts\Translation\TranslatorInterface;
 
-// Declares the books/series/strips (public/sitemap-book.xml) - BookBundle's contribution to the site's sitemap-index.xml, collected like any other bundle's by ConfigBundle's SitemapWriter (c975l:sitemaps:create). The bundle supplies urls and nothing else: rendering and writing the file is the writer's job, as it is for SiteBundle's own pages. Only the families this site actually serves: a prefix left empty takes its pages off the site (see BookRoutePrefix), and a sitemap declaring them would advertise urls the router answers nothing for - BookPublicUrlResolver hands back no url for those, index included
+// Writes sitemap-book.xml URLs for books, series and strips, only for families with a non-empty route prefix
 class BookSitemapProvider implements SitemapProviderInterface
 {
     public function __construct(
@@ -43,7 +43,7 @@ class BookSitemapProvider implements SitemapProviderInterface
         return 'book';
     }
 
-    // Every url is built through BookPublicUrlResolver, so the sitemap declares the exact same paths the routes produce - and nothing at all before "site-url" is configured, nor for a family read elsewhere. "title" and "description" are what ConfigBundle's SeoFilesWriter builds public/llms.txt from, the sitemap itself ignoring both. The three indexes, the books and the series carry them: an untitled url is skipped there, and a strip page holds a drawing whose own title says nothing a reader of llms.txt could act on - listing one line per plate would turn the file into a Markdown sitemap, which the format isn't
+    // URLs built by BookPublicUrlResolver, none before "site-url" is set, with titles for llms.txt except for strip pages
     public function getUrls(): array
     {
         return array_merge(
@@ -164,7 +164,7 @@ class BookSitemapProvider implements SitemapProviderInterface
 
     private function getStripUrls(): array
     {
-        // The index lists the series telling the planches, the entries below being the planches themselves (see StripController::index()) - left out while it lists none, an empty page having nothing to be indexed for
+        // The strip index is listed only when it lists series, an empty page not being worth indexing
         $urls = [] === $this->serieService->findWithStrips() ? [] : $this->getIndexUrls('strip_index', 'label.strips_series');
 
         foreach ($this->stripService->findAllPublished() as $strip) {
@@ -197,7 +197,7 @@ class BookSitemapProvider implements SitemapProviderInterface
         ], $url, $this->bookPublicUrlResolver->resolveAlternates($route, [], $this->translatedLocales->forIndex()));
     }
 
-    // The same page once per language, each entry carrying the whole group: a language's url is only ever crawled if the sitemap names it, and the group alone leaves the other languages undeclared. The writing language comes first (see SiteLocales::all()), so the entry a single-language site has always had stays byte for byte the first one
+    // One entry per language each carrying the whole group, the writing language first to keep single-site output unchanged
     /**
      * @param array<string, mixed>  $url
      * @param array<string, string> $alternates

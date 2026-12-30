@@ -23,11 +23,8 @@ interface SerieServiceInterface
      */
     public function findAll(?int $number = null): array;
 
-    /**
-     * Every serie, 10 per page.
-     *
-     * @return Pagination<Serie>
-     */
+    // Every serie, 10 per page.
+    /** @return Pagination<Serie> */
     public function findAllPaginated(InputBag $query): Pagination;
 
     /**

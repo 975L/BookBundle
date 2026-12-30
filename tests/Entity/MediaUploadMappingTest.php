@@ -26,7 +26,7 @@ use Vich\UploaderBundle\Metadata\Driver\AttributeDriver;
 use Vich\UploaderBundle\Metadata\Driver\AttributeReader;
 use Vich\UploaderBundle\Metadata\MetadataReader;
 
-// The upload is declared once, on Media::$file, where Vich reads it off the parent class - what each subclass keeps is the #[Vich\Uploadable] marking it uploadable, an attribute PHP does not inherit. Both halves are checked here: an upgrade of the bundle dropping the parent walk would otherwise take the uploads down without a single test turning red
+// Checks Media::$file upload and each subclass's #[Vich\Uploadable], which is not inherited
 class MediaUploadMappingTest extends TestCase
 {
     /** @return list<array{class-string<Media>}> */

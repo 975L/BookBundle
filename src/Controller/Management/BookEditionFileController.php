@@ -21,7 +21,7 @@ use Symfony\Component\DependencyInjection\Attribute\Autowire;
 use Symfony\Component\HttpFoundation\Request;
 use Symfony\Component\HttpFoundation\Response;
 
-// Opens a file an edition holds to whoever edits the catalog: it lives outside public/, where the web server cannot reach it, and the edition's form links each slot here - the file opened in place, a cover shown as its preview (see BookEditionFileType)
+// Serves an edition file, kept outside public/, to catalog editors, opened in place or a cover previewed
 class BookEditionFileController extends AbstractController
 {
     public const string ROUTE = 'management_book_edition_file';

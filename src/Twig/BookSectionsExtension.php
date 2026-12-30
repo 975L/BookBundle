@@ -21,11 +21,10 @@ use c975L\UiBundle\Registry\PageSectionRegistry;
 use Symfony\Contracts\Translation\TranslatorInterface;
 use Twig\Attribute\AsTwigFunction;
 
-// Which sections a display page actually holds, in the order it lays them out. Read twice by each of those pages - once by the hero, which offers the ones a reader comes for, once to decide what to render - so a button is never offered for a section the page left out, and a section never rendered without a name of its own. Neither page carries a summary of anchors any more: the hero offers the same sections as a row of buttons
+// Sections the page actually holds, used by hero and render so no button targets a missing one
 class BookSectionsExtension
 {
-    // The sections this bundle prints itself, plus the two parts of the page that are no section (the hero and the summary). A site declaring any other key is naming a section of its own, which this bundle knows nothing about but the fragment rendering it
-    // "edition" and "serie" are listed without being printed: the contract announced them for a while, and a site having declared them then would otherwise open a ghost card
+    // Sections the bundle prints, plus hero and summary, "edition" and "serie" listed so old declarations open no ghost card
     private const array OWN_KEYS = [
         'hero',
         'resume',
@@ -59,7 +58,7 @@ class BookSectionsExtension
         $locale ??= $book->getLanguage();
         $shops = $book->getPublished() instanceof \DateTimeInterface && $book->getPublished()->format('Ymd') <= date('Ymd');
 
-        // The gestures the page offers follow the order the hero offers them in: read, listen, watch, then buy - a reader tastes the book before paying for it, so the hero's blue button leads lower than the other three
+        // Gestures follow the hero order (read, listen, watch, buy), so the blue button leads lower than the others
         $sections = array_merge(
             // The summary is no section: it is the sentence the book opens on, printed under the hero by the page itself (Book:Resume) - with no title and no anchor, it has nothing to do in the table of contents
             $this->sections([
@@ -87,7 +86,7 @@ class BookSectionsExtension
         return $this->withPageSections($this->laidOut($sections, $locale), $book, $locale);
     }
 
-    // The sections other bundles or the site add to this very book (see UiBundle's PageSectionProviderInterface, page "book"), each laid right after the one it names, at the page's end when it names none the page holds, a key the page already holds or one of this bundle's own left out - the page would route it to the component printing that section of the bundle (see book/_sections.html.twig)
+    // Inserts sections from other bundles or the site after the one named, else at the end, skipping duplicate or reserved keys
     /**
      * @param array<int, array<string, mixed>> $sections
      *
@@ -116,7 +115,7 @@ class BookSectionsExtension
         return $sections;
     }
 
-    // The site's own layout laid over the bundle's: its order, its words for each section, its icon and its entrance effect, and the fragment it adds inside the card (see BookCustomizationProviderInterface::getSections()). A site declaring nothing gets the list back untouched
+    // Lays the site's section layout over the bundle's, unchanged when nothing is declared
     /**
      * @param array<int, array<string, mixed>> $sections
      *
@@ -151,7 +150,7 @@ class BookSectionsExtension
         return array_column($laidOut, 2);
     }
 
-    // The sections the site adds and this bundle has none of - a rubric a single catalog holds, written in a fragment of its own (see BookCustomizationProviderInterface::getSections()). Only a declaration carrying a "template" opens one: without it the card would print titled and empty
+    // Site-only sections, opened only when they declare a "template", else the card would be titled and empty
     /**
      * @param array<string, array<string, mixed>> $declared
      *
@@ -189,7 +188,7 @@ class BookSectionsExtension
             }
         }
 
-        // "form" is what the card takes shape as (see book/_section.html.twig), a site's own section being a card unless it says otherwise; "cache" set to false keeps the whole run of sections out of the cache (see BookSectionsCacheExtension::cacheable())
+        // "form" sets the card shape and "cache" false keeps all sections out of the cache
         foreach (['icon', 'animation', 'template', 'form', 'cache'] as $name) {
             if (isset($own[$name]) && [] !== $own[$name] && '' !== $own[$name]) {
                 $section[$name] = $own[$name];
@@ -199,7 +198,7 @@ class BookSectionsExtension
         return $section;
     }
 
-    // The fragment a site declared for one of the page's parts, whether or not that part is a section this bundle prints - the hero is no section, and a site naming a rubric of its own inside it is naming it here all the same (see BookCustomizationProviderInterface::getSections()). An empty string where nothing is declared, which is what lets a template ask without guarding twice
+    // Fragment declared for any page part, sections or hero, empty string when none so templates need no extra guard
     #[AsTwigFunction('book_section_template')]
     public function sectionTemplate(string $key): string
     {
@@ -218,7 +217,7 @@ class BookSectionsExtension
         return $this->translator->trans($anchor, [], \is_string($declared['domain'] ?? null) ? $declared['domain'] : 'book', $locale);
     }
 
-    // A book's documents to print out today, one group per level in the order the site names them, then those filed under no level the site still names: a level taken out of the vocabulary must not hide what was uploaded under it. A site naming none gets one group, under no label, each document then captioned by its own title
+    // Today's printable documents grouped by level, unknown levels last so removing a level hides nothing
     /** @return list<array{label: string, printables: list<BookPrintable>}> */
     #[AsTwigFunction('book_printables_by_kind')]
     public function printablesByKind(Book $book, ?string $locale = null): array
@@ -283,18 +282,17 @@ class BookSectionsExtension
         ));
     }
 
-    // One of the images the book carries as a whole - "cover", "cover_back" or "background", each uploaded on a field of its own (see BookCrudController). Null where nothing was uploaded, which is what lets a page fall back rather than print a broken <img>
+    // A book's named image (cover, cover_back, background), null if absent so the page can fall back
     #[AsTwigFunction('book_media')]
     public static function media(Book $book, string $kind): ?Media
     {
         return $book->mediasOfKind($kind)->first() ?: null;
     }
 
-    // The images a book carries that stand for something other than itself: the backdrop its page opens on, its fourth cover, its video's. None is what a rail prints, so none stands in for a cover a catalog has not uploaded yet
+    // Images standing for something else, none of which may stand in for a missing cover
     private const array NOT_A_COVER = ['cover_back', 'background', 'video_cover'];
 
-    // What stands for the book wherever it is named - its page, its card, a rail listing it, the social card a shared link is drawn with. The cover uploaded on the field of its own first; then, for a book given none, the first image and not the first file: a catalog storing a recording or a flipbook before its cover would otherwise print an mp4 in an <img>
-    // For want of an image of its own, the one of another version of the same text: it is the same book, and a newly illustrated version whose pages are not uploaded yet has nothing to show of itself (see BookVersionExtension). Without this last resort it showed everywhere under the "no cover" image
+    // Book image: cover, else first image file, else another version's image, to avoid printing an mp4 or "no cover"
     #[AsTwigFunction('book_cover')]
     public static function cover(Book $book): ?Media
     {
@@ -336,7 +334,7 @@ class BookSectionsExtension
             ?? array_find($candidates, static fn (Media $media): bool => str_starts_with($media->getMimeType(), 'image/') && !\in_array((string) $media->getKind(), self::NOT_A_COVER, true));
     }
 
-    // Whether presenting the characters says anything the row of chips under the planches does not: the section is written for the serie whose people carry a face or a presentation of their own, a bare list of names being that row already
+    // Whether the characters section adds anything to the chips, only when a face or presentation exists
     private function hasPresentedCharacters(Serie $serie): bool
     {
         // The text first, carried by the row the character was loaded with, where the face costs a query per character
@@ -352,8 +350,7 @@ class BookSectionsExtension
     #[AsTwigFunction('serie_sections')]
     public function serie(Serie $serie, ?string $locale = null): array
     {
-        // The planches are a section of their own, listed whole: a serie holding hundreds of them grows its list as the visitor scrolls rather than being cut to a handful (see serie/display.html.twig). The "book_serie_strips" block stays what shows a few of them on any other page
-        // The summary is no section either, exactly as a book's is none: it is the sentence the serie opens on, laid under the hero without a title or an anchor (see Serie:Resume)
+        // Planches form their own section, listed whole and grown on scroll, the summary being no section
         return $this->sections([
             // Above what the serie holds and not below it: a serie opens on who peoples it, and that presentation is read before the hundred planches it explains
             'characters' => ['label.characters_section', $this->hasPresentedCharacters($serie)],
@@ -388,8 +385,7 @@ class BookSectionsExtension
         return $sections;
     }
 
-    // The sentence opening a section, under its name: what a reader finds there, said in one line. Generic and translated here, a site replacing it with its own as it replaces the name (see BookCustomizationProviderInterface::getSections())
-    // Named after the section's label rather than listed somewhere: a section the catalog says nothing about has none, and its name is then returned as is by the translator - which is what tells an absent sentence from an empty one
+    // Section intro sentence, translated from the label's key, a key returned as is meaning there is none
     private function intro(string $label, ?string $locale): string
     {
         $key = $label . '-intro';

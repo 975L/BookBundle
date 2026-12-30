@@ -4,7 +4,7 @@
 {% set title = url_metadata_title('label.contributors'|trans({}, 'book')) %}
 {% set summarySocialNetwork = url_metadata_summary('text.meta_contributors'|trans({'%site%': config('site-name')}, 'book')) %}
 
-{# Editor-only: the pencil UiBundle floats over each card leads to this person's screen (see assets/js/block-edit-overlay.js). Bound to the very role the screen asks for, a pencil leading to a 403 being worth less than no pencil #}
+{# Editor-only pencil on each card to the person's screen, gated on its role so it never leads to a 403 #}
 {% set canEdit = is_granted(config('site-role-editor')) %}
 
 {% block content %}
@@ -30,7 +30,7 @@
         </div>
     </div>
 
-    {# What this page of the people the catalog credits holds, in the order it prints it - the pages that follow publish their own, each numbering its cards from where this one stopped. The address is read before it is made absolute: a site serving this index but not the pages it lists answers null, and a level pointing nowhere is left out rather than published empty (see BookUrlExtension) #}
+    {# Items in printed order, numbered from previous pages, a null address leaving the level out rather than empty #}
     {% set entries = [] %}
     {% for item in contributors %}
         {% set itemPath = contributor_path(item) %}

@@ -87,7 +87,7 @@ class ContributorImportProviderTest extends TestCase
         $this->assertSame('Écrit des histoires', $shell->getSummary());
     }
 
-    // The name matches, but the row found is somebody the site has written up: an archive naming another Tim Loval is another person, and overwriting them would hand every book crediting ours the stranger's biography
+    // A written-up person with the same name is someone else and must not be overwritten
     public function testANamesakeTheSiteHasWrittenUpIsLeftAloneRatherThanOverwritten(): void
     {
         $local = new Contributor()

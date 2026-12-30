@@ -15,7 +15,7 @@ use Symfony\Component\HttpFoundation\RequestStack;
 use Symfony\Component\Intl\Languages;
 use Twig\Attribute\AsTwigFunction;
 
-// The other languages one and the same book is written in. Book::getTranslation() only walks the children of a book, so it answers from the original and answers nothing from a translation - which is the language switch missing on every page but the first. The family is read from whichever end the visitor arrived at
+// All other languages of the book, read from either end since getTranslation() answers nothing from a translation
 class BookTranslationExtension
 {
     public function __construct(private readonly RequestStack $requestStack)

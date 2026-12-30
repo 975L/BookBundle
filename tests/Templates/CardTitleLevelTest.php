@@ -15,7 +15,7 @@ use Twig\Environment;
 use Twig\Loader\FilesystemLoader;
 use Twig\TwigFunction;
 
-// The rank of a card's title on a listing: <h3> under the head a listing block draws, <h2> when it draws none and the cards sit straight under the page's <h1> - an <h3> there skips a level, which is RGAA criterion 9.1 failing on every page opening on such a block
+// Card titles are <h3> under a block head, else <h2>, to avoid a skipped heading level (RGAA 9.1)
 class CardTitleLevelTest extends TestCase
 {
     // Each listing block, the function resolving its items, and the component it hands them to

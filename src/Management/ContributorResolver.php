@@ -15,8 +15,7 @@ use c975L\BookBundle\Repository\ContributorRepository;
 use Doctrine\ORM\EntityManagerInterface;
 use Symfony\Component\String\Slugger\SluggerInterface;
 
-// The person a book or a serie credits in an archive, matched by name and created on the fly when this environment doesn't hold them yet - same auto-creation as SerieResolver, and what lets an archive written before this entity existed be imported unchanged: it carries the name as a plain string, which is exactly what is matched on
-// Matched by name and not by slug, on purpose: the name is what the four string columns held, so it is the only key an older archive - and the migration off those columns - has to offer
+// Finds or creates the person by name, not slug, since older archives only hold names
 class ContributorResolver
 {
     public function __construct(
@@ -58,8 +57,7 @@ class ContributorResolver
         return $resolved[$name] = $contributor;
     }
 
-    // The slug their page answers at, taken from their name and suffixed until nobody else holds it - two people called the same are two pages, not one
-    // The rows created earlier in the same run are counted with those in database, for the reason $resolved exists at all: findOneBy() cannot see a row persisted but not yet flushed, and two names slugifying alike ("Jean-Luc Picard" and "Jean Luc Picard") would both take the free slug and trip the unique index on flush
+    // Unique slug from the name, counting unflushed rows too so similar names do not collide on the unique index
     /** @param array<string, Contributor> $resolved */
     private function uniqueSlug(string $name, array $resolved): string
     {

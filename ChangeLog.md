@@ -1,5 +1,16 @@
 # Changelog
 
+## v2.54.7
+
+Strips of a hidden serie no longer reachable
+
+- Characters, book settings: lists open to editors only (30/12/2026)
+- Strips: a strip whose serie is hidden answers a 404, as the serie does (30/12/2026)
+- Books: title escaped in the message shown after publishing a new version (30/12/2026)
+- `MediaRepository`: dead code removed (30/12/2026)
+- License header on every source file (30/12/2026)
+- Comments: shortened, one line each, in English (30/12/2026)
+
 ## v2.54.6
 
 ISBN kept by a new version still on sale, film of a book for the apps

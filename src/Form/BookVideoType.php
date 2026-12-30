@@ -17,7 +17,7 @@ use Symfony\Component\Form\FormBuilderInterface;
 // A video of a book is hosted as readily as it is uploaded, exactly as a presse row is - without the address field the id could never be typed, and Book:Video's embed was unreachable
 class BookVideoType extends BookOwnedMediaType
 {
-    // The day the video went online, which dates its VideoObject: a video of a book is the one row published as such, so a presse row has no use for it. Left out of a language screen, a date being the same in every language
+    // Day the video went online for VideoObject, omitted on language screens since dates are language-neutral
     #[\Override]
     public function buildForm(FormBuilderInterface $builder, array $options): void
     {

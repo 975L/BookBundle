@@ -18,7 +18,7 @@ use Symfony\Component\Validator\Constraints as Assert;
 use Symfony\Component\Validator\Context\ExecutionContextInterface;
 use Vich\UploaderBundle\Mapping\Attribute as Vich;
 
-// A drawing a child colours on screen, touch by touch, in an app or a page cutting it into zones (see ListenJsonController). Always a PNG of black lines on white, stored as sent: no resizing and no webp, whose blurred edges would move the zones apart. Its crayons come with it, read once off the coloured illustration it was drawn from (see BookColoringPalette), and its fingerprint tells a reader keeping a child's colours that the drawing under them was replaced
+// Colouring drawing, always a PNG stored as sent since resizing or webp would shift zones, with palette and fingerprint
 #[ORM\Entity]
 #[Vich\Uploadable]
 class BookColoring extends Media implements VichMediaNamableInterface

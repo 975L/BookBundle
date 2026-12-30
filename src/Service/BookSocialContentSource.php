@@ -21,7 +21,7 @@ use c975L\UiBundle\Contract\SocialContentSourceInterface;
 use c975L\UiBundle\Model\SocialContent;
 use Symfony\Component\DependencyInjection\Attribute\Autowire;
 
-// Hands SocialBundle's publication the catalog's books, oldest published first - a site without SocialBundle simply never asks. Its series are the groups a publication slot may be narrowed to, so one series of posts takes some of them and another the rest. What went out where is SocialBundle's to record
+// Supplies catalog books to SocialBundle publication, oldest first, series serving as slot groups
 class BookSocialContentSource implements BrowsableSocialContentSourceInterface, ScopedSocialContentSourceInterface, SocialContentSourceInterface
 {
     // A book is worth recalling a season later, the catalog of a publisher changing slowly
@@ -63,7 +63,7 @@ class BookSocialContentSource implements BrowsableSocialContentSourceInterface, 
         return $scopes;
     }
 
-    // The catalog as a visitor reads it (published, not replaced by a newer edition), oldest first so a back catalog goes out in the order it was written - only the books of the series given, a book of none left out then
+    // Published, non-replaced books, oldest first, limited to the given series if any
     public function getNextScopedContent(array $excludedIds, array $scopeIds): ?SocialContent
     {
         foreach (array_reverse($this->bookRepository->findAllPublished()) as $book) {

@@ -16,7 +16,7 @@ use c975L\UiBundle\Service\ImageDimensionsReader;
 use Symfony\Component\DependencyInjection\ParameterBag\ParameterBagInterface;
 use Twig\Attribute\AsTwigFunction;
 
-// The high resolution a picture opens over the page (see c975LUi:Image:Zoom) or on a tablet's screen (see ListenJsonController), asked to the disk rather than to the entity: the name can be spelled for every media (see Media::getHighresFilename), including one uploaded before the derivatives were asked for, whose file would answer 404
+// Highres filename checked on disk, since older uploads have none and would 404
 class BookHighresExtension
 {
     public function __construct(
@@ -25,7 +25,7 @@ class BookHighresExtension
     ) {
     }
 
-    // The path to hand the zoom, or null for a media whose derivative was never produced, or produced no wider than the stored file - an upload at most that wide gives both the same pixels (see UiBundle's VichImageResizeListener, capping each at the upload's own width), and a second download of them shows nothing more
+    // Highres path for zoom, null when missing or no wider than the stored file
     public function highres(?Media $media): ?string
     {
         $filename = $media?->getHighresFilename();

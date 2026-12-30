@@ -6,7 +6,7 @@
 {% set ogImage = absolute_url(asset(book_cover(book) ?: "bundles/c975lbook/images/no-cover.webp")) %}
 {% set locale = book.language %}
 
-{# The book played: its pages turning along the recording when it carries their timecodes, its cover and the player alone otherwise - a few pages to leaf through before buying are no book to follow along (see Book::getCues()) #}
+{# The book played with page turns when it has timecodes, else cover and player alone #}
 {% block content %}
     {% set audios = book_audio_medias(book) %}
     {# Mp3 first when there is one: the one format every browser plays #}
@@ -14,7 +14,7 @@
     {# The timecodes row can hold no file: nothing to follow then, as in the JSON (see ListenJsonController::book()) #}
     {% set followed = book.cues and book.cues.name and book.pages|length %}
     <div class="book-listen-page" lang="{{ book.language }}">
-        {# A story heard far enough counts one listen, the site's and its apps' adding up: a ticket taken as it starts, handed back at the part the site sets, the server measuring the time itself (see UiBundle's PlayController and BookPlayDurationProvider) #}
+        {# One listen counted after the site-set part, timed by the server with a ticket, site and apps adding up #}
         {% set playOwner = {ownerType: constant('c975L\\BookBundle\\Service\\BookFavoriteItemProvider::OWNER_TYPE'), ownerId: book.id} %}
         <div data-controller="ui-play-count" data-ui-play-count-url-value="{{ path('ui_play', playOwner) }}" data-ui-play-count-start-url-value="{{ path('ui_play_start', playOwner) }}">
             {% if followed %}

@@ -20,7 +20,7 @@ use Doctrine\ORM\EntityManagerInterface;
 use Symfony\Component\DependencyInjection\Attribute\Autowire;
 use Symfony\Component\Filesystem\Filesystem;
 
-// What Apple Books is sent (see AppleBooksDeliverCommand): the ebooks ticked "Apple", each again once one of its files changes. A book Apple has - found by its Apple Books link, or named by Apple when the ISBN is already taken - gets its files; one it has not is created from the ONIX's record, under its ISBN. One gone out of print is taken off sale there, once
+// Sends ebooks ticked "Apple" again when files change, updating or creating them and withdrawing out-of-print ones once
 class AppleBooksDelivery
 {
     // The files Apple takes, a change to another one sending nothing
@@ -91,7 +91,7 @@ class AppleBooksDelivery
         return false;
     }
 
-    // Sends the edition - only has Apple check it with $verify - and tells what was done, "created", "updated" or "withdrawn", and under which vendor id; throws what Apple refused. A read-aloud EPUB waits for its sample, Apple selling none without it
+    // Sends or, with $verify, only checks an edition, returning the outcome and vendor id, read-aloud EPUBs waiting for a sample
     /** @return array{action: string, vendorId: string} */
     public function deliver(BookEdition $edition, bool $verify = false): array
     {

@@ -252,7 +252,7 @@ class BookSnippetBuilderTest extends TestCase
         $this->assertSame('https://schema.org/Discontinued', $this->builder->buildBook($book)['workExample'][0]['offers']['availability']);
     }
 
-    // The platforms are given as identities, the offer being the publisher's own price. They belong to the book and are read by the gesture the edition serves - a recording is listened to where the podcast apps carry it, a book is bought where the bookshops sell it
+    // Platforms belong to the book and follow the edition's gesture
     public function testAFormatIsReachedWhereTheGestureItServesIsOffered(): void
     {
         $book = $this->book();

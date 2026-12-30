@@ -29,7 +29,7 @@ use Doctrine\ORM\Mapping as ORM;
 use Symfony\Bridge\Doctrine\Validator\Constraints\UniqueEntity;
 use Symfony\Component\Validator\Constraints as Assert;
 
-// What a book is about, where a Serie is what it belongs to: a book sits in one serie and carries as many categories as it deserves. Flat and many-to-many, which is what a "tag" is once it has a page of its own - a site naming them "Genres", "Thèmes" or "Rayons" translates the label rather than storing a second family (see the "label.category" keys of the book catalog). Optional from end to end: a site creating none shows none, and one leaving "book-route-categories" empty keeps the pages off the site altogether (see BookRoutePrefix)
+// Flat many-to-many book category with its own page, optional, off entirely when "book-route-categories" is empty
 #[ORM\Entity(repositoryClass: BookCategoryRepository::class)]
 #[ORM\Table(name: 'book_category')]
 #[UniqueEntity('slug')]
@@ -63,12 +63,12 @@ class BookCategory implements HasBlocksInterface, TrashableInterface, \Stringabl
     #[ORM\Column(type: Types::TEXT, nullable: true)]
     private ?string $summary = null;
 
-    // The codes the same subject wears in the trade's own classifications, one entry per scheme (see BookSubjectScheme) - CLIL in France, Thema and BISAC abroad, each store reading its own. Several codes of a scheme are written one after the other, a Thema subject followed by its qualifiers
+    // Codes of the subject per trade scheme (CLIL, Thema, BISAC), several codes of one scheme written one after another
     /** @var array<string, string>|null */
     #[ORM\Column(type: Types::JSON, nullable: true)]
     private ?array $codes = null;
 
-    // The id breaks the ties on every collection below: a position is typed in the back-office and a date is shared by two rows, so nothing here is unique on its own and the database was free to order the rows sharing one as it liked
+    // The id breaks ties since typed positions and shared dates are not unique and the database order would be arbitrary
 
     // What the category page says beyond the books it lists - composed in the back office with UiBundle's kinds, the same way a serie's page is
     #[ORM\ManyToMany(targetEntity: Block::class, cascade: ['persist', 'remove'])]
@@ -90,7 +90,7 @@ class BookCategory implements HasBlocksInterface, TrashableInterface, \Stringabl
         return (string) $this->title;
     }
 
-    // What this row says in the language being rendered, laid over the texts below and stored nowhere on the row: unmapped on purpose, Doctrine computing its changeset from the mapped properties and never from these getters, so a screen rendered in English cannot write English over the text the row was written in (see BookTranslator, the only thing that sets it)
+    // Translation laid over the texts below, unmapped so rendering another language never writes over the original
     /** @var array<string, string|null>|null */
     private ?array $translated = null;
 
@@ -198,14 +198,14 @@ class BookCategory implements HasBlocksInterface, TrashableInterface, \Stringabl
         return $this;
     }
 
-    // Lays what a language says over the texts this row was written with, for the render being built and no longer than that - only BookTranslator calls it, and only on the front, a form screen having to go on reading the row
+    // Lays a translation over the original texts for one front render only, form screens having to keep the row's text
     /** @param array<string, string|null> $values field => value */
     public function setTranslated(array $values): void
     {
         $this->translated = $values;
     }
 
-    // The text the row itself carries, whatever language is being rendered - what a language screen offers as the thing to translate, and what tells an untouched field from a written one (see BookTranslator)
+    // The row's own text whatever the rendered language, offered for translation and used to detect untouched fields
     public function getUntranslated(string $field): ?string
     {
         return match ($field) {

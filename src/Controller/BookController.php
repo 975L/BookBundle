@@ -24,7 +24,7 @@ use Symfony\Component\HttpFoundation\Response;
 use Symfony\Component\HttpKernel\Exception\GoneHttpException;
 use Symfony\Component\Routing\Attribute\Route;
 
-// The first segment of each route is a ConfigBundle entry read at each request (see BookRoutePrefix): a site serves the catalog in its own language, and one that reads its books elsewhere leaves the entry empty, which takes these pages off the site altogether
+// Each route's first segment is a ConfigBundle entry read per request, an empty one taking these pages off the site
 class BookController extends AbstractController
 {
     private const string INDEX_CONDITION = "service('" . BookRoutePrefix::ALIAS . "').matches('book-route-books', params['books_prefix'])";
@@ -43,7 +43,7 @@ class BookController extends AbstractController
     ) {
     }
 
-    // INDEX. The writing language keeps "/livres" byte for byte, the others go through "/{_locale}/livres" - a pattern matching nothing on a single-language site (see ConfigBundle's c975LConfigBundle::declareLocalesPattern())
+    // Index, the writing language keeping "/livres" and others using "/{_locale}/livres", unmatched on single-language sites
     #[Route(
         '/{_locale}/{books_prefix}',
         name: 'book_index_localized',
@@ -69,7 +69,7 @@ class BookController extends AbstractController
         // Read once for the two things the index takes from it, the row being absent on a catalog that never opened the back-office screen
         $settings = $this->bookSettingsRepository->findSingle();
 
-        // The language being read laid over the titles and summaries, and over the settings' intro, for this render and no longer: called here rather than on postLoad, the back office having to go on showing the text a row was written in (see BookTranslator::apply)
+        // Applies translations for this render only, not on postLoad, so the back office keeps showing the original text
         $this->bookTranslator->apply($books);
         $this->bookTranslator->apply(null === $settings ? [] : [$settings]);
 
@@ -85,8 +85,7 @@ class BookController extends AbstractController
         ));
     }
 
-    // DISPLAY
-    // The slug is resolved here rather than by the router's own converter: an url naming no book falls back on the number it may carry, or on the slug it begins, instead of stopping at a 404 (see fallbackRedirect())
+    // Display, resolving the slug here so an unknown url can fall back on its number or slug start instead of a 404
     #[Route(
         '/{_locale}/{book_prefix}/{slug}',
         name: 'book_display_localized',
@@ -110,24 +109,24 @@ class BookController extends AbstractController
     {
         $book = $this->bookService->findOneBySlug($slug);
 
-        // No book carries that slug: it may be a numbered url of the site's former life, one a reader was handed, or a link cut short - the slug is tried first, so a book actually named "003-something" is served rather than redirected
+        // No book has this slug, tried before numbered legacy or truncated urls so a slug like "003-something" is still served
         if (null === $book) {
             return $this->fallbackRedirect($slug);
         }
 
-        // A book in the trash is off the site, and says so: 410 rather than the 404 an url that never existed gets, which is what a search engine drops an indexed page on. It only lasts as long as the book can still be restored - removed for good, a "gone" Redirect takes over (see BookTrashManager::deletePermanently())
+        // A trashed book answers 410 so search engines drop it, only while restorable, a "gone" Redirect taking over after removal
         if ($book->isDeleted()) {
             throw new GoneHttpException();
         }
 
-        // A book set aside by its editor, or told in a serie set aside, is off the site for as long as the box is ticked: 404 and not the 410 of the trash, nothing having been taken away - it is simply not shown (see Entity\Trait\HideableTrait)
+        // A hidden book or one in a hidden serie answers 404, not 410, since nothing was removed
         if ($book->isHidden() || ($book->getSerie()?->isHidden() ?? false)) {
             throw $this->createNotFoundException();
         }
 
         $locales = $this->translatedLocales->forEntry();
 
-        // A localised url answers for every language the site declares: the guard stays as the one place that would refuse one, and refuses nothing while these screens are read in all of them (see BookTranslatedLocales)
+        // Guard where a localised url could be refused, currently refusing none as these screens are read in every language
         if (!$this->negotiator->isTranslated($request, $locales)) {
             throw $this->createNotFoundException();
         }
@@ -137,7 +136,7 @@ class BookController extends AbstractController
             return $this->negotiator->vary($request, $askedLanguage);
         }
 
-        // The book, the serie it belongs to, the categories it is filed under and the titles printed under its press cuttings, promotional visuals and documents to print: all of them are read on this page, and all of them carry words of their own
+        // Loads the book, its serie, categories and document titles at once, all read here and all translatable
         $this->bookTranslator->apply([$book, ...(null === $book->getSerie() ? [] : [$book->getSerie()]), ...$book->getShownCategories(), ...$book->getPresses(), ...$book->getMarketings(), ...$book->getPrintables()]);
 
         return $this->negotiator->vary($request, $this->render(
@@ -148,8 +147,7 @@ class BookController extends AbstractController
         ));
     }
 
-    // SHORTCUT
-    // The short link a book is shared with, one letter and its number ("/b3"): the letter is the site's own - "h" where the books are stories - and left empty, no such url is served (see BookRoutePrefix)
+    // Short link of one letter and the book number (/b3), no url served when the letter setting is empty
     #[Route(
         '/{book_shortcut}{number}',
         name: 'book_shortcut',
@@ -165,7 +163,7 @@ class BookController extends AbstractController
         return $this->toBook($this->bookService->findOneByNumber($number));
     }
 
-    // What an url naming no book is answered: the number it opens on leads to the book carrying it ("/livre/003", "/livre/003-le-tracteur", the forms a site served before it read its books by their slug alone), failing that the one book whose slug it begins ("/livre/le-tract", cut short by whoever copied it), and anything else is a 404 as it always was
+    // Unknown book url: try its leading number, then the single book whose slug it begins, else 404
     private function fallbackRedirect(string $slug): Response
     {
         $number = preg_match('/^([0-9]{1,4})(-|$)/', $slug, $matches) ? (int) $matches[1] : null;
@@ -183,7 +181,7 @@ class BookController extends AbstractController
             throw $this->createNotFoundException();
         }
 
-        // Through the generator rather than redirectToRoute(): a numbered url read at "/en/livre/003" leads to the book's English page, where the bare route would send the visitor back into the writing language (see LocalizedUrlGenerator::path)
+        // Uses the generator so a numbered url in another language leads to that language's page, not the writing one
         return $this->redirect(
             $this->localizedUrlGenerator->path('book_display', ['slug' => $book->getSlug()]),
             Response::HTTP_MOVED_PERMANENTLY

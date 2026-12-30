@@ -17,7 +17,7 @@ services:
         arguments:
             $providers: !tagged_iterator book.catalog_provider
 
-    # Same reading as UiBundle's own limiters: c975LBookBundle prepends "book_release_alert" itself, so the public subscription route is never served unlimited, and a site that took the limiter away still gets a controller rather than a container that refuses to compile
+    # Prepends the release alert rate limiter, the controller still compiling if a site removes it
     c975L\BookBundle\Controller\BookReleaseAlertController:
         arguments:
             $releaseAlertLimiterFactory: '@?limiter.book_release_alert'
@@ -33,7 +33,7 @@ services:
         tags:
             - { name: 'ui.script', priority: 100 }
 
-    # The block kinds this bundle registers in UiBundle: they call book_block_*() (BookBlockExtension), which queries Book/Serie/Strip live at render time - entities BlockCacheInvalidationListener does not watch. They are cached all the same, under the catalog tag BookBlockCacheTagProvider applies and BookCacheInvalidationListener drops; the kinds reading a date - the two book listings and the planches - decline their entry for as long as a book or a planche is dated ahead, nothing firing the day that date comes round (see BookBlockCacheTagProvider)
+    # Block kinds query the catalog live, cached under its tag, except date-based ones while something is scheduled
     book.block.series:
         class: stdClass
         tags:

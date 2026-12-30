@@ -22,7 +22,7 @@ use c975L\ConfigBundle\Service\ConfigServiceInterface;
 use c975L\UiBundle\Service\JsonLdBuilder;
 use Symfony\Component\Intl\Languages;
 
-// The catalog as an ONIX 3.0 message, one <Product> per edition holding an ISBN - what a store or a script uploading to one reads instead of the pages. Built out of what the catalog already holds, as the JSON-LD is (see BookSnippetBuilder): nothing here is typed twice
+// ONIX 3.0 message with one <Product> per ISBN edition, built from existing catalog data
 class BookOnixBuilder
 {
     // ISO 639-2/B, which ONIX asks for, where it differs from the 639-2/T Intl returns
@@ -39,7 +39,7 @@ class BookOnixBuilder
     ) {
     }
 
-    // $baseUrl turns a stored file name into the address a store downloads the cover from; $sender names the publisher in the header and on each product; $keep picks the editions a feed sends, by the channels ticked on them (see OnixController and GooglePlayFeed); $freeAsZeroPrice prices a free book at 0 for a store that reads no other way of saying it, as Google does
+    // Parameters give cover URL base, publisher name, edition filter by channel and a zero price for free books as Google requires
     /** @param Book[] $books @param (\Closure(BookEdition): bool)|null $keep */
     public function build(array $books, string $sender, string $baseUrl, ?\Closure $keep = null, bool $freeAsZeroPrice = false): string
     {
@@ -364,7 +364,7 @@ class BookOnixBuilder
         $xml->endElement();
     }
 
-    // Sold everywhere, by the publisher - unless out of print - at the edition's price tax included when it has one, free when it is 0 - without one, a price still to come for a forthcoming book, a store to ask the publisher otherwise
+    // Sold worldwide unless out of print, edition price tax included, free at 0, else price to come or ask the publisher
     private function productSupply(\XMLWriter $xml, BookEdition $edition, string $sender, bool $forthcoming, bool $freeAsZeroPrice): void
     {
         $xml->startElement('ProductSupply');
@@ -415,7 +415,7 @@ class BookOnixBuilder
         return $total;
     }
 
-    // The ONIX form and its detail, from what the site's own word for the kind stands for (see BookEditionKind::of()): a paperback, an MP3 or AAC download as its recording is, or a download whose format says PDF or EPUB
+    // ONIX form and detail from the kind's meaning, paperback, audio download or PDF/EPUB download
     /** @return array{string, string|null} */
     private static function productForm(BookEdition $edition): array
     {

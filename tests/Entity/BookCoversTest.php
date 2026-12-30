@@ -15,7 +15,7 @@ use c975L\BookBundle\Entity\BookMedia;
 use c975L\BookBundle\Twig\BookSectionsExtension;
 use PHPUnit\Framework\TestCase;
 
-// The images a book carries as a whole, each uploaded on a field of its own (see BookCrudController): the field is what says which of them a file is, so a site never has to name any of them in its own vocabulary
+// Each book image has its own upload field which sets its role
 class BookCoversTest extends TestCase
 {
     public function testTheFieldAFileIsDroppedOnSaysWhatItIs(): void

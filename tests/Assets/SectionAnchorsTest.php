@@ -13,13 +13,13 @@ namespace c975L\BookBundle\Tests\Assets;
 use c975L\BookBundle\Twig\BookSectionsExtension;
 use PHPUnit\Framework\TestCase;
 
-// BookSectionsExtension names the sections and the display templates render them: nothing checks the two agree at runtime, and a summary entry pointing at an id no template writes is a link that scrolls nowhere - silently
+// Checks section names and rendered ids agree, else summary links silently scroll nowhere
 class SectionAnchorsTest extends TestCase
 {
     public function testEverySectionNamedByTheExtensionIsRenderedBySomeTemplate(): void
     {
         $templates = $this->templates();
-        // The book page routes each key to the component printing it, the serie page still naming its two cards itself. Read by its own path: both pages are a "display.html.twig", and one would stand for the other
+        // Reads the book template by its own path, since both pages are named "display.html.twig"
         $routed = (string) file_get_contents(\dirname(__DIR__, 2) . '/templates/book/display.html.twig');
         $orphans = [];
 
@@ -43,7 +43,7 @@ class SectionAnchorsTest extends TestCase
     {
         $templates = $this->templates();
 
-        // Resume is not there: the summary is no section, it is the sentence the book opens on, laid under the hero with neither title nor anchor. Nor is the serie: it holds one line of the book's informations (see Book:Informations)
+        // Resume and serie are excluded, being a lead sentence and a line of book information rather than sections
         foreach (['Videos.html.twig' => 'apercu', 'Pages.html.twig' => 'pages', 'Presses.html.twig' => 'presse', 'Marketings.html.twig' => 'marketing', 'Printables.html.twig' => 'printables', 'Informations.html.twig' => 'informations', 'Shops.html.twig' => 'shops', 'Podcasts.html.twig' => 'podcasts', 'Crowdfunding.html.twig' => 'crowdfunding'] as $file => $anchor) {
             $this->assertStringContainsString(
                 sprintf("{anchor: '%s'", $anchor),
@@ -53,7 +53,7 @@ class SectionAnchorsTest extends TestCase
         }
     }
 
-    // The room a section leaves above itself so the resting summary bar does not cover its own title is UiBundle's "toc-target" - a section given an id but not the class lands under the bar after a jump. A card of platform buttons hands its id to Book:Links, which is where its own class is
+    // Sections need "toc-target" or land under the summary bar, Book:Links carrying its own
     public function testEveryTemplateWritingOneOfThoseIdsAlsoLeavesRoomAboveIt(): void
     {
         $templates = $this->templates();
@@ -92,11 +92,8 @@ class SectionAnchorsTest extends TestCase
         }
     }
 
-    /**
-     * The anchors BookSectionsExtension can name, read off its source rather than restated here.
-     *
-     * @return array<int, string>
-     */
+    // The anchors BookSectionsExtension can name, read off its source rather than restated here.
+    /** @return array<int, string> */
     private function anchors(): array
     {
         $php = (string) file_get_contents(\dirname(__DIR__, 2) . '/src/Twig/BookSectionsExtension.php');
@@ -108,7 +105,7 @@ class SectionAnchorsTest extends TestCase
         return array_values(array_unique($matches[1]));
     }
 
-    // The contents of a card travel as an already-rendered string, never as a block the caller overrides: a block declared around a component's slot never reaches the inside of it, and the cards came out titled and empty - which the Twig lint and every test reading a template alike saw as perfectly fine
+    // Card content is passed as a rendered string, since blocks around component slots left cards empty unnoticed
     public function testEachSectionHandsItsContentsOverAsAString(): void
     {
         $this->assertStringContainsString("{{ body|default('') }}", $this->sectionFragment(), 'The card no longer prints the contents it was handed, so every section of the page comes out empty.');

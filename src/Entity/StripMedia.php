@@ -19,8 +19,7 @@ use Vich\UploaderBundle\Mapping\Attribute as Vich;
 #[Vich\Uploadable]
 class StripMedia extends Media implements VichMediaNamableInterface, VichMultiSizeImageInterface
 {
-    // The three sizes an upload leaves on disk (see UiBundle's VichImageResizeListener, which does the resizing): the stored file the page shows, the one the zoom opens over it, and the thumbnail a listing is drawn with
-    // The medium is the measure a planche is read at on the page, and a panel cut from it is squarer than the page itself - one width holds both. The highres is capped at what the source actually carries, so a scan of a printed page gives all it has and a panel exported at 600 stays at 600
+    // The three sizes left on disk by upload, highres capped at the source width
     public const int MEDIUM_WIDTH = 600;
     public const int HIGHRES_WIDTH = 1600;
     public const int THUMBNAIL_SIZE = 300;

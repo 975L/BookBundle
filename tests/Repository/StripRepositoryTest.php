@@ -183,7 +183,7 @@ class StripRepositoryTest extends TestCase
         $this->assertStringContainsString('s.published <= :now', $this->dql);
     }
 
-    // The exact complement of what the listings answer: the veto letting a block be cached at all hangs on it (see BookBlockCacheTagProvider), and a planche dated ahead is the one case an entry would outlive
+    // The exact complement of the listings, so future planches veto block caching
     public function testAScheduledPublicationIsReadAsTheListingsReadTheirDate(): void
     {
         $this->createRepository()->hasScheduled();

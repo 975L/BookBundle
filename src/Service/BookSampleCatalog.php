@@ -10,7 +10,7 @@
 
 namespace c975L\BookBundle\Service;
 
-// The made-up catalog this bundle stands behind, plain data read by GalleryShowcaseProvider as never-persisted entities and by BookDemoFixtureProvider as rows - one dataset, two readings, which is why it is not written twice. Everything a visitor reads is a key of the "book" domain, so a demo seeded in Spanish reads as a Spanish catalog; the two names are the exception, a person not being translated
+// One demo dataset read by both the showcase and the fixtures, texts being translation keys except people's names
 class BookSampleCatalog
 {
     // Made-up, and the same on every book: a catalog crediting four different authors for four books tells a story. about a publisher rather than about the bundle
@@ -52,7 +52,7 @@ class BookSampleCatalog
         ];
     }
 
-    // Three planches, which is what the "serie strips" block prints, numbered rather than titled: what a planche says is in its drawing, declared by the site under "strip/<slug>", and a made-up title would contradict it
+    // Three numbered planches for the "serie strips" block, untitled since their drawing tells the story
     /** @return list<array{slug: string, number: int, published: string}> */
     public function getStrips(): array
     {
@@ -86,7 +86,7 @@ class BookSampleCatalog
         ];
     }
 
-    // Four books, two per serie: three released and one still to come, the "to be published" rail having nothing to list otherwise. "published" is what tells the catalog from that rail (see BookRepository::publishedQueryBuilder), null on the fourth so it stays to-be-published whatever the day - a written future date would quietly turn released. "age" is written as schema.org reads it and left untranslated, both forms shown, closed on the children's book and open on the novels
+    // Demo books, two per serie, one with null "published" so it stays upcoming whatever the day
     /** @return list<array{slug: string, title: string, summary: string, serie: string, published: ?string, creation: string, number: int, illustrated: bool, age: string}> */
     public function getBooks(): array
     {

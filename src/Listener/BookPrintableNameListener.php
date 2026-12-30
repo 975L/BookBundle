@@ -15,7 +15,7 @@ use c975L\BookBundle\Service\BookPrintableNamer;
 use Symfony\Component\EventDispatcher\Attribute\AsEventListener;
 use Vich\UploaderBundle\Event\Event;
 
-// Hands a document to print its prefix right before UiMediaNamer names it: Vich fires this for every upload, the form's as the import's and the duplicator's, and the entity holds no service to ask itself
+// Gives a printable document its prefix before UiMediaNamer names it, since the entity has no service to ask
 #[AsEventListener(event: 'vich_uploader.pre_upload', method: 'onPreUpload')]
 class BookPrintableNameListener
 {

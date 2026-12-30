@@ -83,9 +83,9 @@ class Book implements HasBlocksInterface, TrashableInterface, \Stringable, Trans
     #[Assert\Length(max: 20)]
     private ?string $age = null;
 
-    // The id breaks the ties on every collection below: a position is typed in the back-office and a date is shared by two rows, so nothing here is unique on its own and the database was free to order the rows sharing one as it liked
+    // The id breaks ties since typed positions and shared dates are not unique and the database order would be arbitrary
 
-    // What the book is about, where its serie is what it belongs to: as many as it deserves, none being just as valid (see BookCategory). The owning side sits here, this being the screen a category is picked on
+    // Book categories, as many as fit or none, the owning side being here where they are picked
     #[ORM\ManyToMany(targetEntity: BookCategory::class, inversedBy: 'books')]
     #[ORM\JoinTable(name: 'book_category_link')]
     #[ORM\OrderBy(['position' => \SortDirection::Ascending, 'id' => \SortDirection::Ascending])]
@@ -120,7 +120,7 @@ class Book implements HasBlocksInterface, TrashableInterface, \Stringable, Trans
     #[ORM\OrderBy(['position' => \SortDirection::Ascending, 'id' => \SortDirection::Ascending])]
     private Collection $editions;
 
-    // Who else had a hand in it - the voice that read it, the pen that carried it into another language - each row naming the person and the part they took (see BookContributor). Author and illustrator stay columns of their own: they are the two a book inherits from its serie
+    // Other contributors with their roles, author and illustrator staying columns as they are inherited from the serie
     #[Assert\Valid]
     // errorPath so the message lands on the person field of the offending row rather than at the head of the form, where EasyAdmin prints what bubbles up from a compound field
     #[Assert\Unique(message: 'label.contributor_role_duplicate', normalizer: [self::class, 'creditKey'], errorPath: 'contributor')]
@@ -128,7 +128,7 @@ class Book implements HasBlocksInterface, TrashableInterface, \Stringable, Trans
     #[ORM\OrderBy(['position' => \SortDirection::Ascending, 'id' => \SortDirection::Ascending])]
     private Collection $contributors;
 
-    // The fields this site adds to a book and no other site has, held as one JSON payload rather than a column each - same reasoning as UiBundle's Block::$data: what a single catalog needs is then a form type it declares (see BookCustomizationProviderInterface::getDataFormType()), no schema migration for every app running this bundle. Anything the database itself has to filter, sort or join on stays a real column, an ISBN being a BookEdition row
+    // Site-specific book fields in one JSON payload to avoid migrations, anything filtered or joined on staying a real column
     #[ORM\Column(type: Types::JSON, nullable: true)]
     private ?array $data = null;
 
@@ -168,12 +168,12 @@ class Book implements HasBlocksInterface, TrashableInterface, \Stringable, Trans
     #[ORM\OneToMany(mappedBy: 'translationBook', targetEntity: self::class)]
     private Collection $translations;
 
-    // The book that replaces this one - a text newly illustrated, revised or reset comes out as a book of its own, with its own ISBN, its own release date and its own page, rather than as one more edition: an edition is a format (paper, digital, audio), and every format exists for both versions. A book pointing at a newer one is still sold and still read, it only stops being what the catalog lists (see BookRepository::publishedQueryBuilder()). A one-to-one link in effect, its column unique: a version replaces one only and is replaced by one only, and both ends read - the old one's page names the one replacing it as much as the reverse (see BookVersionExtension). A third version chains onto the second, it is not added beside it
+    // The newer version replacing this book, one-to-one, chained for later versions, the old one still sold but no longer listed
     #[ORM\ManyToOne(targetEntity: self::class, inversedBy: 'previousVersions')]
     #[ORM\JoinColumn(name: 'version_id', referencedColumnName: 'id', unique: true, nullable: true, onDelete: 'SET NULL')]
     private ?self $newerVersion = null;
 
-    // The book this one replaces, read from the row that names it: a collection holding one book at most, the unique column above seeing to it, because an inverse one-to-one cannot be lazy and would cost a query for every book hydrated - read through getPreviousVersion()
+    // The replaced book, held as a collection of at most one because an inverse one-to-one cannot be lazy
     /** @var Collection<int, self> */
     #[ORM\OneToMany(targetEntity: self::class, mappedBy: 'newerVersion')]
     private Collection $previousVersions;
@@ -208,7 +208,7 @@ class Book implements HasBlocksInterface, TrashableInterface, \Stringable, Trans
         return (string) $this->title;
     }
 
-    // What this row says in the language being rendered, laid over the texts below and stored nowhere on the row: unmapped on purpose, Doctrine computing its changeset from the mapped properties and never from these getters, so a screen rendered in English cannot write English over the text the row was written in (see BookTranslator, the only thing that sets it)
+    // Translation laid over the texts below, unmapped so rendering another language never writes over the original
     /** @var array<string, string|null>|null */
     private ?array $translated = null;
 
@@ -253,13 +253,13 @@ class Book implements HasBlocksInterface, TrashableInterface, \Stringable, Trans
         return $this;
     }
 
-    // A book still to come, which is what the catalog's "à paraître" listing shows and what the release alert is offered on. Compared day by day and not to the current instant: a book dated today is out, whatever the hour
+    // Upcoming book, listed as "à paraître" and offered release alerts, compared by day so a book dated today is out
     public function isToBePublished(): bool
     {
         return null === $this->published || $this->published->format('Ymd') > new \DateTimeImmutable()->format('Ymd');
     }
 
-    // Whether the catalog still shows it at all, the parution left out: the conditions BookRepository::publishedQueryBuilder() reads a book by, minus the date, gathered here for what has to answer them in PHP - a release alert taken on a book the catalog has dropped is an e-mail that will never be sent (see BookReleaseAlertRepository::findReleased())
+    // Whether the catalog still shows the book regardless of release date, mirroring publishedQueryBuilder() for release alerts
     public function isShownInCatalog(): bool
     {
         return !$this->isDeleted()
@@ -380,7 +380,7 @@ class Book implements HasBlocksInterface, TrashableInterface, \Stringable, Trans
         return $this->links;
     }
 
-    // One platform's link, for a template asking for it by name rather than walking the collection. Which card a link prints in is not asked here: the group belongs to the vocabulary the site declares, which only a service reads (see BookCustomizationRegistry::getLinksOf())
+    // One platform link by name, its card group being resolved only by BookCustomizationRegistry
     public function getLink(string $kind): ?BookLink
     {
         foreach ($this->links as $link) {
@@ -411,7 +411,7 @@ class Book implements HasBlocksInterface, TrashableInterface, \Stringable, Trans
         return $this;
     }
 
-    // The book's recordings, whatever edition they come out under: it is a file of the book, and it is under "Listen" that it is dropped as it is listened to (see BookSectionsExtension::audioMedias(), which reads them the same way for the page). Recognized by their kind as much as by their extension: a row just added has no file yet, and the kind is what the editor picks first (see BookMediaType)
+    // The book's recordings from any edition, recognized by kind or extension since a new row has no file yet
     /** @return Collection<int, BookMedia> */
     public function getAudios(): Collection
     {
@@ -428,7 +428,7 @@ class Book implements HasBlocksInterface, TrashableInterface, \Stringable, Trans
         return $this->removeMedia($media);
     }
 
-    // The platforms sorted by the gesture they serve, as the page sorts them: the bookshops under "Buy", the podcast apps under "Listen", the channels under "Watch" (see BookSectionsExtension::book()). Three views of one collection, and not three relations: a link belongs to the book only, and its kind is what says which gesture it reads under. Additions and removals therefore go through the collection itself, which stays the only one carrying the rows
+    // Platforms grouped by gesture, three views of one collection, so additions and removals go through the collection
     /** @return Collection<int, BookLink> */
     public function getBuyLinks(): Collection
     {
@@ -477,7 +477,7 @@ class Book implements HasBlocksInterface, TrashableInterface, \Stringable, Trans
         return $this->removeLink($link);
     }
 
-    // What none of the three claims: a kind a site declared itself and this bundle knows nothing about (see BookCustomizationProviderInterface::getLinkKinds()). Without this view such a row would be editable nowhere - the screen only opens it when there is one
+    // Links of a site-declared kind fitting no gesture, which would otherwise be editable nowhere
     /** @return Collection<int, BookLink> */
     public function getOtherLinks(): Collection
     {
@@ -521,7 +521,7 @@ class Book implements HasBlocksInterface, TrashableInterface, \Stringable, Trans
         return null;
     }
 
-    // Free when its digital edition sells for nothing: the stores' links then give the book rather than sell it, the convention the ONIX feed already follows (see BookOnixBuilder). An empty price is no price, not a free book
+    // Free when the digital edition costs zero, as the ONIX feed does, an empty price not meaning free
     public function isFree(): bool
     {
         return 0 === $this->getEdition(BookEditionKind::Digital->value)?->getPrice();
@@ -552,7 +552,7 @@ class Book implements HasBlocksInterface, TrashableInterface, \Stringable, Trans
         return $this->contributors;
     }
 
-    // The people credited under one part - what a page prints on its own line, and what the structured data names as translator. A book crediting the same person twice under the same role is refused by the unique constraint, so the order alone decides who reads first
+    // People credited under one role, the unique constraint preventing duplicates so order alone decides
     /** @return list<Contributor> */
     public function getContributorsOf(string $role): array
     {
@@ -566,7 +566,7 @@ class Book implements HasBlocksInterface, TrashableInterface, \Stringable, Trans
         return $contributors;
     }
 
-    // What makes two credits the same one - the person and the part, the pair the book_contributor_role constraint is built on. Assert\Unique compares the elements it is handed as they come and its fields option only reads arrays, so the pair is built here; a person picked from the catalog is compared on their id, one not yet saved on the object itself
+    // Identifies a credit by person and role, built here since Assert\Unique fields only read arrays
     public static function creditKey(mixed $credit): mixed
     {
         if (!$credit instanceof BookContributor) {
@@ -665,7 +665,7 @@ class Book implements HasBlocksInterface, TrashableInterface, \Stringable, Trans
         return $this;
     }
 
-    // The three images a book carries as a whole rather than as one of its versions: its first cover, its fourth, and the backdrop its page opens on. The cover is also what a shared link is drawn with - a book has one image to introduce itself, not two. Each is uploaded on a field of its own (see BookCrudController), which is what sets the kind - a site never has to name any of them in its own vocabulary (see BookCustomizationProviderInterface::getMediaKinds()). The kind, set by the field each is uploaded on, is what tells them from the pages, the recordings and the flipbooks the book also carries
+    // Front cover, back cover and backdrop, each uploaded on its own field which sets the kind, the cover used for shared links
     public function getCovers(): Collection
     {
         return $this->mediasOfKind('cover');
@@ -835,7 +835,7 @@ class Book implements HasBlocksInterface, TrashableInterface, \Stringable, Trans
         return $this->presses;
     }
 
-    // The one collection the form writes through its setter, Symfony's inflector singularizing "presses" into "press" and never finding addPresse()/removePresse(): hence the merge rather than the assignment, an assignment being what Doctrine reads as every row removed, and orphanRemoval then deleting a book's whole press file on each save
+    // Merged through the setter since the inflector breaks "presses", as assignment would let orphanRemoval delete every file
     public function setPresses(Collection $presses): static
     {
         foreach ($this->presses->toArray() as $presse) {
@@ -1152,14 +1152,14 @@ class Book implements HasBlocksInterface, TrashableInterface, \Stringable, Trans
         return $this->getEffectiveIllustrator()?->getWebsite();
     }
 
-    // Lays what a language says over the texts this row was written with, for the render being built and no longer than that - only BookTranslator calls it, and only on the front, a form screen having to go on reading the row
+    // Lays a translation over the original texts for one front render only, form screens having to keep the row's text
     /** @param array<string, string|null> $values field => value */
     public function setTranslated(array $values): void
     {
         $this->translated = $values;
     }
 
-    // The text the row itself carries, whatever language is being rendered - what a language screen offers as the thing to translate, and what tells an untouched field from a written one (see BookTranslator)
+    // The row's own text whatever the rendered language, offered for translation and used to detect untouched fields
     public function getUntranslated(string $field): ?string
     {
         return match ($field) {

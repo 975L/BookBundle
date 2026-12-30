@@ -1,9 +1,9 @@
 {# <twig:c975LBook:Strip:Medias strip="{{ strip }}" [editUrl] [casesEditUrl] [pageEditUrl]/> #}
-{# What a planche shows, each media placed by the role it carries (see StripMediaKind): the panels read one by one, then the whole page they were cut from, then the file to print. A planche whose medias tell no role apart falls back on the single gallery this component has always drawn - which is what a site whose planches are one picture, a reply or a gag, keeps getting #}
+{# Places each planche media by role, falling back on a single gallery when none tells roles apart #}
 {% set cases = strip.getMediasByKind('case') %}
 {% set pages = strip.getMediasByKind('page') %}
 {% set language = strip.serie ? strip.serie.language : null %}
-{# One pencil per collection the picture area is drawn from, and not one for the whole of it: the panels and the whole page are two collections on the edit screen (see StripCrudController), so a section leads to the very one it shows #}
+{# One pencil per collection, panels and whole page being two collections on the edit screen #}
 {% set editUrl = editUrl|default('') %}
 {% set casesEditUrl = casesEditUrl|default('') %}
 {% set pageEditUrl = pageEditUrl|default('') %}
@@ -19,7 +19,7 @@
 
     {# Under them, the page whole - what the panels were cut from, and what a reader coming back to the planche looks for #}
     {% if pages|length > 0 %}
-        {# The high resolution the picture opens over the page, when the upload left one beside the stored file - a planche uploaded before this bundle asked for the derivatives has none, and is shown without a zoom rather than with one leading to a 404 #}
+        {# High resolution for zoom when present, older planches having none so no zoom rather than a 404 #}
         {% set highres = pages|length == 1 ? strip_highres(pages|first) : null %}
         <section class="strip-page"{% if pageEditUrl %} data-block-edit-url="{{ pageEditUrl }}"{% endif %}>
             <h2>{{ 'label.strip_page'|trans({}, 'book', book_ui_locale(language)) }}</h2>
@@ -34,14 +34,14 @@
     {% endif %}
 
 {% elseif strip.medias|length > 0 %}
-    {# Neither an image nor a slider is this bundle's own markup to write an attribute on, so the single gallery's pencil goes on a wrapper, transparent to the layout (see UiBundle's sass/_block-edit-overlay.scss) #}
+    {# Pencil of the single gallery set on a layout-transparent wrapper, since the image and slider markup is not ours #}
     {% if editUrl %}<div class="block-editable" data-block-edit-url="{{ editUrl }}">{% endif %}
     {% if strip.medias|length == 1 %}
         {% set media = strip.medias.first %}
         {# The planche is the page: it takes the width it is given, nothing crops it, and it is the image worth loading first #}
         <twig:c975LUi:Image:Image src="{{ asset(media.name) }}" alt="{{ strip.title }}" class="strip-media" priority="true"/>
     {% else %}
-        {# "media" and not "slides": the rich form expects a list of {image: media, title, text, url} and would read ".image" off each planche's media. The medias themselves are what this gallery shows, the planche's title standing in wherever one carries no alternative text of its own #}
+        {# "media" rather than "slides" since the rich form reads ".image", the planche title standing in for missing alt text #}
         <twig:c975LUi:Slider:Slider media="{{ strip.medias }}" id="strip-{{ strip.slug }}" fallbackAlt="{{ strip.title }}"/>
     {% endif %}
     {% if editUrl %}</div>{% endif %}

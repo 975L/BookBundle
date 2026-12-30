@@ -34,7 +34,7 @@ class BookCustomizationRegistry
     ) {
     }
 
-    // The bundle's own vocabulary when the site names no file of its own, which is what a catalog holds until it stores a file the bundle never heard of - the same fallback the editions and the platforms have. Never empty, so the kind field is always offered: the bundle sets three of these words itself and reads the others to decide what a page prints (see BookMediaKind)
+    // Falls back to the bundle's media kinds, never empty since the bundle sets and reads some of them
     /** @return array<string, string> kind => label */
     public function getMediaKinds(): array
     {
@@ -68,7 +68,7 @@ class BookCustomizationRegistry
         return [] === $roles ? BookContributorRole::defaults() : $roles;
     }
 
-    // How a part names itself on a page and on a screen. The two a book holds in columns of its own are named here too, no vocabulary declaring them: they say what the book's sheet says. A part the vocabulary does not hold prints as it is stored, which is what makes a forgotten declaration visible rather than silent
+    // Role label, author and illustrator included, unknown roles printed as stored to expose missing declarations
     public function getRoleLabel(string $role, ?string $locale = null): string
     {
         if ('' === $role) {
@@ -87,7 +87,7 @@ class BookCustomizationRegistry
         return [] === $kinds ? BookLinkKind::defaults() : $kinds;
     }
 
-    // How a platform names itself on a page - its own brand, printed as it stands. Handed to the translator all the same: a brand is no key and comes back as is, where a common noun - the site's own shop - is said in the book's language. A kind the vocabulary does not hold prints as it is stored, which is what makes a forgotten declaration visible rather than silent
+    // Platform name translated only when it is a common noun like the site's shop, unknown kinds printed as stored
     public function getLinkLabel(PlatformLinkInterface | string | null $link, ?string $locale = null): string
     {
         $kind = $this->linkKind($link);
@@ -130,7 +130,7 @@ class BookCustomizationRegistry
         return $link instanceof PlatformLinkInterface ? (string) $link->getKind() : (string) $link;
     }
 
-    // How the site lays out a book's page - the order, the names and the look of its sections (see BookCustomizationProviderInterface::getSections()). Merged rather than taken from the first provider: a satellite bundle dressing the section it adds must not have to know about the site's own
+    // Book page section layout merged across providers, so satellite bundles can dress their own sections
     /** @return array<string, array<string, mixed>> key => declaration */
     public function getSections(): array
     {

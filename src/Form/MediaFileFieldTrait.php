@@ -19,10 +19,10 @@ use Symfony\Component\Validator\Constraints\File;
 use Vich\UploaderBundle\Form\Type\VichFileType;
 use Vich\UploaderBundle\Form\Type\VichImageType;
 
-// The file field of the collections whose rows hold anything - an image, a PDF, a recording, a video (BookMediaType, BookMarketingType, BookPresseType, BookVideoType), and of the one narrowing that to a PDF on its own row (BookPrintable). An image is asked for as VichImageType so the row shows the thumbnail EasyAdmin's widget renders for it, and so UiBundle's media-preview.js finds the ".ea-vich-image" wrapper it hangs the preview of a freshly picked file on; anything else stays a plain file field. Serie and Strip name VichImageType directly, their rows only ever being images
+// File field for mixed media rows, images using VichImageType so thumbnail and media-preview.js work
 trait MediaFileFieldTrait
 {
-    // The row's id, hidden and unmapped: this is what UiBundle's ea-sortable.js reads ([name$="[id]"]) to post the move of a row from one collection to another. Without it the drag lands and the drop puts the row back, nothing saying what to move
+    // Hidden unmapped row id read by ea-sortable.js to post row moves, without which drag and drop reverts
     private function addIdField(FormBuilderInterface $builder): void
     {
         $builder->addEventListener(FormEvents::PRE_SET_DATA, static function (PreSetDataEvent $event): void {
@@ -42,7 +42,7 @@ trait MediaFileFieldTrait
 
     private function addFileField(FormBuilderInterface $builder, string $label): void
     {
-        // Placeholder type, replaced below once the row's own file is known - added here first so "file" keeps the place it is declared in (re-adding a field under the same name replaces it where it stands rather than moving it to the end)
+        // Placeholder replaced below, added first so "file" keeps its declared position
         $builder->add('file', VichFileType::class, $this->fileOptions($label));
 
         $builder->addEventListener(FormEvents::PRE_SET_DATA, function (PreSetDataEvent $event) use ($label): void {

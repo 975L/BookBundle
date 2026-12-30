@@ -18,7 +18,7 @@ use c975L\ConfigBundle\Service\ConfigServiceInterface;
 use Doctrine\ORM\EntityManagerInterface;
 use Symfony\Contracts\HttpClient\HttpClientInterface;
 
-// Puts the Apple Books link on the books Apple sells (see AppleBooksLinkCommand), each looked up by the ISBN of its ebook in Apple's public catalog: no account needed, so a site delivering nothing to Apple itself gets its links too
+// Links books sold on Apple by ISBN lookup in the public catalog, needing no account
 class AppleBooksLinker
 {
     private const string LOOKUP_URL = 'https://itunes.apple.com/lookup';

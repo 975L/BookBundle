@@ -34,7 +34,7 @@ use Symfony\Component\Translation\TranslatableMessage;
 
 use function Symfony\Component\Translation\t;
 
-// What the three screens of the catalog do alike with a row: its actions, its trash, its copy and its exports. A serie, a book and a strip only differ here by the words they are named with and the table and route they answer on, all of them constants of the controller using this trait - the screens themselves stay whole, each keeping its own fields, its own templates and whatever it does on its own (see SerieCrudController::deleteEntity(), which refuses the trash to a serie still holding a book or a strip)
+// Shared row actions, trash, copy and exports for serie, book and strip screens, which differ only by controller constants
 trait TrashableCrudTrait
 {
     use TrashBatchDeleteTrait;
@@ -69,7 +69,7 @@ trait TrashableCrudTrait
         // A raw dump of the whole table is not what composing a catalog needs, so the three exports stay stricter than everything else here - the methods themselves check that same role again
         $exportRole = $this->configService->get('site-role-admin');
 
-        // ActionFactory overwrites a group's own cssClass with "btn" and lays no "action-<name>" class on its entries, where the added class goes through untouched - and a closed dropdown hides its entries anyway, so the step points at the button opening it
+        // ActionFactory overwrites a group's cssClass, so the added class is used, on the button since the closed dropdown hides entries
         $exportGroup = ActionGroup::new('export', t('label.export', [], 'book'), 'fa fa-download')
             ->createAsGlobalActionGroup()
             ->addCssClass('action-export')
@@ -78,7 +78,7 @@ trait TrashableCrudTrait
             ->addAction(Action::new('exportJson', t('label.export_json', [], 'book'))->linkToCrudAction('exportJson'))
         ;
 
-        // The checked rows as a re-importable zip, same "export selection" as GalleryBundle's GalleryCategoryCrudController and SiteBundle's PageCrudController - a batch action rather than one of the group above, which dumps the whole table and nothing of what hangs off it
+        // Exports the checked rows as a re-importable zip, a batch action unlike the full table dump of the group above
         $exportSelectionAction = Action::new('exportSelection', t('label.export_selection', [], 'book'), 'fa fa-file-export')
             ->createAsBatchAction()
             ->linkToCrudAction('exportSelection');
@@ -89,7 +89,7 @@ trait TrashableCrudTrait
             ->setHtmlAttributes(['target' => '_blank'])
             ->displayIf(fn (TrashableInterface $entity): bool => !$entity->isDeleted() && null !== $this->publicPath($entity));
 
-        // Duplicates the row with everything that belongs to it into a new one, saved immediately (see duplicate() and BookDuplicator) - built as a url rather than linked to the crud action, so the csrf token the action checks travels with it
+        // Duplicates the row and all it owns, saving at once, built as a url so the checked CSRF token travels with it
         $duplicateAction = Action::new('duplicate', t('action.duplicate', [], 'book'), 'fa fa-copy')
             ->linkToUrl(fn (TrashableInterface $entity): string => $this->actionUrl('duplicate', $entity, self::DUPLICATE_CSRF_TOKEN))
             ->renderAsForm()
@@ -159,7 +159,7 @@ trait TrashableCrudTrait
             ->setPermission(Action::NEW, $role)
             ->setPermission(Action::EDIT, $role)
             ->setPermission(Action::DELETE, $role)
-            // Emptying the bin in a batch is the admin's, like the row button of the bin: an editor is not shown a button TrashBatchDeleteTrait would refuse - display only, the real guard being the one of batchDelete()
+            // Batch trash emptying is admin only, hidden from editors, the real guard being batchDelete()
             ->setPermission(Action::BATCH_DELETE, $this->isTrashView() ? $exportRole : $role)
             ->setPermission('viewOnSite', $role)
             ->setPermission('duplicate', $role)
@@ -225,7 +225,7 @@ trait TrashableCrudTrait
         ;
     }
 
-    // Deleting only takes the row off the site: it goes to the trash, where it can be brought back or removed for good (see BookTrashManager). One already in the trash is removed for good only by the batch "Delete" of the trash, and only for the admin - TrashBatchDeleteTrait checks that role before the first row and says once what went
+    // Deletion only trashes the row, permanent removal being the admin's batch "Delete" in the trash
     public function deleteEntity(EntityManagerInterface $entityManager, mixed $entity): void
     {
         // Decided by the screen the delete came from, never by the row alone: a replayed trashing of a row already there, or a stale trash selection holding one restored meanwhile, is left alone
@@ -301,7 +301,7 @@ trait TrashableCrudTrait
         return $this->catalogExporter->exportTable(ExportFormat::Json, self::EXPORT_TABLE);
     }
 
-    // Exports the checked rows - with their versions, their platforms, their blocks and their files bundled in the archive - as a zip meant to be re-uploaded on another site through ConfigBundle's "Import content" screen (see eg. Management\BookImportProvider). Stricter than the row actions like the three dumps above, and checked again here
+    // Exports checked rows with versions, platforms, blocks and files as an importable zip, re-checking the stricter role
     #[AdminRoute]
     public function exportSelection(AdminContext $context, BatchActionDto $batchActionDto): Response
     {
@@ -384,7 +384,7 @@ trait TrashableCrudTrait
             ->generateUrl();
     }
 
-    // Removes the row for good, its url left answering 410 (see BookTrashManager::deletePermanently()) - shared by the row button and the batch "Delete" of the trash, both checking the admin's role first and each saying what went its own way
+    // Permanently removes the row, its url answering 410, shared by row button and batch "Delete", both checking admin first
     private function removeForGood(TrashableInterface $entity): void
     {
         $this->trashManager->deletePermanently($entity, $this->displayRoute($entity));

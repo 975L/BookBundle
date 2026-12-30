@@ -1,5 +1,5 @@
 {# <twig:c975LBook:Book:Printable printable="{{ printable }}" [url=""] [label=""]/> #}
-{# The thumbnail UiBundle cut from the PDF's first page, read back through its own naming (see Presse.html.twig), and the placeholder for a host without Ghostscript. "label" captions it in place of its title (its level on a book's page, its book on the catalog block), the title staying its alt, and its link's title where it opens the file. "url" leads to the book rather than opening the file in a new tab #}
+{# PDF thumbnail with placeholder without Ghostscript, "label" captioning it and "url" leading to the book #}
 {% props printable, url = "", label = "" %}
 {% set imageSrc = printable.name|replace({'.pdf': '.webp'}) %}
 {% set imageSrc = asset_exists(imageSrc) ? imageSrc : "bundles/c975lbook/images/no-cover.webp" %}

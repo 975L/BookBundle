@@ -48,9 +48,7 @@ class OrphanRemovalCollectionSetterTest extends TestCase
         return $properties;
     }
 
-    // A form writes a collection through whatever PropertyAccessor finds for it, and finds nothing at all when the
-    // adder is named after a singular its inflector doesn't produce - "presses" is singularized into "press", never
-    // into "presse". Saving the book then raises, which is what dropping this entity's own setPresses() did
+    // PropertyAccessor misses adders when the inflector differs, as "presses" gives "press" not "presse"
     /**
      * @param class-string $entity
      */
@@ -68,8 +66,7 @@ class OrphanRemovalCollectionSetterTest extends TestCase
         }
     }
 
-    // The setter such a collection falls back to must merge, never replace: Doctrine reads a replaced collection as
-    // every row of it removed, and orphanRemoval deletes them - which emptied a book's press file on each save
+    // Such setters must merge, since replacing lets orphanRemoval delete every file
     public function testSettingASubsetOfThePressesRemovesOnlyWhatIsMissing(): void
     {
         $book = new Book();

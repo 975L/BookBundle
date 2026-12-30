@@ -25,7 +25,7 @@ use Doctrine\ORM\Event\PostRemoveEventArgs;
 use Doctrine\ORM\Event\PreRemoveEventArgs;
 use Doctrine\ORM\Events;
 
-// Takes a row's translations away with the row, as ShopBundle's ShopTranslationPurgeListener does: they name their owner rather than pointing at it, so no foreign key does it for them - the trash being no removal, a row set aside keeps its own
+// Deletes a row's translations with it, as no foreign key does, trashed rows keeping theirs
 #[AsDoctrineListener(event: Events::preRemove)]
 #[AsDoctrineListener(event: Events::postRemove)]
 class BookTranslationPurgeListener

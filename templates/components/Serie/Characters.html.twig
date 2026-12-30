@@ -1,8 +1,8 @@
 {# <twig:c975LBook:Serie:Characters serie="{{ serie }}"/> - who peoples the serie, presented as portraits #}
-{# The very markup UiBundle's "collection" block draws in its "portrait" variant (see blocks/CollectionItem.html.twig): the face opens the card, the name comes under it, the presentation under the name. Written out rather than drawn by the Card component for the reason stated there - the Card's title lives in a band that is a sibling of the whole body, and a name between the picture and the text is an order no class can put back. Sites that composed these cards by hand keep the styling they already had #}
+{# Same markup as UiBundle's portrait collection item, written out since Card cannot place the name under the picture #}
 {# One row where the serie tells all its people apart the same way, several where it names them ("heroes", "villains") - the group's own name titles its row (see Character::$groupName) #}
 {% set isStripSerie = serie.stripSerie %}
-{# One pencil per portrait rather than one over the whole row: a character has a screen of its own, so the pencil leads to that very character and not to the list holding them (see BookEditUrlExtension::characterEditUrl()) #}
+{# One pencil per portrait, leading to that character's own screen #}
 {% set editable = is_granted(config('site-role-editor')) %}
 
 <div class="collection-grid">

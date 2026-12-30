@@ -24,7 +24,7 @@ use Symfony\Component\Form\FormEvents;
 use Symfony\Component\HttpFoundation\File\UploadedFile;
 use Symfony\Component\Validator\Constraints\File;
 
-// A drawing to colour on screen: a rank, a title and the PNG like every file a book owns, plus the day it comes out, the level it is grouped under on a site naming some, the same as its documents to print (see BookCustomizationProviderInterface::getPrintableKinds()), and the coloured illustration its crayons are read off - read once, on the save it is sent with, and never stored (see BookColoringPalette)
+// Screen colouring drawing with rank, title, PNG, day, level and a source illustration read once for crayons, never stored
 class BookColoringType extends BookOwnedMediaType
 {
     public function __construct(

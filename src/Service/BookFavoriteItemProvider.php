@@ -17,8 +17,7 @@ use c975L\UiBundle\Contract\FavoriteItemProviderInterface;
 use c975L\UiBundle\Model\CollectionItem;
 use Symfony\Component\Asset\Packages;
 
-// Turns the "book" rows UiBundle holds a name and an id for back into something a page can name - a wishlist entry, and the heading of the page a reader leaves a review from (see c975L\UiBundle\Controller\ReviewController)
-// The only place of this bundle that knows what that name stands for, which is the same word its ratings and its reviews are filed under
+// Names "book" rows that UiBundle holds by name and id, for wishlists and review pages
 class BookFavoriteItemProvider implements FavoriteItemProviderInterface
 {
     // The vocabulary this bundle files its books under, the same one the rating widget and BookCrudController already use

@@ -69,7 +69,7 @@ class StripTest extends TestCase
         $this->assertTrue($strip->getMediasByKind('card')->isEmpty());
     }
 
-    // A planche imported before the roles existed carries none, and the page falls back on the single gallery rather than showing nothing - which is what keeps a site whose planches are one picture untouched
+    // A planche without media roles falls back to the single gallery rather than showing nothing
     public function testAMediaWithNoRoleAnswersToNoRole(): void
     {
         $strip = new Strip();
@@ -96,7 +96,7 @@ class StripTest extends TestCase
         $this->assertCount(2, $strip->getMedias());
     }
 
-    // Whatever no field of its own shows would otherwise be editable from nowhere: a planche imported before the roles existed, but also the card and the thumbnail, which are roles this bundle writes and the back-office does not split out
+    // Roles without a field, such as card and thumbnail, must stay editable somewhere
     public function testEveryMediaNoFieldOfItsOwnShowsIsGatheredTogether(): void
     {
         $strip = new Strip();

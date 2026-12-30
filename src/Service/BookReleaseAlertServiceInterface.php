@@ -16,7 +16,7 @@ use c975L\BookBundle\Entity\Strip;
 
 interface BookReleaseAlertServiceInterface
 {
-    // Puts an address on the waiting list of a book still to come and acknowledges it by e-mail; false when the book is already out, and false when the catalog no longer carries it - set aside, replaced, or held by a serie set aside - the nightly run reading those same conditions, nothing being stored and no e-mail sent
+    // Subscribes to an upcoming book and acknowledges by email, false if released or no longer in the catalog
     public function subscribe(Book $book, string $email, string $locale): bool;
 
     // Same for a planche dated ahead; false when it is already out or the site no longer shows it

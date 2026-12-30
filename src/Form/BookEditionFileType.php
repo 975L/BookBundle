@@ -24,7 +24,7 @@ use Symfony\Component\Validator\Constraints\Image;
 use Vich\UploaderBundle\Form\Type\VichFileType;
 use Vich\UploaderBundle\Form\Type\VichImageType;
 
-// One file an edition holds, of the kind the "kind" option names, and the price the shop sells it at - linked through the admin route serving it, the file living outside public/ (see BookEditionFile), a cover shown as its preview. Left empty, no row is written: the form, not required, hands back null rather than an empty file
+// One edition file of the "kind" option with its shop price, linked via the admin route, an empty field writing no row
 class BookEditionFileType extends AbstractType
 {
     public function __construct(

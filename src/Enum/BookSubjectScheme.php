@@ -10,7 +10,7 @@
 
 namespace c975L\BookBundle\Enum;
 
-// The trade classifications a category can be filed under, each store reading its own: CLIL for the French book trade, Thema internationally, BISAC for the American stores (Apple, Kobo, Google). The value is the key in BookCategory::$codes, the ONIX scheme what the feed writes (code list 27)
+// Trade classifications (CLIL, Thema, BISAC), the value being the key in BookCategory::$codes and the ONIX list 27 scheme
 enum BookSubjectScheme: string
 {
     case Clil = 'clil';

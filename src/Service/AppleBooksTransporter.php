@@ -14,7 +14,7 @@ use c975L\ConfigBundle\Service\ConfigServiceInterface;
 use Symfony\Component\Filesystem\Filesystem;
 use Symfony\Component\Process\Process;
 
-// Apple's Transporter, run on the server where it is installed ("book-apple-transporter"), signed in with an app-specific password: no SMS code to type, so a scheduled run delivers on its own (see AppleBooksDelivery)
+// Runs Apple's Transporter with an app-specific password so scheduled deliveries need no SMS code
 class AppleBooksTransporter
 {
     // An upload of a heavy read-aloud EPUB takes minutes, Process stopping at 60 s otherwise

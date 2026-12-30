@@ -24,7 +24,7 @@ class c975LBookBundle extends AbstractBundle
         $containerConfigurator->import('../config/services.yaml');
     }
 
-    // The bundle's own Stimulus controllers, which importmap.php names as an entrypoint - a path the app cannot declare for it, the bundle living under vendor/ - and the limiter its one public form is served under
+    // The bundle's Stimulus controllers entrypoint, which the app cannot declare, and the public form's limiter
     public function prependExtension(ContainerConfigurator $container, ContainerBuilder $builder): void
     {
         $builder->prependExtensionConfig('framework', [

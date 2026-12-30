@@ -25,7 +25,7 @@ use Symfony\Component\HttpFoundation\Response;
 use Symfony\Component\HttpKernel\Exception\NotFoundHttpException;
 use Symfony\Component\Routing\Attribute\Route;
 
-// The catalog as a public ONIX 3.0 feed, the editions ticked "ONIX" alone (see BookChannel), the books still to come included, new versions waiting for their day among them - what a store, or a script uploading to one, reads (see BookOnixBuilder). Served at the address the "book-route-onix" entry names ("onix.xml"), empty by default: a site turns its feed on by naming it, the same way as the listening pages
+// Public ONIX 3.0 feed of editions ticked "ONIX", upcoming books included, off until "book-route-onix" names its address
 class OnixController extends AbstractController
 {
     public function __construct(
@@ -55,7 +55,7 @@ class OnixController extends AbstractController
         return $response;
     }
 
-    // The cover of a new version still to come, which the feed points the stores to before the version is out; a 404 for any other, for a book the feed no longer sends (hidden, in the trash, its serie hidden), or once the version is out and its cover served with the book
+    // Cover of an upcoming new version for the feed, 404 once out or for books the feed no longer sends
     #[Route(
         '/{onix_prefix}/{slug}/cover.{extension}',
         name: 'book_onix_forthcoming_cover',
