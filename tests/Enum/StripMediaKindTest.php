@@ -31,7 +31,7 @@ class StripMediaKindTest extends TestCase
     {
         $loader = new XliffFileLoader();
 
-        foreach (['fr', 'en', 'es'] as $locale) {
+        foreach (['fr', 'en', 'es', 'it', 'no', 'pt', 'sv', 'nl', 'de', 'fi'] as $locale) {
             $catalogue = $loader->load(dirname(__DIR__, 2) . '/translations/book.' . $locale . '.xlf', $locale, 'book');
 
             $this->assertTrue(

@@ -1,0 +1,27 @@
+<?xml version="1.0"?>
+<xliff version="1.2" xmlns="urn:oasis:names:tc:xliff:document:1.2">
+    <file source-language="en" target-language="pt" datatype="plaintext" original="validators.en.xlf">
+        <body>
+            <trans-unit id="TZixjD4">
+                <source>label.character_slug-unique</source>
+                <target>Uma personagem desta série já tem este endereço</target>
+            </trans-unit>
+            <trans-unit id="nHuBlaU">
+                <source>label.coloring_not_png</source>
+                <target>Este desenho tem de ser um ficheiro PNG</target>
+            </trans-unit>
+            <trans-unit id="Ri_Y7jV">
+                <source>label.contributor_role_duplicate</source>
+                <target>Esta pessoa já tem esta função no livro, escolha outra função ou outra pessoa</target>
+            </trans-unit>
+            <trans-unit id="62M6aq9">
+                <source>label.media_without_file</source>
+                <target>Esta entrada não contém nenhum ficheiro, adicione um ou elimine a linha</target>
+            </trans-unit>
+            <trans-unit id="PcOHM_7">
+                <source>label.printable_not_pdf</source>
+                <target>Este documento tem de ser um ficheiro PDF</target>
+            </trans-unit>
+        </body>
+    </file>
+</xliff>

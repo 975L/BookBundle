@@ -10,13 +10,15 @@
 
 namespace c975L\BookBundle\Tests;
 
+use c975L\BookBundle\Entity\Book;
+use c975L\BookBundle\Service\BookSampleCatalog;
 use PHPUnit\Framework\Attributes\DataProvider;
 use PHPUnit\Framework\TestCase;
 
 // A label renamed in a form and forgotten in the catalogs shows as its raw key, which nothing else here would catch
 class TranslationCatalogTest extends TestCase
 {
-    private const array LOCALES = ['fr', 'en', 'es'];
+    private const array LOCALES = ['fr', 'en', 'es', 'it', 'no', 'pt', 'sv', 'nl', 'de', 'fi'];
 
     /** @return array<string, string> */
     private static function catalog(string $locale): array
@@ -49,12 +51,19 @@ class TranslationCatalogTest extends TestCase
         }
     }
 
-    public function testTheThreeCatalogsHoldTheSameKeys(): void
+    // The demo writes its sample books in this language, which their edit screen has to offer
+    #[DataProvider('locales')]
+    public function testTheSampleBooksAreInALanguageTheBackOfficeOffers(string $locale): void
+    {
+        $this->assertContains(self::catalog($locale)[BookSampleCatalog::LANGUAGE_KEY], Book::LANGUAGES);
+    }
+
+    public function testEveryCatalogHoldsTheSameKeys(): void
     {
         $reference = array_keys(self::catalog('fr'));
         sort($reference);
 
-        foreach (['en', 'es'] as $locale) {
+        foreach (self::LOCALES as $locale) {
             $keys = array_keys(self::catalog($locale));
             sort($keys);
             $this->assertSame($reference, $keys, sprintf('The %s catalog diverges from the french one', $locale));

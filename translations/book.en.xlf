@@ -628,7 +628,7 @@
             </trans-unit>
             <trans-unit id="1LAfhmB">
                 <source>description.guided_step_book_reader_kind</source>
-                <target>In the palette, the tile named "Reader": its silhouette shows a page and a play bar.</target>
+                <target>In the palette, the tile named "Illustrated reader": its silhouette shows a page and a play bar.</target>
             </trans-unit>
             <trans-unit id="jHORAYN">
                 <source>description.guided_step_book_reader_listen</source>
@@ -1754,10 +1754,6 @@
                 <source>label.editions-help</source>
                 <target>Every format the book comes out in — audio, digital, paper — unfolded right here with its ISBN, its date, its files and its platforms. A text rewritten, revised or newly illustrated is not a format: it is a book of its own, linked to this one by "Replaced by". Deleting a format deletes its files too</target>
             </trans-unit>
-            <trans-unit id="Qlj16Mb">
-                <source>label.english</source>
-                <target>English</target>
-            </trans-unit>
             <trans-unit id="J2sBc_e">
                 <source>label.export</source>
                 <target>Export</target>
@@ -1821,10 +1817,6 @@
             <trans-unit id="gv8hrJY">
                 <source>label.format</source>
                 <target>Presentation</target>
-            </trans-unit>
-            <trans-unit id="GtyZWrj">
-                <source>label.french</source>
-                <target>French</target>
             </trans-unit>
             <trans-unit id="bNuzkC8">
                 <source>label.gallery_showcase_book_books</source>
@@ -3197,10 +3189,6 @@
             <trans-unit id="RTbheVs">
                 <source>label.source_url_link</source>
                 <target>See the source</target>
-            </trans-unit>
-            <trans-unit id="ZoszVGs">
-                <source>label.spanish</source>
-                <target>Spanish</target>
             </trans-unit>
             <trans-unit id="zKIDThO">
                 <source>label.strip</source>

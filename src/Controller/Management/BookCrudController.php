@@ -37,6 +37,7 @@ use c975L\BookBundle\Service\BookMediaMoveRowAttrBuilder;
 use c975L\BookBundle\Service\BookPublicUrlResolver;
 use c975L\BookBundle\Service\BookTrashManager;
 use c975L\BookBundle\Service\BookVersionPublisher;
+use c975L\BookBundle\Twig\BookTranslationExtension;
 use c975L\ConfigBundle\Management\EasyAdminActionHelper;
 use c975L\ConfigBundle\Service\ConfigServiceInterface;
 use c975L\UiBundle\Contract\SocialContentStatusProviderInterface;
@@ -222,11 +223,7 @@ class BookCrudController extends AbstractCrudController
                 ->autocomplete(),
             ChoiceField::new('language')
                 ->setLabel(t('label.language', [], 'book'))
-                ->setTranslatableChoices([
-                    'fr' => t('label.french', [], 'book'),
-                    'en' => t('label.english', [], 'book'),
-                    'es' => t('label.spanish', [], 'book'),
-                ]),
+                ->setChoices(BookTranslationExtension::languageChoices(...)),
             // The age the book is read at, in the form schema.org reads it: the value fills the page's typicalAgeRange as much as the line the informations show (see BookSnippetBuilder)
             TextField::new('age')
                 ->setLabel(t('label.age', [], 'book'))

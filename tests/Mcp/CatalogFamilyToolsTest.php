@@ -46,7 +46,7 @@ class CatalogFamilyToolsTest extends TestCase
         $this->assertNotNull($serie->getCreation());
 
         $this->assertStringContainsString('book or strip', $this->refusal(static fn (): array => $tools->create('item-2', kind: 'novel')));
-        $this->assertStringContainsString('fr, en, es', $this->refusal(static fn (): array => $tools->create('item-2', language: 'de')));
+        $this->assertStringContainsString('fr, en, es', $this->refusal(static fn (): array => $tools->create('item-2', language: 'xx')));
         $this->assertStringContainsString('empty', $this->refusal(static fn (): array => $tools->create(' ')));
     }
 

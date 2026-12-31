@@ -47,7 +47,7 @@ class Book implements HasBlocksInterface, TrashableInterface, \Stringable, Trans
     use UserTrait;
 
     // Languages a book is written in, those the back office offers
-    public const array LANGUAGES = ['fr', 'en', 'es'];
+    public const array LANGUAGES = ['fr', 'en', 'es', 'it', 'no', 'pt', 'sv', 'nl', 'de', 'fi'];
 
     #[ORM\Id]
     #[ORM\GeneratedValue]

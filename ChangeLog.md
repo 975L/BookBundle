@@ -1,5 +1,14 @@
 # Changelog
 
+## v2.55.0
+
+Interface in seven more languages
+
+- Interface in Italian, German, Portuguese, Dutch, Swedish, Norwegian and Finnish, the spoken narrations staying in English, French and Spanish (31/12/2026)
+- Books and series: written in any of the ten languages, on the back office, by MCP and by `c975l:book:publish` (31/12/2026)
+- Guided projects: reader and text section kinds quoted under their real names (31/12/2026)
+- French: « Un listing » corrected (31/12/2026)
+
 ## v2.54.9
 
 Seeded e-mails follow the languages of the site

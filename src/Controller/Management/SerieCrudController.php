@@ -22,6 +22,7 @@ use c975L\BookBundle\Service\BookCatalogExporter;
 use c975L\BookBundle\Service\BookDuplicator;
 use c975L\BookBundle\Service\BookPublicUrlResolver;
 use c975L\BookBundle\Service\BookTrashManager;
+use c975L\BookBundle\Twig\BookTranslationExtension;
 use c975L\ConfigBundle\Service\ConfigServiceInterface;
 use c975L\UiBundle\Form\BlockType;
 use c975L\UiBundle\Form\TrixEditorType;
@@ -144,11 +145,7 @@ class SerieCrudController extends AbstractCrudController
                 ->setFormType(TrixEditorType::class),
             ChoiceField::new('language')
                 ->setLabel(t('label.language', [], 'book'))
-                ->setTranslatableChoices([
-                    'fr' => t('label.french', [], 'book'),
-                    'en' => t('label.english', [], 'book'),
-                    'es' => t('label.spanish', [], 'book'),
-                ]),
+                ->setChoices(BookTranslationExtension::languageChoices(...)),
 
             ...$this->creditFields(),
             ...$this->mediaFields($serie),

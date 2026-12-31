@@ -1,0 +1,27 @@
+<?xml version="1.0"?>
+<xliff version="1.2" xmlns="urn:oasis:names:tc:xliff:document:1.2">
+    <file source-language="en" target-language="nl" datatype="plaintext" original="validators.en.xlf">
+        <body>
+            <trans-unit id="TZixjD4">
+                <source>label.character_slug-unique</source>
+                <target>Een personage van deze reeks heeft dit adres al</target>
+            </trans-unit>
+            <trans-unit id="nHuBlaU">
+                <source>label.coloring_not_png</source>
+                <target>Deze tekening moet een PNG-bestand zijn</target>
+            </trans-unit>
+            <trans-unit id="Ri_Y7jV">
+                <source>label.contributor_role_duplicate</source>
+                <target>Deze persoon heeft deze rol al in het boek, kies een andere rol of een andere persoon</target>
+            </trans-unit>
+            <trans-unit id="62M6aq9">
+                <source>label.media_without_file</source>
+                <target>Dit item heeft geen bestand, voeg er een toe of verwijder de regel</target>
+            </trans-unit>
+            <trans-unit id="PcOHM_7">
+                <source>label.printable_not_pdf</source>
+                <target>Dit document moet een PDF-bestand zijn</target>
+            </trans-unit>
+        </body>
+    </file>
+</xliff>

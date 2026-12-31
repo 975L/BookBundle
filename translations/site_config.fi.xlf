@@ -1,0 +1,279 @@
+<?xml version="1.0"?>
+<xliff version="1.2" xmlns="urn:oasis:names:tc:xliff:document:1.2">
+    <file source-language="en" target-language="fi" datatype="plaintext" original="site_config.fr.xlf">
+        <body>
+            <trans-unit id="ns87f4F">
+                <source>description.book_apple_password</source>
+                <target>Tämän tunnuksen appikohtainen salasana (account.apple.com, Kirjautuminen ja suojaus), jonka ansiosta kaksiosaisen todennuksen koodia ei tarvita</target>
+            </trans-unit>
+            <trans-unit id="E1Ag1vx">
+                <source>description.book_apple_provider</source>
+                <target>Kustantajan iTunes Connect -palveluntarjoajan lyhyt nimi sellaisena kuin ”iTMSTransporter -m provider” sen luettelee</target>
+            </trans-unit>
+            <trans-unit id="mpxXzGR">
+                <source>description.book_apple_store</source>
+                <target>Kaksikirjaiminen koodi maalle, jonka Apple Books -kaupasta kysytään joka yö ja johon kirjoihin lisätyt linkit osoittavat, oletuksena ”fr”</target>
+            </trans-unit>
+            <trans-unit id="806Ksia">
+                <source>description.book_apple_transporter</source>
+                <target>iTMSTransporterin täydellinen polku palvelimella (esimerkiksi /home/compte/itms/bin/iTMSTransporter, asennettu iTunes Connectista); se toimittaa Apple Booksiin painokset, joihin on valittu ”Apple Books”. Tyhjänä mitään ei toimiteta</target>
+            </trans-unit>
+            <trans-unit id="Af2ueAE">
+                <source>description.book_apple_user</source>
+                <target>Kirjat toimittavan iTunes Connect -tilin Apple-tunnus</target>
+            </trans-unit>
+            <trans-unit id="Q6bTgHt">
+                <source>description.book_catalog_title</source>
+                <target>Sana, jolla kirjat luetteleva sivu esittäytyy (”Tarinat”, ”Kuvakirjamme”). Tyhjänä sivu pitää bundlen sanan.</target>
+            </trans-unit>
+            <trans-unit id="0kXsg9a">
+                <source>description.book_confetti</source>
+                <target>Käynnistää konfettisateen, kun kirjan sivu avataan. Mitään ei tapahdu kävijällä, joka on pyytänyt vähemmän animaatioita.</target>
+            </trans-unit>
+            <trans-unit id="kH1_oBJ">
+                <source>description.book_google_collection</source>
+                <target>Kokoelmakoodi, jonka Google Play Kirjat on antanut kustantajalle (Kumppanikeskus, mallien hallinta, lisäasetukset), esim. ”337R84F”. Se nimeää noudettavat kansiot.</target>
+            </trans-unit>
+            <trans-unit id="UocoDeC">
+                <source>description.book_google_password</source>
+                <target>Salasana, joka annetaan Googlelle tunnuksen kanssa, vain kirjaimia ja numeroita. Ilman tunnusta ja salasanaa mitään ei tarjota.</target>
+            </trans-unit>
+            <trans-unit id="17JmN_c">
+                <source>description.book_google_user</source>
+                <target>Tunnus, jonka kustantaja antaa Googlelle kansioidensa noutamista varten, vain kirjaimia ja numeroita.</target>
+            </trans-unit>
+            <trans-unit id="HC5m5kS">
+                <source>description.book_gplay_affiliate</source>
+                <target>Lisätään kirjojen Google Play -osoitteisiin, jotta sivustolta tulleet myynnit kirjataan sinulle. Jos kenttä on tyhjä, osoite avautuu sellaisena kuin se on tallennettu</target>
+            </trans-unit>
+            <trans-unit id="4hRTGMu">
+                <source>description.book_isbn_prefixes</source>
+                <target>Kustantamon ISBN-alkuosat, yksi riviä kohden ja väliviivoineen, esim. ”978-2-488750”. ISBN-tunnuksen jakoa ei voi päätellä numerosta: se perustuu Kansainvälisen ISBN-keskuksen virallisiin numeroalueisiin. Numero, joka ei ala millään ilmoitetulla alkuosalla, näytetään ilman väliviivoja.</target>
+            </trans-unit>
+            <trans-unit id="sauDePq">
+                <source>description.book_listen_data</source>
+                <target>Sivuston omat kentät (pilkuilla erotettuina, esimerkiksi idea), jotka kuuntelusivu antaa JSON-muodossa mobiilisovelluksille. Tyhjä: ei yhtään</target>
+            </trans-unit>
+            <trans-unit id="L6F9Rf2">
+                <source>description.book_onix_publisher</source>
+                <target>ONIX-syötteessä ilmoitettava kustantajan nimi, esim. ”Éditions Lolant”. Tyhjänä se on sivuston nimi.</target>
+            </trans-unit>
+            <trans-unit id="J.AoxnV">
+                <source>description.book_page_sound</source>
+                <target>Toistaa pienen äänen, kun kirjan äänite kääntää sivun kuuntelusivulla</target>
+            </trans-unit>
+            <trans-unit id="0QyXXPC">
+                <source>description.book_plays_minimum</source>
+                <target>Kuuntelujen määrä (sivusto ja sovellukset), josta alkaen tarina näyttää yhteismääränsä kuuntelusivullaan ja omalla sivullaan</target>
+            </trans-unit>
+            <trans-unit id="DXvp5yF">
+                <source>description.book_rating</source>
+                <target>Näyttää lukijoiden arvosanan kirjan, sarjan ja stripin sivulla sekä kirjojen ja strippien luetteloiden jokaisessa pikkukuvassa. Tulossa olevasta kirjasta ei näytetä arvosanaa ennen sen ilmestymispäivää. Kuvake ja asteikko määritetään UiBundlen asetuksissa.</target>
+            </trans-unit>
+            <trans-unit id="FVHF9Tx">
+                <source>description.book_route_book</source>
+                <target>Kirjan URL-osoitteen ensimmäinen osa, esim. ”livre” osoitteessa /livre/mon-titre. Tyhjänä sivua ei enää tarjota lainkaan.</target>
+            </trans-unit>
+            <trans-unit id="JLsjBEA">
+                <source>description.book_route_book_shortcut</source>
+                <target>Kirjain lyhyessä linkissä, jolla kirja jaetaan, esim. ”b” osoitteessa /b3, jossa luku on kirjan numero. Kätevä sosiaalisessa mediassa, jossa lyhyt osoite on helppo lukea ja kirjoittaa. Tyhjänä tällaisia osoitteita ei tarjota.</target>
+            </trans-unit>
+            <trans-unit id="sKxO26f">
+                <source>description.book_route_books</source>
+                <target>Kirjat luettelevan URL-osoitteen ensimmäinen osa, esim. ”livres” osoitteessa /livres. Muutos tulee voimaan heti, mutta vanhat URL-osoitteet johtavat sivulle, jota ei löydy: tee uudelleenohjaus, jos ne on indeksoitu. Tyhjänä sivua ei enää tarjota lainkaan – näin määrittää sivusto, jonka kirjat luetaan sen omissa osoitteissa.</target>
+            </trans-unit>
+            <trans-unit id="S.gP_be">
+                <source>description.book_route_categories</source>
+                <target>Kirjaluettelon kategoriat luettelevan URL-osoitteen ensimmäinen osa, esim. ”categories”, ja sen alla kunkin kategorian sivun (/categories/romans). Tyhjänä sivuja ei tarjota: kategoriat näkyvät yhä kirjojen sivuilla pelkkinä avainsanoina.</target>
+            </trans-unit>
+            <trans-unit id="TzhcPoc">
+                <source>description.book_route_contributor</source>
+                <target>Kunkin kirjailijan tai kuvittajan sivun URL-osoitteen ensimmäinen osa, esim. ”auteur” (/auteur/son-nom). Tyhjänä sivuja ei enää tarjota lainkaan.</target>
+            </trans-unit>
+            <trans-unit id="jPP.wp2">
+                <source>description.book_route_contributors</source>
+                <target>Kirjailijat ja kuvittajat luettelevan URL-osoitteen ensimmäinen osa, esim. ”auteurs”. Tyhjänä luetteloa ei enää tarjota lainkaan.</target>
+            </trans-unit>
+            <trans-unit id="jXRXnlN">
+                <source>description.book_route_google</source>
+                <target>Osoitteen osa kansioille, jotka Google Play Kirjat noutaa itse (”automated content fetching”), esim. ”google-livres” (/google-livres/onix/ ja /google-livres/ebooks/). Tyhjänä mitään ei tarjota.</target>
+            </trans-unit>
+            <trans-unit id="qIHKFOC">
+                <source>description.book_route_listen</source>
+                <target>Ensimmäinen osa URL-osoitteessa, joka luettelee kirjat, joilla on äänite, esim. ”ecouter”, ja sen alla kunkin kirjan soittimen (/ecouter/mon-livre); sivut kääntyvät äänen mukana, kun kirjalla on aikakooditiedosto. Tyhjänä sivuja ei tarjota.</target>
+            </trans-unit>
+            <trans-unit id="U0yqlO4">
+                <source>description.book_route_onix</source>
+                <target>Kirjaluettelon ONIX 3.0 -syötteen osoite, esim. ”onix.xml” (/onix.xml), tulossa olevat kirjat mukaan lukien; sitä lukevat verkkokirjakaupat ja siirtoskriptit. Tyhjänä syötettä ei tarjota.</target>
+            </trans-unit>
+            <trans-unit id=".Lh8WS.">
+                <source>description.book_route_series</source>
+                <target>Kirjasarjat luettelevan URL-osoitteen ensimmäinen osa, esim. ”series”, ja sen alla kunkin sarjan sivun (/series/ma-serie). Tyhjänä sivuja ei enää tarjota lainkaan.</target>
+            </trans-unit>
+            <trans-unit id="WHOfVA_">
+                <source>description.book_route_strip</source>
+                <target>Stripin URL-osoitteen ensimmäinen osa, esim. ”strip” osoitteessa /strip/ma-planche. Tyhjänä sivua ei enää tarjota lainkaan.</target>
+            </trans-unit>
+            <trans-unit id="1VPI5Vc">
+                <source>description.book_route_strip_shortcut</source>
+                <target>Kirjain lyhyessä linkissä, jolla strippi jaetaan, esim. ”s” osoitteessa /s3, jossa luku on stripin numero. Tyhjänä tällaisia osoitteita ei tarjota.</target>
+            </trans-unit>
+            <trans-unit id="dSr9fKF">
+                <source>description.book_route_strips</source>
+                <target>Strippisarjat luettelevan URL-osoitteen ensimmäinen osa, esim. ”strips”, ja sen alla kunkin sarjan sivun (/strips/ma-serie). Strippi luetaan sarjassaan, ei koskaan täällä. Tyhjänä sivuja ei enää tarjota lainkaan.</target>
+            </trans-unit>
+            <trans-unit id="sM83c.J">
+                <source>description.book_serie_blocks</source>
+                <target>Missä hallintapaneelissa koostetut lohkot näkyvät sarjan sivulla: ”after” sarjan sisällön luettelon alapuolella, ”before” sen yläpuolella.</target>
+            </trans-unit>
+            <trans-unit id="50YtJwJ">
+                <source>description.book_strip_card</source>
+                <target>Mitä stripin kortti näyttää luettelossa: ”image” piirroksen, ”text” tiivistelmän, ”both” molemmat, ”thumbnail” stripin napsautettavana pikkukuvana otsikkoineen ilman ympäröivää korttia.</target>
+            </trans-unit>
+            <trans-unit id="V3_94QE">
+                <source>description.book_strip_card_icon</source>
+                <target>Stripin korttiin sijoitettavan merkin tiedosto, esim. ”logo.webp”. Tyhjänä kortissa ei ole merkkiä.</target>
+            </trans-unit>
+            <trans-unit id="97tKwDe">
+                <source>description.book_strip_rating_icon</source>
+                <target>Kuvake, jolla strippi arvostellaan, kun sen pitää erottua muun sivuston kuvakkeesta. Tyhjänä strippi noudattaa yleistä asetusta.</target>
+            </trans-unit>
+            <trans-unit id="rqRLEqH">
+                <source>label.book_apple_password</source>
+                <target>Apple Books: appikohtainen salasana</target>
+            </trans-unit>
+            <trans-unit id="YlDH4rN">
+                <source>label.book_apple_provider</source>
+                <target>Apple Books: palveluntarjoaja</target>
+            </trans-unit>
+            <trans-unit id="cWsWYsN">
+                <source>label.book_apple_store</source>
+                <target>Apple Books: kaupan maa</target>
+            </trans-unit>
+            <trans-unit id="ZbWPSYt">
+                <source>label.book_apple_transporter</source>
+                <target>Apple Books: Transporter</target>
+            </trans-unit>
+            <trans-unit id="4ly76J2">
+                <source>label.book_apple_user</source>
+                <target>Apple Books: Apple-tunnus</target>
+            </trans-unit>
+            <trans-unit id="71hczgd">
+                <source>label.book_catalog_title</source>
+                <target>Kirjaluettelon otsikko</target>
+            </trans-unit>
+            <trans-unit id="YqtsJyE">
+                <source>label.book_confetti</source>
+                <target>Konfetti avattaessa</target>
+            </trans-unit>
+            <trans-unit id="mnx3AbU">
+                <source>label.book_google_collection</source>
+                <target>Google-kokoelmakoodi</target>
+            </trans-unit>
+            <trans-unit id="C1QsqbV">
+                <source>label.book_google_password</source>
+                <target>Google Play Kirjojen salasana</target>
+            </trans-unit>
+            <trans-unit id="OoLCZk_">
+                <source>label.book_google_user</source>
+                <target>Google Play Kirjojen tunnus</target>
+            </trans-unit>
+            <trans-unit id="pasNlFf">
+                <source>label.book_gplay_affiliate</source>
+                <target>Google Playn kumppanitunnus</target>
+            </trans-unit>
+            <trans-unit id="S6xSPpL">
+                <source>label.book_isbn_prefixes</source>
+                <target>ISBN-alkuosat</target>
+            </trans-unit>
+            <trans-unit id="NPmHruI">
+                <source>label.book_listen_data</source>
+                <target>Sovelluksille annettavat omat kentät</target>
+            </trans-unit>
+            <trans-unit id="rGKmHO2">
+                <source>label.book_onix_publisher</source>
+                <target>ONIX-kustantaja</target>
+            </trans-unit>
+            <trans-unit id="4VFjkIr">
+                <source>label.book_page_sound</source>
+                <target>Sivunkääntöääni</target>
+            </trans-unit>
+            <trans-unit id="90IkMeu">
+                <source>label.book_plays_minimum</source>
+                <target>Kuuntelut näkyvissä alkaen</target>
+            </trans-unit>
+            <trans-unit id="ZRe0eUt">
+                <source>label.book_rating</source>
+                <target>Lukijoiden arvosanat</target>
+            </trans-unit>
+            <trans-unit id="WO0oclL">
+                <source>label.book_route_book</source>
+                <target>Kirjan sivun URL-etuliite</target>
+            </trans-unit>
+            <trans-unit id="KF3jgYn">
+                <source>label.book_route_book_shortcut</source>
+                <target>Kirjan lyhyen linkin kirjain</target>
+            </trans-unit>
+            <trans-unit id="MGsjb2q">
+                <source>label.book_route_books</source>
+                <target>Kirjojen luettelon URL-etuliite</target>
+            </trans-unit>
+            <trans-unit id="zIWscEd">
+                <source>label.book_route_categories</source>
+                <target>Kirjakategorioiden luettelon URL-etuliite</target>
+            </trans-unit>
+            <trans-unit id="77RpenE">
+                <source>label.book_route_contributor</source>
+                <target>Kirjailijan sivun URL-etuliite</target>
+            </trans-unit>
+            <trans-unit id="Q28nR8K">
+                <source>label.book_route_contributors</source>
+                <target>Kirjailijoiden luettelon URL-etuliite</target>
+            </trans-unit>
+            <trans-unit id="drYsZpv">
+                <source>label.book_route_google</source>
+                <target>Google Play Kirjojen kansio</target>
+            </trans-unit>
+            <trans-unit id="Cn3xAEJ">
+                <source>label.book_route_listen</source>
+                <target>Kuunneltavien kirjojen URL-etuliite</target>
+            </trans-unit>
+            <trans-unit id="fOYZtyV">
+                <source>label.book_route_onix</source>
+                <target>ONIX-syötteen osoite</target>
+            </trans-unit>
+            <trans-unit id="2Rx4Gha">
+                <source>label.book_route_series</source>
+                <target>Kirjasarjojen luettelon URL-etuliite</target>
+            </trans-unit>
+            <trans-unit id="HBhNDc6">
+                <source>label.book_route_strip</source>
+                <target>Stripin sivun URL-etuliite</target>
+            </trans-unit>
+            <trans-unit id="3xRtgFn">
+                <source>label.book_route_strip_shortcut</source>
+                <target>Stripin lyhyen linkin kirjain</target>
+            </trans-unit>
+            <trans-unit id="hLojFlN">
+                <source>label.book_route_strips</source>
+                <target>Strippisarjojen luettelon URL-etuliite</target>
+            </trans-unit>
+            <trans-unit id="MiScnGM">
+                <source>label.book_serie_blocks</source>
+                <target>Sarjan lohkot</target>
+            </trans-unit>
+            <trans-unit id="V.QanLq">
+                <source>label.book_strip_card</source>
+                <target>Stripin kortti</target>
+            </trans-unit>
+            <trans-unit id="eTyg50T">
+                <source>label.book_strip_card_icon</source>
+                <target>Strippien korttien merkki</target>
+            </trans-unit>
+            <trans-unit id="QBcKIBY">
+                <source>label.book_strip_rating_icon</source>
+                <target>Strippien arvosanojen kuvake</target>
+            </trans-unit>
+        </body>
+    </file>
+</xliff>

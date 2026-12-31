@@ -154,7 +154,7 @@ class BookMcpProvider implements McpToolProviderInterface
      * @param string  $title      title of the book
      * @param ?string $summary    its summary, html allowed
      * @param ?int    $number     its number, the rank in its serie
-     * @param ?string $language   the language it is written in: fr, en or es
+     * @param ?string $language   the language it is written in: fr, en, es, it, no, pt, sv, nl, de or fi
      * @param ?int    $serie      id of its serie
      * @param ?int    $translates id of the book it translates, linked both ways
      *
@@ -190,7 +190,7 @@ class BookMcpProvider implements McpToolProviderInterface
      * @param ?string $title      new title
      * @param ?string $summary    new summary, html allowed, empty to clear it
      * @param ?int    $number     new number, the rank in its serie
-     * @param ?string $language   new language: fr, en or es
+     * @param ?string $language   new language: fr, en, es, it, no, pt, sv, nl, de or fi
      * @param ?int    $serie      id of its new serie
      * @param ?int    $translates id of the book it translates, linked both ways
      *

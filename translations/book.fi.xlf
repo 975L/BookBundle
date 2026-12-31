@@ -1,0 +1,3447 @@
+<?xml version="1.0"?>
+<xliff version="1.2" xmlns="urn:oasis:names:tc:xliff:document:1.2">
+    <file source-language="en" target-language="fi" datatype="plaintext" original="book.en.xlf">
+        <body>
+            <trans-unit id="IzBoXOt">
+                <source>action.duplicate</source>
+                <target>Monista</target>
+            </trans-unit>
+            <trans-unit id="dmZnPi4">
+                <source>action.preview_colorings</source>
+                <target>Katso väritettävät piirrokset</target>
+            </trans-unit>
+            <trans-unit id="cm16A9p">
+                <source>action.publish_new_version</source>
+                <target>Julkaise uusi versio</target>
+            </trans-unit>
+            <trans-unit id="He.mYrO">
+                <source>action.publish_new_version_disabled</source>
+                <target>Tämän kirjan on jo korvannut uudempi versio, ja seuraava versio tehdään siitä</target>
+            </trans-unit>
+            <trans-unit id="KrzhzB_">
+                <source>action.restore</source>
+                <target>Palauta</target>
+            </trans-unit>
+            <trans-unit id="VOwL1H0">
+                <source>action.translate</source>
+                <target>Käännä</target>
+            </trans-unit>
+            <trans-unit id="8w7xgsI">
+                <source>action.trash</source>
+                <target>Roskakori</target>
+            </trans-unit>
+            <trans-unit id="CTyRVpC">
+                <source>action.view_on_site</source>
+                <target>Näytä sivustolla</target>
+            </trans-unit>
+            <trans-unit id="X4j.TeG">
+                <source>confirm.delete_permanently</source>
+                <target>Poistetaanko ”%title%” ja kaikki sen tiedostot pysyvästi? Sen osoite vastaa tästä lähtien 410.</target>
+            </trans-unit>
+            <trans-unit id="gtzKxeG">
+                <source>confirm.duplicate</source>
+                <target>Luodaanko kohteesta ”%title%” kopio kaikkine sisältöineen?</target>
+            </trans-unit>
+            <trans-unit id="dm8sVDz">
+                <source>confirm.move_to_trash</source>
+                <target>Siirretäänkö ”%title%” roskakoriin? Sen sivua ei enää näytetä, mutta mitään ei katoa: kaiken voi palauttaa.</target>
+            </trans-unit>
+            <trans-unit id="2pKncNB">
+                <source>confirm.publish_new_version</source>
+                <target>Siirretäänkö syrjään se, mitä tästä kirjasta on tähän asti julkaistu? Kirjasta syntyy kaksoiskirja, joka saa ilmestyneet julkaisumuodot tiedostoineen ja alustoineen; tämä säilyttää osoitteensa, arvosanansa ja käännöksensä ja aloittaa tyhjillä julkaisumuodoilla. Kaksoiskirja pysyy myynnissä omalla ISBN-tunnuksellaan ja poistuu vain luettelosta.</target>
+            </trans-unit>
+            <trans-unit id="C1W6ukw">
+                <source>description.guided_project_book_apple_delivery</source>
+                <target>Apple Books ei nouda mitään itse: luettelo toimittaa sille joka yö e-kirjat, joihin on valittu ”Apple Books”, palvelimelle asennetun Transporterin kautta. Vain ylläpitäjälle: tämä tehdään määrityksissä.</target>
+            </trans-unit>
+            <trans-unit id="Q5BJ8Ui">
+                <source>description.guided_project_book_category_creation</source>
+                <target>Järjestä luettelo aiheittain: kategoria, sen esittelylause ja siihen kirjojen omilta sivuilta sijoitettavat kirjat. Tarpeeton, jos kirjasi järjestyvät pelkästään sarjoittain.</target>
+            </trans-unit>
+            <trans-unit id="g4K6Jac">
+                <source>description.guided_project_book_character_creation</source>
+                <target>Kuka stripeissä puhuu: hahmo, sen muotokuva ja sitä esittelevä lause.</target>
+            </trans-unit>
+            <trans-unit id="V9Li2YL">
+                <source>description.guided_project_book_colorings</source>
+                <target>Lisää kirjaan PNG-piirroksia ja kunkin kuvitus: sovelluksessa lapsi värittää ne koskettamalla, tarinan omilla väreillä.</target>
+            </trans-unit>
+            <trans-unit id="YT.YFdA">
+                <source>description.guided_project_book_composition</source>
+                <target>Omien kenttiensä lisäksi kirjan sivu koostetaan lohkoista: palkki, teksti, galleria, toimintakehote.</target>
+            </trans-unit>
+            <trans-unit id="CP6tvUt">
+                <source>description.guided_project_book_contributor_creation</source>
+                <target>Henkilö on luettelon rivi, jolla on oma sivu ja siinä luettelo hänen teoksistaan. Luo henkilö ensin: sarjaan ja kirjaan hänet merkitään tekijäksi valitsemalla hänet tästä luettelosta.</target>
+            </trans-unit>
+            <trans-unit id="5r9vpv2">
+                <source>description.guided_project_book_creation</source>
+                <target>Kirja, sen sarja, ilmestymispäivä ja kansi: kaikki, mitä sen sivun olemassaolo vaatii.</target>
+            </trans-unit>
+            <trans-unit id="IVy93Pr">
+                <source>description.guided_project_book_duplication</source>
+                <target>Kirja, joka muistuttaa toista (sama sarja, sama muoto, samat linkit), kopioidaan yhdellä napsautuksella ja nimetään sitten uudelleen. Sama painike on sarjoissa, stripeissä ja henkilöissä.</target>
+            </trans-unit>
+            <trans-unit id="HjeId48">
+                <source>description.guided_project_book_edition_sale</source>
+                <target>Digitaalinen painos tai äänikirja myydään tiedostoina: EPUB, PDF, vihko, MP3. Kun ne on lisätty hintoineen ja ”Kauppa” on valittu, ne kirjataan sivuston kauppaan kirjan tallennuksen yhteydessä.</target>
+            </trans-unit>
+            <trans-unit id="UE7K7rp">
+                <source>description.guided_project_book_edition_withdrawal</source>
+                <target>Painos, jota ei enää myydä, merkitään loppuunmyydyksi: kauppa poistaa sen myynnistä, ONIX-syöte ilmoittaa siitä kirjakaupoille, jotka säilyttävät sen tiedot tarjoamatta sitä ostettavaksi, ja Apple Books poistaa sen myynnistä.</target>
+            </trans-unit>
+            <trans-unit id="jlCH.8q">
+                <source>description.guided_project_book_export</source>
+                <target>Luettelon saa ulos sivustolta SQL-, CSV- tai JSON-muodossa: varmuuskopioksi, muuttoa varten toiselle sivustolle tai luettavaksi taulukkolaskentaohjelmassa. Vain ylläpitäjälle: vienti sisältää koko taulun.</target>
+            </trans-unit>
+            <trans-unit id="d0sG8Yc">
+                <source>description.guided_project_book_hidden</source>
+                <target>Piilotettu kirja säilyy luettelossa tiedostoineen, mutta se ei enää näy missään julkisesti.</target>
+            </trans-unit>
+            <trans-unit id="kQFItdn">
+                <source>description.guided_project_book_index</source>
+                <target>Sivu, jolla luettelo avautuu: kävijän toivottaa tervetulleeksi lause, ja luettelon yläpuolelle koostetaan lohkoja.</target>
+            </trans-unit>
+            <trans-unit id="eCev1E_">
+                <source>description.guided_project_book_listen</source>
+                <target>Kuuntelusivu toistaa kirjan äänitteen ja kääntää sen sivuja samaan tahtiin ilman yhtään koostettavaa lohkoa.</target>
+            </trans-unit>
+            <trans-unit id="FJkrFzq">
+                <source>description.guided_project_book_media_move</source>
+                <target>Väärään luetteloon lisätty tiedosto vedetään oikeaan, ja itse tiedosto säilyy: sitä ei tarvitse poistaa ja lisätä uudelleen.</target>
+            </trans-unit>
+            <trans-unit id="0usgzut">
+                <source>description.guided_project_book_onix_feed</source>
+                <target>ONIX 3.0 -syöte kuvaa jokaisen ISBN-13-tunnuksellisen painoksen – hinta, saatavuus, kesto, luokitus – verkkokirjakaupoille ja jakelijoille. Vain ylläpitäjälle: se määritetään määrityksissä.</target>
+            </trans-unit>
+            <trans-unit id="GaHpoWp">
+                <source>description.guided_project_book_printables</source>
+                <target>Värityskuvia, tehtävämonisteita, kaavoja: lisää kirjaan PDF-tiedostoja, ja sen sivu tarjoaa ne heti tulostettaviksi.</target>
+            </trans-unit>
+            <trans-unit id="qKPaJ8x">
+                <source>description.guided_project_book_reader</source>
+                <target>Soitin toistaa kuvakirjan äänitteen ja kääntää sen sivuja antamiesi sekuntien mukaan.</target>
+            </trans-unit>
+            <trans-unit id="vfRiQY8">
+                <source>description.guided_project_book_serie_creation</source>
+                <target>Sarja kokoaa yhteen saman kokoelman kirjat tai stripit. Kun luot sen ensin, sinun ei tarvitse palata jokaiseen kirjaan liittämään sitä sarjaan.</target>
+            </trans-unit>
+            <trans-unit id="MDctu1g">
+                <source>description.guided_project_book_sorting</source>
+                <target>Sarjat, henkilöt, kategoriat ja hahmot näkyvät sivustolla siinä järjestyksessä, joka määritetään täällä vetämällä niiden rivejä. Mikään näytössä ei kerro sitä, ja sarakkeen lajittelu lajittelee vain sen, mitä katsot.</target>
+            </trans-unit>
+            <trans-unit id="0ebzwCX">
+                <source>description.guided_project_book_strip_creation</source>
+                <target>Strippi, sarja johon se kuuluu, sen järjestysnumero ja piirros: kaikki, mitä julkaisemiseen tarvitaan.</target>
+            </trans-unit>
+            <trans-unit id="Sr_0fZh">
+                <source>description.guided_project_book_translation</source>
+                <target>Sama kirja toisella kielellä: sen otsikko ja tiivistelmä ovat kielikohtaisia, mutta numero, painokset ja myyntilinkit ovat kaikkialla samat.</target>
+            </trans-unit>
+            <trans-unit id="pNsC2xL">
+                <source>description.guided_project_book_trash</source>
+                <target>Mitään ei katoa yhdellä napsautuksella: roskakoriin siirretty kirja säilyttää sivunsa ja tiedostonsa, ja sama näyttö kertoo, mitä roskakorissa on.</target>
+            </trans-unit>
+            <trans-unit id="5xAALK6">
+                <source>description.guided_project_book_version_publication</source>
+                <target>Tähän asti ilmestynyt siirretään syrjään kaksoiskirjaan, ja kirja säilyttää osoitteensa, arvosanansa ja käännöksensä uutta tekstiä varten.</target>
+            </trans-unit>
+            <trans-unit id="V_kgLDK">
+                <source>description.guided_project_book_video</source>
+                <target>Traileri, lukuhetki tai haastattelu: YouTubessa oleva tai sivustolle lisätty video näkyy kirjan sivulla, ja siitä ilmoitetaan hakukoneille.</target>
+            </trans-unit>
+            <trans-unit id="aGA6z6B">
+                <source>description.guided_step_book_apple_delivery_account</source>
+                <target>Palveluntarjoaja sellaisena kuin Transporter sen luettelee, Apple-tunnus ja osoitteessa account.apple.com luotu appikohtainen salasana: tekstiviestikoodia ei pyydetä.</target>
+            </trans-unit>
+            <trans-unit id="V5yCiMz">
+                <source>description.guided_step_book_apple_delivery_done</source>
+                <target>Joka yö Applelle lähtevät ne valitut painokset, joiden jokin tiedosto on muuttunut. Kirja, jota Applella ei vielä ole, luodaan: ilmainen tulee myyntiin ilmestymispäivänään, maksullinen jää pois myynnistä, kunnes valitset sen hinnan iTunes Connectissa. Apple Books -linkki lisätään kirjaan automaattisesti heti, kun Apple myy sitä.</target>
+            </trans-unit>
+            <trans-unit id="8I_Y7hc">
+                <source>description.guided_step_book_apple_delivery_edit</source>
+                <target>Aloita kohdasta Transporter ja jatka sitten muihin.</target>
+            </trans-unit>
+            <trans-unit id="LUbahVj">
+                <source>description.guided_step_book_apple_delivery_editions</source>
+                <target>Valitse kunkin kirjan digitaaliseen painokseen ”Apple Books” ja lisää sen EPUB, vähintään 1400 pikselin etukansi ja, jos EPUB luetaan ääneen, sen näyte.</target>
+            </trans-unit>
+            <trans-unit id="Xon1aHX">
+                <source>description.guided_step_book_apple_delivery_open</source>
+                <target>Apple Booksin neljä asetusta: Transporter, palveluntarjoaja, Apple-tunnus ja appikohtainen salasana.</target>
+            </trans-unit>
+            <trans-unit id="UeW8pUN">
+                <source>description.guided_step_book_apple_delivery_transporter</source>
+                <target>iTMSTransporterin täydellinen polku palvelimella, esimerkiksi /home/compte/itms/bin/iTMSTransporter. Tyhjänä mitään ei toimiteta. Tallenna.</target>
+            </trans-unit>
+            <trans-unit id="5kHBelb">
+                <source>description.guided_step_book_category_creation_code</source>
+                <target>Alan luokituskoodit (CLIL, Thema, BISAC), yksi kenttä luokitusta kohden; ONIX-syöte välittää ne verkkokirjakaupoille. Jätä tyhjäksi, jos et tarvitse niitä.</target>
+            </trans-unit>
+            <trans-unit id="R8Rp9q8">
+                <source>description.guided_step_book_category_creation_done</source>
+                <target>Kategoria on olemassa. Sijoita siihen kirjoja niiden omilta sivuilta ja täytä sitten määrityksissä ”Kirjakategorioiden luettelon URL-etuliite”, jos haluat kategorialle oman sivun: ilman sitä sen nimi näkyy kirjojen sivuilla, mutta sitä ei voi napsauttaa.</target>
+            </trans-unit>
+            <trans-unit id="0KowA7R">
+                <source>description.guided_step_book_category_creation_new</source>
+                <target>Painike avaa luontilomakkeen.</target>
+            </trans-unit>
+            <trans-unit id="SrfnwAx">
+                <source>description.guided_step_book_category_creation_open</source>
+                <target>Näyttö luettelee kirjaluettelon kategoriat. Kategoria kertoo, mistä kirja kertoo, sarja taas, mihin se kuuluu: kirjalla on niin monta kategoriaa kuin se ansaitsee, tai ei yhtään.</target>
+            </trans-unit>
+            <trans-unit id="aBC4DCa">
+                <source>description.guided_step_book_category_creation_summary</source>
+                <target>Sivun alussa oleva lause, joka näkyy myös hakutuloksissa. Luettelo ilman omaa sanottavaa on sivu ilman omaa sisältöä.</target>
+            </trans-unit>
+            <trans-unit id="e8YAjV3">
+                <source>description.guided_step_book_category_creation_title</source>
+                <target>Sana, jolla lukijat löytävät nämä kirjat: ”Romaanit”, ”Lasten- ja nuortenkirjat”, ”Muistikirjat”. Sivun osoite johdetaan siitä.</target>
+            </trans-unit>
+            <trans-unit id="ZOKSiW4">
+                <source>description.guided_step_book_character_creation_done</source>
+                <target>Stripit voivat nyt kertoa, kuka puhuu: hahmo valitaan tästä luettelosta.</target>
+            </trans-unit>
+            <trans-unit id="FcCmxJl">
+                <source>description.guided_step_book_character_creation_group</source>
+                <target>”Sankarit”, ”Roistot”: tämä jakaa sarjan sivun useaan riviin. Jos kenttä on tyhjä, kaikki ovat yhdellä rivillä.</target>
+            </trans-unit>
+            <trans-unit id="MpAo1.W">
+                <source>description.guided_step_book_character_creation_name</source>
+                <target>Nimi sellaisena kuin stripit sen sanovat: juuri se näkyy merkeissä.</target>
+            </trans-unit>
+            <trans-unit id="nkDuwic">
+                <source>description.guided_step_book_character_creation_new</source>
+                <target>Painike avaa hahmon tyhjän lomakkeen.</target>
+            </trans-unit>
+            <trans-unit id="YyikeqZ">
+                <source>description.guided_step_book_character_creation_open</source>
+                <target>”Hahmot” luettelee kaikkien sarjojen hahmot, joista kukin kuuluu omaan sarjaansa.</target>
+            </trans-unit>
+            <trans-unit id="R4qHwEG">
+                <source>description.guided_step_book_character_creation_portrait</source>
+                <target>Muotokuva, joka näkyy kaikissa stripeissä, joissa hahmo puhuu; se ladataan vain kerran.</target>
+            </trans-unit>
+            <trans-unit id="xSCoGJX">
+                <source>description.guided_step_book_character_creation_presentation</source>
+                <target>Lause, joka luetaan hahmon muotokuvan alla sarjan sivulla.</target>
+            </trans-unit>
+            <trans-unit id="BhLOSNP">
+                <source>description.guided_step_book_character_creation_serie</source>
+                <target>Hahmo kuuluu yhteen sarjaan: kahdella sarjalla voi olla kummallakin oma ”Isi”.</target>
+            </trans-unit>
+            <trans-unit id="v6XO8dt">
+                <source>description.guided_step_book_character_creation_slug</source>
+                <target>Se johdetaan nimestä, ja sen avulla strippien luettelo suodatetaan. Muuta sitä ennen ensimmäistä julkaisua, ei sen jälkeen.</target>
+            </trans-unit>
+            <trans-unit id="Ek0rtWb">
+                <source>description.guided_step_book_colorings_done</source>
+                <target>Kun kirja on ilmestynyt, sovellus tarjoaa sen julkaistut piirrokset, kunkin omine värikynineen.</target>
+            </trans-unit>
+            <trans-unit id="eDpofr.">
+                <source>description.guided_step_book_colorings_edit</source>
+                <target>Valitse kirja, johon piirrokset lisätään.</target>
+            </trans-unit>
+            <trans-unit id="In7m337">
+                <source>description.guided_step_book_colorings_list</source>
+                <target>Yksi rivi piirrosta kohden: otsikko, mustaviivainen PNG ja värillinen kuvitus, josta se on tehty ja josta sen värikynät saadaan, sekä taso, jos sivustosi tarjoaa tasoja. Julkaisupäivä tuo piirroksen näkyviin sinä päivänä automaattisesti.</target>
+            </trans-unit>
+            <trans-unit id="8OkeSWe">
+                <source>description.guided_step_book_colorings_open</source>
+                <target>Väritettävät piirrokset lisätään siihen kirjaan, josta ne on tehty.</target>
+            </trans-unit>
+            <trans-unit id="G_OK2fs">
+                <source>description.guided_step_book_colorings_preview</source>
+                <target>Tämä painike näyttää kaikki kirjan piirrokset tasoittain otsikkoineen, päivineen ja värikynineen, myös ne, joita ei ole vielä julkaistu.</target>
+            </trans-unit>
+            <trans-unit id="QmMk4WE">
+                <source>description.guided_step_book_composition_add</source>
+                <target>Jokaisella lohkolla on oma tyyppinsä ja lomakkeensa, ja ne asettuvat päällekkäin sivun järjestyksessä.</target>
+            </trans-unit>
+            <trans-unit id="X53.ITK">
+                <source>description.guided_step_book_composition_done</source>
+                <target>Lohkot näkyvät kirjan tietojen alla sen julkisella sivulla.</target>
+            </trans-unit>
+            <trans-unit id="wF6oKEe">
+                <source>description.guided_step_book_composition_edit</source>
+                <target>Kynäkuvake avaa jo luodun kirjan lomakkeen.</target>
+            </trans-unit>
+            <trans-unit id=".WXSibX">
+                <source>description.guided_step_book_composition_heading</source>
+                <target>Luettelolohkolla on nyt oma yläotsikkonsa, otsikkonsa, kappaleensa ja taustavärinsä: ruudukon yläpuolelle ei enää tarvitse panna tekstiosiota.</target>
+            </trans-unit>
+            <trans-unit id="acTCj2X">
+                <source>description.guided_step_book_composition_listing</source>
+                <target>Luettelotyypit – kirjat, sarjat, kategoriat, henkilöt, tulossa olevat, stripit – hakevat kukin ruudukkonsa kirjaluettelosta ja pysyvät ajan tasalla itsestään.</target>
+            </trans-unit>
+            <trans-unit id="xM7BPum">
+                <source>description.guided_step_book_composition_open</source>
+                <target>Kirjojen näyttö luettelee koko kirjaluettelon.</target>
+            </trans-unit>
+            <trans-unit id=".GfS8Qj">
+                <source>description.guided_step_book_composition_tab</source>
+                <target>Lomakkeen viimeisellä välilehdellä koostetaan sivu.</target>
+            </trans-unit>
+            <trans-unit id="YJAmTzg">
+                <source>description.guided_step_book_contributor_creation_done</source>
+                <target>Henkilön sivu on julkinen, mutta teoksia ei vielä ole. Sarjassa tai kirjassa hänet valitaan nyt kentässä ”Tekijä” tai ”Kuvittaja”, ja teos ilmestyy sivulle itsestään.</target>
+            </trans-unit>
+            <trans-unit id="BloTzU.">
+                <source>description.guided_step_book_contributor_creation_links</source>
+                <target>Yksi rivi alustaa kohden; linkki osoittaa sivulle, jolla luetellaan kaikki henkilön teokset: hänen omalle sivulleen, ei yksittäisen kirjan sivulle. Jokainen linkki vaatii alustan ja täydellisen osoitteen.</target>
+            </trans-unit>
+            <trans-unit id="ZZSrxfd">
+                <source>description.guided_step_book_contributor_creation_name</source>
+                <target>Nimi, joka näkyy henkilön sivulla ja jokaisen hänen kirjansa alla. Sivun osoite johdetaan siitä.</target>
+            </trans-unit>
+            <trans-unit id="QWKuofP">
+                <source>description.guided_step_book_contributor_creation_new</source>
+                <target>Painike avaa uuden henkilön lomakkeen.</target>
+            </trans-unit>
+            <trans-unit id="lHJ5XhH">
+                <source>description.guided_step_book_contributor_creation_open</source>
+                <target>Näyttö, joka luettelee kaikki kirjaluetteloon merkityt tekijät.</target>
+            </trans-unit>
+            <trans-unit id="TabWxmg">
+                <source>description.guided_step_book_contributor_creation_portrait</source>
+                <target>Yksi ainoa kuva, joka näkyy hänen sivunsa yläosassa. Toisen tiedoston lisääminen samalle riville korvaa kuvan.</target>
+            </trans-unit>
+            <trans-unit id="Tot.bTt">
+                <source>description.guided_step_book_contributor_creation_summary</source>
+                <target>Muutama rivi, jotka aloittavat hänen sivunsa teosluettelon yläpuolella.</target>
+            </trans-unit>
+            <trans-unit id="3W3CD9A">
+                <source>description.guided_step_book_contributor_creation_website</source>
+                <target>Henkilön oma osoite, johon hänen sivunsa ohjaa. Kirjassa, jonka tekijäksi hänet on merkitty, sitä ei enää ole.</target>
+            </trans-unit>
+            <trans-unit id="jpNzYRk">
+                <source>description.guided_step_book_creation_author</source>
+                <target>Sama luettelo kuin sarjassa. Jos kenttä on tyhjä, sarjan kirjan tekijäksi merkitään sarjan tekijä. Täytä se vain, jos kirjan on tehnyt joku muu.</target>
+            </trans-unit>
+            <trans-unit id="OKcYtbC">
+                <source>description.guided_step_book_creation_categories</source>
+                <target>Mistä kirja kertoo: niin monta kategoriaa kuin se ansaitsee, tai ei yhtään. Yllä oleva sarja kertoo, mihin kirja kuuluu, mikä on eri kysymys.</target>
+            </trans-unit>
+            <trans-unit id="aQ0akEr">
+                <source>description.guided_step_book_creation_contributors</source>
+                <target>Ketkä muut osallistuivat: ääni, joka luki kirjan, kynä, joka käänsi sen. Yksi rivi henkilöä ja roolia kohden</target>
+            </trans-unit>
+            <trans-unit id="rlVv156">
+                <source>description.guided_step_book_creation_done</source>
+                <target>Kirjan sivu on julkinen, ja sivukartta ilmoittaa sen seuraavan uudelleenluonnin yhteydessä; sen pikatoiminto on koontinäytössä.</target>
+            </trans-unit>
+            <trans-unit id="9uBK1xq">
+                <source>description.guided_step_book_creation_edition_channels</source>
+                <target>Valitse, minne painos lähtee: sivuston kauppaan, kirjakauppojen lukemaan ONIX-syötteeseen vai Google Play Kirjoihin</target>
+            </trans-unit>
+            <trans-unit id="QLpGkWa">
+                <source>description.guided_step_book_creation_editions</source>
+                <target>Kirjan jokainen julkaistu muoto – painettu, digitaalinen, ääni – ISBN-tunnuksineen ja ilmestymispäivineen, avattavissa paikan päällä</target>
+            </trans-unit>
+            <trans-unit id="6qon4AP">
+                <source>description.guided_step_book_creation_editions_add</source>
+                <target>Painike avaa yhden painoksen lisää: sen hinta, myytävät tiedostot ja jakelukanavat määritetään samassa paneelissa</target>
+            </trans-unit>
+            <trans-unit id=".KDAbfg">
+                <source>description.guided_step_book_creation_new</source>
+                <target>Lisäyspainike avaa tyhjän kirjan lomakkeen.</target>
+            </trans-unit>
+            <trans-unit id="A3d48nx">
+                <source>description.guided_step_book_creation_open</source>
+                <target>Kirjojen näyttö luettelee koko kirjaluettelon.</target>
+            </trans-unit>
+            <trans-unit id="2Y_mLVH">
+                <source>description.guided_step_book_creation_page_tab</source>
+                <target>Lomakkeen toinen välilehti, jolla ovat painokset ja joukkorahoitus</target>
+            </trans-unit>
+            <trans-unit id="veI3Jgo">
+                <source>description.guided_step_book_creation_published</source>
+                <target>Kirja, jolla ei ole päivämäärää tai jonka päivä on tulevaisuudessa, ei ole julkisissa luetteloissa vaan näkyy tulossa olevien joukossa.</target>
+            </trans-unit>
+            <trans-unit id="qKmbdpy">
+                <source>description.guided_step_book_creation_report</source>
+                <target>Kävijät voivat ilmoittaa ongelmasta kirjan sivun alla, jos ongelmailmoitukset ovat käytössä. Yleisen asetuksen mukaan toimiessaan kirja noudattaa näyttöä Ongelmailmoitusten asetukset; kirjojen ilmoitukset ovat siellä suljettuina, kunnes avaat ne.</target>
+            </trans-unit>
+            <trans-unit id="Gcj9PEQ">
+                <source>description.guided_step_book_creation_serie</source>
+                <target>Kirja asettuu paikalleen sarjaan, jonka sivu luettelee sitten sen osat.</target>
+            </trans-unit>
+            <trans-unit id="x5k_Kqu">
+                <source>description.guided_step_book_creation_title</source>
+                <target>Otsikko täyttää sen alla olevan URL-tunnisteen, joka on kirjan sivun osoite.</target>
+            </trans-unit>
+            <trans-unit id="MsQoDAS">
+                <source>description.guided_step_book_duplication_done</source>
+                <target>Mikään ei enää yhdistä sitä alkuperäiseen: toisen muokkaaminen jättää toisen ennalleen.</target>
+            </trans-unit>
+            <trans-unit id="Pu.1HXm">
+                <source>description.guided_step_book_duplication_duplicate</source>
+                <target>Vahvista, niin kopio tallennetaan heti piilotettuna tiedostoineen, linkkeineen ja lohkoineen ja avautuu omaan muokkausnäyttöönsä. Poista valinta ”Piilotettu”, kun olet muokannut sen. Sarjan kirjoja ei koskaan kopioida sen mukana: kunkin monistaminen on oma päätöksensä.</target>
+            </trans-unit>
+            <trans-unit id="NmG1rVc">
+                <source>description.guided_step_book_duplication_open</source>
+                <target>Kirjaluettelo, josta kopioitava kirja valitaan.</target>
+            </trans-unit>
+            <trans-unit id="5z2N2SP">
+                <source>description.guided_step_book_duplication_title</source>
+                <target>Otsikko ja osoite merkitään kopioksi, jotta ne eivät törmää alkuperäiseen. Kirjoita molemmat itse uudelleen.</target>
+            </trans-unit>
+            <trans-unit id="ScFOzvw">
+                <source>description.guided_step_book_edition_sale_channels</source>
+                <target>”Kauppa” asettaa sen myyntiin sivustolla; ONIX ja Google kertovat siitä kirjakaupoille ja Google Play Kirjoille.</target>
+            </trans-unit>
+            <trans-unit id="iXIngu.">
+                <source>description.guided_step_book_edition_sale_covers</source>
+                <target>Etu- ja takakansi sellaisina kuin ne on suunniteltu; niitä ei koskaan myydä, vaan ne antavat kirjalle ulkoasun kaupassa ja Googlessa. Äänikirja vaatii neliönmuotoisen kannen, jota ilman sitä ei lähetetä Googlelle.</target>
+            </trans-unit>
+            <trans-unit id="S5uubtb">
+                <source>description.guided_step_book_edition_sale_done</source>
+                <target>Kirjan tuote on kirjattu kauppaan, yksi artikkeli tiedostoa kohden. Google noutaa e-kirjat ja äänikirjat itse.</target>
+            </trans-unit>
+            <trans-unit id="O.G..T1">
+                <source>description.guided_step_book_edition_sale_edit</source>
+                <target>Se, jonka digitaalinen painos tai äänikirja on valmis myytäväksi.</target>
+            </trans-unit>
+            <trans-unit id="LgOc2qn">
+                <source>description.guided_step_book_edition_sale_files</source>
+                <target>Yksi paikka jokaiselle painoksen myymälle tiedostolle, kullakin oma verollinen hintansa: digitaaliseen painokseen tulevat EPUB (valitse ”Ääneen luettu”, jos se lukee tekstinsä), PDF ja vihko, äänikirjaan MP3. Jos digitaalisen painoksen julkinen hinta tiedostojen yläpuolella on 0, kirja on ilmainen: sen sivulla lukee silloin ”Hanki ilmaiseksi”.</target>
+            </trans-unit>
+            <trans-unit id="wdXHhRC">
+                <source>description.guided_step_book_edition_sale_open</source>
+                <target>Kirjaluettelo, josta myytävä kirja valitaan.</target>
+            </trans-unit>
+            <trans-unit id="4_lptoQ">
+                <source>description.guided_step_book_edition_sale_tab</source>
+                <target>Välilehti, jolla kirjan painokset ovat.</target>
+            </trans-unit>
+            <trans-unit id="FRdlJpz">
+                <source>description.guided_step_book_edition_sale_unfold</source>
+                <target>Napsauta myytävän painoksen otsikkoa: sen paneeli avautuu.</target>
+            </trans-unit>
+            <trans-unit id="ywSsFKr">
+                <source>description.guided_step_book_edition_withdrawal_done</source>
+                <target>Kauppa poistaa sen myynnistä, ONIX-syöte ilmoittaa sen nyt loppuunmyydyksi ja Apple Books poistaa sen myynnistä ensi yönä; kirjakaupat säilyttävät sen tiedot tarjoamatta sitä ostettavaksi.</target>
+            </trans-unit>
+            <trans-unit id="xG0xtYi">
+                <source>description.guided_step_book_edition_withdrawal_edit</source>
+                <target>Se, jonka painosta ei enää myydä.</target>
+            </trans-unit>
+            <trans-unit id="ChsQGND">
+                <source>description.guided_step_book_edition_withdrawal_open</source>
+                <target>Kirjaluettelo, josta kirja valitaan.</target>
+            </trans-unit>
+            <trans-unit id="iEQFDqb">
+                <source>description.guided_step_book_edition_withdrawal_out_of_print</source>
+                <target>Päivä, josta alkaen painosta ei enää myydä.</target>
+            </trans-unit>
+            <trans-unit id="xkLH2qO">
+                <source>description.guided_step_book_edition_withdrawal_tab</source>
+                <target>Välilehti, jolla kirjan painokset ovat.</target>
+            </trans-unit>
+            <trans-unit id="e4QQ7dn">
+                <source>description.guided_step_book_edition_withdrawal_unfold</source>
+                <target>Napsauta myynnistä poistettavan painoksen otsikkoa: sen paneeli avautuu.</target>
+            </trans-unit>
+            <trans-unit id="_tWJalT">
+                <source>description.guided_step_book_export_done</source>
+                <target>JSON-tiedoston voi tuoda toiselle sivustolle, joka lukee samat avaimet, jotka tämä on kirjoittanut.</target>
+            </trans-unit>
+            <trans-unit id="bpp2yWI">
+                <source>description.guided_step_book_export_format</source>
+                <target>CSV avautuu taulukkolaskentaohjelmassa, JSON luetaan takaisin tuonnilla ja SQL toistaa taulun sellaisenaan. Tiedosto ladataan heti.</target>
+            </trans-unit>
+            <trans-unit id="5u7hs_M">
+                <source>description.guided_step_book_export_group</source>
+                <target>Painike kokoaa kolme muotoa yhteen valikkoon.</target>
+            </trans-unit>
+            <trans-unit id="H48OCeo">
+                <source>description.guided_step_book_export_open</source>
+                <target>Samat painikkeet ovat sarjoissa, stripeissä ja henkilöissä; kukin vie oman taulunsa.</target>
+            </trans-unit>
+            <trans-unit id="73hHOCy">
+                <source>description.guided_step_book_export_select</source>
+                <target>Jos haluat mukaan vain muutaman kirjan etkä koko taulua, valitse ne; otsikkorivin valintaruutu valitsee sivun kerralla.</target>
+            </trans-unit>
+            <trans-unit id="EYOLNre">
+                <source>description.guided_step_book_export_selection</source>
+                <target>Palkki ilmestyy heti, kun jokin rivi on valittu, ja vie vain valitut.</target>
+            </trans-unit>
+            <trans-unit id="xivBkbL">
+                <source>description.guided_step_book_hidden_done</source>
+                <target>Kirjan sivu vastaa 404, eikä mitään ole poistettu: tämä ei ole roskakori.</target>
+            </trans-unit>
+            <trans-unit id="CRFYTFB">
+                <source>description.guided_step_book_hidden_edit</source>
+                <target>Sama kytkin on kirjan lomakkeella, ja sen alla lukee, mitä se muuttaa.</target>
+            </trans-unit>
+            <trans-unit id="vY1T86z">
+                <source>description.guided_step_book_hidden_field</source>
+                <target>Ensimmäisellä välilehdellä kohdan ”Julkaistu” vieressä: ohjerivi kertoo, mihin piilotettu kirja ei enää vastaa.</target>
+            </trans-unit>
+            <trans-unit id="pK3uZII">
+                <source>description.guided_step_book_hidden_open</source>
+                <target>Kirjojen luettelo, jossa kytkin on jokaisella rivillä.</target>
+            </trans-unit>
+            <trans-unit id="nlryHN4">
+                <source>description.guided_step_book_hidden_switch</source>
+                <target>Yksi napsautus poistaa kirjan sivustolta, toinen palauttaa sen, eikä muuta tarvitse tallentaa.</target>
+            </trans-unit>
+            <trans-unit id="7lewQY3">
+                <source>description.guided_step_book_index_blocks</source>
+                <target>Uutuus, myyntivaltit, tervetuloviesti: samat tyypit kuin sivuston sivuilla.</target>
+            </trans-unit>
+            <trans-unit id="gLdlRhn">
+                <source>description.guided_step_book_index_intro</source>
+                <target>Kirjaluettelon oma lause, joka näkyy kaiken muun yläpuolella; jos se on tyhjä, sivu näyttää saman lauseen kuin aina ennenkin.</target>
+            </trans-unit>
+            <trans-unit id="TbW_RRv">
+                <source>description.guided_step_book_index_open</source>
+                <target>Näyttö yhtä ainoaa riviä varten, joten se avautuu suoraan lomakkeelleen: täällä ei ole mitään luetteloitavaa.</target>
+            </trans-unit>
+            <trans-unit id="u4mVPl1">
+                <source>description.guided_step_book_index_save</source>
+                <target>Kirjojen sivu näyttää lauseen ja lohkot heti, kun rivi on tallennettu.</target>
+            </trans-unit>
+            <trans-unit id="uM1RqSY">
+                <source>description.guided_step_book_listen_audios</source>
+                <target>Kirjan lukeva ääni mp3-, ogg-, m4a- tai wav-muodossa.</target>
+            </trans-unit>
+            <trans-unit id="Nq1TAE5">
+                <source>description.guided_step_book_listen_cues</source>
+                <target>WebVTT-tiedosto: sekunti, jolla kukin sivu alkaa äänitteessä. Sen avulla sivut kääntyvät äänen tahdissa.</target>
+            </trans-unit>
+            <trans-unit id="u7M2BLI">
+                <source>description.guided_step_book_listen_done</source>
+                <target>Kuuntelusivu vastaa vain, jos sivusto on antanut sille osoitteen, ”Kuunneltavien kirjojen URL-etuliite” määrityksissä, ja se avautuu vasta kirjan ilmestyttyä: siihen asti sen sivulla näkyvät vain linkit podcast-sovelluksiin. Asetus ”Sivunkääntöääni” lisää pienen äänen jokaiseen sivuun, jonka ääni kääntää. Jokainen loppuun asti viety kuuntelu lasketaan; määrä näkyy kirjan sivulla ja kuuntelusivulla heti, kun se saavuttaa asetuksen ”Kuuntelut näkyvissä alkaen”.</target>
+            </trans-unit>
+            <trans-unit id="GBg0WvF">
+                <source>description.guided_step_book_listen_edit</source>
+                <target>Jo tallennettu kirja, jonka sivut ja äänite sinulla on käsillä.</target>
+            </trans-unit>
+            <trans-unit id="z1BcUAF">
+                <source>description.guided_step_book_listen_open</source>
+                <target>Kirjojen luettelo, josta avataan kuunneltavaksi tuleva kirja.</target>
+            </trans-unit>
+            <trans-unit id="IpcXafE">
+                <source>description.guided_step_book_listen_pages</source>
+                <target>Yksi kuva sivua kohden lukujärjestyksessä: juuri ne vaihtuvat kuuntelun aikana.</target>
+            </trans-unit>
+            <trans-unit id="GpzK0KT">
+                <source>description.guided_step_book_listen_tab</source>
+                <target>Toinen välilehti, jolla kirjan tiedostot ovat.</target>
+            </trans-unit>
+            <trans-unit id="xJJ7KLd">
+                <source>description.guided_step_book_media_move_done</source>
+                <target>Tiedosto pysyy omassa kirjassaan: toiseen kirjaan kuuluva luettelo ei ole kohde, vetipä sen minne tahansa.</target>
+            </trans-unit>
+            <trans-unit id="gn8tH8A">
+                <source>description.guided_step_book_media_move_edit</source>
+                <target>Toiminto on tarjolla vain jo tallennetussa kirjassa: vasta luotavassa kirjassa ei ole vielä yhtään siirrettävää tiedostoa.</target>
+            </trans-unit>
+            <trans-unit id="MDyaxOd">
+                <source>description.guided_step_book_media_move_handle</source>
+                <target>Vedä se toiseen luetteloon ja pudota: sivu latautuu uudelleen, ja tiedosto on vaihtanut luetteloa poistumatta kirjasta.</target>
+            </trans-unit>
+            <trans-unit id="Dg0w7Ly">
+                <source>description.guided_step_book_media_move_open</source>
+                <target>Kirjaluettelo, josta valitaan kirja, jossa tiedosto on.</target>
+            </trans-unit>
+            <trans-unit id="GTYiCCL">
+                <source>description.guided_step_book_media_move_pages</source>
+                <target>Luettelo, josta tiedosto lähtee tai johon se liittyy – aivan yläpuolella oleva selailuvideo hyväksyy samat tiedostot, minkä ansiosta vaihto on mahdollinen.</target>
+            </trans-unit>
+            <trans-unit id="WK1Sl_R">
+                <source>description.guided_step_book_media_move_tab</source>
+                <target>Välilehti, jolla ovat kirjan tiedostot: selailuvideo, sivut, äänitteet ja videot.</target>
+            </trans-unit>
+            <trans-unit id="AJb3MDd">
+                <source>description.guided_step_book_onix_feed_codes</source>
+                <target>Jokaisella kategorialla on omat CLIL-, Thema- ja BISAC-koodinsa: juuri ne sijoittavat kirjan kirjakauppojen hyllyille.</target>
+            </trans-unit>
+            <trans-unit id="9DG6nJ7">
+                <source>description.guided_step_book_onix_feed_done</source>
+                <target>Anna sen osoite kirjakauppiaillesi ja jakelijoillesi. Mukana ovat vain ISBN-13-tunnuksella varustetut painokset.</target>
+            </trans-unit>
+            <trans-unit id="LZhbLfT">
+                <source>description.guided_step_book_onix_feed_edit</source>
+                <target>Avaa ensin syötteen osoite, palaat sen jälkeen kustantajaan.</target>
+            </trans-unit>
+            <trans-unit id="bAVzUr_">
+                <source>description.guided_step_book_onix_feed_open</source>
+                <target>Määritysnäyttö näyttää vain kaksi ONIX-syötteen asetusta: sen osoitteen ja kustantajan nimen.</target>
+            </trans-unit>
+            <trans-unit id="ndiNCCV">
+                <source>description.guided_step_book_onix_feed_price</source>
+                <target>Kirjan painoksissa kukin saa verollisen hintansa ja valuuttansa. Ilman hintaa syöte ilmoittaa sen olevan tulossa tai kysyttävä kustantajalta.</target>
+            </trans-unit>
+            <trans-unit id="oAm3W89">
+                <source>description.guided_step_book_onix_feed_publisher</source>
+                <target>Tee samoin ONIX-kustantajalle: nimi, joka ilmoitetaan kirjakaupoille. Tyhjänä se on sivuston nimi.</target>
+            </trans-unit>
+            <trans-unit id="b3IBzk8">
+                <source>description.guided_step_book_onix_feed_route</source>
+                <target>Osoite, kuten ”onix.xml”, tarjoaa syötteen osoitteessa /onix.xml. Tyhjänä sitä ei tarjota. Tallenna.</target>
+            </trans-unit>
+            <trans-unit id="s.UyuGM">
+                <source>description.guided_step_book_printables_done</source>
+                <target>Kun kirja on ilmestynyt, sen sivulle ilmestyy osio juuri ennen tietoja, ja lohko voi luetella kaikki tällaiset kirjat sivuston sivulla.</target>
+            </trans-unit>
+            <trans-unit id="EhuWwah">
+                <source>description.guided_step_book_printables_edit</source>
+                <target>Valitse kirja, johon asiakirjat lisätään.</target>
+            </trans-unit>
+            <trans-unit id="9ADdrUI">
+                <source>description.guided_step_book_printables_list</source>
+                <target>Yksi rivi asiakirjaa kohden: otsikko, PDF-tiedosto ja, jos sivustosi tarjoaa tasoja, taso. Pikkukuva otetaan PDF:n ensimmäisestä sivusta. Julkaisupäivä tuo asiakirjan näkyviin sinä päivänä automaattisesti: kätevää, kun haluat julkaista värityskuvasi yksi kerrallaan.</target>
+            </trans-unit>
+            <trans-unit id="XhT2pVC">
+                <source>description.guided_step_book_printables_open</source>
+                <target>Tulostettavat asiakirjat lisätään siihen kirjaan, josta ne on tehty.</target>
+            </trans-unit>
+            <trans-unit id="6aPMgWR">
+                <source>description.guided_step_book_printables_tab</source>
+                <target>Toinen välilehti, jolla kirjan tiedostot ovat.</target>
+            </trans-unit>
+            <trans-unit id="rjCPwF3">
+                <source>description.guided_step_book_reader_add</source>
+                <target>Uusi rivi avaa tyyppivalikon itsestään.</target>
+            </trans-unit>
+            <trans-unit id="2XM.fH2">
+                <source>description.guided_step_book_reader_auto_advance</source>
+                <target>Jos valinta on poistettu, ajoitusmerkkejä käytetään vain käsin selaamiseen.</target>
+            </trans-unit>
+            <trans-unit id="__.ujDX">
+                <source>description.guided_step_book_reader_cues</source>
+                <target>Yksi rivi sivua kohden: sivun numero ja äänitteen sekunti, jolla sivu kääntyy. Jos kenttä jätetään tyhjäksi, lukulaite kääntää sivut itse.</target>
+            </trans-unit>
+            <trans-unit id="qeISV6S">
+                <source>description.guided_step_book_reader_done</source>
+                <target>Avaa julkinen sivu: äänite soi, ja kuvakirjan sivut kääntyvät itsestään.</target>
+            </trans-unit>
+            <trans-unit id="kGIrCrq">
+                <source>description.guided_step_book_reader_edit</source>
+                <target>Avaa kirja, jonka sivut ja äänite sinulla on käsillä.</target>
+            </trans-unit>
+            <trans-unit id="MtEL4oD">
+                <source>description.guided_step_book_reader_id</source>
+                <target>Tämä tunniste on lukulaitteen ankkuri sivulla, ja vain yhdellä lukulaitteella voi olla se.</target>
+            </trans-unit>
+            <trans-unit id="1LAfhmB">
+                <source>description.guided_step_book_reader_kind</source>
+                <target>Valikossa laatta nimeltä ”Kuvitettu lukulaite”: sen hahmokuvassa on sivu ja toistopalkki.</target>
+            </trans-unit>
+            <trans-unit id="jHORAYN">
+                <source>description.guided_step_book_reader_listen</source>
+                <target>Kuuntelusivu ei lue tätä lohkoa: se kääntää sivuja kirjan ”Sivu”-välilehdelle lisätyn aikakooditiedoston mukaan.</target>
+            </trans-unit>
+            <trans-unit id="98v3aXG">
+                <source>description.guided_step_book_reader_medias</source>
+                <target>Kaikki ladataan kerralla: kuvat ovat sivut järjestyksessään, ja äänitiedosto on äänite.</target>
+            </trans-unit>
+            <trans-unit id="c3yi.Qb">
+                <source>description.guided_step_book_reader_open</source>
+                <target>Lukulaite on kirjan sivun lohko, joten aloitetaan kirjasta, jossa kuvakirja on.</target>
+            </trans-unit>
+            <trans-unit id="SGm84w6">
+                <source>description.guided_step_book_reader_save</source>
+                <target>Lohko kirjoitetaan sivun mukana, ja sen tiedostot siirtyvät lopulliselle paikalleen.</target>
+            </trans-unit>
+            <trans-unit id="4fD3sJ1">
+                <source>description.guided_step_book_reader_tab</source>
+                <target>Lomakkeen viimeisellä välilehdellä koostetaan sivu.</target>
+            </trans-unit>
+            <trans-unit id="7HxJV3F">
+                <source>description.guided_step_book_serie_creation_author</source>
+                <target>Kirjoita muutama kirjain ja valitse hänet luettelon henkilöistä – hän periytyy sarjan jokaiseen kirjaan, ellei kirjalle ole nimetty omaa kirjoittajaa. Kuvittaja merkitään heti alapuolella samalla tavalla.</target>
+            </trans-unit>
+            <trans-unit id="nhaVq7U">
+                <source>description.guided_step_book_serie_creation_covers</source>
+                <target>Sarjan kuvat toimivat pikkukuvana luetteloissa ja jakokuvana sosiaalisessa mediassa.</target>
+            </trans-unit>
+            <trans-unit id="VHKDJqm">
+                <source>description.guided_step_book_serie_creation_done</source>
+                <target>Siihen voi nyt lisätä kirjoja, ja sen voi asettaa sivuston valikon kohteeksi.</target>
+            </trans-unit>
+            <trans-unit id="DTcVNVp">
+                <source>description.guided_step_book_serie_creation_flyer</source>
+                <target>Valinnainen: sarjaa esittelevä PDF, jonka kävijät voivat ladata sen sivun alareunasta.</target>
+            </trans-unit>
+            <trans-unit id="CxMs4Xs">
+                <source>description.guided_step_book_serie_creation_kind</source>
+                <target>Sarja kokoaa joko kirjoja tai sarjakuvastrippejä, ja se ratkaisee, mikä sivu sen luettelee.</target>
+            </trans-unit>
+            <trans-unit id="ffxeW1q">
+                <source>description.guided_step_book_serie_creation_new</source>
+                <target>Lisäyspainike avaa tyhjän sarjan lomakkeen.</target>
+            </trans-unit>
+            <trans-unit id="G.Rq1Gq">
+                <source>description.guided_step_book_serie_creation_open</source>
+                <target>Sarjojen näyttö luettelee kirjaluettelon kokoelmat.</target>
+            </trans-unit>
+            <trans-unit id="cNn2kWY">
+                <source>description.guided_step_book_serie_creation_summary</source>
+                <target>Tämä teksti esittelee sarjan sen julkisella sivulla.</target>
+            </trans-unit>
+            <trans-unit id="5iS67WA">
+                <source>description.guided_step_book_serie_creation_title</source>
+                <target>Otsikko näkyy sarjan julkisella sivulla ja valikoissa, jotka johtavat siihen.</target>
+            </trans-unit>
+            <trans-unit id="2.9gtX9">
+                <source>description.guided_step_book_sorting_column</source>
+                <target>Sarakkeen näyttämää numeroa julkiset sivut noudattavat – se muuttuu alla olevalla vedolla, ei koskaan kirjoittamalla sitä tähän.</target>
+            </trans-unit>
+            <trans-unit id="CbkLAuu">
+                <source>description.guided_step_book_sorting_done</source>
+                <target>Näet tuloksen, kun lataat uudelleen julkisen sivun, joka luettelee sarjat. Myöhemmin lisätty sarja tulee loppuun, kunnes se vedetään paikalleen.</target>
+            </trans-unit>
+            <trans-unit id="4fZEPut">
+                <source>description.guided_step_book_sorting_handle</source>
+                <target>Pudota se haluamaasi kohtaan: uusi järjestys tallennetaan heti, eikä mitään tarvitse vahvistaa.</target>
+            </trans-unit>
+            <trans-unit id="tmNeMsJ">
+                <source>description.guided_step_book_sorting_open</source>
+                <target>Sarjojen luettelo. Kirjailijoiden ja kuvittajien, kategorioiden ja hahmojen luettelot järjestetään täsmälleen samalla tavalla, hahmot oman sarjansa sisällä.</target>
+            </trans-unit>
+            <trans-unit id="hualbfA">
+                <source>description.guided_step_book_strip_creation_characters</source>
+                <target>Valitse ne sarjan hahmoista: luotaessa luettelo tarjoaa kaikki, joten rajaa sitä avaamalla strippi uudelleen.</target>
+            </trans-unit>
+            <trans-unit id="i_zWQS3">
+                <source>description.guided_step_book_strip_creation_done</source>
+                <target>Sen voi lukea sarjassaan, suodattaa hahmojen mukaan ja avata numerollaan.</target>
+            </trans-unit>
+            <trans-unit id="0L78Tsk">
+                <source>description.guided_step_book_strip_creation_media_tab</source>
+                <target>Lomakkeen toinen välilehti, jolle piirros lisätään.</target>
+            </trans-unit>
+            <trans-unit id="354TFBQ">
+                <source>description.guided_step_book_strip_creation_medias</source>
+                <target>Kuva, jonka sivu näyttää suurena ja sen kortti pienenä.</target>
+            </trans-unit>
+            <trans-unit id="2AOvCAN">
+                <source>description.guided_step_book_strip_creation_new</source>
+                <target>Painike ”Luo” avaa tyhjän stripin lomakkeen.</target>
+            </trans-unit>
+            <trans-unit id="sk.4dMp">
+                <source>description.guided_step_book_strip_creation_number</source>
+                <target>Numero kertoo stripin paikan sarjassa ja toimii myös lyhyenä osoitteena.</target>
+            </trans-unit>
+            <trans-unit id="1JBYG2.">
+                <source>description.guided_step_book_strip_creation_open</source>
+                <target>Kaikkien strippien luettelo, josta luodaan seuraava.</target>
+            </trans-unit>
+            <trans-unit id="DlIbzRk">
+                <source>description.guided_step_book_strip_creation_published</source>
+                <target>Tuleva päivämäärä pitää stripin poissa luetteloista: sen sivu ilmoittaa siitä päivämäärineen ja tarjoaa lukijoille ilmoitusta sen ilmestymisestä.</target>
+            </trans-unit>
+            <trans-unit id="JL9wRS1">
+                <source>description.guided_step_book_strip_creation_serie</source>
+                <target>Sarjan ansiosta strippi luetaan muiden jatkona, ja murupolku johtaa takaisin sarjaan.</target>
+            </trans-unit>
+            <trans-unit id="FckYTEl">
+                <source>description.guided_step_book_strip_creation_title</source>
+                <target>Otsikko nimeää stripin kaikkialla, missä se luetellaan, ja sen osoite johdetaan siitä.</target>
+            </trans-unit>
+            <trans-unit id="_wv.XJy">
+                <source>description.guided_step_book_translation_action</source>
+                <target>Painike avaa kirjan suoraan ensimmäisellä käännettävällä kielellä. Se näkyy vain, jos sivustolle on määritetty useampi kuin yksi kieli.</target>
+            </trans-unit>
+            <trans-unit id="TUsX0g7">
+                <source>description.guided_step_book_translation_done</source>
+                <target>Avaa kirjan sivu tämän kielen osoitteessa: käännetty otsikko ja tiivistelmä korvaavat siellä alkuperäiskieliset.</target>
+            </trans-unit>
+            <trans-unit id="mQxATAo">
+                <source>description.guided_step_book_translation_locale</source>
+                <target>Välilehdillä siirrytään kielestä toiseen; ensimmäinen on se, jolla kirja on kirjoitettu.</target>
+            </trans-unit>
+            <trans-unit id="i2PSx7s">
+                <source>description.guided_step_book_translation_open</source>
+                <target>Kääntäminen aloitetaan kirjojen luettelosta.</target>
+            </trans-unit>
+            <trans-unit id="9mQftLS">
+                <source>description.guided_step_book_translation_summary</source>
+                <target>Alkuperäiskielinen tiivistelmä on ehdolla hakasulkeissa, ja Donovan voi muotoilla sen uudelleen kentän alla.</target>
+            </trans-unit>
+            <trans-unit id="sHdWjPg">
+                <source>description.guided_step_book_translation_title</source>
+                <target>Hakasulkeissa oleva otsikko on alkuperäiskielinen: se näkyy niin kauan kuin mitään ei ole syötetty.</target>
+            </trans-unit>
+            <trans-unit id="Kl4RXD0">
+                <source>description.guided_step_book_trash_delete</source>
+                <target>Kuvake pyytää vahvistusta; kirja poistuu luettelosta menettämättä mitään muuta. Valitse useita kirjoja, jos haluat siirtää ne roskakoriin yhdessä.</target>
+            </trans-unit>
+            <trans-unit id="jd8UjNW">
+                <source>description.guided_step_book_trash_done</source>
+                <target>Palauttaminen tai pysyvä poistaminen kuuluu sivuston ylläpitäjälle, joka voi myös valita useita kirjoja ja tyhjentää roskakorin kerralla.</target>
+            </trans-unit>
+            <trans-unit id="Tgr4TqW">
+                <source>description.guided_step_book_trash_open</source>
+                <target>Kirjojen luettelo, josta toiminto alkaa ja johon se palaa.</target>
+            </trans-unit>
+            <trans-unit id="Qzxgk28">
+                <source>description.guided_step_book_trash_switch</source>
+                <target>Sama näyttö vaihtuu näyttämään roskakorin sisällön ja palaa toisella napsautuksella.</target>
+            </trans-unit>
+            <trans-unit id="W_pjSq.">
+                <source>description.guided_step_book_version_publication_done</source>
+                <target>Kirja säilyttää osoitteensa ja lukijansa, ja edelliseen versioon pääsee sen kautta.</target>
+            </trans-unit>
+            <trans-unit id="A7nY5mN">
+                <source>description.guided_step_book_version_publication_editions</source>
+                <target>Sen ISBN ja ilmestymispäivä: niiden myötä uusi teksti ilmestyy.</target>
+            </trans-unit>
+            <trans-unit id="b3DtjTg">
+                <source>description.guided_step_book_version_publication_open</source>
+                <target>Kirjojen luettelo, jossa versiotoiminto on jokaisella rivillä.</target>
+            </trans-unit>
+            <trans-unit id="sz4ha5a">
+                <source>description.guided_step_book_version_publication_page_tab</source>
+                <target>Lomakkeen toinen välilehti, jolla julkaisumuodot määritetään.</target>
+            </trans-unit>
+            <trans-unit id="_.gaGuJ">
+                <source>description.guided_step_book_version_publication_pages</source>
+                <target>Sivut, selailuvideo ja aikakoodit siirtyivät kaksoiskirjan mukana: ne näyttivät edellisen tekstin.</target>
+            </trans-unit>
+            <trans-unit id="BgcIQsS">
+                <source>description.guided_step_book_version_publication_previous</source>
+                <target>Kenttä ”Korvaa” nimeää syrjään siirretyn version: se säilyttää sivunsa ja ISBN-tunnuksensa ja poistuu vain luettelosta.</target>
+            </trans-unit>
+            <trans-unit id="RYYQFGu">
+                <source>description.guided_step_book_version_publication_publish</source>
+                <target>Painike pyytää vahvistusta ja avaa sitten jäljelle jäävän kirjan – ilman julkaisumuotojaan, jotka siirtyivät kaksoiskirjan mukana.</target>
+            </trans-unit>
+            <trans-unit id="pVaCw8n">
+                <source>description.guided_step_book_video_add</source>
+                <target>Uusi rivi avautuu jo lisättyjen videoiden alle.</target>
+            </trans-unit>
+            <trans-unit id="sRWHL8F">
+                <source>description.guided_step_book_video_done</source>
+                <target>Sen voi katsoa kirjan sivulla; jos julkaisupäivä on tyhjä, se kysytään videon alustalta.</target>
+            </trans-unit>
+            <trans-unit id="gyncYWQ">
+                <source>description.guided_step_book_video_edit</source>
+                <target>Se, josta video kertoo.</target>
+            </trans-unit>
+            <trans-unit id="3pVj_YG">
+                <source>description.guided_step_book_video_open</source>
+                <target>Kirjaluettelo, josta kirja valitaan.</target>
+            </trans-unit>
+            <trans-unit id="gICn1kT">
+                <source>description.guided_step_book_video_tab</source>
+                <target>Välilehti, jolla kirjan videot ovat, kohdassa ”Katso”.</target>
+            </trans-unit>
+            <trans-unit id="FXS4Ghj">
+                <source>description.guided_step_book_video_url</source>
+                <target>Alustalla olevan videon osoite; tai jätä se tyhjäksi ja lisää tiedosto sen alle. Sovelluksissa näkyvä pikkukuva lisätään videoiden alle.</target>
+            </trans-unit>
+            <trans-unit id="YKVN37A">
+                <source>flash.book_deleted_permanently</source>
+                <target>Kirja on poistettu pysyvästi</target>
+            </trans-unit>
+            <trans-unit id="0Mn0vSP">
+                <source>flash.book_duplicated</source>
+                <target>Kirja on monistettu, muokkaat nyt sen kopiota</target>
+            </trans-unit>
+            <trans-unit id="eSzpG8h">
+                <source>flash.book_restored</source>
+                <target>Kirja on palautettu</target>
+            </trans-unit>
+            <trans-unit id="NihCQZ4">
+                <source>flash.category_deleted_permanently</source>
+                <target>Kategoria on poistettu pysyvästi</target>
+            </trans-unit>
+            <trans-unit id="530kFU8">
+                <source>flash.category_duplicated</source>
+                <target>Kategoria on monistettu, muokkaat nyt sen kopiota</target>
+            </trans-unit>
+            <trans-unit id="GKjtT3u">
+                <source>flash.category_restored</source>
+                <target>Kategoria on palautettu</target>
+            </trans-unit>
+            <trans-unit id="conGOGB">
+                <source>flash.contributor_deleted_permanently</source>
+                <target>Kirjailija/kuvittaja on poistettu pysyvästi.</target>
+            </trans-unit>
+            <trans-unit id="DSEdkBV">
+                <source>flash.contributor_duplicated</source>
+                <target>Kirjailija/kuvittaja on monistettu.</target>
+            </trans-unit>
+            <trans-unit id="5bnN6NN">
+                <source>flash.contributor_holds_content</source>
+                <target>Ei onnistu: hänet on yhä merkitty kirjojen tai sarjojen tekijäksi.</target>
+            </trans-unit>
+            <trans-unit id="LZHMnfn">
+                <source>flash.contributor_holds_shown_content</source>
+                <target>Häntä ei voi piilottaa: hänet on yhä merkitty näkyvien kirjojen tai sarjojen tekijäksi.</target>
+            </trans-unit>
+            <trans-unit id="zlKuted">
+                <source>flash.contributor_restored</source>
+                <target>Kirjailija/kuvittaja on palautettu.</target>
+            </trans-unit>
+            <trans-unit id="GaG0Yzc">
+                <source>flash.import_waiting_serie</source>
+                <target>Sarja luotiin piilotettuna odottamaan omaa tuontiaan, ja sitä odottavat: %list%</target>
+            </trans-unit>
+            <trans-unit id="eNUVmpk">
+                <source>flash.media_move_failed</source>
+                <target>Tiedostoa ei voitu siirtää</target>
+            </trans-unit>
+            <trans-unit id="eqbgrdb">
+                <source>flash.media_moved</source>
+                <target>Tiedosto on siirretty</target>
+            </trans-unit>
+            <trans-unit id="NRvx77P">
+                <source>flash.serie_deleted_permanently</source>
+                <target>Sarja on poistettu pysyvästi</target>
+            </trans-unit>
+            <trans-unit id="QU4rm78">
+                <source>flash.serie_duplicated</source>
+                <target>Sarja on monistettu, muokkaat nyt sen kopiota</target>
+            </trans-unit>
+            <trans-unit id="6yEyPcO">
+                <source>flash.serie_holds_content</source>
+                <target>Tässä sarjassa on vielä kirjoja tai strippejä: liitä ne muualle tai poista ne ensin</target>
+            </trans-unit>
+            <trans-unit id="2LQn9_H">
+                <source>flash.serie_holds_shown_content</source>
+                <target>Tässä sarjassa on vielä näkyviä kirjoja tai strippejä: piilota ne ensin, sillä muuten niiden sivu johtaisi sarjaan, jota ei löydy</target>
+            </trans-unit>
+            <trans-unit id="cBZeBZe">
+                <source>flash.serie_restored</source>
+                <target>Sarja on palautettu</target>
+            </trans-unit>
+            <trans-unit id="9FAEA3k">
+                <source>flash.strip_deleted_permanently</source>
+                <target>Strippi on poistettu pysyvästi</target>
+            </trans-unit>
+            <trans-unit id="5_bZbvB">
+                <source>flash.strip_duplicated</source>
+                <target>Strippi on monistettu, muokkaat nyt sen kopiota</target>
+            </trans-unit>
+            <trans-unit id="0cOiVcE">
+                <source>flash.strip_restored</source>
+                <target>Strippi on palautettu</target>
+            </trans-unit>
+            <trans-unit id="bVh5q5f">
+                <source>flash.version_already_published</source>
+                <target>Uudempi versio on jo korvannut tämän kirjan: seuraava versio tehdään siitä</target>
+            </trans-unit>
+            <trans-unit id="HZ5ISPs">
+                <source>flash.version_published</source>
+                <target>Edellinen versio on nyt ”%title%” – täytä tähän uuden version julkaisumuodot</target>
+            </trans-unit>
+            <trans-unit id="dnzVgba">
+                <source>label.age</source>
+                <target>Ikä</target>
+            </trans-unit>
+            <trans-unit id="mI27.Xt">
+                <source>label.age-help</source>
+                <target>Yleisö, jolle kirja on tarkoitettu, siinä muodossa kuin hakukoneet sen lukevat: ”3-6”, ”7-10”. Pelkät luvut ilman sanaa ”vuotta”: tietokenttä kertoo yksikön jo itsessään.</target>
+            </trans-unit>
+            <trans-unit id="PmT6SQr">
+                <source>label.anchor</source>
+                <target>Ankkuri</target>
+            </trans-unit>
+            <trans-unit id="ufovuez">
+                <source>label.anchor_help</source>
+                <target>Lyhyt tunniste, jolla valikko linkitetään tähän osioon (esim. ”series”). Tyhjä = johdetaan otsikosta.</target>
+            </trans-unit>
+            <trans-unit id="cUeKXyD">
+                <source>label.audios-help</source>
+                <target>Kirjan äänite kaikissa muodoissa, joissa lukija voi ottaa sen mukaansa. Se kuuluu kirjaan: alempana oleva äänijulkaisumuoto kertoo vain ISBN-tunnuksen, jolla se ilmestyy.</target>
+            </trans-unit>
+            <trans-unit id="J2_zmdF">
+                <source>label.author</source>
+                <target>Tekijä</target>
+            </trans-unit>
+            <trans-unit id="XlAvQVJ">
+                <source>label.author-help</source>
+                <target>Jos kenttä on tyhjä, kirjan tekijäksi merkitään sen sarjan kirjailija.</target>
+            </trans-unit>
+            <trans-unit id="qoFIukP">
+                <source>label.author_website</source>
+                <target>Kirjailijan verkkosivusto</target>
+            </trans-unit>
+            <trans-unit id="BOFffHi">
+                <source>label.back_cover</source>
+                <target>Takakansi</target>
+            </trans-unit>
+            <trans-unit id="8GWFHc0">
+                <source>label.back_cover-help</source>
+                <target>Takakansi. Kun se on lisätty tähän, kansi kääntyy napsautettaessa ja näyttää sen</target>
+            </trans-unit>
+            <trans-unit id="LsBidrc">
+                <source>label.background</source>
+                <target>Hero-osion tausta</target>
+            </trans-unit>
+            <trans-unit id="N42gEu7">
+                <source>label.background-help</source>
+                <target>Kirjan sivun yläosan taustakuva. Ilman sitä yläosassa näkyy sivuston tausta</target>
+            </trans-unit>
+            <trans-unit id="_qvWPOd">
+                <source>label.block_books</source>
+                <target>Julkaistut kirjat</target>
+            </trans-unit>
+            <trans-unit id="UcMKySL">
+                <source>label.block_books_description</source>
+                <target>Nostaa esiin valikoiman kirjoja</target>
+            </trans-unit>
+            <trans-unit id="9OUEqIr">
+                <source>label.block_books_variant</source>
+                <target>Esitystapa puhelimessa</target>
+            </trans-unit>
+            <trans-unit id="jq7_iQ.">
+                <source>label.block_books_variant_grid</source>
+                <target>Ruudukko</target>
+            </trans-unit>
+            <trans-unit id=".WKGHr8">
+                <source>label.block_books_variant_help</source>
+                <target>Puhelinta suuremmilla näytöillä molemmat esitystavat ovat sama ruudukko.</target>
+            </trans-unit>
+            <trans-unit id="mYRriul">
+                <source>label.block_books_variant_rail</source>
+                <target>Vieritettävä rivi</target>
+            </trans-unit>
+            <trans-unit id="8T9Q76Z">
+                <source>label.block_categories</source>
+                <target>Kategoriat</target>
+            </trans-unit>
+            <trans-unit id="g7.CWul">
+                <source>label.block_categories_description</source>
+                <target>Nostaa esiin valikoiman kirjaluettelon kategorioita</target>
+            </trans-unit>
+            <trans-unit id="8EhvItE">
+                <source>label.block_category_slug</source>
+                <target>Kategorian slug</target>
+            </trans-unit>
+            <trans-unit id="L6HeG8y">
+                <source>label.block_category_slug_help</source>
+                <target>Jätä tyhjäksi, jos haluat näyttää koko luettelon</target>
+            </trans-unit>
+            <trans-unit id="diEBoLH">
+                <source>label.block_content</source>
+                <target>Kuvaus</target>
+            </trans-unit>
+            <trans-unit id="cC4x2kn">
+                <source>label.block_contributors</source>
+                <target>Kirjailijat/kuvittajat</target>
+            </trans-unit>
+            <trans-unit id="4j9p1.J">
+                <source>label.block_contributors_description</source>
+                <target>Ruudukko kirjaluettelon kirjailijoista ja kuvittajista, joista kukin johtaa omalle sivulleen.</target>
+            </trans-unit>
+            <trans-unit id="8iWTa1A">
+                <source>label.block_display_more_books</source>
+                <target>Näytä linkki ”Kaikki kirjat”</target>
+            </trans-unit>
+            <trans-unit id="Kse8UC4">
+                <source>label.block_display_more_categories</source>
+                <target>Näytä linkki ”Kaikki kategoriat”</target>
+            </trans-unit>
+            <trans-unit id="9S1iovi">
+                <source>label.block_display_more_contributors</source>
+                <target>Näytä linkki ”Kaikki kirjailijamme”</target>
+            </trans-unit>
+            <trans-unit id="GqUll0x">
+                <source>label.block_display_more_series</source>
+                <target>Näytä linkki ”Kaikki sarjat”</target>
+            </trans-unit>
+            <trans-unit id="EOPRqPX">
+                <source>label.block_eyebrow</source>
+                <target>Yläotsikko</target>
+            </trans-unit>
+            <trans-unit id="XvzdMRN">
+                <source>label.block_link_label</source>
+                <target>Osion linkin teksti</target>
+            </trans-unit>
+            <trans-unit id="lUsV6nU">
+                <source>label.block_link_url</source>
+                <target>Osion linkin osoite</target>
+            </trans-unit>
+            <trans-unit id="TbQrtiQ">
+                <source>label.block_link_url_help</source>
+                <target>Linkki tulee otsikkorivin loppuun. Molemmat kentät tarvitaan: toinen ilman toista ei näytä mitään.</target>
+            </trans-unit>
+            <trans-unit id="yNut8oi">
+                <source>label.block_max_books</source>
+                <target>Kirjojen määrä (tyhjä = kaikki)</target>
+            </trans-unit>
+            <trans-unit id="AvLaFXa">
+                <source>label.block_max_categories</source>
+                <target>Kategorioiden määrä (tyhjä = kaikki)</target>
+            </trans-unit>
+            <trans-unit id="0Nk6p4_">
+                <source>label.block_max_contributors</source>
+                <target>Kirjailijoiden/kuvittajien määrä (tyhjä = kaikki)</target>
+            </trans-unit>
+            <trans-unit id="TL.Ew3D">
+                <source>label.block_max_series</source>
+                <target>Sarjojen määrä (tyhjä = kaikki)</target>
+            </trans-unit>
+            <trans-unit id="ZN0TBrD">
+                <source>label.block_max_strips</source>
+                <target>Strippien määrä (tyhjä = kaikki)</target>
+            </trans-unit>
+            <trans-unit id="R1IgHIW">
+                <source>label.block_printables</source>
+                <target>Kirjat, joissa on tulostettavia asiakirjoja</target>
+            </trans-unit>
+            <trans-unit id="Gd1Ntn7">
+                <source>label.block_printables_description</source>
+                <target>Luettelee julkaistut kirjat, jotka tarjoavat tulostettavia asiakirjoja; kukin johtaa omaan osioonsa</target>
+            </trans-unit>
+            <trans-unit id="LUKicrM">
+                <source>label.block_random</source>
+                <target>Satunnainen valinta</target>
+            </trans-unit>
+            <trans-unit id="uSfEtPG">
+                <source>label.block_random_help</source>
+                <target>Kun enimmäismäärä on annettu, valitsee satunnaisesti koko luettelosta ja uusii valinnan jokaisella näyttökerralla.</target>
+            </trans-unit>
+            <trans-unit id="w8_6t_3">
+                <source>label.block_reader</source>
+                <target>Kuvitettu lukulaite</target>
+            </trans-unit>
+            <trans-unit id="Db44GbH">
+                <source>label.block_reader_auto_advance</source>
+                <target>Ääni kääntää sivut</target>
+            </trans-unit>
+            <trans-unit id="Gmwn8yZ">
+                <source>label.block_reader_auto_advance_help</source>
+                <target>Jos valinta on poistettu, ajoitusmerkkejä käytetään vain käsin selaamiseen</target>
+            </trans-unit>
+            <trans-unit id="30VcDCA">
+                <source>label.block_reader_cue_page</source>
+                <target>Sivu</target>
+            </trans-unit>
+            <trans-unit id="sdcC2.A">
+                <source>label.block_reader_cue_start</source>
+                <target>Ääniraidan sekunti</target>
+            </trans-unit>
+            <trans-unit id="7UDDPMp">
+                <source>label.block_reader_cues</source>
+                <target>Ajoitusmerkit</target>
+            </trans-unit>
+            <trans-unit id="0sdtoPO">
+                <source>label.block_reader_cues_help</source>
+                <target>Millä ääniraidan sekunnilla kukin sivu kääntyy</target>
+            </trans-unit>
+            <trans-unit id="bvfK8ka">
+                <source>label.block_reader_description</source>
+                <target>Kääntää kuvakirjan sivuja ääniraidan mukana</target>
+            </trans-unit>
+            <trans-unit id="Ik.O_zA">
+                <source>label.block_reader_id</source>
+                <target>Lukulaitteen tunniste</target>
+            </trans-unit>
+            <trans-unit id="78jgvf1">
+                <source>label.block_reader_id_help</source>
+                <target>Toimii ankkurina sivulla; vain yksi lukulaite tunnistetta kohden</target>
+            </trans-unit>
+            <trans-unit id="us3SJ0p">
+                <source>label.block_reader_media_help</source>
+                <target>Kuvakirjan sivut järjestyksessä ja sitten ääniraita</target>
+            </trans-unit>
+            <trans-unit id="MwGdaKc">
+                <source>label.block_reader_title</source>
+                <target>Ääniraidan nimi</target>
+            </trans-unit>
+            <trans-unit id="XWzsDqO">
+                <source>label.block_serie_slug</source>
+                <target>Sarjan slug</target>
+            </trans-unit>
+            <trans-unit id="LQ52FLt">
+                <source>label.block_serie_slug_help</source>
+                <target>Yksi sarja tai useita pilkuilla erotettuina – strippien määrä koskee silloin kutakin niistä.</target>
+            </trans-unit>
+            <trans-unit id="3B_b.1f">
+                <source>label.block_serie_slugs</source>
+                <target>Näytettävät sarjat (slugit pilkuilla erotettuina)</target>
+            </trans-unit>
+            <trans-unit id="IyQ939Z">
+                <source>label.block_serie_slugs_help</source>
+                <target>Tyhjä = koko luettelo. Muuten nimetyt sarjat näytetään siinä järjestyksessä, jossa ne on kirjoitettu.</target>
+            </trans-unit>
+            <trans-unit id="aVV8G4w">
+                <source>label.block_serie_strips</source>
+                <target>Sarjan stripit</target>
+            </trans-unit>
+            <trans-unit id="prMBnWg">
+                <source>label.block_serie_strips_description</source>
+                <target>Näyttää sarjakuvasarjan stripit</target>
+            </trans-unit>
+            <trans-unit id="k3lHlz1">
+                <source>label.block_series</source>
+                <target>Sarjat</target>
+            </trans-unit>
+            <trans-unit id="vb..Vuq">
+                <source>label.block_series_description</source>
+                <target>Nostaa esiin valikoiman kirjasarjoja</target>
+            </trans-unit>
+            <trans-unit id="GxCNpps">
+                <source>label.block_series_variant</source>
+                <target>Esitystapa</target>
+            </trans-unit>
+            <trans-unit id="AAnX1ww">
+                <source>label.block_series_variant_cards</source>
+                <target>Kortit (kansi ja otsikko sen alla)</target>
+            </trans-unit>
+            <trans-unit id="8ZjOfwb">
+                <source>label.block_series_variant_help</source>
+                <target>Laatat ja pikkukuvat näyttävät myös ilmestyneiden kirjojen määrän ja kielen.</target>
+            </trans-unit>
+            <trans-unit id="1pXr8c_">
+                <source>label.block_series_variant_thumbnails</source>
+                <target>Neliönmuotoiset pikkukuvat</target>
+            </trans-unit>
+            <trans-unit id="KfUKmgL">
+                <source>label.block_series_variant_tiles</source>
+                <target>Laatat (kansi täyttää kehyksen)</target>
+            </trans-unit>
+            <trans-unit id="t9d9.Qz">
+                <source>label.block_title</source>
+                <target>Otsikko</target>
+            </trans-unit>
+            <trans-unit id="_LI5GD2">
+                <source>label.block_to_be_published</source>
+                <target>Tulossa olevat kirjat</target>
+            </trans-unit>
+            <trans-unit id="fDNeD9v">
+                <source>label.block_to_be_published_description</source>
+                <target>Luettelee tulossa olevat kirjat</target>
+            </trans-unit>
+            <trans-unit id="OncQEBy">
+                <source>label.blocks</source>
+                <target>Lohkot</target>
+            </trans-unit>
+            <trans-unit id="I7CDqV3">
+                <source>label.blocks-help</source>
+                <target>Lisää sivulle sisältölohkoja</target>
+            </trans-unit>
+            <trans-unit id="5VjVcR3">
+                <source>label.book</source>
+                <target>Kirja</target>
+            </trans-unit>
+            <trans-unit id="8UAq6ua">
+                <source>label.book_contributor</source>
+                <target>Henkilö</target>
+            </trans-unit>
+            <trans-unit id="N.7q3_l">
+                <source>label.book_contributors</source>
+                <target>Muut tekijät</target>
+            </trans-unit>
+            <trans-unit id="7OjFZVA">
+                <source>label.book_contributors-help</source>
+                <target>Ketkä muut osallistuivat kirjaan – ääni, joka luki sen, kynä, joka toi sen toiselle kielelle. Yksi rivi henkilöä ja roolia kohden. Kirjailijaa ja kuvittajaa ei merkitä tähän: heillä on ylempänä omat kenttänsä, ja heidät otetaan sarjasta, kun kirjassa ei ole nimetty ketään</target>
+            </trans-unit>
+            <trans-unit id="Cva7dGG">
+                <source>label.book_cover-help</source>
+                <target>Kirjan etukansi, jonka sivu näyttää ylimpänä</target>
+            </trans-unit>
+            <trans-unit id="ZJlIbsN">
+                <source>label.book_released_discover</source>
+                <target>Tutustu kirjaan</target>
+            </trans-unit>
+            <trans-unit id="O4guNPz">
+                <source>label.book_released_intro</source>
+                <target>Pyysit ilmoitusta, kun kirja %book% ilmestyy: se on nyt saatavilla.</target>
+            </trans-unit>
+            <trans-unit id="GmpNcwY">
+                <source>label.book_released_last</source>
+                <target>Tämä on ainoa viesti, jonka saat tästä kirjasta, ja osoitteesi on juuri poistettu luettelosta.</target>
+            </trans-unit>
+            <trans-unit id="QfsBeGk">
+                <source>label.book_released_subject</source>
+                <target>Odottamasi kirja on ilmestynyt</target>
+            </trans-unit>
+            <trans-unit id="o_KHEEL">
+                <source>label.book_sample_book_hours_summary</source>
+                <target>Camille Ferrandin seuraava romaani, tekeillä.</target>
+            </trans-unit>
+            <trans-unit id="eARFLwk">
+                <source>label.book_sample_book_hours_title</source>
+                <target>Kirkkaat tunnit</target>
+            </trans-unit>
+            <trans-unit id="lVqHnfz">
+                <source>label.book_sample_book_quay_summary</source>
+                <target>Kesä, talo veden äärellä ja kolme lasta, jotka päättävät olla kertomatta aikuisille mitään.</target>
+            </trans-unit>
+            <trans-unit id="OZJrY2w">
+                <source>label.book_sample_book_quay_title</source>
+                <target>Rantalaiturin talo</target>
+            </trans-unit>
+            <trans-unit id="AkT5ebM">
+                <source>label.book_sample_book_thread_one_summary</source>
+                <target>Vanhan tavaran kauppias perii puusepänverstaan ja puolet tarinasta, jota hänelle ei ole koskaan kerrottu.</target>
+            </trans-unit>
+            <trans-unit id="OaSfxTQ">
+                <source>label.book_sample_book_thread_one_title</source>
+                <target>Punainen lanka, osa 1</target>
+            </trans-unit>
+            <trans-unit id="UXsWG9O">
+                <source>label.book_sample_book_thread_two_summary</source>
+                <target>Verstas on taas toiminnassa, mutta tilaukset tulevat ihmisiltä, jotka tietävät liiankin hyvin, mitä etsivät.</target>
+            </trans-unit>
+            <trans-unit id="FBNwI7B">
+                <source>label.book_sample_book_thread_two_title</source>
+                <target>Punainen lanka, osa 2</target>
+            </trans-unit>
+            <trans-unit id="npvrC4Q">
+                <source>label.book_sample_category_notebooks_summary</source>
+                <target>Mitä työn ohessa syntyy: muistiinpanoja, luonnoksia, kokeiluja.</target>
+            </trans-unit>
+            <trans-unit id="mnq9cHw">
+                <source>label.book_sample_category_notebooks_title</source>
+                <target>Muistikirjat</target>
+            </trans-unit>
+            <trans-unit id="SaArtop">
+                <source>label.book_sample_category_novels_summary</source>
+                <target>Pitkiä kertomuksia niille, jotka lukevat mielellään rauhassa.</target>
+            </trans-unit>
+            <trans-unit id="HLHXP1Y">
+                <source>label.book_sample_category_novels_title</source>
+                <target>Romaanit</target>
+            </trans-unit>
+            <trans-unit id="aeOZ3vV">
+                <source>label.book_sample_category_youth_summary</source>
+                <target>Tarinoita luettavaksi yksin tai kahdestaan, ensimmäisistä sivuista alkaen.</target>
+            </trans-unit>
+            <trans-unit id="n.WVegE">
+                <source>label.book_sample_category_youth_title</source>
+                <target>Lasten- ja nuortenkirjat</target>
+            </trans-unit>
+            <trans-unit id="L4zYmvJ">
+                <source>label.book_sample_language</source>
+                <target>fi</target>
+            </trans-unit>
+            <trans-unit id="9TgzrBS">
+                <source>label.book_sample_serie_strips_summary</source>
+                <target>Lyhyitä strippejä, jokaisen lopussa loppukaneetti.</target>
+            </trans-unit>
+            <trans-unit id="8TBl25o">
+                <source>label.book_sample_serie_strips_title</source>
+                <target>Pieniä ruutuja</target>
+            </trans-unit>
+            <trans-unit id="H0it.SZ">
+                <source>label.book_sample_serie_thread_summary</source>
+                <target>Kaksi osaa samasta verstaasta, jossa korjataan se, minkä muut heittävät pois.</target>
+            </trans-unit>
+            <trans-unit id="K2gvseK">
+                <source>label.book_sample_serie_thread_title</source>
+                <target>Punainen lanka</target>
+            </trans-unit>
+            <trans-unit id="daUoDco">
+                <source>label.book_sample_serie_workshop_summary</source>
+                <target>Lyhyitä kertomuksia siitä, mitä kuulee, kun tekee työtä käsillään.</target>
+            </trans-unit>
+            <trans-unit id="jGzZzdP">
+                <source>label.book_sample_serie_workshop_title</source>
+                <target>Verstaan muistikirjat</target>
+            </trans-unit>
+            <trans-unit id="8mwJdHJ">
+                <source>label.book_sample_strip_title</source>
+                <target>Strippi %number%</target>
+            </trans-unit>
+            <trans-unit id="l.w15Mh">
+                <source>label.book_search</source>
+                <target>Etsi kirjaa</target>
+            </trans-unit>
+            <trans-unit id="du_dLxG">
+                <source>label.book_social</source>
+                <target>Sosiaalinen media</target>
+            </trans-unit>
+            <trans-unit id="u9gMY6p">
+                <source>label.book_social_date_format</source>
+                <target>d.m.</target>
+            </trans-unit>
+            <trans-unit id="8.5cP6T">
+                <source>label.book_social_published</source>
+                <target>Julkaistu %date%</target>
+            </trans-unit>
+            <trans-unit id="g_ZrDBE">
+                <source>label.book_social_reserved</source>
+                <target>Varattu %date%</target>
+            </trans-unit>
+            <trans-unit id="QMoEfWk">
+                <source>label.books</source>
+                <target>Kirjat</target>
+            </trans-unit>
+            <trans-unit id="sKLYBAY">
+                <source>label.books_index</source>
+                <target>Kirjojen sivu</target>
+            </trans-unit>
+            <trans-unit id="pSpJ2NZ">
+                <source>label.books_index_blocks-help</source>
+                <target>Mitä kirjojen sivu kertoo luettelonsa yläpuolella</target>
+            </trans-unit>
+            <trans-unit id="sZVAwlI">
+                <source>label.books_more</source>
+                <target>Tutustu kaikkiin kirjoihimme</target>
+            </trans-unit>
+            <trans-unit id="eCcX0_G">
+                <source>label.breadcrumb</source>
+                <target>Murupolku</target>
+            </trans-unit>
+            <trans-unit id="MJfK172">
+                <source>label.buy</source>
+                <target>Osta</target>
+            </trans-unit>
+            <trans-unit id="cr038xh">
+                <source>label.buy-intro</source>
+                <target>Tätä kirjaa myydään alla olevissa osoitteissa.</target>
+            </trans-unit>
+            <trans-unit id="lJESZdW">
+                <source>label.buy_links-help</source>
+                <target>Kirjakaupat, joista kirjan voi ostaa, sekä sivuston oma kauppa, joka nostetaan sivulla esiin.</target>
+            </trans-unit>
+            <trans-unit id="hGAxJ_T">
+                <source>label.catalog</source>
+                <target>Kirjaluettelo</target>
+            </trans-unit>
+            <trans-unit id="7qqvm2o">
+                <source>label.categories</source>
+                <target>Kategoriat</target>
+            </trans-unit>
+            <trans-unit id="ptxe5V2">
+                <source>label.categories-help</source>
+                <target>Mistä kirja kertoo. Kirjalla voi olla useita kategorioita tai ei yhtään.</target>
+            </trans-unit>
+            <trans-unit id="s.qKVcQ">
+                <source>label.categories_all</source>
+                <target>Kaikki kategoriamme</target>
+            </trans-unit>
+            <trans-unit id="My2i5PY">
+                <source>label.categories_more</source>
+                <target>Tutustu kaikkiin kategorioihimme</target>
+            </trans-unit>
+            <trans-unit id="xS4pB3k">
+                <source>label.category</source>
+                <target>Kategoria</target>
+            </trans-unit>
+            <trans-unit id="xhVIWY9">
+                <source>label.category_books</source>
+                <target>Kirjat</target>
+            </trans-unit>
+            <trans-unit id="eRCGjDU">
+                <source>label.category_code</source>
+                <target>Luokituskoodit</target>
+            </trans-unit>
+            <trans-unit id="GmMf4lO">
+                <source>label.category_code-help</source>
+                <target>Kategorian koodit alan luokituksissa; ONIX-syöte välittää ne verkkokirjakaupoille. Jätä tyhjäksi, jos et tarvitse niitä.</target>
+            </trans-unit>
+            <trans-unit id="6ewv1y0">
+                <source>label.category_summary-help</source>
+                <target>Kategorian esittelevä lause sen sivun alussa ja hakutuloksissa.</target>
+            </trans-unit>
+            <trans-unit id="DvKtdHA">
+                <source>label.channel_apple</source>
+                <target>Apple Books</target>
+            </trans-unit>
+            <trans-unit id="1pJuIYl">
+                <source>label.channel_google</source>
+                <target>Google Play Kirjat</target>
+            </trans-unit>
+            <trans-unit id="Pjyoz6K">
+                <source>label.channel_onix</source>
+                <target>Julkinen ONIX-syöte (kirjakaupat)</target>
+            </trans-unit>
+            <trans-unit id="eUavIn2">
+                <source>label.channel_shop</source>
+                <target>Sivuston kauppa</target>
+            </trans-unit>
+            <trans-unit id="OcWTEKZ">
+                <source>label.character</source>
+                <target>Hahmo</target>
+            </trans-unit>
+            <trans-unit id="T.DlcMr">
+                <source>label.character_group</source>
+                <target>Ryhmä</target>
+            </trans-unit>
+            <trans-unit id="hufLBdF">
+                <source>label.character_slug-help</source>
+                <target>Tämä näkyy stripeissä ja osoitteissa: sen nimeäminen uudelleen siirtää kaikki linkit, joissa hahmo mainitaan.</target>
+            </trans-unit>
+            <trans-unit id="J2ePCOx">
+                <source>label.characters</source>
+                <target>Hahmot</target>
+            </trans-unit>
+            <trans-unit id="qkNRraw">
+                <source>label.characters-help</source>
+                <target>Yksi kuva hahmoa kohden, nimettynä sen esittämän hahmon mukaan: hakumerkissä näkyvät silloin nämä kasvot pelkän nimen sijaan.</target>
+            </trans-unit>
+            <trans-unit id="Hoz1eZl">
+                <source>label.characters_section</source>
+                <target>Keitä he ovat?</target>
+            </trans-unit>
+            <trans-unit id="HRhFPBo">
+                <source>label.coloring</source>
+                <target>Piirros (PNG)</target>
+            </trans-unit>
+            <trans-unit id="LbArub9">
+                <source>label.coloring_crayons</source>
+                <target>Värikynät</target>
+            </trans-unit>
+            <trans-unit id="oIfQzXw">
+                <source>label.coloring_no_kind</source>
+                <target>Ei tasoa</target>
+            </trans-unit>
+            <trans-unit id="G15OnOu">
+                <source>label.coloring_out_now</source>
+                <target>Näkyvissä</target>
+            </trans-unit>
+            <trans-unit id="IafW00u">
+                <source>label.coloring_out_on</source>
+                <target>Ilmestyy %date%</target>
+            </trans-unit>
+            <trans-unit id="bTwRHdo">
+                <source>label.coloring_published_on-help</source>
+                <target>Tyhjä: näkyvissä heti tallennuksesta alkaen. Päivämäärä: piirros ilmestyy sinä päivänä automaattisesti.</target>
+            </trans-unit>
+            <trans-unit id="ZbWw4qC">
+                <source>label.coloring_source</source>
+                <target>Värillinen kuvitus</target>
+            </trans-unit>
+            <trans-unit id="ZS5yTJO">
+                <source>label.coloring_source-help</source>
+                <target>Kuvitus, josta piirros on tehty: sen väreistä saadaan värikynät, eikä sitä sen jälkeen säilytetä. Kun lähetät sen uudelleen, värikynät lasketaan uudelleen.</target>
+            </trans-unit>
+            <trans-unit id="lB9667S">
+                <source>label.colorings</source>
+                <target>Väritettäväksi näytöllä</target>
+            </trans-unit>
+            <trans-unit id="sD3Jww1">
+                <source>label.colorings-help</source>
+                <target>PNG-piirroksia, mustat viivat valkoisella pohjalla, jotka lapsi värittää sovelluksessa koskettamalla.</target>
+            </trans-unit>
+            <trans-unit id="Z5EF8Ps">
+                <source>label.colorings_preview</source>
+                <target>Väritettävät piirrokset: %title%</target>
+            </trans-unit>
+            <trans-unit id="SPyzAHG">
+                <source>label.colorings_preview-help</source>
+                <target>Sellaisina kuin sovellus ne näyttää, mukaan lukien ne, jotka odottavat julkaisupäiväänsä.</target>
+            </trans-unit>
+            <trans-unit id="2uyvh3r">
+                <source>label.colorings_preview_none</source>
+                <target>Tässä kirjassa ei ole yhtään näytöllä väritettävää piirrosta.</target>
+            </trans-unit>
+            <trans-unit id="fBgQMYT">
+                <source>label.contributor</source>
+                <target>Kirjailija/kuvittaja</target>
+            </trans-unit>
+            <trans-unit id="sQ8j0Zw">
+                <source>label.contributor_books</source>
+                <target>Hänen kirjansa</target>
+            </trans-unit>
+            <trans-unit id="iEFxilh">
+                <source>label.contributor_buy</source>
+                <target>Osta</target>
+            </trans-unit>
+            <trans-unit id="nSTkSch">
+                <source>label.contributor_link_url-help</source>
+                <target>Tämän henkilön sivun osoite alustalla, liitettynä sellaisena kuin se on annettu – hänen tekijäsivunsa, ei yksittäisen kirjan sivu.</target>
+            </trans-unit>
+            <trans-unit id="CkEdMQp">
+                <source>label.contributor_links-help</source>
+                <target>Alustat, joilta hänen kirjojaan löytää, sekä sivuston oma kauppa, joka nostetaan sivulla esiin.</target>
+            </trans-unit>
+            <trans-unit id="NpZVHh8">
+                <source>label.contributor_series</source>
+                <target>Hänen sarjansa</target>
+            </trans-unit>
+            <trans-unit id="fHT3Bmp">
+                <source>label.contributor_summary-help</source>
+                <target>Kuka tämä henkilö on, muutamalla lauseella: tämä teksti aloittaa hänen sivunsa ja toimii kuvauksena sosiaalisessa mediassa.</target>
+            </trans-unit>
+            <trans-unit id="C5TwOKs">
+                <source>label.contributors</source>
+                <target>Kirjailijat/kuvittajat</target>
+            </trans-unit>
+            <trans-unit id="qv.kxFP">
+                <source>label.contributors_all</source>
+                <target>Kaikki kirjailijamme ja kuvittajamme</target>
+            </trans-unit>
+            <trans-unit id="s7LRnf0">
+                <source>label.contributors_more</source>
+                <target>Tutustu kaikkiin kirjailijoihimme</target>
+            </trans-unit>
+            <trans-unit id="eyjXZ2b">
+                <source>label.copy_suffix</source>
+                <target>kopio</target>
+            </trans-unit>
+            <trans-unit id="iFh7z4x">
+                <source>label.cover</source>
+                <target>Kansikuva</target>
+            </trans-unit>
+            <trans-unit id="J918vOD">
+                <source>label.cover-help</source>
+                <target>Sarjan kansikuva</target>
+            </trans-unit>
+            <trans-unit id="emPIlPf">
+                <source>label.creation</source>
+                <target>Luotu</target>
+            </trans-unit>
+            <trans-unit id="65YupRM">
+                <source>label.crowdfunding</source>
+                <target>Joukkorahoitus</target>
+            </trans-unit>
+            <trans-unit id="fC9uyAS">
+                <source>label.crowdfunding_end_date</source>
+                <target>Joukkorahoituksen päättymispäivä</target>
+            </trans-unit>
+            <trans-unit id="x5e1r02">
+                <source>label.crowdfunding_ended</source>
+                <target>Kampanja päättynyt</target>
+            </trans-unit>
+            <trans-unit id="vFl.DpO">
+                <source>label.crowdfunding_support</source>
+                <target>Tue kirjaa</target>
+            </trans-unit>
+            <trans-unit id="QDj0v.K">
+                <source>label.cues-help</source>
+                <target>WebVTT-tiedosto (.vtt): milloin kukin sivu alkaa äänitteessä; kunkin ajoitusmerkin tunniste on sivun numero. Sen avulla kuuntelusivu kääntää sivuja äänen tahdissa.</target>
+            </trans-unit>
+            <trans-unit id="aIZFxNx">
+                <source>label.data</source>
+                <target>Sivuston omat tiedot</target>
+            </trans-unit>
+            <trans-unit id="TdQ3Sze">
+                <source>label.edition</source>
+                <target>Muoto</target>
+            </trans-unit>
+            <trans-unit id="gFCcRcr">
+                <source>label.edition_apple_delivered_at</source>
+                <target>Toimitettu Apple Booksiin</target>
+            </trans-unit>
+            <trans-unit id="fkuJAKg">
+                <source>label.edition_apple_vendor_id</source>
+                <target>Apple Books -tunniste</target>
+            </trans-unit>
+            <trans-unit id="Q0IAhm2">
+                <source>label.edition_apple_vendor_id-help</source>
+                <target>Täyttyy Apple Books -toimituksessa; kirjoita se itse vain kirjalle, joka on luotu Applen sivustolla ja jonka Apple Books -linkki puuttuu</target>
+            </trans-unit>
+            <trans-unit id="fC_vJAg">
+                <source>label.edition_audio</source>
+                <target>Ääni</target>
+            </trans-unit>
+            <trans-unit id="m_M6n_4">
+                <source>label.edition_channels</source>
+                <target>Jakelu</target>
+            </trans-unit>
+            <trans-unit id="vIcKNIZ">
+                <source>label.edition_channels-help</source>
+                <target>Minne tämä painos lähetetään. Tiedostot säilytetään julkisen pääsyn ulkopuolella ja kopioidaan jokaiseen valittuun kanavaan.</target>
+            </trans-unit>
+            <trans-unit id="bCtPwn9">
+                <source>label.edition_currency</source>
+                <target>Valuutta</target>
+            </trans-unit>
+            <trans-unit id="RSLhjze">
+                <source>label.edition_digital</source>
+                <target>Digitaalinen</target>
+            </trans-unit>
+            <trans-unit id="Kfl8WNl">
+                <source>label.edition_file_audio</source>
+                <target>Äänitiedosto (MP3)</target>
+            </trans-unit>
+            <trans-unit id="Pi3nbdx">
+                <source>label.edition_file_booklet</source>
+                <target>PDF-vihko</target>
+            </trans-unit>
+            <trans-unit id="jECCFRS">
+                <source>label.edition_file_cover_back</source>
+                <target>Takakansi (JPEG)</target>
+            </trans-unit>
+            <trans-unit id="Ge_gKv4">
+                <source>label.edition_file_cover_front</source>
+                <target>Etukansi (JPEG)</target>
+            </trans-unit>
+            <trans-unit id="1zVyB1K">
+                <source>label.edition_file_cover_front-help</source>
+                <target>Sellaisena kuin se on suunniteltu, lyhyt sivu vähintään 1024 pikseliä, Apple Booksiin toimitettavalle EPUB-tiedostolle 1400: kirjakaupat ja kauppa saavat sen ja muuttavat sen koon itse</target>
+            </trans-unit>
+            <trans-unit id="5sApxF0">
+                <source>label.edition_file_earlier_version</source>
+                <target>%title% alkuperäinen versio</target>
+            </trans-unit>
+            <trans-unit id="xpZYJz1">
+                <source>label.edition_file_epub</source>
+                <target>EPUB-tiedosto</target>
+            </trans-unit>
+            <trans-unit id="_nDuLPZ">
+                <source>label.edition_file_epub_read_aloud</source>
+                <target>Ääneen luettu EPUB-tiedosto</target>
+            </trans-unit>
+            <trans-unit id="d6syFiI">
+                <source>label.edition_file_epub_sample</source>
+                <target>EPUB-näyte</target>
+            </trans-unit>
+            <trans-unit id="rYPH10H">
+                <source>label.edition_file_epub_sample-help</source>
+                <target>Ääneen luetun EPUB-tiedoston ensimmäiset sivut äänineen: Apple Books ei hyväksy tällaista kirjaa ilman näytettä. Ei koskaan myynnissä</target>
+            </trans-unit>
+            <trans-unit id="61LczxL">
+                <source>label.edition_file_pdf</source>
+                <target>PDF-tiedosto</target>
+            </trans-unit>
+            <trans-unit id="m8NP.UV">
+                <source>label.edition_file_price</source>
+                <target>Hinta kaupassa</target>
+            </trans-unit>
+            <trans-unit id="9gyzQZp">
+                <source>label.edition_file_price-help</source>
+                <target>Tämän tiedoston verollinen hinta sivuston kaupassa, ilmaiselle tiedostolle 0; otetaan huomioon, kun tiedosto on lisätty. ONIX-syöte ilmoittaa painoksen hinnan.</target>
+            </trans-unit>
+            <trans-unit id="jcIPZDZ">
+                <source>label.edition_file_read_aloud</source>
+                <target>Ääneen luettu</target>
+            </trans-unit>
+            <trans-unit id="PYHsetH">
+                <source>label.edition_file_read_aloud-help</source>
+                <target>EPUB lukee sivunsa ääneen samalla, kun teksti näkyy. Ostajalle kerrotaan siitä kaupassa.</target>
+            </trans-unit>
+            <trans-unit id="8EpoZoD">
+                <source>label.edition_file_read_aloud_description</source>
+                <target>Ääneen luettu EPUB: teksti näkyy ja ääni lukee sen sivu sivulta. Ääneen lukemisen voi poistaa käytöstä lukulaitteen asetuksista.</target>
+            </trans-unit>
+            <trans-unit id="JsXZydc">
+                <source>label.edition_format-help</source>
+                <target>Millaisena tämä julkaisumuoto ilmestyy: 15 x 21 cm, PDF, MP3…</target>
+            </trans-unit>
+            <trans-unit id="l9nCA.O">
+                <source>label.edition_kind</source>
+                <target>Muoto</target>
+            </trans-unit>
+            <trans-unit id="N1XBJc6">
+                <source>label.edition_links-help</source>
+                <target>Alustat, jotka myyvät tai jakelevat tätä julkaisumuotoa – yksi rivi alustaa kohden. Painetulle kirjalle tämä on sen kaupan osoite, josta sen voi tilata</target>
+            </trans-unit>
+            <trans-unit id="ouaKwGN">
+                <source>label.edition_medias-help</source>
+                <target>Vain tämän julkaisumuodon tiedostot – sen sivut, äänite ja kansi</target>
+            </trans-unit>
+            <trans-unit id="OWlt0ni">
+                <source>label.edition_out_of_print</source>
+                <target>Loppuunmyyty</target>
+            </trans-unit>
+            <trans-unit id="CgtmpOn">
+                <source>label.edition_out_of_print-help</source>
+                <target>Painosta ei enää myydä: kauppa poistaa sen myynnistä, ONIX-syöte ilmoittaa sen loppuunmyydyksi, kirjakaupat säilyttävät sen tiedot tarjoamatta sitä ostettavaksi ja Apple Books poistaa sen myynnistä.</target>
+            </trans-unit>
+            <trans-unit id="7FRsJeY">
+                <source>label.edition_pages-help</source>
+                <target>Tämän version sivumäärä</target>
+            </trans-unit>
+            <trans-unit id="cC9wtp5">
+                <source>label.edition_paper</source>
+                <target>Painettu</target>
+            </trans-unit>
+            <trans-unit id="F3toTwm">
+                <source>label.edition_price</source>
+                <target>Hinta</target>
+            </trans-unit>
+            <trans-unit id="cnPlkIL">
+                <source>label.edition_price-help</source>
+                <target>Julkinen verollinen hinta, jonka ONIX-syöte ilmoittaa verkkokirjakaupoille. Ilmaiselle kirjalle 0. Tyhjänä painos ilmoitetaan ilman hintaa.</target>
+            </trans-unit>
+            <trans-unit id="NbK0Mua">
+                <source>label.editions</source>
+                <target>Julkaisumuodot</target>
+            </trans-unit>
+            <trans-unit id="dA4zsHN">
+                <source>label.editions-help</source>
+                <target>Jokainen muoto, jossa kirja ilmestyy – ääni, digitaalinen, painettu – avattuna tässä ISBN-tunnuksineen, päivineen, tiedostoineen ja alustoineen. Uudelleen kirjoitettu, tarkistettu tai uudelleen kuvitettu teksti ei ole julkaisumuoto: se on erillinen kirja, joka liitetään tähän kentällä ”Korvattu kirjalla”. Julkaisumuodon poistaminen poistaa myös sen tiedostot</target>
+            </trans-unit>
+            <trans-unit id="J2sBc_e">
+                <source>label.export</source>
+                <target>Vie</target>
+            </trans-unit>
+            <trans-unit id="qn48T.y">
+                <source>label.export_csv</source>
+                <target>CSV</target>
+            </trans-unit>
+            <trans-unit id="eofHajn">
+                <source>label.export_json</source>
+                <target>JSON</target>
+            </trans-unit>
+            <trans-unit id="D3JAAvE">
+                <source>label.export_selection</source>
+                <target>Vie valitut</target>
+            </trans-unit>
+            <trans-unit id="u_a7b8K">
+                <source>label.export_sql</source>
+                <target>SQL</target>
+            </trans-unit>
+            <trans-unit id="FY6ur3b">
+                <source>label.feed_books</source>
+                <target>Uudet kirjat</target>
+            </trans-unit>
+            <trans-unit id="3fSWto9">
+                <source>label.feed_strips</source>
+                <target>Uusimmat stripit</target>
+            </trans-unit>
+            <trans-unit id="LHpZe.c">
+                <source>label.fieldset_this_language</source>
+                <target>Tällä kielellä (%language%)</target>
+            </trans-unit>
+            <trans-unit id="p8XUdUk">
+                <source>label.fieldset_this_language_help</source>
+                <target>Nämä tekstit koskevat vain tätä kieltä. Muut kentät – numero, slug, ISBN, päivämäärät, myyntilinkit – ovat kaikkialla samat, ja niitä muokataan alkuperäiskielen näytössä.</target>
+            </trans-unit>
+            <trans-unit id="Na2sWb9">
+                <source>label.flipbook</source>
+                <target>Selailuvideo</target>
+            </trans-unit>
+            <trans-unit id="tqRCFmw">
+                <source>label.flipbook-help</source>
+                <target>Video, jossa kirjan sivuja käännetään. MP4-tiedosto. Kuvakirjan selailuvideo kuuluu painokseen, jossa se julkaistiin, ja lisätään siihen.</target>
+            </trans-unit>
+            <trans-unit id="3W1V4Dv">
+                <source>label.flyer</source>
+                <target>Esite</target>
+            </trans-unit>
+            <trans-unit id="LGIQaI0">
+                <source>label.flyer-help</source>
+                <target>Sarjan esite PDF-muodossa, ladattavissa sen sivun alareunasta (nimetään automaattisesti muotoon flyer-{slug}.pdf)</target>
+            </trans-unit>
+            <trans-unit id="T_NhlJ6">
+                <source>label.flyer_download</source>
+                <target>Lataa esite</target>
+            </trans-unit>
+            <trans-unit id="9MH_2LN">
+                <source>label.flyer_intro</source>
+                <target>Koko sarja yhdellä silmäyksellä, tulostettavaksi tai jaettavaksi.</target>
+            </trans-unit>
+            <trans-unit id="gv8hrJY">
+                <source>label.format</source>
+                <target>Esitystapa</target>
+            </trans-unit>
+            <trans-unit id="bNuzkC8">
+                <source>label.gallery_showcase_book_books</source>
+                <target>Kirjat (lohko)</target>
+            </trans-unit>
+            <trans-unit id="E2G1hsf">
+                <source>label.gallery_showcase_book_books_description</source>
+                <target>Luettelo viimeksi julkaistuista kirjoista</target>
+            </trans-unit>
+            <trans-unit id="ZQmWP93">
+                <source>label.gallery_showcase_book_categories</source>
+                <target>Kategoriat (lohko)</target>
+            </trans-unit>
+            <trans-unit id="m1A0orl">
+                <source>label.gallery_showcase_book_categories_description</source>
+                <target>Luettelo kirjaluettelon kategorioista</target>
+            </trans-unit>
+            <trans-unit id="6WoIf1t">
+                <source>label.gallery_showcase_book_serie_strips</source>
+                <target>Sarjan stripit (lohko)</target>
+            </trans-unit>
+            <trans-unit id="kTjDJpb">
+                <source>label.gallery_showcase_book_serie_strips_description</source>
+                <target>Luettelo sarjan julkaistuista stripeistä</target>
+            </trans-unit>
+            <trans-unit id="dt0pFIs">
+                <source>label.gallery_showcase_book_series</source>
+                <target>Sarjat (lohko)</target>
+            </trans-unit>
+            <trans-unit id="dGn5mKO">
+                <source>label.gallery_showcase_book_series_description</source>
+                <target>Luettelo sarjakuva- tai kirjasarjoista</target>
+            </trans-unit>
+            <trans-unit id="IwPUWI9">
+                <source>label.gallery_showcase_book_to_be_published</source>
+                <target>Tulossa olevat kirjat (lohko)</target>
+            </trans-unit>
+            <trans-unit id="4VaL1RS">
+                <source>label.gallery_showcase_book_to_be_published_description</source>
+                <target>Luettelo kirjoista, joiden julkaisu on kesken</target>
+            </trans-unit>
+            <trans-unit id="jwfpzUj">
+                <source>label.get_free</source>
+                <target>Hanki ilmaiseksi</target>
+            </trans-unit>
+            <trans-unit id="kX5XMTj">
+                <source>label.get_free-intro</source>
+                <target>Tämän kirjan digitaalisen version saa ilmaiseksi alla olevista osoitteista.</target>
+            </trans-unit>
+            <trans-unit id="A0pNxaG">
+                <source>label.guided_project_book_apple_delivery</source>
+                <target>Toimita e-kirjat Apple Booksiin</target>
+            </trans-unit>
+            <trans-unit id="oPngwpd">
+                <source>label.guided_project_book_category_creation</source>
+                <target>Luo kategoria</target>
+            </trans-unit>
+            <trans-unit id="aTTwAAP">
+                <source>label.guided_project_book_character_creation</source>
+                <target>Lisää sarjaan hahmoja</target>
+            </trans-unit>
+            <trans-unit id="8CSwMvy">
+                <source>label.guided_project_book_colorings</source>
+                <target>Tarjoa näytöllä väritettäviä kuvia</target>
+            </trans-unit>
+            <trans-unit id="xHGOxRr">
+                <source>label.guided_project_book_composition</source>
+                <target>Täydennä kirjan sivua</target>
+            </trans-unit>
+            <trans-unit id="ys9Iyq_">
+                <source>label.guided_project_book_contributor_creation</source>
+                <target>Lisää kirjailija tai kuvittaja</target>
+            </trans-unit>
+            <trans-unit id="MTgV_FZ">
+                <source>label.guided_project_book_creation</source>
+                <target>Julkaise kirja</target>
+            </trans-unit>
+            <trans-unit id="2Cx7Ddy">
+                <source>label.guided_project_book_duplication</source>
+                <target>Kopioi kirja uudelleen kirjoittamisen sijaan</target>
+            </trans-unit>
+            <trans-unit id="_2ZkC5e">
+                <source>label.guided_project_book_edition_sale</source>
+                <target>Myy painosta tiedostoina</target>
+            </trans-unit>
+            <trans-unit id="JPFRtvT">
+                <source>label.guided_project_book_edition_withdrawal</source>
+                <target>Poista painos myynnistä</target>
+            </trans-unit>
+            <trans-unit id="TUyJ6vi">
+                <source>label.guided_project_book_export</source>
+                <target>Vie kirjaluettelo tiedostoon</target>
+            </trans-unit>
+            <trans-unit id="oyXCY_1">
+                <source>label.guided_project_book_hidden</source>
+                <target>Poista kirja sivustolta</target>
+            </trans-unit>
+            <trans-unit id="pn5Sg_O">
+                <source>label.guided_project_book_index</source>
+                <target>Määritä kirjojen sivu</target>
+            </trans-unit>
+            <trans-unit id="lwr0zp0">
+                <source>label.guided_project_book_listen</source>
+                <target>Tarjoa kirja kuunneltavaksi</target>
+            </trans-unit>
+            <trans-unit id="TJaUAmd">
+                <source>label.guided_project_book_media_move</source>
+                <target>Siirrä tiedosto luettelosta toiseen</target>
+            </trans-unit>
+            <trans-unit id="pid02Cs">
+                <source>label.guided_project_book_onix_feed</source>
+                <target>Avaa kirjaluettelo kirjakaupoille (ONIX)</target>
+            </trans-unit>
+            <trans-unit id="pT1QbYD">
+                <source>label.guided_project_book_printables</source>
+                <target>Tarjoa tulostettavia asiakirjoja</target>
+            </trans-unit>
+            <trans-unit id="j9o3bim">
+                <source>label.guided_project_book_reader</source>
+                <target>Ota sivu sivulta etenevä lukulaite käyttöön</target>
+            </trans-unit>
+            <trans-unit id="fp0G5g8">
+                <source>label.guided_project_book_serie_creation</source>
+                <target>Luo sarja</target>
+            </trans-unit>
+            <trans-unit id="i17PpOE">
+                <source>label.guided_project_book_sorting</source>
+                <target>Määritä luetteloiden järjestys</target>
+            </trans-unit>
+            <trans-unit id="9Q84XCP">
+                <source>label.guided_project_book_strip_creation</source>
+                <target>Julkaise strippi</target>
+            </trans-unit>
+            <trans-unit id="qwcFsNd">
+                <source>label.guided_project_book_translation</source>
+                <target>Käännä kirja</target>
+            </trans-unit>
+            <trans-unit id="dMs_Dy.">
+                <source>label.guided_project_book_trash</source>
+                <target>Siirrä kirja roskakoriin</target>
+            </trans-unit>
+            <trans-unit id="a0rsniN">
+                <source>label.guided_project_book_version_publication</source>
+                <target>Julkaise uusi versio</target>
+            </trans-unit>
+            <trans-unit id="B1nyFL3">
+                <source>label.guided_project_book_video</source>
+                <target>Lisää kirjaan video</target>
+            </trans-unit>
+            <trans-unit id="YYyofAp">
+                <source>label.guided_step_book_apple_delivery_account</source>
+                <target>Palveluntarjoaja ja tili</target>
+            </trans-unit>
+            <trans-unit id="OoYAjhu">
+                <source>label.guided_step_book_apple_delivery_done</source>
+                <target>Toimitus on käytössä</target>
+            </trans-unit>
+            <trans-unit id="2Qk6ksm">
+                <source>label.guided_step_book_apple_delivery_edit</source>
+                <target>Muokkaa asetusta</target>
+            </trans-unit>
+            <trans-unit id="yrcDu3g">
+                <source>label.guided_step_book_apple_delivery_editions</source>
+                <target>Toimitettavat painokset</target>
+            </trans-unit>
+            <trans-unit id="EYQUYwz">
+                <source>label.guided_step_book_apple_delivery_open</source>
+                <target>Apple Booksin asetukset</target>
+            </trans-unit>
+            <trans-unit id="yQf.53Q">
+                <source>label.guided_step_book_apple_delivery_transporter</source>
+                <target>Transporterin polku</target>
+            </trans-unit>
+            <trans-unit id="CsL_Bx8">
+                <source>label.guided_step_book_category_creation_code</source>
+                <target>Luokituskoodit</target>
+            </trans-unit>
+            <trans-unit id="brfTO8G">
+                <source>label.guided_step_book_category_creation_done</source>
+                <target>Valmista</target>
+            </trans-unit>
+            <trans-unit id="JHMjd6m">
+                <source>label.guided_step_book_category_creation_new</source>
+                <target>Luo</target>
+            </trans-unit>
+            <trans-unit id="magZAfd">
+                <source>label.guided_step_book_category_creation_open</source>
+                <target>Avaa kategoriat</target>
+            </trans-unit>
+            <trans-unit id="0q5di8m">
+                <source>label.guided_step_book_category_creation_save</source>
+                <target>Tallenna</target>
+            </trans-unit>
+            <trans-unit id="kNKbB.o">
+                <source>label.guided_step_book_category_creation_summary</source>
+                <target>Esittely</target>
+            </trans-unit>
+            <trans-unit id="XfYYiRM">
+                <source>label.guided_step_book_category_creation_title</source>
+                <target>Nimi</target>
+            </trans-unit>
+            <trans-unit id="98hgU5A">
+                <source>label.guided_step_book_character_creation_done</source>
+                <target>Sarjassa on nyt hahmoja</target>
+            </trans-unit>
+            <trans-unit id="jRhfcsm">
+                <source>label.guided_step_book_character_creation_group</source>
+                <target>Sijoita se tarvittaessa ryhmään</target>
+            </trans-unit>
+            <trans-unit id="T3y7829">
+                <source>label.guided_step_book_character_creation_name</source>
+                <target>Anna sille nimi</target>
+            </trans-unit>
+            <trans-unit id="16jqOCM">
+                <source>label.guided_step_book_character_creation_new</source>
+                <target>Luo hahmo</target>
+            </trans-unit>
+            <trans-unit id="FaVl9Mo">
+                <source>label.guided_step_book_character_creation_open</source>
+                <target>Avaa hahmot</target>
+            </trans-unit>
+            <trans-unit id="EHfTCTO">
+                <source>label.guided_step_book_character_creation_portrait</source>
+                <target>Anna sille kasvot</target>
+            </trans-unit>
+            <trans-unit id="Ie2Pt6y">
+                <source>label.guided_step_book_character_creation_presentation</source>
+                <target>Esittele se</target>
+            </trans-unit>
+            <trans-unit id="D7KTHA7">
+                <source>label.guided_step_book_character_creation_save</source>
+                <target>Tallenna</target>
+            </trans-unit>
+            <trans-unit id="LmEfPv4">
+                <source>label.guided_step_book_character_creation_serie</source>
+                <target>Liitä se sarjaansa</target>
+            </trans-unit>
+            <trans-unit id="rJJeM9m">
+                <source>label.guided_step_book_character_creation_slug</source>
+                <target>Tarkista sen osoite</target>
+            </trans-unit>
+            <trans-unit id="a3gAtCW">
+                <source>label.guided_step_book_colorings_list</source>
+                <target>Lisää piirroksesi</target>
+            </trans-unit>
+            <trans-unit id="Yx5Zlct">
+                <source>label.guided_step_book_colorings_preview</source>
+                <target>Tarkista ne ennen julkaisua</target>
+            </trans-unit>
+            <trans-unit id="8EtrFFM">
+                <source>label.guided_step_book_composition_add</source>
+                <target>Lisää lohko</target>
+            </trans-unit>
+            <trans-unit id="EAWPGoE">
+                <source>label.guided_step_book_composition_done</source>
+                <target>Sivu on koostettu</target>
+            </trans-unit>
+            <trans-unit id="LCHRmAw">
+                <source>label.guided_step_book_composition_edit</source>
+                <target>Muokkaa kirjaa</target>
+            </trans-unit>
+            <trans-unit id="s0X0VjJ">
+                <source>label.guided_step_book_composition_heading</source>
+                <target>Kirjoita johdanto lohkoon</target>
+            </trans-unit>
+            <trans-unit id="XUDzoXg">
+                <source>label.guided_step_book_composition_listing</source>
+                <target>Valitse kirjaluettelon listaus</target>
+            </trans-unit>
+            <trans-unit id="hiz8WZC">
+                <source>label.guided_step_book_composition_open</source>
+                <target>Avaa kirjat</target>
+            </trans-unit>
+            <trans-unit id="PDm39I8">
+                <source>label.guided_step_book_composition_save</source>
+                <target>Tallenna kirja</target>
+            </trans-unit>
+            <trans-unit id="llAwvx2">
+                <source>label.guided_step_book_composition_tab</source>
+                <target>Avaa Lohkot-välilehti</target>
+            </trans-unit>
+            <trans-unit id="ezePHfM">
+                <source>label.guided_step_book_contributor_creation_done</source>
+                <target>Henkilö on luettelossa</target>
+            </trans-unit>
+            <trans-unit id="T7ttjxD">
+                <source>label.guided_step_book_contributor_creation_links</source>
+                <target>Mistä hänen teoksiaan voi ostaa</target>
+            </trans-unit>
+            <trans-unit id="W2.gBd2">
+                <source>label.guided_step_book_contributor_creation_name</source>
+                <target>Kirjoita hänen nimensä</target>
+            </trans-unit>
+            <trans-unit id="dK1LnYl">
+                <source>label.guided_step_book_contributor_creation_new</source>
+                <target>Napsauta ”Lisää”</target>
+            </trans-unit>
+            <trans-unit id="Nj3zdsg">
+                <source>label.guided_step_book_contributor_creation_open</source>
+                <target>Avaa ”Kirjailijat/kuvittajat”</target>
+            </trans-unit>
+            <trans-unit id="L9u2_8t">
+                <source>label.guided_step_book_contributor_creation_portrait</source>
+                <target>Lisää hänen muotokuvansa</target>
+            </trans-unit>
+            <trans-unit id="y0guhNO">
+                <source>label.guided_step_book_contributor_creation_save</source>
+                <target>Tallenna</target>
+            </trans-unit>
+            <trans-unit id="GcLYalj">
+                <source>label.guided_step_book_contributor_creation_summary</source>
+                <target>Kirjoita hänen elämäkertansa</target>
+            </trans-unit>
+            <trans-unit id="Fs4JtHA">
+                <source>label.guided_step_book_contributor_creation_website</source>
+                <target>Ilmoita hänen verkkosivustonsa</target>
+            </trans-unit>
+            <trans-unit id="kBrZaFD">
+                <source>label.guided_step_book_creation_author</source>
+                <target>Mainitse sen tekijä</target>
+            </trans-unit>
+            <trans-unit id="_VVsFwO">
+                <source>label.guided_step_book_creation_categories</source>
+                <target>Kategoriat</target>
+            </trans-unit>
+            <trans-unit id="r3JBrmu">
+                <source>label.guided_step_book_creation_contributors</source>
+                <target>Merkitse muut tekijät</target>
+            </trans-unit>
+            <trans-unit id="AHQWS0V">
+                <source>label.guided_step_book_creation_done</source>
+                <target>Kirja on julkaistu</target>
+            </trans-unit>
+            <trans-unit id="GgaitM0">
+                <source>label.guided_step_book_creation_edition_channels</source>
+                <target>Valitse sen kanavat</target>
+            </trans-unit>
+            <trans-unit id="PwRtO8d">
+                <source>label.guided_step_book_creation_editions</source>
+                <target>Lisää sen painokset</target>
+            </trans-unit>
+            <trans-unit id="kHcVJom">
+                <source>label.guided_step_book_creation_editions_add</source>
+                <target>Lisää painos</target>
+            </trans-unit>
+            <trans-unit id="bCq2l8L">
+                <source>label.guided_step_book_creation_new</source>
+                <target>Luo kirja</target>
+            </trans-unit>
+            <trans-unit id="Wmxx5wx">
+                <source>label.guided_step_book_creation_open</source>
+                <target>Avaa kirjat</target>
+            </trans-unit>
+            <trans-unit id="HeNzTmi">
+                <source>label.guided_step_book_creation_page_tab</source>
+                <target>Avaa ”Sivu”-välilehti</target>
+            </trans-unit>
+            <trans-unit id="WRbMRY9">
+                <source>label.guided_step_book_creation_published</source>
+                <target>Anna ilmestymispäivä</target>
+            </trans-unit>
+            <trans-unit id="St9PERz">
+                <source>label.guided_step_book_creation_report</source>
+                <target>Avaa tai sulje ongelmailmoitukset</target>
+            </trans-unit>
+            <trans-unit id="X0hP6co">
+                <source>label.guided_step_book_creation_save</source>
+                <target>Tallenna kirja</target>
+            </trans-unit>
+            <trans-unit id="Q6u5St9">
+                <source>label.guided_step_book_creation_serie</source>
+                <target>Liitä sarjaan</target>
+            </trans-unit>
+            <trans-unit id="r8dIS66">
+                <source>label.guided_step_book_creation_title</source>
+                <target>Anna otsikko</target>
+            </trans-unit>
+            <trans-unit id="uaCOur8">
+                <source>label.guided_step_book_duplication_done</source>
+                <target>Kopio on itsenäinen kirja</target>
+            </trans-unit>
+            <trans-unit id="iEuaVgv">
+                <source>label.guided_step_book_duplication_duplicate</source>
+                <target>Napsauta ”Monista”</target>
+            </trans-unit>
+            <trans-unit id="MZ4szrN">
+                <source>label.guided_step_book_duplication_open</source>
+                <target>Avaa ”Kirjat”</target>
+            </trans-unit>
+            <trans-unit id="u2VTaV1">
+                <source>label.guided_step_book_duplication_save</source>
+                <target>Tallenna</target>
+            </trans-unit>
+            <trans-unit id="t8L9Ndy">
+                <source>label.guided_step_book_duplication_title</source>
+                <target>Nimeä kopio uudelleen</target>
+            </trans-unit>
+            <trans-unit id="8ksUY7n">
+                <source>label.guided_step_book_edition_sale_channels</source>
+                <target>Valitse sen kanavat</target>
+            </trans-unit>
+            <trans-unit id="nyyUER3">
+                <source>label.guided_step_book_edition_sale_covers</source>
+                <target>Lisää sen kannet</target>
+            </trans-unit>
+            <trans-unit id="WecJhTI">
+                <source>label.guided_step_book_edition_sale_done</source>
+                <target>Painos on myynnissä</target>
+            </trans-unit>
+            <trans-unit id="1iQb8Z2">
+                <source>label.guided_step_book_edition_sale_edit</source>
+                <target>Muokkaa kirjaa</target>
+            </trans-unit>
+            <trans-unit id="XhoSfGm">
+                <source>label.guided_step_book_edition_sale_files</source>
+                <target>Lisää sen tiedostot ja niiden hinnat</target>
+            </trans-unit>
+            <trans-unit id="4Pewzfi">
+                <source>label.guided_step_book_edition_sale_open</source>
+                <target>Avaa ”Kirjat”</target>
+            </trans-unit>
+            <trans-unit id="lXoSolY">
+                <source>label.guided_step_book_edition_sale_save</source>
+                <target>Tallenna kirja</target>
+            </trans-unit>
+            <trans-unit id="DYcLftq">
+                <source>label.guided_step_book_edition_sale_tab</source>
+                <target>Avaa ”Sivu”-välilehti</target>
+            </trans-unit>
+            <trans-unit id="tghcDPW">
+                <source>label.guided_step_book_edition_sale_unfold</source>
+                <target>Avaa painos</target>
+            </trans-unit>
+            <trans-unit id="vzfT2bF">
+                <source>label.guided_step_book_edition_withdrawal_done</source>
+                <target>Painos on loppuunmyyty</target>
+            </trans-unit>
+            <trans-unit id="1tWrgXi">
+                <source>label.guided_step_book_edition_withdrawal_edit</source>
+                <target>Muokkaa kirjaa</target>
+            </trans-unit>
+            <trans-unit id="v2XZDc2">
+                <source>label.guided_step_book_edition_withdrawal_open</source>
+                <target>Avaa ”Kirjat”</target>
+            </trans-unit>
+            <trans-unit id="40uX7Qf">
+                <source>label.guided_step_book_edition_withdrawal_out_of_print</source>
+                <target>Valitse ”Loppuunmyyty”</target>
+            </trans-unit>
+            <trans-unit id="3hmcziC">
+                <source>label.guided_step_book_edition_withdrawal_save</source>
+                <target>Tallenna kirja</target>
+            </trans-unit>
+            <trans-unit id="m4XDwgO">
+                <source>label.guided_step_book_edition_withdrawal_tab</source>
+                <target>Avaa ”Sivu”-välilehti</target>
+            </trans-unit>
+            <trans-unit id="0uXQKs.">
+                <source>label.guided_step_book_edition_withdrawal_unfold</source>
+                <target>Avaa painos</target>
+            </trans-unit>
+            <trans-unit id="._biBpn">
+                <source>label.guided_step_book_export_done</source>
+                <target>Tiedosto on tietokoneellasi</target>
+            </trans-unit>
+            <trans-unit id="ULdRQkW">
+                <source>label.guided_step_book_export_format</source>
+                <target>Valitse muoto</target>
+            </trans-unit>
+            <trans-unit id="dUz.hdf">
+                <source>label.guided_step_book_export_group</source>
+                <target>Avaa ”Vienti”</target>
+            </trans-unit>
+            <trans-unit id="l8fxUAK">
+                <source>label.guided_step_book_export_open</source>
+                <target>Avaa ”Kirjat”</target>
+            </trans-unit>
+            <trans-unit id="iNRwswL">
+                <source>label.guided_step_book_export_select</source>
+                <target>Valitse rivejä</target>
+            </trans-unit>
+            <trans-unit id="Gzulau8">
+                <source>label.guided_step_book_export_selection</source>
+                <target>Vie valitut</target>
+            </trans-unit>
+            <trans-unit id="DPrkE93">
+                <source>label.guided_step_book_hidden_done</source>
+                <target>Kirja on poistettu sivustolta</target>
+            </trans-unit>
+            <trans-unit id="oSG6SO3">
+                <source>label.guided_step_book_hidden_edit</source>
+                <target>Avaa kirja</target>
+            </trans-unit>
+            <trans-unit id="bGUB4rq">
+                <source>label.guided_step_book_hidden_field</source>
+                <target>Etsi kytkin Piilotettu</target>
+            </trans-unit>
+            <trans-unit id="FcFWNoI">
+                <source>label.guided_step_book_hidden_open</source>
+                <target>Avaa kirjaluettelo</target>
+            </trans-unit>
+            <trans-unit id="BWLwocj">
+                <source>label.guided_step_book_hidden_save</source>
+                <target>Tallenna kirja</target>
+            </trans-unit>
+            <trans-unit id="gVP4uae">
+                <source>label.guided_step_book_hidden_switch</source>
+                <target>Vaihda rivin tilaksi Piilotettu</target>
+            </trans-unit>
+            <trans-unit id="31MTdyQ">
+                <source>label.guided_step_book_index_blocks</source>
+                <target>Koosta luettelon yläpuolinen osa</target>
+            </trans-unit>
+            <trans-unit id="pn9Tn0T">
+                <source>label.guided_step_book_index_intro</source>
+                <target>Kirjoita tervetulolause</target>
+            </trans-unit>
+            <trans-unit id="LUl78yT">
+                <source>label.guided_step_book_index_open</source>
+                <target>Avaa kirjojen sivu</target>
+            </trans-unit>
+            <trans-unit id="wRYLiMx">
+                <source>label.guided_step_book_index_save</source>
+                <target>Tallenna</target>
+            </trans-unit>
+            <trans-unit id="k5fy8jR">
+                <source>label.guided_step_book_listen_audios</source>
+                <target>Lisää äänite</target>
+            </trans-unit>
+            <trans-unit id="gqnjuSc">
+                <source>label.guided_step_book_listen_cues</source>
+                <target>Lisää aikakoodit</target>
+            </trans-unit>
+            <trans-unit id="uXd2u7h">
+                <source>label.guided_step_book_listen_done</source>
+                <target>Kirjan voi kuunnella</target>
+            </trans-unit>
+            <trans-unit id="FWaDppm">
+                <source>label.guided_step_book_listen_edit</source>
+                <target>Muokkaa olemassa olevaa kirjaa</target>
+            </trans-unit>
+            <trans-unit id="V2owBho">
+                <source>label.guided_step_book_listen_open</source>
+                <target>Avaa kirjaluettelo</target>
+            </trans-unit>
+            <trans-unit id="ezskkFE">
+                <source>label.guided_step_book_listen_pages</source>
+                <target>Lisää sivut</target>
+            </trans-unit>
+            <trans-unit id="IPn5pmX">
+                <source>label.guided_step_book_listen_save</source>
+                <target>Tallenna</target>
+            </trans-unit>
+            <trans-unit id="q3nYC.p">
+                <source>label.guided_step_book_listen_tab</source>
+                <target>Avaa ”Sivu”-välilehti</target>
+            </trans-unit>
+            <trans-unit id="gyflFGQ">
+                <source>label.guided_step_book_media_move_done</source>
+                <target>Tiedosto on vaihtanut luetteloa</target>
+            </trans-unit>
+            <trans-unit id="q8b9XiV">
+                <source>label.guided_step_book_media_move_edit</source>
+                <target>Muokkaa olemassa olevaa kirjaa</target>
+            </trans-unit>
+            <trans-unit id="cbJARJb">
+                <source>label.guided_step_book_media_move_handle</source>
+                <target>Tartu rivin kahvaan</target>
+            </trans-unit>
+            <trans-unit id="YJB04Qd">
+                <source>label.guided_step_book_media_move_open</source>
+                <target>Avaa ”Kirjat”</target>
+            </trans-unit>
+            <trans-unit id="vwfszAl">
+                <source>label.guided_step_book_media_move_pages</source>
+                <target>Etsi sivut</target>
+            </trans-unit>
+            <trans-unit id="tpdpeQW">
+                <source>label.guided_step_book_media_move_tab</source>
+                <target>Avaa ”Sivu”-välilehti</target>
+            </trans-unit>
+            <trans-unit id="kqliaXO">
+                <source>label.guided_step_book_onix_feed_codes</source>
+                <target>Kategorioiden koodit</target>
+            </trans-unit>
+            <trans-unit id="NXtCHE5">
+                <source>label.guided_step_book_onix_feed_done</source>
+                <target>Syöte on avattu</target>
+            </trans-unit>
+            <trans-unit id="1EEfXJp">
+                <source>label.guided_step_book_onix_feed_edit</source>
+                <target>Muokkaa asetusta</target>
+            </trans-unit>
+            <trans-unit id="9NwuK0O">
+                <source>label.guided_step_book_onix_feed_open</source>
+                <target>Syötteen asetukset</target>
+            </trans-unit>
+            <trans-unit id="MVORvCk">
+                <source>label.guided_step_book_onix_feed_price</source>
+                <target>Kunkin painoksen hinta</target>
+            </trans-unit>
+            <trans-unit id="g69EUAU">
+                <source>label.guided_step_book_onix_feed_publisher</source>
+                <target>Kustantajan nimi</target>
+            </trans-unit>
+            <trans-unit id="wGrW78y">
+                <source>label.guided_step_book_onix_feed_route</source>
+                <target>Syötteen osoite</target>
+            </trans-unit>
+            <trans-unit id="lo66gRg">
+                <source>label.guided_step_book_printables_done</source>
+                <target>Tallenna</target>
+            </trans-unit>
+            <trans-unit id="fsw4ulY">
+                <source>label.guided_step_book_printables_edit</source>
+                <target>Muokkaa kirjaa</target>
+            </trans-unit>
+            <trans-unit id="wWx6YW7">
+                <source>label.guided_step_book_printables_list</source>
+                <target>Lisää PDF-tiedostosi</target>
+            </trans-unit>
+            <trans-unit id="IJR7QyX">
+                <source>label.guided_step_book_printables_open</source>
+                <target>Avaa kirjojen luettelo</target>
+            </trans-unit>
+            <trans-unit id="9s_P1GA">
+                <source>label.guided_step_book_printables_tab</source>
+                <target>Avaa ”Sivu”-välilehti</target>
+            </trans-unit>
+            <trans-unit id="yilasXR">
+                <source>label.guided_step_book_reader_add</source>
+                <target>Lisää lohko</target>
+            </trans-unit>
+            <trans-unit id="sMLYucH">
+                <source>label.guided_step_book_reader_auto_advance</source>
+                <target>Anna äänen kääntää sivut</target>
+            </trans-unit>
+            <trans-unit id="Bj0THum">
+                <source>label.guided_step_book_reader_cues</source>
+                <target>Ajoita sivut</target>
+            </trans-unit>
+            <trans-unit id="59KYh2N">
+                <source>label.guided_step_book_reader_done</source>
+                <target>Lukulaite on paikallaan</target>
+            </trans-unit>
+            <trans-unit id="aDR2EaP">
+                <source>label.guided_step_book_reader_edit</source>
+                <target>Muokkaa kirjaa</target>
+            </trans-unit>
+            <trans-unit id="QnJi367">
+                <source>label.guided_step_book_reader_id</source>
+                <target>Nimeä lukulaite</target>
+            </trans-unit>
+            <trans-unit id="RjacHFG">
+                <source>label.guided_step_book_reader_kind</source>
+                <target>Valitse lukulaite</target>
+            </trans-unit>
+            <trans-unit id="Ca.4d_U">
+                <source>label.guided_step_book_reader_listen</source>
+                <target>Entä kuuntelusivu?</target>
+            </trans-unit>
+            <trans-unit id="p84J8SH">
+                <source>label.guided_step_book_reader_medias</source>
+                <target>Liitä sivut ja äänite</target>
+            </trans-unit>
+            <trans-unit id="95a8yt3">
+                <source>label.guided_step_book_reader_open</source>
+                <target>Avaa luettelo</target>
+            </trans-unit>
+            <trans-unit id="i_.kfxi">
+                <source>label.guided_step_book_reader_save</source>
+                <target>Tallenna</target>
+            </trans-unit>
+            <trans-unit id="GF.Nu1N">
+                <source>label.guided_step_book_reader_tab</source>
+                <target>Siirry lohkoihin</target>
+            </trans-unit>
+            <trans-unit id="vxlTXH9">
+                <source>label.guided_step_book_serie_creation_author</source>
+                <target>Mainitse sen tekijä</target>
+            </trans-unit>
+            <trans-unit id="rA2nQBx">
+                <source>label.guided_step_book_serie_creation_covers</source>
+                <target>Lisää kansi</target>
+            </trans-unit>
+            <trans-unit id="wm4.DVG">
+                <source>label.guided_step_book_serie_creation_done</source>
+                <target>Sarja on luotu</target>
+            </trans-unit>
+            <trans-unit id="LYxNJbH">
+                <source>label.guided_step_book_serie_creation_flyer</source>
+                <target>Lisää esite</target>
+            </trans-unit>
+            <trans-unit id="cS2j7Cd">
+                <source>label.guided_step_book_serie_creation_kind</source>
+                <target>Valitse tyyppi</target>
+            </trans-unit>
+            <trans-unit id="X7WOJ_w">
+                <source>label.guided_step_book_serie_creation_new</source>
+                <target>Luo sarja</target>
+            </trans-unit>
+            <trans-unit id="uIiGkw2">
+                <source>label.guided_step_book_serie_creation_open</source>
+                <target>Avaa sarjat</target>
+            </trans-unit>
+            <trans-unit id="uuhUdEM">
+                <source>label.guided_step_book_serie_creation_save</source>
+                <target>Tallenna sarja</target>
+            </trans-unit>
+            <trans-unit id="U9U3glF">
+                <source>label.guided_step_book_serie_creation_summary</source>
+                <target>Kirjoita tiivistelmä</target>
+            </trans-unit>
+            <trans-unit id="2IxEFDa">
+                <source>label.guided_step_book_serie_creation_title</source>
+                <target>Anna otsikko</target>
+            </trans-unit>
+            <trans-unit id="6oYJgSV">
+                <source>label.guided_step_book_sorting_column</source>
+                <target>Katso saraketta ”Sijainti”</target>
+            </trans-unit>
+            <trans-unit id="E6Vuuwp">
+                <source>label.guided_step_book_sorting_done</source>
+                <target>Sivusto noudattaa tätä järjestystä</target>
+            </trans-unit>
+            <trans-unit id="SMsJMZH">
+                <source>label.guided_step_book_sorting_handle</source>
+                <target>Vedä riviä sen kahvasta</target>
+            </trans-unit>
+            <trans-unit id="Yb79XfM">
+                <source>label.guided_step_book_sorting_open</source>
+                <target>Avaa ”Sarjat”</target>
+            </trans-unit>
+            <trans-unit id="0LQKKD8">
+                <source>label.guided_step_book_strip_creation_characters</source>
+                <target>Kerro, kuka puhuu</target>
+            </trans-unit>
+            <trans-unit id="KCK8HEk">
+                <source>label.guided_step_book_strip_creation_done</source>
+                <target>Strippi on julkaistu</target>
+            </trans-unit>
+            <trans-unit id="iqbMk5d">
+                <source>label.guided_step_book_strip_creation_media_tab</source>
+                <target>Avaa ”Media”-välilehti</target>
+            </trans-unit>
+            <trans-unit id="Et9Ju5b">
+                <source>label.guided_step_book_strip_creation_medias</source>
+                <target>Lisää piirros</target>
+            </trans-unit>
+            <trans-unit id="KQ_EU6l">
+                <source>label.guided_step_book_strip_creation_new</source>
+                <target>Luo strippi</target>
+            </trans-unit>
+            <trans-unit id="cdYPadH">
+                <source>label.guided_step_book_strip_creation_number</source>
+                <target>Numeroi se</target>
+            </trans-unit>
+            <trans-unit id="mUJ6X4C">
+                <source>label.guided_step_book_strip_creation_open</source>
+                <target>Avaa stripit</target>
+            </trans-unit>
+            <trans-unit id="ibSAfpH">
+                <source>label.guided_step_book_strip_creation_published</source>
+                <target>Anna ilmestymispäivä</target>
+            </trans-unit>
+            <trans-unit id="Lvu9crm">
+                <source>label.guided_step_book_strip_creation_save</source>
+                <target>Tallenna</target>
+            </trans-unit>
+            <trans-unit id="V_B.uPO">
+                <source>label.guided_step_book_strip_creation_serie</source>
+                <target>Liitä se sarjaansa</target>
+            </trans-unit>
+            <trans-unit id="eJnKowv">
+                <source>label.guided_step_book_strip_creation_title</source>
+                <target>Anna sille otsikko</target>
+            </trans-unit>
+            <trans-unit id="BFz211V">
+                <source>label.guided_step_book_translation_action</source>
+                <target>Avaa kielinäyttö</target>
+            </trans-unit>
+            <trans-unit id="f2sd9FI">
+                <source>label.guided_step_book_translation_done</source>
+                <target>Kirjan voi lukea tällä kielellä</target>
+            </trans-unit>
+            <trans-unit id="zYWWz4X">
+                <source>label.guided_step_book_translation_locale</source>
+                <target>Valitse kieli</target>
+            </trans-unit>
+            <trans-unit id="QqkW.Ip">
+                <source>label.guided_step_book_translation_open</source>
+                <target>Avaa luettelo</target>
+            </trans-unit>
+            <trans-unit id="7hk52yW">
+                <source>label.guided_step_book_translation_save</source>
+                <target>Tallenna</target>
+            </trans-unit>
+            <trans-unit id="WadSqJk">
+                <source>label.guided_step_book_translation_summary</source>
+                <target>Käännä tiivistelmä</target>
+            </trans-unit>
+            <trans-unit id="M.t_Yip">
+                <source>label.guided_step_book_translation_title</source>
+                <target>Käännä otsikko</target>
+            </trans-unit>
+            <trans-unit id="omgz67L">
+                <source>label.guided_step_book_trash_delete</source>
+                <target>Siirrä kirja roskakoriin</target>
+            </trans-unit>
+            <trans-unit id="pA9ispE">
+                <source>label.guided_step_book_trash_done</source>
+                <target>Kirja on roskakorissa</target>
+            </trans-unit>
+            <trans-unit id="tw899tf">
+                <source>label.guided_step_book_trash_open</source>
+                <target>Avaa kirjaluettelo</target>
+            </trans-unit>
+            <trans-unit id="zTUSiEd">
+                <source>label.guided_step_book_trash_switch</source>
+                <target>Katso roskakoria</target>
+            </trans-unit>
+            <trans-unit id="6nOpxha">
+                <source>label.guided_step_book_version_publication_done</source>
+                <target>Uusi versio on ilmestynyt</target>
+            </trans-unit>
+            <trans-unit id="7ej4vQO">
+                <source>label.guided_step_book_version_publication_editions</source>
+                <target>Määritä uusi julkaisumuoto</target>
+            </trans-unit>
+            <trans-unit id="IXNadIW">
+                <source>label.guided_step_book_version_publication_open</source>
+                <target>Avaa kirjaluettelo</target>
+            </trans-unit>
+            <trans-unit id="SecFyj3">
+                <source>label.guided_step_book_version_publication_page_tab</source>
+                <target>Avaa ”Sivu”-välilehti</target>
+            </trans-unit>
+            <trans-unit id="DMk5Xgn">
+                <source>label.guided_step_book_version_publication_pages</source>
+                <target>Lisää uudet sivut</target>
+            </trans-unit>
+            <trans-unit id="IreQ5kh">
+                <source>label.guided_step_book_version_publication_previous</source>
+                <target>Tarkista kaksoiskirja</target>
+            </trans-unit>
+            <trans-unit id="9CpPQbg">
+                <source>label.guided_step_book_version_publication_publish</source>
+                <target>Tee kirjasta uusi versio</target>
+            </trans-unit>
+            <trans-unit id="zsR1kmI">
+                <source>label.guided_step_book_version_publication_save</source>
+                <target>Tallenna</target>
+            </trans-unit>
+            <trans-unit id="2E2NOD8">
+                <source>label.guided_step_book_video_add</source>
+                <target>Lisää video</target>
+            </trans-unit>
+            <trans-unit id="D1IGu3B">
+                <source>label.guided_step_book_video_done</source>
+                <target>Video on julkaistu</target>
+            </trans-unit>
+            <trans-unit id=".0mqGSz">
+                <source>label.guided_step_book_video_edit</source>
+                <target>Muokkaa kirjaa</target>
+            </trans-unit>
+            <trans-unit id="c7.mb6v">
+                <source>label.guided_step_book_video_open</source>
+                <target>Avaa ”Kirjat”</target>
+            </trans-unit>
+            <trans-unit id="gV6CARg">
+                <source>label.guided_step_book_video_save</source>
+                <target>Tallenna kirja</target>
+            </trans-unit>
+            <trans-unit id="Jhq1dKn">
+                <source>label.guided_step_book_video_tab</source>
+                <target>Avaa ”Sivu”-välilehti</target>
+            </trans-unit>
+            <trans-unit id="c2c4Uz4">
+                <source>label.guided_step_book_video_url</source>
+                <target>Liitä sen osoite</target>
+            </trans-unit>
+            <trans-unit id="T5sqP.N">
+                <source>label.health_check_link_broken</source>
+                <target>Rikkinäinen linkki (HTTP %code%)</target>
+            </trans-unit>
+            <trans-unit id="DOJ7pMz">
+                <source>label.health_check_link_internal</source>
+                <target>Sivuston oma osoite: mitään ei voi tarkistaa, ennen kuin sivuston osoite on täytetty.</target>
+            </trans-unit>
+            <trans-unit id="7cT9Emx">
+                <source>label.health_check_link_invalid</source>
+                <target>Virheellinen osoite: alusta ilmoitetaan täydellisellä osoitteella, protokolla mukaan lukien</target>
+            </trans-unit>
+            <trans-unit id="0Mnj4tJ">
+                <source>label.health_check_link_ok</source>
+                <target>Linkki toimii (HTTP %code%)</target>
+            </trans-unit>
+            <trans-unit id="7QuGHmg">
+                <source>label.health_check_link_refused</source>
+                <target>Alusta ei salli automaattisia tarkistuksia (HTTP %code%)</target>
+            </trans-unit>
+            <trans-unit id="CXF8rlr">
+                <source>label.health_check_link_unreachable</source>
+                <target>Ei vastausta: aikakatkaisu, verkkotunnusta ei löydy tai yhteys torjuttiin</target>
+            </trans-unit>
+            <trans-unit id="F3Oy_bs">
+                <source>label.hero</source>
+                <target>Yläosa</target>
+            </trans-unit>
+            <trans-unit id="w3xdU2K">
+                <source>label.hidden</source>
+                <target>Piilotettu</target>
+            </trans-unit>
+            <trans-unit id="lnkpGAh">
+                <source>label.hidden-help</source>
+                <target>Piilotettuna se säilyy täällä kaikkine sisältöineen, mutta ei enää näy sivustolla eikä sivukartassa seuraavan luonnin jälkeen</target>
+            </trans-unit>
+            <trans-unit id="n8eShlM">
+                <source>label.illustrator</source>
+                <target>Kuvittaja</target>
+            </trans-unit>
+            <trans-unit id="96Owpzg">
+                <source>label.illustrator-help</source>
+                <target>Jos kenttä on tyhjä, kirjan kuvittajaksi merkitään sen sarjan kuvittaja.</target>
+            </trans-unit>
+            <trans-unit id="ak4Wfta">
+                <source>label.illustrator_website</source>
+                <target>Kuvittajan verkkosivusto</target>
+            </trans-unit>
+            <trans-unit id="vdNqq8K">
+                <source>label.info_book</source>
+                <target>Luettelo kaikista julkaistuista kirjoista. Luo kirja, muokkaa sitä tai poista se: tiedot, kirjailija, kuvittaja, myyntilinkit, markkinointi, lehdistö ja sisältölohkot.</target>
+            </trans-unit>
+            <trans-unit id="4A6KvGV">
+                <source>label.info_books_index</source>
+                <target>Kirjojen hakemistosivu: mitä se kertoo luettelemiensa kirjojen yläpuolella, koostettuna samoista lohkoista kuin kirjan sivu.</target>
+            </trans-unit>
+            <trans-unit id="rBI9eRF">
+                <source>label.info_category</source>
+                <target>Luettelo kaikista kirjaluettelon kategorioista. Luo kategoria, muokkaa sitä tai poista se; myös sen sivun sisältölohkot hallitaan siellä. Kirja saa niin monta kategoriaa kuin tarvitsee omalta sivultaan.</target>
+            </trans-unit>
+            <trans-unit id="_GRvq0D">
+                <source>label.info_character</source>
+                <target>Ketkä sarjoissasi seikkailevat: hahmolla on kasvonsa, esittelynsä ja slug, jonka mukaan sen stripit suodatetaan.</target>
+            </trans-unit>
+            <trans-unit id="nD1o3ug">
+                <source>label.info_contributor</source>
+                <target>Kirjaluettelon kirjailijat ja kuvittajat. Kullakin on oma sivunsa, joka luettelee hänen teoksensa. Kirjaan tai sarjaan heidät valitaan tästä luettelosta sen sijaan, että heidän nimensä kirjoitettaisiin uudelleen.</target>
+            </trans-unit>
+            <trans-unit id="GnG1EEx">
+                <source>label.info_serie</source>
+                <target>Luettelo kaikista saatavilla olevista sarjoista (kirjoja tai strippejä). Luo sarja, muokkaa sitä tai poista se; myös kannet, logot ja sisältölohkot hallitaan siellä.</target>
+            </trans-unit>
+            <trans-unit id="5jiWcnN">
+                <source>label.info_strip</source>
+                <target>Luettelo kaikista julkaistuista stripeistä. Luo sarjaansa liitetty strippi, muokkaa sitä tai poista se; myös mediat ja sisältölohkot hallitaan siellä.</target>
+            </trans-unit>
+            <trans-unit id="JiCbNQT">
+                <source>label.info_versions</source>
+                <target>PDF-, EPUB- ja ääniversiot saatavilla kaupassa</target>
+            </trans-unit>
+            <trans-unit id="4meBJqw">
+                <source>label.informations</source>
+                <target>Tiedot</target>
+            </trans-unit>
+            <trans-unit id="YtqDGiK">
+                <source>label.intro</source>
+                <target>Esittelylause</target>
+            </trans-unit>
+            <trans-unit id="e9WnV3E">
+                <source>label.intro-help</source>
+                <target>Lause, jonka kirjaluettelo sanoo kaiken muun yläpuolella; jos kenttä on tyhjä, sivu näyttää oletuslauseen</target>
+            </trans-unit>
+            <trans-unit id="epzp_XV">
+                <source>label.isbn</source>
+                <target>ISBN</target>
+            </trans-unit>
+            <trans-unit id="NdoELG0">
+                <source>label.kind</source>
+                <target>Tyyppi</target>
+            </trans-unit>
+            <trans-unit id="Ogsv.lD">
+                <source>label.language</source>
+                <target>Kieli</target>
+            </trans-unit>
+            <trans-unit id="O2cYnja">
+                <source>label.link_kind</source>
+                <target>Alusta</target>
+            </trans-unit>
+            <trans-unit id="1o36fiC">
+                <source>label.link_shop</source>
+                <target>Kauppamme</target>
+            </trans-unit>
+            <trans-unit id="a_COAJl">
+                <source>label.link_url</source>
+                <target>Osoite</target>
+            </trans-unit>
+            <trans-unit id="QFClv0P">
+                <source>label.link_url-help</source>
+                <target>Kirjan sivun osoite alustalla, kopioituna sellaisenaan</target>
+            </trans-unit>
+            <trans-unit id="7BYqEbj">
+                <source>label.links</source>
+                <target>Linkit</target>
+            </trans-unit>
+            <trans-unit id="cmegPzc">
+                <source>label.listen_book_page</source>
+                <target>Katso kirjan sivu</target>
+            </trans-unit>
+            <trans-unit id="lEOK178">
+                <source>label.listen_download</source>
+                <target>Lataa kuunneltavaksi ilman verkkoyhteyttä</target>
+            </trans-unit>
+            <trans-unit id="dlHaEys">
+                <source>label.listen_empty</source>
+                <target>Kuunneltavia kirjoja ei ole tällä hetkellä.</target>
+            </trans-unit>
+            <trans-unit id="m_ePHcV">
+                <source>label.listen_index</source>
+                <target>Kuunneltavaa</target>
+            </trans-unit>
+            <trans-unit id="GJrzplD">
+                <source>label.listen_links-help</source>
+                <target>Podcast-sovellukset ja äänikirjakaupat, joissa kirjan voi kuunnella.</target>
+            </trans-unit>
+            <trans-unit id="S_Q22.F">
+                <source>label.listen_plays</source>
+                <target>%count% kuuntelu|%count% kuuntelua</target>
+            </trans-unit>
+            <trans-unit id="3GxSEoz">
+                <source>label.listen_to</source>
+                <target>Kuuntele %title%</target>
+            </trans-unit>
+            <trans-unit id="QTcROVI">
+                <source>label.listen_with_pages</source>
+                <target>Kuuntele ja seuraa sivuja</target>
+            </trans-unit>
+            <trans-unit id="knMSD8.">
+                <source>label.load_more</source>
+                <target>Näytä lisää</target>
+            </trans-unit>
+            <trans-unit id="CicLx_A">
+                <source>label.logo</source>
+                <target>Logo</target>
+            </trans-unit>
+            <trans-unit id="pHhCyEQ">
+                <source>label.logo-help</source>
+                <target>Sarjan logo (nimetään automaattisesti muotoon logo-{slug}.webp)</target>
+            </trans-unit>
+            <trans-unit id="Tvz9Ozb">
+                <source>label.marketing</source>
+                <target>Markkinointi</target>
+            </trans-unit>
+            <trans-unit id="hC0xs1.">
+                <source>label.media</source>
+                <target>Media</target>
+            </trans-unit>
+            <trans-unit id="NjiEgem">
+                <source>label.media_audio_mp3</source>
+                <target>MP3-ääni</target>
+            </trans-unit>
+            <trans-unit id="Toeh2vi">
+                <source>label.media_audio_ogg</source>
+                <target>OGG-ääni</target>
+            </trans-unit>
+            <trans-unit id="N.4jGcp">
+                <source>label.media_background</source>
+                <target>Sivun tausta</target>
+            </trans-unit>
+            <trans-unit id="KVlWaEg">
+                <source>label.media_cover</source>
+                <target>Kansikuva</target>
+            </trans-unit>
+            <trans-unit id="q.6gwge">
+                <source>label.media_cover_back</source>
+                <target>Takakansi</target>
+            </trans-unit>
+            <trans-unit id="UlP8A1b">
+                <source>label.media_cues</source>
+                <target>Sivujen aikakoodit (VTT)</target>
+            </trans-unit>
+            <trans-unit id="JkZCnc5">
+                <source>label.media_flipbook</source>
+                <target>Selailuvideo</target>
+            </trans-unit>
+            <trans-unit id="RrU6t5I">
+                <source>label.media_kind</source>
+                <target>Tiedostotyyppi</target>
+            </trans-unit>
+            <trans-unit id="gNZs8lY">
+                <source>label.media_page</source>
+                <target>Sivu</target>
+            </trans-unit>
+            <trans-unit id="ePhkkFg">
+                <source>label.media_video_cover</source>
+                <target>Videon pikkukuva</target>
+            </trans-unit>
+            <trans-unit id="baXk6pr">
+                <source>label.modification</source>
+                <target>Muokattu</target>
+            </trans-unit>
+            <trans-unit id="aSiMEIt">
+                <source>label.name</source>
+                <target>Nimi</target>
+            </trans-unit>
+            <trans-unit id="h4VMNLj">
+                <source>label.newer_version</source>
+                <target>Korvattu kirjalla</target>
+            </trans-unit>
+            <trans-unit id="uNwDDu9">
+                <source>label.newer_version-help</source>
+                <target>Kirja, joka korvaa tämän – uudelleen kuvitettu, tarkistettu tai uudelleen taitettu versio. Kun kenttä on täytetty, tämä kirja poistuu luettelosta mutta säilyttää sivunsa, ISBN-tunnuksensa ja paikkansa sivukartassa: siihen pääsee sen korvaavasta kirjasta. Liitä se vasta uuden version julkaisuhetkellä: kirja poistuu luettelosta heti, vaikka uusi versio olisi vielä piilotettu tai tulossa.</target>
+            </trans-unit>
+            <trans-unit id="C62419s">
+                <source>label.next</source>
+                <target>Seuraava</target>
+            </trans-unit>
+            <trans-unit id="hNBabny">
+                <source>label.next_strip</source>
+                <target>Seuraava strippi</target>
+            </trans-unit>
+            <trans-unit id="soosUuE">
+                <source>label.no_result</source>
+                <target>Haullasi ei löytynyt tuloksia.</target>
+            </trans-unit>
+            <trans-unit id="ETm69DF">
+                <source>label.number</source>
+                <target>Numero</target>
+            </trans-unit>
+            <trans-unit id="_uPHbFb">
+                <source>label.number-help</source>
+                <target>Osan numero sarjassa</target>
+            </trans-unit>
+            <trans-unit id="NO1olHI">
+                <source>label.other_links-help</source>
+                <target>Alustoja, joiden tyyppi ei kuulu tämän bundlen sanastoon: mikään sivun kortti ei näytä niitä.</target>
+            </trans-unit>
+            <trans-unit id="NNJfHkT">
+                <source>label.other_shops</source>
+                <target>Muut kaupat</target>
+            </trans-unit>
+            <trans-unit id="v3vowTX">
+                <source>label.other_versions</source>
+                <target>Muut versiot</target>
+            </trans-unit>
+            <trans-unit id="OmyXHwr">
+                <source>label.page</source>
+                <target>Sivu</target>
+            </trans-unit>
+            <trans-unit id="dfCuHTM">
+                <source>label.pages</source>
+                <target>Sivut</target>
+            </trans-unit>
+            <trans-unit id="_lq_oHy">
+                <source>label.pages-help</source>
+                <target>Sivut, jotka kirja näyttää: muutama selattavaksi ennen ostoa tai kaikki. Jos mukana on aikakooditiedosto (VTT), äänite kääntää juuri näitä sivuja.</target>
+            </trans-unit>
+            <trans-unit id="Nupwtac">
+                <source>label.podcasts</source>
+                <target>Kuuntele</target>
+            </trans-unit>
+            <trans-unit id="G6x7ccq">
+                <source>label.podcasts-intro</source>
+                <target>Kuuntele tämä kirja ääneen luettuna, ota äänite mukaasi tai seuraa sitä podcast-sovelluksessasi.</target>
+            </trans-unit>
+            <trans-unit id="LFTVZ7g">
+                <source>label.portrait</source>
+                <target>Muotokuva</target>
+            </trans-unit>
+            <trans-unit id="ZfZHbC.">
+                <source>label.portrait-help</source>
+                <target>Valokuva, joka kuvittaa henkilön tietoja ja aloittaa hänen sivunsa. Vain yksi: toisen tiedoston lisääminen korvaa tämän.</target>
+            </trans-unit>
+            <trans-unit id="Rfi.GLm">
+                <source>label.position</source>
+                <target>Sijainti</target>
+            </trans-unit>
+            <trans-unit id="Q1eLOqX">
+                <source>label.presentation</source>
+                <target>Esitystapa</target>
+            </trans-unit>
+            <trans-unit id="Sf1AIVC">
+                <source>label.presse</source>
+                <target>Lehdistö</target>
+            </trans-unit>
+            <trans-unit id="qRwFlMY">
+                <source>label.previous</source>
+                <target>Edellinen</target>
+            </trans-unit>
+            <trans-unit id="NP8UY1s">
+                <source>label.previous_strip</source>
+                <target>Edellinen strippi</target>
+            </trans-unit>
+            <trans-unit id="iRGRYsw">
+                <source>label.previous_version</source>
+                <target>Korvaa</target>
+            </trans-unit>
+            <trans-unit id="zqt.DUP">
+                <source>label.previous_version-help</source>
+                <target>Kirja, jonka tämä korvaa – versio ajalta ennen kuin se kuvitettiin, tarkistettiin tai taitettiin uudelleen. Se on sama linkki kuin ”Korvattu kirjalla” toisesta päästä katsottuna: kun täytät sen tässä, se vastaa toisen kirjan avaamista ja linkin kirjoittamista sinne.</target>
+            </trans-unit>
+            <trans-unit id="._9LubL">
+                <source>label.previous_version_suffix</source>
+                <target> – edellinen versio</target>
+            </trans-unit>
+            <trans-unit id="RhmJhza">
+                <source>label.printable</source>
+                <target>Tulostettava asiakirja (PDF)</target>
+            </trans-unit>
+            <trans-unit id="ytPF5.m">
+                <source>label.printable_kind</source>
+                <target>Taso</target>
+            </trans-unit>
+            <trans-unit id="DQzNWp0">
+                <source>label.printable_published_on</source>
+                <target>Julkaistu</target>
+            </trans-unit>
+            <trans-unit id="dD69zYv">
+                <source>label.printable_published_on-help</source>
+                <target>Tyhjä: näkyvissä heti tallennuksesta alkaen. Päivämäärä: asiakirja ilmestyy sinä päivänä automaattisesti.</target>
+            </trans-unit>
+            <trans-unit id="buEZzM2">
+                <source>label.printables</source>
+                <target>Tulostettavaa</target>
+            </trans-unit>
+            <trans-unit id="oELlJcB">
+                <source>label.printables-intro</source>
+                <target>Tästä kirjasta tehtyjä ilmaisia asiakirjoja, jotka voit tulostaa kotona.</target>
+            </trans-unit>
+            <trans-unit id="JNo2Slc">
+                <source>label.published</source>
+                <target>Julkaistu</target>
+            </trans-unit>
+            <trans-unit id="mjjW62t">
+                <source>label.published_date</source>
+                <target>Julkaisupäivä</target>
+            </trans-unit>
+            <trans-unit id="beGy9uw">
+                <source>label.published_on</source>
+                <target>Julkaistu</target>
+            </trans-unit>
+            <trans-unit id="MbC7mHW">
+                <source>label.read</source>
+                <target>Lue</target>
+            </trans-unit>
+            <trans-unit id="WJDa7ZT">
+                <source>label.read-intro</source>
+                <target>Selaa tämän kirjan ensimmäisiä sivuja.</target>
+            </trans-unit>
+            <trans-unit id="pqqOcjv">
+                <source>label.release_alert_confirmation_intro</source>
+                <target>Saat sähköpostin heti, kun %book% ilmestyy.</target>
+            </trans-unit>
+            <trans-unit id="4YQFjgT">
+                <source>label.release_alert_confirmation_once</source>
+                <target>Saat vain yhden viestin, ilmoituksen ilmestymisestä, etkä mitään muuta.</target>
+            </trans-unit>
+            <trans-unit id="gk.U.BZ">
+                <source>label.release_alert_confirmation_subject</source>
+                <target>Saat ilmoituksen ilmestymisestä</target>
+            </trans-unit>
+            <trans-unit id="QM7PYkW">
+                <source>label.release_alert_confirmation_unsubscribe</source>
+                <target>Etkö pyytänyt tätä, tai muutitko mielesi? Peru ilmoitus täällä: %url%</target>
+            </trans-unit>
+            <trans-unit id="1MkoJRR">
+                <source>label.release_alert_email</source>
+                <target>Sähköpostiosoitteesi</target>
+            </trans-unit>
+            <trans-unit id="5VP4hMt">
+                <source>label.release_alert_email_help</source>
+                <target>Sitä käytetään vain tästä ilmestymisestä ilmoittamiseen.</target>
+            </trans-unit>
+            <trans-unit id="8_vS6eM">
+                <source>label.release_alert_intro</source>
+                <target>Anna osoitteesi, niin saat ilmoituksen heti, kun %book% ilmestyy.</target>
+            </trans-unit>
+            <trans-unit id="bZs81Nz">
+                <source>label.release_alert_notify_me</source>
+                <target>Ilmoita minulle ilmestymisestä</target>
+            </trans-unit>
+            <trans-unit id="ru2YlIe">
+                <source>label.release_alert_submit</source>
+                <target>Ilmoita minulle</target>
+            </trans-unit>
+            <trans-unit id="kKub2X9">
+                <source>label.release_alert_title</source>
+                <target>Saat ilmoituksen, kun %book% ilmestyy</target>
+            </trans-unit>
+            <trans-unit id="0WA254k">
+                <source>label.release_alert_unsubscribe_submit</source>
+                <target>Vahvista peruutus</target>
+            </trans-unit>
+            <trans-unit id="j6qQsJz">
+                <source>label.release_alert_unsubscribe_title</source>
+                <target>Ilmestymisilmoituksen peruuttaminen</target>
+            </trans-unit>
+            <trans-unit id="vduZRt9">
+                <source>label.release_alert_unsubscribed_title</source>
+                <target>Ilmoituksen peruuttaminen</target>
+            </trans-unit>
+            <trans-unit id="Gj4Ca1d">
+                <source>label.role</source>
+                <target>Rooli</target>
+            </trans-unit>
+            <trans-unit id="8Ss6PNi">
+                <source>label.role_narrator</source>
+                <target>Lukija</target>
+            </trans-unit>
+            <trans-unit id="z3jpW2W">
+                <source>label.role_translator</source>
+                <target>Kääntäjä</target>
+            </trans-unit>
+            <trans-unit id="wuLVBeQ">
+                <source>label.search_placeholder</source>
+                <target>Kirjoita hakusana</target>
+            </trans-unit>
+            <trans-unit id="LqQIe5o">
+                <source>label.section_background</source>
+                <target>Osion tausta</target>
+            </trans-unit>
+            <trans-unit id="S3aOJc1">
+                <source>label.section_background_dark</source>
+                <target>Tumma</target>
+            </trans-unit>
+            <trans-unit id="dG59CiC">
+                <source>label.section_background_help</source>
+                <target>Maalaa osion täysleveällä tasavärillä – sen tekstit, viivat ja painikkeet vaihtuvat automaattisesti käänteisiin väreihin, jotta ne pysyvät luettavina.</target>
+            </trans-unit>
+            <trans-unit id="gxWXTr3">
+                <source>label.section_background_muted</source>
+                <target>Vaaleanharmaa</target>
+            </trans-unit>
+            <trans-unit id="UcA_IiR">
+                <source>label.section_background_none</source>
+                <target>Ei mitään (sivun tausta)</target>
+            </trans-unit>
+            <trans-unit id="r82HE3G">
+                <source>label.section_background_primary</source>
+                <target>Pääväri</target>
+            </trans-unit>
+            <trans-unit id="k_6r8.5">
+                <source>label.serie</source>
+                <target>Sarja</target>
+            </trans-unit>
+            <trans-unit id="PGie5WM">
+                <source>label.serie_books</source>
+                <target>Sarjan kirjat</target>
+            </trans-unit>
+            <trans-unit id="_9bIEnd">
+                <source>label.series</source>
+                <target>Sarjat</target>
+            </trans-unit>
+            <trans-unit id="0_AR.rM">
+                <source>label.series_all</source>
+                <target>Kaikki sarjamme</target>
+            </trans-unit>
+            <trans-unit id="5zU4NCz">
+                <source>label.series_more</source>
+                <target>Tutustu kaikkiin sarjoihimme</target>
+            </trans-unit>
+            <trans-unit id="0kGqgMZ">
+                <source>label.slug</source>
+                <target>Slug</target>
+            </trans-unit>
+            <trans-unit id="cAzQ79U">
+                <source>label.source_url</source>
+                <target>Lähteen URL</target>
+            </trans-unit>
+            <trans-unit id="RTbheVs">
+                <source>label.source_url_link</source>
+                <target>Katso lähde</target>
+            </trans-unit>
+            <trans-unit id="zKIDThO">
+                <source>label.strip</source>
+                <target>Strippi</target>
+            </trans-unit>
+            <trans-unit id="pXlAsPE">
+                <source>label.strip_cases</source>
+                <target>Ruutu ruudulta</target>
+            </trans-unit>
+            <trans-unit id="JtBKS58">
+                <source>label.strip_media_card</source>
+                <target>Kortti</target>
+            </trans-unit>
+            <trans-unit id=".wVoLZE">
+                <source>label.strip_media_case</source>
+                <target>Ruutu</target>
+            </trans-unit>
+            <trans-unit id="axhBYPd">
+                <source>label.strip_media_gallery</source>
+                <target>Ei roolia (galleria)</target>
+            </trans-unit>
+            <trans-unit id=".weY5CM">
+                <source>label.strip_media_gallery-help</source>
+                <target>Mitä kaksi yllä olevaa kohtaa eivät kata: strippi, jonka jokainen kuva luetaan yhtenä kokonaisuutena, sekä komentojen lisäämät kuvat. Ilman roolia ne näytetään yhtenä galleriana.</target>
+            </trans-unit>
+            <trans-unit id="oo4oP63">
+                <source>label.strip_media_page</source>
+                <target>Koko strippi</target>
+            </trans-unit>
+            <trans-unit id="VEcCTny">
+                <source>label.strip_media_thumbnail</source>
+                <target>Pikkukuva</target>
+            </trans-unit>
+            <trans-unit id="EEBE_JH">
+                <source>label.strip_page</source>
+                <target>Koko strippi</target>
+            </trans-unit>
+            <trans-unit id="Ek58H82">
+                <source>label.strip_read_serie</source>
+                <target>Lue sarjan %serie% stripit</target>
+            </trans-unit>
+            <trans-unit id="ggs_2Ko">
+                <source>label.strip_released_intro</source>
+                <target>Pyysit ilmoitusta, kun strippi %strip% ilmestyy: se on nyt julkaistu.</target>
+            </trans-unit>
+            <trans-unit id="uiP2FBD">
+                <source>label.strip_released_last</source>
+                <target>Tämä on ainoa viesti, jonka saat tästä stripistä, ja osoitteesi on juuri poistettu luettelosta.</target>
+            </trans-unit>
+            <trans-unit id="MDSgnQp">
+                <source>label.strip_released_read</source>
+                <target>Lue strippi</target>
+            </trans-unit>
+            <trans-unit id="PKyQJzb">
+                <source>label.strip_released_subject</source>
+                <target>Odottamasi strippi on ilmestynyt</target>
+            </trans-unit>
+            <trans-unit id="DSj269.">
+                <source>label.strip_search</source>
+                <target>Etsi strippiä</target>
+            </trans-unit>
+            <trans-unit id="iXv7ipA">
+                <source>label.strip_social</source>
+                <target>Sosiaalinen media</target>
+            </trans-unit>
+            <trans-unit id="O3AIz2a">
+                <source>label.strip_social_date_format</source>
+                <target>d.m.</target>
+            </trans-unit>
+            <trans-unit id="DeDP9.R">
+                <source>label.strip_social_published</source>
+                <target>Julkaistu: %date%</target>
+            </trans-unit>
+            <trans-unit id="RyLMKF9">
+                <source>label.strip_social_reserved</source>
+                <target>Varattu: %date%</target>
+            </trans-unit>
+            <trans-unit id="dMmVK80">
+                <source>label.strip_to_be_published</source>
+                <target>Tulossa oleva strippi</target>
+            </trans-unit>
+            <trans-unit id="D88P91q">
+                <source>label.strip_transcription</source>
+                <target>Tekstivastine</target>
+            </trans-unit>
+            <trans-unit id="3ORIptn">
+                <source>label.strips</source>
+                <target>Stripit</target>
+            </trans-unit>
+            <trans-unit id="rU_RhF3">
+                <source>label.strips_series</source>
+                <target>Strippisarjat</target>
+            </trans-unit>
+            <trans-unit id="vE2_pUg">
+                <source>label.subject_scheme_bisac</source>
+                <target>BISAC</target>
+            </trans-unit>
+            <trans-unit id="yBNXJ5e">
+                <source>label.subject_scheme_bisac-help</source>
+                <target>Yhdysvaltalainen luokitus, jota Apple, Kobo ja Google lukevat, esim. JUV010000.</target>
+            </trans-unit>
+            <trans-unit id="S0ZcehE">
+                <source>label.subject_scheme_clil</source>
+                <target>CLIL</target>
+            </trans-unit>
+            <trans-unit id="bOqvwUX">
+                <source>label.subject_scheme_clil-help</source>
+                <target>Ranskan kirja-alan luokitus, esim. 3730 (kuvakirjat).</target>
+            </trans-unit>
+            <trans-unit id="OcszL82">
+                <source>label.subject_scheme_thema</source>
+                <target>Thema</target>
+            </trans-unit>
+            <trans-unit id="zFoM9WY">
+                <source>label.subject_scheme_thema-help</source>
+                <target>Kansainvälinen luokitus: aihe ja sitten sen tarkenteet välilyönnillä erotettuina, esim. YBCS1 5AC.</target>
+            </trans-unit>
+            <trans-unit id="WuyBhau">
+                <source>label.summary</source>
+                <target>Yhteenveto</target>
+            </trans-unit>
+            <trans-unit id="ZIbme0L">
+                <source>label.title</source>
+                <target>Otsikko</target>
+            </trans-unit>
+            <trans-unit id="ILdbCR.">
+                <source>label.to_be_published</source>
+                <target>Tulossa</target>
+            </trans-unit>
+            <trans-unit id="R_14dQa">
+                <source>label.translations</source>
+                <target>Käännökset</target>
+            </trans-unit>
+            <trans-unit id="m8LmJYp">
+                <source>label.video</source>
+                <target>Video</target>
+            </trans-unit>
+            <trans-unit id="WFlu1B4">
+                <source>label.video_cover-help</source>
+                <target>16:9-kuva, jonka sovellukset näyttävät ennen kirjan videon toistamista; sivuston sivulla sitä ei näytetä.</target>
+            </trans-unit>
+            <trans-unit id="J3JiqWF">
+                <source>label.video_upload_date</source>
+                <target>Julkaisupäivä verkossa</target>
+            </trans-unit>
+            <trans-unit id="XLTn4A2">
+                <source>label.video_upload_date-help</source>
+                <target>Päivä, jona video julkaistiin alustallaan; komento c975l:book:video-upload-dates täyttää sen. Se kertoo Googlelle videon päivämäärän; jos se puuttuu, käytetään kirjan ilmestymispäivää</target>
+            </trans-unit>
+            <trans-unit id="eRXVDgZ">
+                <source>label.videos</source>
+                <target>Videot</target>
+            </trans-unit>
+            <trans-unit id="bihMliu">
+                <source>label.videos-help</source>
+                <target>Kirjan videot: ladattu tiedosto, alustalla olevan videon osoite tai molemmat, jolloin sivu näyttää alustalla olevan videon.</target>
+            </trans-unit>
+            <trans-unit id="m7mVNh_">
+                <source>label.watch</source>
+                <target>Katso</target>
+            </trans-unit>
+            <trans-unit id="haFwvlg">
+                <source>label.watch-intro</source>
+                <target>Katso tämä kirja kuvina: sen videot.</target>
+            </trans-unit>
+            <trans-unit id="KIMWThR">
+                <source>label.watch_links-help</source>
+                <target>Alustat, joilla kirjaa voi katsoa.</target>
+            </trans-unit>
+            <trans-unit id="yNfDnqa">
+                <source>label.watch_on_youtube</source>
+                <target>Katso YouTubessa</target>
+            </trans-unit>
+            <trans-unit id="rJFIqnF">
+                <source>label.website</source>
+                <target>Verkkosivusto</target>
+            </trans-unit>
+            <trans-unit id="mRRxT4w">
+                <source>text.books_explanation</source>
+                <target>Nämä kirjat ovat saatavilla eri alustoilla ja eri muodoissa. Löydät kunkin kirjan tiedot valitsemalla sen.</target>
+            </trans-unit>
+            <trans-unit id="fuR_yEp">
+                <source>text.meta_books</source>
+                <target>Kaikki kirjat, jotka %site% on julkaissut: tutustu tiivistelmiin, selaa sivuja ja tilaa verkossa.</target>
+            </trans-unit>
+            <trans-unit id="KBPaYJS">
+                <source>text.meta_categories</source>
+                <target>Kirjakategoriat, joiden mukaan %site% järjestää koko luettelonsa: selaa lajeittain ja teemoittain.</target>
+            </trans-unit>
+            <trans-unit id="9zvmHg9">
+                <source>text.meta_contributor</source>
+                <target>%name%, kustantajana %site%: esittely ja luettelo kirjoista.</target>
+            </trans-unit>
+            <trans-unit id="GG.83Id">
+                <source>text.meta_contributors</source>
+                <target>Kirjailijat ja kuvittajat, joita %site% julkaisee, elämäkertoineen ja kirjaluetteloineen.</target>
+            </trans-unit>
+            <trans-unit id="a8Qr9ym">
+                <source>text.meta_listen</source>
+                <target>Kuunneltavat kirjat, jotka %site% tarjoaa: ääneen luettuja tarinoita kuunneltavaksi suoraan verkossa.</target>
+            </trans-unit>
+            <trans-unit id="Xd9p5cD">
+                <source>text.meta_series</source>
+                <target>Kaikki kirjasarjat, jotka %site% on julkaissut, kukin osineen, maailmoineen ja tiivistelmineen.</target>
+            </trans-unit>
+            <trans-unit id="mF9uVqb">
+                <source>text.meta_strip</source>
+                <target>%title%, verkossa luettava strippi, julkaisijana %site%. %summary%</target>
+            </trans-unit>
+            <trans-unit id="P.DE_dT">
+                <source>text.meta_strips</source>
+                <target>Kaikki sarjakuvastrippien sarjat, jotka %site% on julkaissut, luettavissa verkossa strippi kerrallaan.</target>
+            </trans-unit>
+            <trans-unit id="SYzuLh_">
+                <source>text.release_alert_already_published</source>
+                <target>Tämä kirja on jo ilmestynyt: voit tutustua siihen heti.</target>
+            </trans-unit>
+            <trans-unit id="Ga3wjSz">
+                <source>text.release_alert_privacy</source>
+                <target>Osoitteesi säilytetään vain tästä ilmestymisestä ilmoittamista varten ja poistetaan heti lähetyksen jälkeen. Saat heti vahvistussähköpostin, jossa on linkki ilmoituksen peruuttamiseen.</target>
+            </trans-unit>
+            <trans-unit id="A3vhiwv">
+                <source>text.release_alert_subscribed</source>
+                <target>Selvä: saat ilmoituksen heti, kun julkaisu ilmestyy. Sinulle on juuri lähetetty vahvistussähköposti.</target>
+            </trans-unit>
+            <trans-unit id="qfS4PRc">
+                <source>text.release_alert_unavailable</source>
+                <target>Tämä kirja ei ole enää luettelossa, eikä ilmestymisestä lähetetä sähköpostia.</target>
+            </trans-unit>
+            <trans-unit id="dxjjuJP">
+                <source>text.release_alert_unsubscribe_confirm</source>
+                <target>Yksi napsautus, ja osoitteesi poistuu tästä odotuslistasta: et saa ilmoitusta tästä ilmestymisestä.</target>
+            </trans-unit>
+            <trans-unit id="ofTxT19">
+                <source>text.release_alert_unsubscribed</source>
+                <target>Osoitteesi on poistettu: et saa ilmoitusta ilmestymisestä.</target>
+            </trans-unit>
+            <trans-unit id="7TID4un">
+                <source>text.series</source>
+                <target>Tämä tarina kuuluu sarjaamme</target>
+            </trans-unit>
+            <trans-unit id="vHINqha">
+                <source>text.strip_release_alert_already_published</source>
+                <target>Tämä strippi on jo ilmestynyt: voit lukea sen heti.</target>
+            </trans-unit>
+            <trans-unit id="X24pGlU">
+                <source>text.strip_release_alert_unavailable</source>
+                <target>Tämä strippi ei ole enää julkaistuna, eikä ilmestymisestä lähetetä sähköpostia.</target>
+            </trans-unit>
+            <trans-unit id="qkILXsD">
+                <source>text.strip_release_date</source>
+                <target>Ilmestyy %date%</target>
+            </trans-unit>
+        </body>
+    </file>
+</xliff>

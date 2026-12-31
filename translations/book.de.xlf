@@ -1,0 +1,3447 @@
+<?xml version="1.0"?>
+<xliff version="1.2" xmlns="urn:oasis:names:tc:xliff:document:1.2">
+    <file source-language="en" target-language="de" datatype="plaintext" original="book.en.xlf">
+        <body>
+            <trans-unit id="IzBoXOt">
+                <source>action.duplicate</source>
+                <target>Duplizieren</target>
+            </trans-unit>
+            <trans-unit id="dmZnPi4">
+                <source>action.preview_colorings</source>
+                <target>Ausmalbilder ansehen</target>
+            </trans-unit>
+            <trans-unit id="cm16A9p">
+                <source>action.publish_new_version</source>
+                <target>Neue Version veröffentlichen</target>
+            </trans-unit>
+            <trans-unit id="He.mYrO">
+                <source>action.publish_new_version_disabled</source>
+                <target>Dieses Buch wurde bereits durch eine neuere Version ersetzt – von ihr aus wird die nächste angelegt</target>
+            </trans-unit>
+            <trans-unit id="KrzhzB_">
+                <source>action.restore</source>
+                <target>Wiederherstellen</target>
+            </trans-unit>
+            <trans-unit id="VOwL1H0">
+                <source>action.translate</source>
+                <target>Übersetzen</target>
+            </trans-unit>
+            <trans-unit id="8w7xgsI">
+                <source>action.trash</source>
+                <target>Papierkorb</target>
+            </trans-unit>
+            <trans-unit id="CTyRVpC">
+                <source>action.view_on_site</source>
+                <target>Auf der Website ansehen</target>
+            </trans-unit>
+            <trans-unit id="X4j.TeG">
+                <source>confirm.delete_permanently</source>
+                <target>„%title%“ und alle zugehörigen Dateien endgültig löschen? Die Adresse antwortet dann dauerhaft mit 410.</target>
+            </trans-unit>
+            <trans-unit id="gtzKxeG">
+                <source>confirm.duplicate</source>
+                <target>Eine Kopie von „%title%“ mit dem gesamten Inhalt erstellen?</target>
+            </trans-unit>
+            <trans-unit id="dm8sVDz">
+                <source>confirm.move_to_trash</source>
+                <target>„%title%“ in den Papierkorb verschieben? Die Seite wird nicht mehr ausgeliefert, aber nichts geht verloren: Alles lässt sich wiederherstellen.</target>
+            </trans-unit>
+            <trans-unit id="2pKncNB">
+                <source>confirm.publish_new_version</source>
+                <target>Das bisher von diesem Buch Veröffentlichte beiseitelegen? Ein Zwillingsbuch entsteht und erhält die erschienenen Formate mit ihren Dateien und Plattformen; dieses hier behält seine Adresse, seine Bewertungen und seine Übersetzungen und beginnt mit neu auszufüllenden Formaten. Der Zwilling bleibt unter seiner ISBN im Verkauf, er verlässt nur den Katalog.</target>
+            </trans-unit>
+            <trans-unit id="C1W6ukw">
+                <source>description.guided_project_book_apple_delivery</source>
+                <target>Apple Books holt nichts ab: Der Katalog liefert ihm jede Nacht die mit „Apple Books“ angekreuzten E-Books, über Transporter, das auf dem Server installiert ist. Dem Administrator vorbehalten: Es wird in der Konfiguration eingestellt.</target>
+            </trans-unit>
+            <trans-unit id="Q5BJ8Ui">
+                <source>description.guided_project_book_category_creation</source>
+                <target>Den Katalog nach Themen ordnen: eine Kategorie, ihr einleitender Satz und die Bücher, die ihr danach in deren eigenem Formular zugeordnet werden. Unnötig, wenn Ihre Bücher allein nach Reihen geordnet sind.</target>
+            </trans-unit>
+            <trans-unit id="g4K6Jac">
+                <source>description.guided_project_book_character_creation</source>
+                <target>Wer in den Comicstrips spricht: eine Figur, ihr Porträt und der Satz, der sie vorstellt.</target>
+            </trans-unit>
+            <trans-unit id="V9Li2YL">
+                <source>description.guided_project_book_colorings</source>
+                <target>Laden Sie zu einem Buch Zeichnungen als PNG und jeweils die zugehörige Illustration hoch: In der App werden sie mit einer Berührung in den Farben der Geschichte ausgemalt.</target>
+            </trans-unit>
+            <trans-unit id="YT.YFdA">
+                <source>description.guided_project_book_composition</source>
+                <target>Über ihre eigenen Felder hinaus wird eine Buchseite aus Blöcken aufgebaut: Banner, Text, Galerie, Handlungsaufforderung.</target>
+            </trans-unit>
+            <trans-unit id="CP6tvUt">
+                <source>description.guided_project_book_contributor_creation</source>
+                <target>Eine Person ist ein Eintrag im Katalog, mit einer eigenen Seite, die alles auflistet, woran sie mitgewirkt hat. Legen Sie sie zuerst an: Eine Reihe und ein Buch nennen sie danach, indem sie aus dieser Liste gewählt wird.</target>
+            </trans-unit>
+            <trans-unit id="5r9vpv2">
+                <source>description.guided_project_book_creation</source>
+                <target>Ein Buch, seine Reihe, sein Erscheinungsdatum und sein Titelbild: alles, was es braucht, damit seine Seite existiert.</target>
+            </trans-unit>
+            <trans-unit id="IVy93Pr">
+                <source>description.guided_project_book_duplication</source>
+                <target>Ein Buch, das einem anderen ähnelt – gleiche Reihe, gleiche Form, gleiche Links –, wird mit einem Klick kopiert und dann umbenannt. Dieselbe Schaltfläche gibt es bei Reihen, Comicstrips und Personen.</target>
+            </trans-unit>
+            <trans-unit id="HjeId48">
+                <source>description.guided_project_book_edition_sale</source>
+                <target>Eine digitale Ausgabe oder Hörausgabe wird in Form ihrer Dateien verkauft – EPUB, PDF, Booklet, MP3: Mit ihrem Preis hochgeladen und mit „Shop“ angekreuzt, werden sie beim Speichern des Buchs in den Shop der Website übernommen.</target>
+            </trans-unit>
+            <trans-unit id="UE7K7rp">
+                <source>description.guided_project_book_edition_withdrawal</source>
+                <target>Eine nicht mehr verkaufte Ausgabe wird als vergriffen angekreuzt: Der Shop entfernt sie, der ONIX-Feed meldet es den Buchhandlungen, die ihren Eintrag behalten, ohne sie zum Kauf anzubieten, und Apple Books nimmt sie aus dem Verkauf.</target>
+            </trans-unit>
+            <trans-unit id="jlCH.8q">
+                <source>description.guided_project_book_export</source>
+                <target>Der Katalog verlässt die Website als SQL, CSV oder JSON – eine Sicherung, ein Umzug auf eine andere Website, die Ansicht in einer Tabellenkalkulation. Dem Administrator vorbehalten: Es wird die ganze Tabelle ausgegeben.</target>
+            </trans-unit>
+            <trans-unit id="d0sG8Yc">
+                <source>description.guided_project_book_hidden</source>
+                <target>Ein ausgeblendetes Buch bleibt mit seinen Dateien im Katalog, wird aber öffentlich nirgends mehr gezeigt.</target>
+            </trans-unit>
+            <trans-unit id="kQFItdn">
+                <source>description.guided_project_book_index</source>
+                <target>Die Seite, mit der der Katalog beginnt: der Satz, der Besucher begrüßt, und die Blöcke über der Liste.</target>
+            </trans-unit>
+            <trans-unit id="eCev1E_">
+                <source>description.guided_project_book_listen</source>
+                <target>Die Hörseite spielt die Aufnahme des Buchs ab und blättert die Seiten mit, ohne dass ein Block zusammenzustellen ist.</target>
+            </trans-unit>
+            <trans-unit id="FJkrFzq">
+                <source>description.guided_project_book_media_move</source>
+                <target>Eine in die falsche Liste hochgeladene Datei lässt sich in die richtige ziehen, wobei die Datei selbst erhalten bleibt – löschen und neu hochladen ist unnötig.</target>
+            </trans-unit>
+            <trans-unit id="0usgzut">
+                <source>description.guided_project_book_onix_feed</source>
+                <target>Der ONIX-3.0-Feed beschreibt jede Ausgabe mit ISBN-13 – Preis, Verfügbarkeit, Dauer, Klassifikation – für Online-Buchhandlungen und Distributoren. Dem Administrator vorbehalten: Er wird in der Konfiguration eingestellt.</target>
+            </trans-unit>
+            <trans-unit id="GaHpoWp">
+                <source>description.guided_project_book_printables</source>
+                <target>Ausmalbilder, Arbeitsblätter, Bastelvorlagen: Laden Sie PDFs zu einem Buch hoch, und seine Seite bietet sie sofort zum Drucken an.</target>
+            </trans-unit>
+            <trans-unit id="qKPaJ8x">
+                <source>description.guided_project_book_reader</source>
+                <target>Der Player spielt die Aufnahme eines Bilderbuchs ab und blättert die Seiten mit, zu den Sekunden, die Sie angeben.</target>
+            </trans-unit>
+            <trans-unit id="vfRiQY8">
+                <source>description.guided_project_book_serie_creation</source>
+                <target>Eine Reihe fasst die Bücher oder Comicstrips einer Sammlung zusammen. Sie zuerst anzulegen erspart es, jedes Buch später noch einmal zuzuordnen.</target>
+            </trans-unit>
+            <trans-unit id="MDctu1g">
+                <source>description.guided_project_book_sorting</source>
+                <target>Reihen, Personen, Kategorien und Figuren erscheinen auf der Website in der Reihenfolge, die hier durch Ziehen ihrer Zeilen festgelegt wird – auf dem Bildschirm weist nichts darauf hin, und das Sortieren einer Spalte sortiert nur, was Sie gerade sehen.</target>
+            </trans-unit>
+            <trans-unit id="0ebzwCX">
+                <source>description.guided_project_book_strip_creation</source>
+                <target>Ein Comicstrip, die Reihe, die ihn erzählt, seine Position und seine Zeichnung: alles, um ihn online zu stellen.</target>
+            </trans-unit>
+            <trans-unit id="Sr_0fZh">
+                <source>description.guided_project_book_translation</source>
+                <target>Dasselbe Buch in einer anderen Sprache: Titel und Zusammenfassung gehören ihr, während Nummer, Ausgaben und Verkaufslinks überall gleich sind.</target>
+            </trans-unit>
+            <trans-unit id="pNsC2xL">
+                <source>description.guided_project_book_trash</source>
+                <target>Mit einem Klick geht nichts verloren: Ein Buch im Papierkorb behält seine Seite und seine Dateien, und dieselbe Ansicht zeigt, was sich darin befindet.</target>
+            </trans-unit>
+            <trans-unit id="5xAALK6">
+                <source>description.guided_project_book_version_publication</source>
+                <target>Das bisher Erschienene wird in einem Zwilling beiseitegelegt, und das Buch behält seine Adresse, seine Bewertungen und seine Übersetzungen, um den neuen Text aufzunehmen.</target>
+            </trans-unit>
+            <trans-unit id="V_kgLDK">
+                <source>description.guided_project_book_video</source>
+                <target>Ein Trailer, eine Lesung, ein Interview: Ein auf YouTube gehostetes oder hochgeladenes Video erscheint auf der Seite des Buchs und wird den Suchmaschinen gemeldet.</target>
+            </trans-unit>
+            <trans-unit id="aGA6z6B">
+                <source>description.guided_step_book_apple_delivery_account</source>
+                <target>Der Anbieter, wie Transporter ihn auflistet, die Apple-ID und ein auf account.apple.com erstelltes App-spezifisches Passwort: Es wird kein SMS-Code abgefragt.</target>
+            </trans-unit>
+            <trans-unit id="V5yCiMz">
+                <source>description.guided_step_book_apple_delivery_done</source>
+                <target>Jede Nacht gehen die angekreuzten Ausgaben, deren Datei sich geändert hat, an Apple; ein Buch, das Apple noch nicht hat, wird angelegt, ein kostenloses zum Erscheinungsdatum im Verkauf, ein kostenpflichtiges außerhalb des Verkaufs, bis sein Preis in iTunes Connect gewählt ist. Der Apple-Books-Link kommt danach von selbst zum Buch hinzu, sobald Apple es verkauft.</target>
+            </trans-unit>
+            <trans-unit id="8I_Y7hc">
+                <source>description.guided_step_book_apple_delivery_edit</source>
+                <target>Beginnen Sie mit Transporter, die anderen folgen danach.</target>
+            </trans-unit>
+            <trans-unit id="LUbahVj">
+                <source>description.guided_step_book_apple_delivery_editions</source>
+                <target>Kreuzen Sie bei jedem Buch in der digitalen Ausgabe „Apple Books“ an, mit ihrer EPUB-Datei, ihrem vorderen Umschlag von mindestens 1400 Pixeln und, bei einem vorgelesenen EPUB, ihrer Leseprobe.</target>
+            </trans-unit>
+            <trans-unit id="Xon1aHX">
+                <source>description.guided_step_book_apple_delivery_open</source>
+                <target>Die vier Einstellungen für Apple Books: Transporter, Anbieter, Apple-ID und App-spezifisches Passwort.</target>
+            </trans-unit>
+            <trans-unit id="UeW8pUN">
+                <source>description.guided_step_book_apple_delivery_transporter</source>
+                <target>Der vollständige Pfad von iTMSTransporter auf dem Server, zum Beispiel /home/compte/itms/bin/iTMSTransporter. Leer wird nichts geliefert. Speichern Sie.</target>
+            </trans-unit>
+            <trans-unit id="5kHBelb">
+                <source>description.guided_step_book_category_creation_code</source>
+                <target>Die Codes der Branche (CLIL, Thema, BISAC), ein Feld pro Klassifikation, die der ONIX-Feed an die Online-Buchhandlungen übermittelt. Leer lassen, wenn Sie sie nicht brauchen.</target>
+            </trans-unit>
+            <trans-unit id="R8Rp9q8">
+                <source>description.guided_step_book_category_creation_done</source>
+                <target>Die Kategorie existiert. Ordnen Sie ihr Bücher in deren eigenem Formular zu und füllen Sie dann, wenn sie eine eigene Seite haben soll, „URL-Präfix der Liste der Buchkategorien“ in der Konfiguration aus: Andernfalls erscheint ihr Name auf den Buchseiten, ohne anklickbar zu sein.</target>
+            </trans-unit>
+            <trans-unit id="0KowA7R">
+                <source>description.guided_step_book_category_creation_new</source>
+                <target>Die Schaltfläche öffnet das Formular zum Erstellen.</target>
+            </trans-unit>
+            <trans-unit id="SrfnwAx">
+                <source>description.guided_step_book_category_creation_open</source>
+                <target>Die Ansicht listet die Kategorien des Katalogs auf. Eine Kategorie sagt, wovon ein Buch handelt, die Reihe dagegen, wozu es gehört: Ein Buch trägt so viele, wie es verdient, oder gar keine.</target>
+            </trans-unit>
+            <trans-unit id="aBC4DCa">
+                <source>description.guided_step_book_category_creation_summary</source>
+                <target>Der Satz am Anfang ihrer Seite, der auch in den Suchergebnissen erscheint. Eine Liste ohne ein eigenes Wort ist eine Seite ohne eigenen Inhalt.</target>
+            </trans-unit>
+            <trans-unit id="e8YAjV3">
+                <source>description.guided_step_book_category_creation_title</source>
+                <target>Das Wort, unter dem Leser diese Bücher wiederfinden: „Romane“, „Kinderbücher“, „Notizbücher“. Daraus wird die Adresse ihrer Seite abgeleitet.</target>
+            </trans-unit>
+            <trans-unit id="ZOKSiW4">
+                <source>description.guided_step_book_character_creation_done</source>
+                <target>In den Comicstrips lässt sich nun angeben, wer spricht: durch Auswahl der Figur aus dieser Liste.</target>
+            </trans-unit>
+            <trans-unit id="FcCmxJl">
+                <source>description.guided_step_book_character_creation_group</source>
+                <target>„Helden“, „Bösewichte“: was die Seite der Reihe in mehrere Zeilen unterteilt. Bleibt das Feld leer, stehen alle in einer einzigen.</target>
+            </trans-unit>
+            <trans-unit id="MpAo1.W">
+                <source>description.guided_step_book_character_creation_name</source>
+                <target>Der Name, wie ihn die Comicstrips verwenden: Er steht auf den Badges.</target>
+            </trans-unit>
+            <trans-unit id="nkDuwic">
+                <source>description.guided_step_book_character_creation_new</source>
+                <target>Die Schaltfläche öffnet das leere Formular einer Figur.</target>
+            </trans-unit>
+            <trans-unit id="YyikeqZ">
+                <source>description.guided_step_book_character_creation_open</source>
+                <target>„Figuren“ listet die Figuren aller Reihen auf, jede ihrer eigenen zugeordnet.</target>
+            </trans-unit>
+            <trans-unit id="R4qHwEG">
+                <source>description.guided_step_book_character_creation_portrait</source>
+                <target>Das Porträt, das alle Comicstrips zeigen, in denen die Figur spricht, nur ein einziges Mal hochgeladen.</target>
+            </trans-unit>
+            <trans-unit id="xSCoGJX">
+                <source>description.guided_step_book_character_creation_presentation</source>
+                <target>Der Satz unter dem Porträt, auf der Seite der Reihe.</target>
+            </trans-unit>
+            <trans-unit id="BhLOSNP">
+                <source>description.guided_step_book_character_creation_serie</source>
+                <target>Eine Figur gehört zu einer Reihe: Zwei Reihen können jeweils ihren eigenen „Papa“ haben.</target>
+            </trans-unit>
+            <trans-unit id="v6XO8dt">
+                <source>description.guided_step_book_character_creation_slug</source>
+                <target>Aus dem Namen abgeleitet, filtert sie die Liste der Comicstrips. Ändern Sie sie vor der ersten Veröffentlichung, nicht danach.</target>
+            </trans-unit>
+            <trans-unit id="Ek0rtWb">
+                <source>description.guided_step_book_colorings_done</source>
+                <target>Sobald das Buch erschienen ist, bietet die App seine veröffentlichten Zeichnungen an, jede mit ihren Buntstiften.</target>
+            </trans-unit>
+            <trans-unit id="eDpofr.">
+                <source>description.guided_step_book_colorings_edit</source>
+                <target>Wählen Sie das Buch, das die Zeichnungen erhalten soll.</target>
+            </trans-unit>
+            <trans-unit id="In7m337">
+                <source>description.guided_step_book_colorings_list</source>
+                <target>Eine Zeile pro Zeichnung: ein Titel, das PNG mit schwarzen Linien und die farbige Illustration, aus der es stammt und die seine Buntstifte liefert, sowie, falls Ihre Website sie anbietet, ein Niveau. Mit einem Veröffentlichungsdatum erscheint die Zeichnung an diesem Tag ganz von selbst.</target>
+            </trans-unit>
+            <trans-unit id="8OkeSWe">
+                <source>description.guided_step_book_colorings_open</source>
+                <target>Die Ausmalbilder werden bei dem Buch hochgeladen, aus dem sie stammen.</target>
+            </trans-unit>
+            <trans-unit id="G_OK2fs">
+                <source>description.guided_step_book_colorings_preview</source>
+                <target>Diese Schaltfläche zeigt alle Zeichnungen des Buchs nach Niveau, mit Titel, Tag und Buntstiften, auch die noch nicht erschienenen.</target>
+            </trans-unit>
+            <trans-unit id="QmMk4WE">
+                <source>description.guided_step_book_composition_add</source>
+                <target>Jeder Block hat seinen Typ und sein eigenes Formular, und sie stapeln sich in der Reihenfolge der Seite.</target>
+            </trans-unit>
+            <trans-unit id="X53.ITK">
+                <source>description.guided_step_book_composition_done</source>
+                <target>Die Blöcke erscheinen unter den Angaben zum Buch, auf seiner öffentlichen Seite.</target>
+            </trans-unit>
+            <trans-unit id="wF6oKEe">
+                <source>description.guided_step_book_composition_edit</source>
+                <target>Der Stift öffnet das Formular eines bereits angelegten Buchs.</target>
+            </trans-unit>
+            <trans-unit id=".WXSibX">
+                <source>description.guided_step_book_composition_heading</source>
+                <target>Eine Auflistung trägt nun selbst ihre Dachzeile, ihren Titel, ihren Absatz und ihre Hintergrundfläche: Ein „Textabschnitt“ über dem Raster ist nicht mehr nötig.</target>
+            </trans-unit>
+            <trans-unit id="acTCj2X">
+                <source>description.guided_step_book_composition_listing</source>
+                <target>Die Arten von Auflistungen – Bücher, Reihen, Kategorien, Personen, Demnächst, Comicstrips – beziehen ihr Raster jeweils aus dem Katalog und halten sich von selbst aktuell.</target>
+            </trans-unit>
+            <trans-unit id="xM7BPum">
+                <source>description.guided_step_book_composition_open</source>
+                <target>Die Ansicht der Bücher listet den gesamten Katalog auf.</target>
+            </trans-unit>
+            <trans-unit id=".GfS8Qj">
+                <source>description.guided_step_book_composition_tab</source>
+                <target>Der letzte Tab des Formulars enthält den Aufbau der Seite.</target>
+            </trans-unit>
+            <trans-unit id="YJAmTzg">
+                <source>description.guided_step_book_contributor_creation_done</source>
+                <target>Die Seite der Person ist online, noch ohne Nennungen. Eine Reihe oder ein Buch wählt sie nun in den Feldern „Autor“ und „Illustrator“ und erscheint dort von selbst.</target>
+            </trans-unit>
+            <trans-unit id="BloTzU.">
+                <source>description.guided_step_book_contributor_creation_links</source>
+                <target>Eine Zeile pro Plattform, die auf die Seite mit allen Werken der Person verweist – ihre eigene Seite, nicht die eines Buchs. Jeder Link verlangt seine Plattform und seine vollständige Adresse.</target>
+            </trans-unit>
+            <trans-unit id="ZZSrxfd">
+                <source>description.guided_step_book_contributor_creation_name</source>
+                <target>Der Name, der auf der Seite der Person und unter jedem ihrer Bücher steht – daraus ergibt sich die Adresse dieser Seite.</target>
+            </trans-unit>
+            <trans-unit id="QWKuofP">
+                <source>description.guided_step_book_contributor_creation_new</source>
+                <target>Die Schaltfläche öffnet das Formular einer neuen Person.</target>
+            </trans-unit>
+            <trans-unit id="lHJ5XhH">
+                <source>description.guided_step_book_contributor_creation_open</source>
+                <target>Die Ansicht, die alle im Katalog genannten Personen auflistet.</target>
+            </trans-unit>
+            <trans-unit id="TabWxmg">
+                <source>description.guided_step_book_contributor_creation_portrait</source>
+                <target>Ein einziges Bild, am Anfang der Seite angezeigt – eine andere Datei in derselben Zeile hochzuladen ersetzt es.</target>
+            </trans-unit>
+            <trans-unit id="Tot.bTt">
+                <source>description.guided_step_book_contributor_creation_summary</source>
+                <target>Die wenigen Zeilen, die die Seite eröffnen, über allem, woran die Person mitgewirkt hat.</target>
+            </trans-unit>
+            <trans-unit id="3W3CD9A">
+                <source>description.guided_step_book_contributor_creation_website</source>
+                <target>Die eigene Adresse der Person, auf die ihre Seite verweist – ein Buch, das sie nennt, trägt sie nicht mehr.</target>
+            </trans-unit>
+            <trans-unit id="jpNzYRk">
+                <source>description.guided_step_book_creation_author</source>
+                <target>Dieselbe Liste wie bei der Reihe. Leer gelassen, nennt ein Buch einer Reihe, wen die Reihe nennt – füllen Sie das Feld nur bei einem Buch aus, das jemand anderes verfasst hat.</target>
+            </trans-unit>
+            <trans-unit id="OKcYtbC">
+                <source>description.guided_step_book_creation_categories</source>
+                <target>Wovon das Buch handelt: so viele Kategorien, wie es verdient, oder keine. Die Reihe darüber sagt, wozu es gehört, und das ist nicht dieselbe Frage.</target>
+            </trans-unit>
+            <trans-unit id="aQ0akEr">
+                <source>description.guided_step_book_creation_contributors</source>
+                <target>Wer sonst noch mitgewirkt hat – die Stimme, die es gelesen, die Feder, die es übersetzt hat – eine Zeile pro Person und Rolle</target>
+            </trans-unit>
+            <trans-unit id="rlVv156">
+                <source>description.guided_step_book_creation_done</source>
+                <target>Die Seite des Buchs ist online, und die Sitemap führt sie ab der nächsten Neuerstellung auf, deren Schnellzugriff sich im Dashboard befindet.</target>
+            </trans-unit>
+            <trans-unit id="9uBK1xq">
+                <source>description.guided_step_book_creation_edition_channels</source>
+                <target>Kreuzen Sie an, wohin die Ausgabe geht: in den Shop der Website, in den von Buchhandlungen gelesenen ONIX-Feed, zu Google Play Bücher</target>
+            </trans-unit>
+            <trans-unit id="QLpGkWa">
+                <source>description.guided_step_book_creation_editions</source>
+                <target>Jede veröffentlichte Form des Buchs – gedruckt, digital, als Hörausgabe – mit ISBN und Erscheinungsdatum, direkt an Ort und Stelle aufgeklappt</target>
+            </trans-unit>
+            <trans-unit id="6qon4AP">
+                <source>description.guided_step_book_creation_editions_add</source>
+                <target>Die Schaltfläche öffnet eine weitere Ausgabe: Preis, zu verkaufende Dateien und Kanäle werden im selben Bereich eingestellt</target>
+            </trans-unit>
+            <trans-unit id=".KDAbfg">
+                <source>description.guided_step_book_creation_new</source>
+                <target>Die Schaltfläche zum Hinzufügen öffnet das Formular eines leeren Buchs.</target>
+            </trans-unit>
+            <trans-unit id="A3d48nx">
+                <source>description.guided_step_book_creation_open</source>
+                <target>Die Ansicht der Bücher listet den gesamten Katalog auf.</target>
+            </trans-unit>
+            <trans-unit id="2Y_mLVH">
+                <source>description.guided_step_book_creation_page_tab</source>
+                <target>Der zweite Tab des Formulars, mit den Ausgaben und dem Crowdfunding</target>
+            </trans-unit>
+            <trans-unit id="veI3Jgo">
+                <source>description.guided_step_book_creation_published</source>
+                <target>Ein Buch ohne Datum oder mit einem Datum in der Zukunft bleibt aus den öffentlichen Listen heraus und erscheint unter den kommenden Veröffentlichungen.</target>
+            </trans-unit>
+            <trans-unit id="qKmbdpy">
+                <source>description.guided_step_book_creation_report</source>
+                <target>Besucher können unter der Seite des Buchs ein Problem melden, sofern Meldungen geöffnet sind. Bleibt die allgemeine Einstellung bestehen, folgt das Buch den Einstellungen der Meldungen, die für Bücher geschlossen sind, solange Sie sie nicht öffnen.</target>
+            </trans-unit>
+            <trans-unit id="Gcj9PEQ">
+                <source>description.guided_step_book_creation_serie</source>
+                <target>Das Buch nimmt seinen Platz in der Reihe ein, deren Seite dann ihre Bände auflistet.</target>
+            </trans-unit>
+            <trans-unit id="x5k_Kqu">
+                <source>description.guided_step_book_creation_title</source>
+                <target>Der Titel füllt die URL-Kennung direkt darunter aus, die die Adresse der Seite des Buchs ist.</target>
+            </trans-unit>
+            <trans-unit id="MsQoDAS">
+                <source>description.guided_step_book_duplication_done</source>
+                <target>Nichts verbindet die Kopie mehr mit dem Original: Wird das eine geändert, bleibt das andere unberührt.</target>
+            </trans-unit>
+            <trans-unit id="Pu.1HXm">
+                <source>description.guided_step_book_duplication_duplicate</source>
+                <target>Bestätigen Sie, und die Kopie wird sofort ausgeblendet gespeichert, mit ihren Dateien, Links und Blöcken, und öffnet sich dann in ihrer eigenen Bearbeitungsansicht: Deaktivieren Sie „Ausgeblendet“, sobald sie überarbeitet ist. Die Bücher einer Reihe werden nie mit ihr kopiert: Eines zu duplizieren ist eine eigene Entscheidung.</target>
+            </trans-unit>
+            <trans-unit id="NmG1rVc">
+                <source>description.guided_step_book_duplication_open</source>
+                <target>Der Katalog, in dem das zu kopierende Buch gewählt wird.</target>
+            </trans-unit>
+            <trans-unit id="5z2N2SP">
+                <source>description.guided_step_book_duplication_title</source>
+                <target>Titel und Adresse sind als Kopie gekennzeichnet, um nicht mit dem Original zu kollidieren – beide sind von Ihnen neu zu schreiben.</target>
+            </trans-unit>
+            <trans-unit id="ScFOzvw">
+                <source>description.guided_step_book_edition_sale_channels</source>
+                <target>„Shop“ bietet sie auf der Website zum Verkauf an; ONIX und Google machen sie den Buchhandlungen und Google Play Bücher bekannt.</target>
+            </trans-unit>
+            <trans-unit id="iXIngu.">
+                <source>description.guided_step_book_edition_sale_covers</source>
+                <target>Vorderer und hinterer Umschlag, wie sie gestaltet wurden, nie verkauft: Sie kleiden das Buch im Shop und bei Google. Eine Hörausgabe erhält ein quadratisches Titelbild, ohne das sie nicht an Google gesendet wird.</target>
+            </trans-unit>
+            <trans-unit id="S5uubtb">
+                <source>description.guided_step_book_edition_sale_done</source>
+                <target>Das Produkt des Buchs ist im Shop angelegt, ein Artikel pro Datei; Google holt E-Books und Hörbücher von selbst ab.</target>
+            </trans-unit>
+            <trans-unit id="O.G..T1">
+                <source>description.guided_step_book_edition_sale_edit</source>
+                <target>Das Buch, von dem eine digitale Ausgabe oder Hörausgabe verkaufsbereit ist.</target>
+            </trans-unit>
+            <trans-unit id="LgOc2qn">
+                <source>description.guided_step_book_edition_sale_files</source>
+                <target>Ein Platz pro Datei, die die Ausgabe verkauft, jeweils mit Preis inkl. MwSt.: Eine digitale Ausgabe nimmt die EPUB-Datei („Vorgelesen“ ankreuzen, wenn sie ihren Text vorliest), das PDF und das Booklet auf, eine Hörausgabe die MP3-Datei. Ein Ladenpreis von 0 bei der digitalen Ausgabe, über den Dateien, verschenkt das Buch: Seine Seite zeigt dann „Kostenlos erhalten“.</target>
+            </trans-unit>
+            <trans-unit id="wdXHhRC">
+                <source>description.guided_step_book_edition_sale_open</source>
+                <target>Der Katalog, in dem das zu verkaufende Buch gewählt wird.</target>
+            </trans-unit>
+            <trans-unit id="4_lptoQ">
+                <source>description.guided_step_book_edition_sale_tab</source>
+                <target>Der Tab mit den Ausgaben des Buchs.</target>
+            </trans-unit>
+            <trans-unit id="FRdlJpz">
+                <source>description.guided_step_book_edition_sale_unfold</source>
+                <target>Klicken Sie auf den Titel der zu verkaufenden Ausgabe: Ihr Bereich klappt auf.</target>
+            </trans-unit>
+            <trans-unit id="ywSsFKr">
+                <source>description.guided_step_book_edition_withdrawal_done</source>
+                <target>Der Shop entfernt sie, der ONIX-Feed meldet sie nun als vergriffen und Apple Books nimmt sie heute Nacht aus dem Verkauf; die Buchhandlungen behalten ihren Eintrag, ohne sie zum Kauf anzubieten.</target>
+            </trans-unit>
+            <trans-unit id="xG0xtYi">
+                <source>description.guided_step_book_edition_withdrawal_edit</source>
+                <target>Das Buch, dessen Ausgabe nicht mehr verkauft wird.</target>
+            </trans-unit>
+            <trans-unit id="ChsQGND">
+                <source>description.guided_step_book_edition_withdrawal_open</source>
+                <target>Der Katalog, in dem das Buch gewählt wird.</target>
+            </trans-unit>
+            <trans-unit id="iEQFDqb">
+                <source>description.guided_step_book_edition_withdrawal_out_of_print</source>
+                <target>Am Tag, an dem die Ausgabe nicht mehr verkauft wird.</target>
+            </trans-unit>
+            <trans-unit id="xkLH2qO">
+                <source>description.guided_step_book_edition_withdrawal_tab</source>
+                <target>Der Tab mit den Ausgaben des Buchs.</target>
+            </trans-unit>
+            <trans-unit id="e4QQ7dn">
+                <source>description.guided_step_book_edition_withdrawal_unfold</source>
+                <target>Klicken Sie auf den Titel der zurückzuziehenden Ausgabe: Ihr Bereich klappt auf.</target>
+            </trans-unit>
+            <trans-unit id="_tWJalT">
+                <source>description.guided_step_book_export_done</source>
+                <target>Eine JSON-Datei lässt sich über den Import einer anderen Website wieder einlesen, die dieselben Schlüssel liest, die diese geschrieben hat.</target>
+            </trans-unit>
+            <trans-unit id="bpp2yWI">
+                <source>description.guided_step_book_export_format</source>
+                <target>CSV öffnet sich in einer Tabellenkalkulation, JSON wird über einen Import wieder eingelesen, SQL stellt die Tabelle unverändert wieder her. Die Datei wird sofort heruntergeladen.</target>
+            </trans-unit>
+            <trans-unit id="5u7hs_M">
+                <source>description.guided_step_book_export_group</source>
+                <target>Die Schaltfläche fasst die drei Formate in einem Menü zusammen.</target>
+            </trans-unit>
+            <trans-unit id="H48OCeo">
+                <source>description.guided_step_book_export_open</source>
+                <target>Dieselben Schaltflächen gibt es bei Reihen, Comicstrips und Personen, jede exportiert ihre eigene Tabelle.</target>
+            </trans-unit>
+            <trans-unit id="73hHOCy">
+                <source>description.guided_step_book_export_select</source>
+                <target>Um nur einige Bücher statt der ganzen Tabelle mitzunehmen, kreuzen Sie sie an – das Kästchen in der Kopfzeile wählt die ganze Seite auf einmal.</target>
+            </trans-unit>
+            <trans-unit id="EYOLNre">
+                <source>description.guided_step_book_export_selection</source>
+                <target>Die Leiste erscheint, sobald eine Zeile angekreuzt ist, und nimmt nur mit, was angekreuzt ist.</target>
+            </trans-unit>
+            <trans-unit id="xivBkbL">
+                <source>description.guided_step_book_hidden_done</source>
+                <target>Die Seite antwortet mit 404, und entfernt wurde nichts: Das ist nicht der Papierkorb.</target>
+            </trans-unit>
+            <trans-unit id="CRFYTFB">
+                <source>description.guided_step_book_hidden_edit</source>
+                <target>Derselbe Schalter befindet sich im Formular, wo darunter steht, was er ändert.</target>
+            </trans-unit>
+            <trans-unit id="vY1T86z">
+                <source>description.guided_step_book_hidden_field</source>
+                <target>Erster Tab, neben „Veröffentlicht“: Die Hilfezeile sagt, worauf ein ausgeblendetes Buch nicht mehr antwortet.</target>
+            </trans-unit>
+            <trans-unit id="pK3uZII">
+                <source>description.guided_step_book_hidden_open</source>
+                <target>Die Liste der Bücher, in der der Schalter in jeder Zeile angeboten wird.</target>
+            </trans-unit>
+            <trans-unit id="nlryHN4">
+                <source>description.guided_step_book_hidden_switch</source>
+                <target>Ein Klick nimmt das Buch von der Website, ein zweiter bringt es zurück, ohne dass sonst etwas zu speichern wäre.</target>
+            </trans-unit>
+            <trans-unit id="7lewQY3">
+                <source>description.guided_step_book_index_blocks</source>
+                <target>Neuerscheinung, Argumente, Begrüßung: dieselben Typen wie auf einer Seite der Website.</target>
+            </trans-unit>
+            <trans-unit id="gLdlRhn">
+                <source>description.guided_step_book_index_intro</source>
+                <target>Der eigene Satz des Katalogs, über allem anderen angezeigt; bleibt er leer, übernimmt die Seite den, den sie schon immer angezeigt hat.</target>
+            </trans-unit>
+            <trans-unit id="TbW_RRv">
+                <source>description.guided_step_book_index_open</source>
+                <target>Eine Ansicht für einen einzigen Eintrag, direkt mit seinem Formular geöffnet: Hier gibt es nichts aufzulisten.</target>
+            </trans-unit>
+            <trans-unit id="u4mVPl1">
+                <source>description.guided_step_book_index_save</source>
+                <target>Die Seite der Bücher zeigt den Satz und die Blöcke, sobald die Zeile gespeichert ist.</target>
+            </trans-unit>
+            <trans-unit id="uM1RqSY">
+                <source>description.guided_step_book_listen_audios</source>
+                <target>Die Stimme, die das Buch vorliest, als mp3, ogg, m4a oder wav.</target>
+            </trans-unit>
+            <trans-unit id="Nq1TAE5">
+                <source>description.guided_step_book_listen_cues</source>
+                <target>Eine WebVTT-Datei: die Sekunde, in der jede Seite in der Aufnahme beginnt. Mit ihr laufen die Seiten im Rhythmus der Stimme mit.</target>
+            </trans-unit>
+            <trans-unit id="u7M2BLI">
+                <source>description.guided_step_book_listen_done</source>
+                <target>Die Hörseite antwortet nur, wenn die Website ihr eine Adresse gegeben hat: das „URL-Präfix der Bücher zum Anhören“ in der Konfiguration, und sie öffnet erst mit dem Erscheinen des Buchs: Bis dahin zeigt sie nur die Links zu den Podcast-Apps. Die Einstellung „Blättergeräusch“ fügt jeder von der Stimme umgeblätterten Seite ein leises Geräusch hinzu. Jede zu Ende geführte Wiedergabe wird gezählt; die Zahl erscheint auf der Seite des Buchs und auf der Hörseite, sobald sie die Einstellung „Wiedergaben anzeigen ab“ erreicht.</target>
+            </trans-unit>
+            <trans-unit id="GBg0WvF">
+                <source>description.guided_step_book_listen_edit</source>
+                <target>Ein bereits gespeichertes Buch, dessen Seiten und Aufnahme Sie zur Hand haben.</target>
+            </trans-unit>
+            <trans-unit id="z1BcUAF">
+                <source>description.guided_step_book_listen_open</source>
+                <target>Die Liste der Bücher, aus der das zum Anhören bestimmte geöffnet wird.</target>
+            </trans-unit>
+            <trans-unit id="IpcXafE">
+                <source>description.guided_step_book_listen_pages</source>
+                <target>Ein Bild pro Seite, in Lesereihenfolge: Sie laufen während des Hörens mit.</target>
+            </trans-unit>
+            <trans-unit id="GpzK0KT">
+                <source>description.guided_step_book_listen_tab</source>
+                <target>Der zweite Tab mit den Dateien des Buchs.</target>
+            </trans-unit>
+            <trans-unit id="xJJ7KLd">
+                <source>description.guided_step_book_media_move_done</source>
+                <target>Sie bleibt in ihrem eigenen Buch: Eine Liste, die zu einem anderen Buch gehört, ist kein Ziel, was auch immer beim Ziehen zu sehen ist.</target>
+            </trans-unit>
+            <trans-unit id="gn8tH8A">
+                <source>description.guided_step_book_media_move_edit</source>
+                <target>Das Verschieben wird nur bei einem bereits gespeicherten Buch angeboten: Ein Buch, das gerade angelegt wird, hat noch keine Datei zum Verschieben.</target>
+            </trans-unit>
+            <trans-unit id="MDyaxOd">
+                <source>description.guided_step_book_media_move_handle</source>
+                <target>Ziehen Sie sie auf die andere Liste und lassen Sie los: Die Seite wird neu geladen, und die Datei hat die Liste gewechselt, ohne das Buch zu verlassen.</target>
+            </trans-unit>
+            <trans-unit id="Dg0w7Ly">
+                <source>description.guided_step_book_media_move_open</source>
+                <target>Der Katalog, in dem das Buch mit der Datei gewählt wird.</target>
+            </trans-unit>
+            <trans-unit id="GTYiCCL">
+                <source>description.guided_step_book_media_move_pages</source>
+                <target>Die Liste, die eine Datei verlässt oder in die sie kommt – die Blättervorschau direkt darüber akzeptiert dieselben Dateien, was den Wechsel möglich macht.</target>
+            </trans-unit>
+            <trans-unit id="WK1Sl_R">
+                <source>description.guided_step_book_media_move_tab</source>
+                <target>Der Tab mit den Dateien des Buchs: Blättervorschau, Seiten, Audios und Videos.</target>
+            </trans-unit>
+            <trans-unit id="AJb3MDd">
+                <source>description.guided_step_book_onix_feed_codes</source>
+                <target>Jede Kategorie trägt ihre CLIL-, Thema- und BISAC-Codes: Sie ordnen das Buch in die Regale der Buchhandlungen ein.</target>
+            </trans-unit>
+            <trans-unit id="9DG6nJ7">
+                <source>description.guided_step_book_onix_feed_done</source>
+                <target>Geben Sie seine Adresse an Ihre Buchhandlungen und Distributoren weiter. Nur Ausgaben mit ISBN-13 sind darin enthalten.</target>
+            </trans-unit>
+            <trans-unit id="LZhbLfT">
+                <source>description.guided_step_book_onix_feed_edit</source>
+                <target>Öffnen Sie zuerst die Adresse des Feeds, für den Verlag kommen Sie danach zurück.</target>
+            </trans-unit>
+            <trans-unit id="bAVzUr_">
+                <source>description.guided_step_book_onix_feed_open</source>
+                <target>Die Konfigurationsansicht zeigt nur die beiden Einstellungen des ONIX-Feeds: seine Adresse und den Namen des Verlags.</target>
+            </trans-unit>
+            <trans-unit id="ndiNCCV">
+                <source>description.guided_step_book_onix_feed_price</source>
+                <target>In den Ausgaben eines Buchs erhält jede ihren Preis inkl. MwSt. und ihre Währung. Ohne Preis kündigt der Feed sie als demnächst erscheinend oder als beim Verlag anzufragen an.</target>
+            </trans-unit>
+            <trans-unit id="oAm3W89">
+                <source>description.guided_step_book_onix_feed_publisher</source>
+                <target>Verfahren Sie ebenso mit dem ONIX-Verlag: der Name, der den Buchhandlungen angegeben wird. Leer ist es der Name der Website.</target>
+            </trans-unit>
+            <trans-unit id="b3IBzk8">
+                <source>description.guided_step_book_onix_feed_route</source>
+                <target>Eine Adresse wie „onix.xml“ liefert den Feed unter /onix.xml aus. Leer wird er nicht ausgeliefert. Speichern Sie.</target>
+            </trans-unit>
+            <trans-unit id="s.UyuGM">
+                <source>description.guided_step_book_printables_done</source>
+                <target>Sobald das Buch erschienen ist, erscheint auf seiner Seite ein Abschnitt, direkt vor den Informationen, und ein Block kann alle betreffenden Bücher auf einer Seite der Website auflisten.</target>
+            </trans-unit>
+            <trans-unit id="EhuWwah">
+                <source>description.guided_step_book_printables_edit</source>
+                <target>Wählen Sie das Buch, das die Dokumente erhalten soll.</target>
+            </trans-unit>
+            <trans-unit id="9ADdrUI">
+                <source>description.guided_step_book_printables_list</source>
+                <target>Eine Zeile pro Dokument: ein Titel, die PDF-Datei und, falls Ihre Website sie anbietet, ein Niveau. Das Miniaturbild stammt von der ersten Seite des PDFs. Mit einem Veröffentlichungsdatum erscheint das Dokument an diesem Tag ganz von selbst: praktisch, um Ihre Ausmalbilder nach und nach herauszubringen.</target>
+            </trans-unit>
+            <trans-unit id="XhT2pVC">
+                <source>description.guided_step_book_printables_open</source>
+                <target>Die Dokumente zum Drucken werden bei dem Buch hochgeladen, aus dem sie stammen.</target>
+            </trans-unit>
+            <trans-unit id="6aPMgWR">
+                <source>description.guided_step_book_printables_tab</source>
+                <target>Der zweite Tab mit den Dateien des Buchs.</target>
+            </trans-unit>
+            <trans-unit id="rjCPwF3">
+                <source>description.guided_step_book_reader_add</source>
+                <target>Eine neue Zeile öffnet von selbst die Palette der Typen.</target>
+            </trans-unit>
+            <trans-unit id="2XM.fH2">
+                <source>description.guided_step_book_reader_auto_advance</source>
+                <target>Deaktiviert dienen die Zeitmarken nur der manuellen Navigation.</target>
+            </trans-unit>
+            <trans-unit id="__.ujDX">
+                <source>description.guided_step_book_reader_cues</source>
+                <target>Eine Zeile pro Seite: ihre Nummer und die Sekunde der Aufnahme, in der sie umgeblättert wird. Leer gelassen, blättert der Player die Seiten von selbst um.</target>
+            </trans-unit>
+            <trans-unit id="qeISV6S">
+                <source>description.guided_step_book_reader_done</source>
+                <target>Öffnen Sie die öffentliche Seite: Die Aufnahme läuft, und das Bilderbuch blättert sich von selbst um.</target>
+            </trans-unit>
+            <trans-unit id="kGIrCrq">
+                <source>description.guided_step_book_reader_edit</source>
+                <target>Öffnen Sie das Buch, dessen Seiten und Aufnahme Sie zur Hand haben.</target>
+            </trans-unit>
+            <trans-unit id="MtEL4oD">
+                <source>description.guided_step_book_reader_id</source>
+                <target>Diese Kennung ist der Anker des Players auf der Seite, und nur ein einziger Player kann sie tragen.</target>
+            </trans-unit>
+            <trans-unit id="1LAfhmB">
+                <source>description.guided_step_book_reader_kind</source>
+                <target>In der Palette die Kachel „Bebilderter Player“: Ihre Skizze zeigt eine Seite und eine Wiedergabeleiste.</target>
+            </trans-unit>
+            <trans-unit id="jHORAYN">
+                <source>description.guided_step_book_reader_listen</source>
+                <target>Sie liest diesen Block nicht: Sie lässt die Seiten nach der Timecode-Datei mitlaufen, die beim Buch hochgeladen wurde, Tab „Seite“.</target>
+            </trans-unit>
+            <trans-unit id="98v3aXG">
+                <source>description.guided_step_book_reader_medias</source>
+                <target>Alles wird auf einmal hochgeladen: Die Bilder sind die Seiten in ihrer Reihenfolge, die Audiodatei ist die Aufnahme.</target>
+            </trans-unit>
+            <trans-unit id="c3yi.Qb">
+                <source>description.guided_step_book_reader_open</source>
+                <target>Der Player ist ein Block der Seite eines Buchs, man geht also von dem Buch aus, zu dem das Bilderbuch gehört.</target>
+            </trans-unit>
+            <trans-unit id="SGm84w6">
+                <source>description.guided_step_book_reader_save</source>
+                <target>Der Block wird mit der Seite gespeichert, und seine Dateien kommen an ihren endgültigen Platz.</target>
+            </trans-unit>
+            <trans-unit id="4fD3sJ1">
+                <source>description.guided_step_book_reader_tab</source>
+                <target>Der letzte Tab des Formulars ist der, in dem die Seite aufgebaut wird.</target>
+            </trans-unit>
+            <trans-unit id="7HxJV3F">
+                <source>description.guided_step_book_serie_creation_author</source>
+                <target>Geben Sie einige Buchstaben ein und wählen Sie unter den Personen des Katalogs – jedes Buch der Reihe übernimmt die Angabe, sofern es keine eigene hat. Der Illustrator wird direkt darunter auf dieselbe Weise genannt.</target>
+            </trans-unit>
+            <trans-unit id="nhaVq7U">
+                <source>description.guided_step_book_serie_creation_covers</source>
+                <target>Die Bilder der Reihe dienen als Miniaturbild in den Listen und als in sozialen Netzwerken geteiltes Bild.</target>
+            </trans-unit>
+            <trans-unit id="VHKDJqm">
+                <source>description.guided_step_book_serie_creation_done</source>
+                <target>Sie kann nun Bücher aufnehmen und als Ziel in ein Menü der Website gesetzt werden.</target>
+            </trans-unit>
+            <trans-unit id="DTcVNVp">
+                <source>description.guided_step_book_serie_creation_flyer</source>
+                <target>Optional: ein PDF, das die Reihe vorstellt und das Besucher unten auf ihrer Seite herunterladen.</target>
+            </trans-unit>
+            <trans-unit id="CxMs4Xs">
+                <source>description.guided_step_book_serie_creation_kind</source>
+                <target>Eine Reihe fasst entweder Bücher oder Comicstrips zusammen, was darüber entscheidet, auf welcher Seite sie aufgelistet wird.</target>
+            </trans-unit>
+            <trans-unit id="ffxeW1q">
+                <source>description.guided_step_book_serie_creation_new</source>
+                <target>Die Schaltfläche zum Hinzufügen öffnet das Formular einer leeren Reihe.</target>
+            </trans-unit>
+            <trans-unit id="G.Rq1Gq">
+                <source>description.guided_step_book_serie_creation_open</source>
+                <target>Die Ansicht der Reihen listet die Sammlungen des Katalogs auf.</target>
+            </trans-unit>
+            <trans-unit id="cNn2kWY">
+                <source>description.guided_step_book_serie_creation_summary</source>
+                <target>Dieser Text stellt die Reihe auf ihrer öffentlichen Seite vor.</target>
+            </trans-unit>
+            <trans-unit id="5iS67WA">
+                <source>description.guided_step_book_serie_creation_title</source>
+                <target>Der Titel erscheint auf der öffentlichen Seite der Reihe und in den Menüs, die auf sie verweisen.</target>
+            </trans-unit>
+            <trans-unit id="2.9gtX9">
+                <source>description.guided_step_book_sorting_column</source>
+                <target>Die angezeigte Nummer ist die, der die öffentlichen Seiten folgen – sie wird durch das unten beschriebene Ziehen gesetzt, nie durch Eingabe hier.</target>
+            </trans-unit>
+            <trans-unit id="CbkLAuu">
+                <source>description.guided_step_book_sorting_done</source>
+                <target>Laden Sie eine öffentliche Seite neu, die die Reihen auflistet, um es zu sehen. Eine später hinzugefügte Reihe steht am Ende, bis sie an ihren Platz gezogen wird.</target>
+            </trans-unit>
+            <trans-unit id="4fZEPut">
+                <source>description.guided_step_book_sorting_handle</source>
+                <target>Legen Sie sie dort ab, wo Sie sie haben möchten: Die neue Reihenfolge wird sofort gespeichert, ohne Schaltfläche zur Bestätigung.</target>
+            </trans-unit>
+            <trans-unit id="tmNeMsJ">
+                <source>description.guided_step_book_sorting_open</source>
+                <target>Die Liste der Reihen. Autoren und Illustratoren, Kategorien und Figuren werden auf genau dieselbe Weise sortiert, die Figuren innerhalb ihrer Reihe.</target>
+            </trans-unit>
+            <trans-unit id="hualbfA">
+                <source>description.guided_step_book_strip_creation_characters</source>
+                <target>Wählen Sie sie unter den Figuren der Reihe aus: Beim Erstellen bietet die Liste alle an; um sie gefiltert zu sehen, öffnen Sie den Comicstrip erneut.</target>
+            </trans-unit>
+            <trans-unit id="i_zWQS3">
+                <source>description.guided_step_book_strip_creation_done</source>
+                <target>Er ist in seiner Reihe zu lesen, lässt sich nach seinen Figuren filtern und antwortet unter seiner Nummer.</target>
+            </trans-unit>
+            <trans-unit id="0L78Tsk">
+                <source>description.guided_step_book_strip_creation_media_tab</source>
+                <target>Der zweite Tab des Formulars, in dem die Zeichnung hochgeladen wird.</target>
+            </trans-unit>
+            <trans-unit id="354TFBQ">
+                <source>description.guided_step_book_strip_creation_medias</source>
+                <target>Das ist das Bild, das die Seite groß zeigt und das seine Karte klein übernimmt.</target>
+            </trans-unit>
+            <trans-unit id="2AOvCAN">
+                <source>description.guided_step_book_strip_creation_new</source>
+                <target>Die Schaltfläche „Erstellen“ öffnet das Formular eines leeren Comicstrips.</target>
+            </trans-unit>
+            <trans-unit id="sk.4dMp">
+                <source>description.guided_step_book_strip_creation_number</source>
+                <target>Die Nummer gibt seine Position in der Reihe an und funktioniert auch als kurze Adresse.</target>
+            </trans-unit>
+            <trans-unit id="1JBYG2.">
+                <source>description.guided_step_book_strip_creation_open</source>
+                <target>Die Liste aller Comicstrips, aus der heraus der nächste angelegt wird.</target>
+            </trans-unit>
+            <trans-unit id="DlIbzRk">
+                <source>description.guided_step_book_strip_creation_published</source>
+                <target>Ein Datum in der Zukunft hält den Comicstrip aus den Listen heraus: Seine Seite kündigt ihn mit diesem Datum an und bietet Lesern an, sich über das Erscheinen benachrichtigen zu lassen.</target>
+            </trans-unit>
+            <trans-unit id="JL9wRS1">
+                <source>description.guided_step_book_strip_creation_serie</source>
+                <target>Durch die Reihe wird er im Anschluss an die anderen gelesen, und die Brotkrümelnavigation führt zu ihr zurück.</target>
+            </trans-unit>
+            <trans-unit id="FckYTEl">
+                <source>description.guided_step_book_strip_creation_title</source>
+                <target>Der Titel benennt den Comicstrip überall, wo er aufgelistet ist, und seine Adresse ergibt sich daraus.</target>
+            </trans-unit>
+            <trans-unit id="_wv.XJy">
+                <source>description.guided_step_book_translation_action</source>
+                <target>Die Schaltfläche öffnet das Buch direkt in der ersten zu übersetzenden Sprache. Sie erscheint nur, wenn die Website mehr als eine Sprache angibt.</target>
+            </trans-unit>
+            <trans-unit id="TUsX0g7">
+                <source>description.guided_step_book_translation_done</source>
+                <target>Öffnen Sie die Seite unter der Adresse dieser Sprache: Übersetzter Titel und übersetzte Zusammenfassung ersetzen dort die der Ausgangssprache.</target>
+            </trans-unit>
+            <trans-unit id="mQxATAo">
+                <source>description.guided_step_book_translation_locale</source>
+                <target>Die Tabs wechseln von einer Sprache zur anderen, die erste ist die, in der das Buch verfasst wurde.</target>
+            </trans-unit>
+            <trans-unit id="i2PSx7s">
+                <source>description.guided_step_book_translation_open</source>
+                <target>Eine Übersetzung beginnt in der Liste der Bücher.</target>
+            </trans-unit>
+            <trans-unit id="9mQftLS">
+                <source>description.guided_step_book_translation_summary</source>
+                <target>Die Zusammenfassung der Ausgangssprache wird in eckigen Klammern vorgeschlagen, und Donovan kann sie unter dem Feld umformulieren.</target>
+            </trans-unit>
+            <trans-unit id="sHdWjPg">
+                <source>description.guided_step_book_translation_title</source>
+                <target>Der Titel in eckigen Klammern ist der in der Ausgangssprache: Er bleibt angezeigt, solange nichts eingegeben ist.</target>
+            </trans-unit>
+            <trans-unit id="Kl4RXD0">
+                <source>description.guided_step_book_trash_delete</source>
+                <target>Das Symbol fragt nach einer Bestätigung; das Buch verlässt den Katalog, ohne sonst etwas zu verlieren. Kreuzen Sie mehrere Bücher an, um sie zusammen dorthin zu verschieben.</target>
+            </trans-unit>
+            <trans-unit id="jd8UjNW">
+                <source>description.guided_step_book_trash_done</source>
+                <target>Es zurückzuholen oder endgültig zu löschen ist Sache des Administrators der Website, der auch mehrere Bücher ankreuzen kann, um den Papierkorb auf einmal zu leeren.</target>
+            </trans-unit>
+            <trans-unit id="Tgr4TqW">
+                <source>description.guided_step_book_trash_open</source>
+                <target>Die Liste der Bücher, von der der Vorgang ausgeht und zu der er zurückführt.</target>
+            </trans-unit>
+            <trans-unit id="Qzxgk28">
+                <source>description.guided_step_book_trash_switch</source>
+                <target>Dieselbe Ansicht wechselt zum Inhalt des Papierkorbs und kehrt mit einem zweiten Klick zurück.</target>
+            </trans-unit>
+            <trans-unit id="W_pjSq.">
+                <source>description.guided_step_book_version_publication_done</source>
+                <target>Das Buch behält seine Adresse und seine Leser, und die vorherige Version ist von ihm aus erreichbar.</target>
+            </trans-unit>
+            <trans-unit id="A7nY5mN">
+                <source>description.guided_step_book_version_publication_editions</source>
+                <target>ISBN und Erscheinungsdatum: Dadurch erscheint der neue Text.</target>
+            </trans-unit>
+            <trans-unit id="b3DtjTg">
+                <source>description.guided_step_book_version_publication_open</source>
+                <target>Die Liste der Bücher, in der jede Zeile die Aktion für Versionen bietet.</target>
+            </trans-unit>
+            <trans-unit id="sz4ha5a">
+                <source>description.guided_step_book_version_publication_page_tab</source>
+                <target>Der zweite Tab des Formulars, in dem die Formate angegeben werden.</target>
+            </trans-unit>
+            <trans-unit id="_.gaGuJ">
+                <source>description.guided_step_book_version_publication_pages</source>
+                <target>Seiten, Blättervorschau und Timecodes sind mit dem Zwilling gegangen: Sie zeigten den vorherigen Text.</target>
+            </trans-unit>
+            <trans-unit id="BgcIQsS">
+                <source>description.guided_step_book_version_publication_previous</source>
+                <target>Das Feld „Ersetzt“ nennt die abgelöste Version: Sie behält ihre Seite und ihre ISBN und verlässt nur den Katalog.</target>
+            </trans-unit>
+            <trans-unit id="RYYQFGu">
+                <source>description.guided_step_book_version_publication_publish</source>
+                <target>Die Schaltfläche fragt nach einer Bestätigung und öffnet dann das verbleibende Buch – ohne seine Formate, die mit dem Zwilling gegangen sind.</target>
+            </trans-unit>
+            <trans-unit id="pVaCw8n">
+                <source>description.guided_step_book_video_add</source>
+                <target>Unter den bereits eingefügten Videos öffnet sich eine neue Zeile.</target>
+            </trans-unit>
+            <trans-unit id="sRWHL8F">
+                <source>description.guided_step_book_video_done</source>
+                <target>Es wird auf der Seite des Buchs abgespielt; bleibt das Datum der Veröffentlichung leer, wird es bei der Plattform abgefragt.</target>
+            </trans-unit>
+            <trans-unit id="gyncYWQ">
+                <source>description.guided_step_book_video_edit</source>
+                <target>Das Buch, um das es im Video geht.</target>
+            </trans-unit>
+            <trans-unit id="3pVj_YG">
+                <source>description.guided_step_book_video_open</source>
+                <target>Der Katalog, in dem das Buch gewählt wird.</target>
+            </trans-unit>
+            <trans-unit id="gICn1kT">
+                <source>description.guided_step_book_video_tab</source>
+                <target>Der Tab mit den Videos des Buchs, unter „Ansehen“.</target>
+            </trans-unit>
+            <trans-unit id="FXS4Ghj">
+                <source>description.guided_step_book_video_url</source>
+                <target>Die Adresse des gehosteten Videos, oder lassen Sie sie leer und laden Sie die Datei darunter hoch. Das Miniaturbild, das die Apps zeigen, wird unter den Videos hochgeladen.</target>
+            </trans-unit>
+            <trans-unit id="YKVN37A">
+                <source>flash.book_deleted_permanently</source>
+                <target>Das Buch wurde endgültig gelöscht</target>
+            </trans-unit>
+            <trans-unit id="0Mn0vSP">
+                <source>flash.book_duplicated</source>
+                <target>Das Buch wurde dupliziert, Sie bearbeiten die Kopie</target>
+            </trans-unit>
+            <trans-unit id="eSzpG8h">
+                <source>flash.book_restored</source>
+                <target>Das Buch wurde wiederhergestellt</target>
+            </trans-unit>
+            <trans-unit id="NihCQZ4">
+                <source>flash.category_deleted_permanently</source>
+                <target>Die Kategorie wurde endgültig gelöscht</target>
+            </trans-unit>
+            <trans-unit id="530kFU8">
+                <source>flash.category_duplicated</source>
+                <target>Die Kategorie wurde dupliziert, Sie bearbeiten die Kopie</target>
+            </trans-unit>
+            <trans-unit id="GKjtT3u">
+                <source>flash.category_restored</source>
+                <target>Die Kategorie wurde wiederhergestellt</target>
+            </trans-unit>
+            <trans-unit id="conGOGB">
+                <source>flash.contributor_deleted_permanently</source>
+                <target>Der Autor/Illustrator wurde endgültig gelöscht.</target>
+            </trans-unit>
+            <trans-unit id="DSEdkBV">
+                <source>flash.contributor_duplicated</source>
+                <target>Der Autor/Illustrator wurde dupliziert.</target>
+            </trans-unit>
+            <trans-unit id="5bnN6NN">
+                <source>flash.contributor_holds_content</source>
+                <target>Nicht möglich: Die Person wird noch in Büchern oder Reihen genannt.</target>
+            </trans-unit>
+            <trans-unit id="LZHMnfn">
+                <source>flash.contributor_holds_shown_content</source>
+                <target>Ausblenden nicht möglich: Die Person wird noch in angezeigten Büchern oder Reihen genannt.</target>
+            </trans-unit>
+            <trans-unit id="zlKuted">
+                <source>flash.contributor_restored</source>
+                <target>Der Autor/Illustrator wurde wiederhergestellt.</target>
+            </trans-unit>
+            <trans-unit id="GaG0Yzc">
+                <source>flash.import_waiting_serie</source>
+                <target>Reihe ausgeblendet angelegt, bis sie selbst importiert wird, mit dem, was auf sie wartet: %list%</target>
+            </trans-unit>
+            <trans-unit id="eNUVmpk">
+                <source>flash.media_move_failed</source>
+                <target>Die Datei konnte nicht verschoben werden</target>
+            </trans-unit>
+            <trans-unit id="eqbgrdb">
+                <source>flash.media_moved</source>
+                <target>Die Datei wurde verschoben</target>
+            </trans-unit>
+            <trans-unit id="NRvx77P">
+                <source>flash.serie_deleted_permanently</source>
+                <target>Die Reihe wurde endgültig gelöscht</target>
+            </trans-unit>
+            <trans-unit id="QU4rm78">
+                <source>flash.serie_duplicated</source>
+                <target>Die Reihe wurde dupliziert, Sie bearbeiten die Kopie</target>
+            </trans-unit>
+            <trans-unit id="6yEyPcO">
+                <source>flash.serie_holds_content</source>
+                <target>Diese Reihe enthält noch Bücher oder Comicstrips: Ordnen Sie sie zuerst anderswo zu oder löschen Sie sie</target>
+            </trans-unit>
+            <trans-unit id="2LQn9_H">
+                <source>flash.serie_holds_shown_content</source>
+                <target>Diese Reihe enthält noch sichtbare Bücher oder Comicstrips: Blenden Sie diese zuerst aus, sonst würde ihre Seite auf eine nicht auffindbare Reihe verweisen</target>
+            </trans-unit>
+            <trans-unit id="cBZeBZe">
+                <source>flash.serie_restored</source>
+                <target>Die Reihe wurde wiederhergestellt</target>
+            </trans-unit>
+            <trans-unit id="9FAEA3k">
+                <source>flash.strip_deleted_permanently</source>
+                <target>Der Comicstrip wurde endgültig gelöscht</target>
+            </trans-unit>
+            <trans-unit id="5_bZbvB">
+                <source>flash.strip_duplicated</source>
+                <target>Der Comicstrip wurde dupliziert, Sie bearbeiten die Kopie</target>
+            </trans-unit>
+            <trans-unit id="0cOiVcE">
+                <source>flash.strip_restored</source>
+                <target>Der Comicstrip wurde wiederhergestellt</target>
+            </trans-unit>
+            <trans-unit id="bVh5q5f">
+                <source>flash.version_already_published</source>
+                <target>Dieses Buch wurde bereits durch eine neuere Version ersetzt: Von ihr aus wird die nächste angelegt</target>
+            </trans-unit>
+            <trans-unit id="HZ5ISPs">
+                <source>flash.version_published</source>
+                <target>Die vorherige Version heißt jetzt „%title%“ – füllen Sie hier die Formate der neuen aus</target>
+            </trans-unit>
+            <trans-unit id="dnzVgba">
+                <source>label.age</source>
+                <target>Alter</target>
+            </trans-unit>
+            <trans-unit id="mI27.Xt">
+                <source>label.age-help</source>
+                <target>Das Publikum, an das sich das Buch richtet, so geschrieben, wie Suchmaschinen es lesen: „3-6“, „7-10“. Nur die Zahlen, ohne das Wort „Jahre“: Die Einheit steckt schon in der Angabe.</target>
+            </trans-unit>
+            <trans-unit id="PmT6SQr">
+                <source>label.anchor</source>
+                <target>Anker</target>
+            </trans-unit>
+            <trans-unit id="ufovuez">
+                <source>label.anchor_help</source>
+                <target>Kurze Kennung, um das Menü mit diesem Abschnitt zu verknüpfen (z. B. „series“). Leer = aus dem Titel abgeleitet.</target>
+            </trans-unit>
+            <trans-unit id="cUeKXyD">
+                <source>label.audios-help</source>
+                <target>Die Aufnahme des Buchs in jedem der Formate, die Leser mitnehmen können. Sie gehört zum Buch: Das Audioformat weiter unten nennt nur die ISBN, unter der sie erscheint.</target>
+            </trans-unit>
+            <trans-unit id="J2_zmdF">
+                <source>label.author</source>
+                <target>Autor</target>
+            </trans-unit>
+            <trans-unit id="XlAvQVJ">
+                <source>label.author-help</source>
+                <target>Leer gelassen, nennt das Buch den Autor seiner Reihe.</target>
+            </trans-unit>
+            <trans-unit id="qoFIukP">
+                <source>label.author_website</source>
+                <target>Website des Autors</target>
+            </trans-unit>
+            <trans-unit id="BOFffHi">
+                <source>label.back_cover</source>
+                <target>Buchrückseite</target>
+            </trans-unit>
+            <trans-unit id="8GWFHc0">
+                <source>label.back_cover-help</source>
+                <target>Buchrückseite. Ist sie hier hochgeladen, dreht sich der Umschlag beim Klick um und zeigt sie</target>
+            </trans-unit>
+            <trans-unit id="LsBidrc">
+                <source>label.background</source>
+                <target>Hintergrund des Hero-Bereichs</target>
+            </trans-unit>
+            <trans-unit id="N42gEu7">
+                <source>label.background-help</source>
+                <target>Hintergrundbild des Kopfbereichs auf der Seite des Buchs. Ohne Bild behält er den Hintergrund der Website</target>
+            </trans-unit>
+            <trans-unit id="_qvWPOd">
+                <source>label.block_books</source>
+                <target>Veröffentlichte Bücher</target>
+            </trans-unit>
+            <trans-unit id="UcMKySL">
+                <source>label.block_books_description</source>
+                <target>Hebt eine Auswahl von Büchern hervor</target>
+            </trans-unit>
+            <trans-unit id="9OUEqIr">
+                <source>label.block_books_variant</source>
+                <target>Darstellung auf dem Smartphone</target>
+            </trans-unit>
+            <trans-unit id="jq7_iQ.">
+                <source>label.block_books_variant_grid</source>
+                <target>Raster</target>
+            </trans-unit>
+            <trans-unit id=".WKGHr8">
+                <source>label.block_books_variant_help</source>
+                <target>Auf größeren Bildschirmen zeigen beide Darstellungen dasselbe Raster.</target>
+            </trans-unit>
+            <trans-unit id="mYRriul">
+                <source>label.block_books_variant_rail</source>
+                <target>Leiste zum Durchscrollen</target>
+            </trans-unit>
+            <trans-unit id="8T9Q76Z">
+                <source>label.block_categories</source>
+                <target>Kategorien</target>
+            </trans-unit>
+            <trans-unit id="g7.CWul">
+                <source>label.block_categories_description</source>
+                <target>Hebt eine Auswahl von Kategorien des Katalogs hervor</target>
+            </trans-unit>
+            <trans-unit id="8EhvItE">
+                <source>label.block_category_slug</source>
+                <target>Slug der Kategorie</target>
+            </trans-unit>
+            <trans-unit id="L6HeG8y">
+                <source>label.block_category_slug_help</source>
+                <target>Leer lassen, um den gesamten Katalog anzuzeigen</target>
+            </trans-unit>
+            <trans-unit id="diEBoLH">
+                <source>label.block_content</source>
+                <target>Beschreibung</target>
+            </trans-unit>
+            <trans-unit id="cC4x2kn">
+                <source>label.block_contributors</source>
+                <target>Autoren/Illustratoren</target>
+            </trans-unit>
+            <trans-unit id="4j9p1.J">
+                <source>label.block_contributors_description</source>
+                <target>Das Raster der Autoren und Illustratoren des Katalogs, jeweils mit Link zur eigenen Seite.</target>
+            </trans-unit>
+            <trans-unit id="8iWTa1A">
+                <source>label.block_display_more_books</source>
+                <target>Link „Alle Bücher“ anzeigen</target>
+            </trans-unit>
+            <trans-unit id="Kse8UC4">
+                <source>label.block_display_more_categories</source>
+                <target>Link „Alle Kategorien“ anzeigen</target>
+            </trans-unit>
+            <trans-unit id="9S1iovi">
+                <source>label.block_display_more_contributors</source>
+                <target>Link „Alle unsere Autoren“ anzeigen</target>
+            </trans-unit>
+            <trans-unit id="GqUll0x">
+                <source>label.block_display_more_series</source>
+                <target>Link „Alle Reihen“ anzeigen</target>
+            </trans-unit>
+            <trans-unit id="EOPRqPX">
+                <source>label.block_eyebrow</source>
+                <target>Dachzeile</target>
+            </trans-unit>
+            <trans-unit id="XvzdMRN">
+                <source>label.block_link_label</source>
+                <target>Beschriftung des Abschnittslinks</target>
+            </trans-unit>
+            <trans-unit id="lUsV6nU">
+                <source>label.block_link_url</source>
+                <target>Adresse des Abschnittslinks</target>
+            </trans-unit>
+            <trans-unit id="TbQrtiQ">
+                <source>label.block_link_url_help</source>
+                <target>Der Link steht am Ende der Titelzeile. Beide Felder sind nötig: Das eine ohne das andere zeigt nichts an.</target>
+            </trans-unit>
+            <trans-unit id="yNut8oi">
+                <source>label.block_max_books</source>
+                <target>Anzahl der Bücher (leer = alle)</target>
+            </trans-unit>
+            <trans-unit id="AvLaFXa">
+                <source>label.block_max_categories</source>
+                <target>Anzahl der Kategorien (leer = alle)</target>
+            </trans-unit>
+            <trans-unit id="0Nk6p4_">
+                <source>label.block_max_contributors</source>
+                <target>Anzahl der Autoren/Illustratoren (leer = alle)</target>
+            </trans-unit>
+            <trans-unit id="TL.Ew3D">
+                <source>label.block_max_series</source>
+                <target>Anzahl der Reihen (leer = alle)</target>
+            </trans-unit>
+            <trans-unit id="ZN0TBrD">
+                <source>label.block_max_strips</source>
+                <target>Anzahl der Comicstrips (leer = alle)</target>
+            </trans-unit>
+            <trans-unit id="R1IgHIW">
+                <source>label.block_printables</source>
+                <target>Bücher mit Dokumenten zum Drucken</target>
+            </trans-unit>
+            <trans-unit id="Gd1Ntn7">
+                <source>label.block_printables_description</source>
+                <target>Listet die veröffentlichten Bücher auf, die Dokumente zum Drucken anbieten, jeweils mit Link zum entsprechenden Abschnitt</target>
+            </trans-unit>
+            <trans-unit id="LUKicrM">
+                <source>label.block_random</source>
+                <target>Zufallsauswahl</target>
+            </trans-unit>
+            <trans-unit id="uSfEtPG">
+                <source>label.block_random_help</source>
+                <target>Mit einer Höchstzahl wird zufällig aus dem gesamten Katalog gezogen, bei jedem Aufruf neu.</target>
+            </trans-unit>
+            <trans-unit id="w8_6t_3">
+                <source>label.block_reader</source>
+                <target>Bebilderter Player</target>
+            </trans-unit>
+            <trans-unit id="Db44GbH">
+                <source>label.block_reader_auto_advance</source>
+                <target>Die Stimme blättert die Seiten um</target>
+            </trans-unit>
+            <trans-unit id="Gmwn8yZ">
+                <source>label.block_reader_auto_advance_help</source>
+                <target>Deaktiviert dienen die Zeitmarken nur der manuellen Navigation</target>
+            </trans-unit>
+            <trans-unit id="30VcDCA">
+                <source>label.block_reader_cue_page</source>
+                <target>Seite</target>
+            </trans-unit>
+            <trans-unit id="sdcC2.A">
+                <source>label.block_reader_cue_start</source>
+                <target>Sekunde der Tonspur</target>
+            </trans-unit>
+            <trans-unit id="7UDDPMp">
+                <source>label.block_reader_cues</source>
+                <target>Zeitmarken</target>
+            </trans-unit>
+            <trans-unit id="0sdtoPO">
+                <source>label.block_reader_cues_help</source>
+                <target>In welcher Sekunde der Tonspur jede Seite umgeblättert wird</target>
+            </trans-unit>
+            <trans-unit id="bvfK8ka">
+                <source>label.block_reader_description</source>
+                <target>Lässt die Seiten eines Bilderbuchs mit der Tonspur mitlaufen</target>
+            </trans-unit>
+            <trans-unit id="Ik.O_zA">
+                <source>label.block_reader_id</source>
+                <target>Kennung des Players</target>
+            </trans-unit>
+            <trans-unit id="78jgvf1">
+                <source>label.block_reader_id_help</source>
+                <target>Dient als Anker auf der Seite, nur ein Player pro Kennung</target>
+            </trans-unit>
+            <trans-unit id="us3SJ0p">
+                <source>label.block_reader_media_help</source>
+                <target>Die Seiten des Bilderbuchs in ihrer Reihenfolge, danach die Tonspur</target>
+            </trans-unit>
+            <trans-unit id="MwGdaKc">
+                <source>label.block_reader_title</source>
+                <target>Titel der Tonspur</target>
+            </trans-unit>
+            <trans-unit id="XWzsDqO">
+                <source>label.block_serie_slug</source>
+                <target>Slug der Reihe</target>
+            </trans-unit>
+            <trans-unit id="LQ52FLt">
+                <source>label.block_serie_slug_help</source>
+                <target>Eine Reihe oder mehrere, durch Kommas getrennt – die Anzahl der Comicstrips gilt dann für jede einzelne.</target>
+            </trans-unit>
+            <trans-unit id="3B_b.1f">
+                <source>label.block_serie_slugs</source>
+                <target>Anzuzeigende Reihen (Slugs, durch Kommas getrennt)</target>
+            </trans-unit>
+            <trans-unit id="IyQ939Z">
+                <source>label.block_serie_slugs_help</source>
+                <target>Leer = gesamter Katalog. Andernfalls werden die genannten Reihen in der angegebenen Reihenfolge gezeigt.</target>
+            </trans-unit>
+            <trans-unit id="aVV8G4w">
+                <source>label.block_serie_strips</source>
+                <target>Comicstrips einer Reihe</target>
+            </trans-unit>
+            <trans-unit id="prMBnWg">
+                <source>label.block_serie_strips_description</source>
+                <target>Zeigt die Comicstrips einer Comicreihe</target>
+            </trans-unit>
+            <trans-unit id="k3lHlz1">
+                <source>label.block_series</source>
+                <target>Reihen</target>
+            </trans-unit>
+            <trans-unit id="vb..Vuq">
+                <source>label.block_series_description</source>
+                <target>Hebt eine Auswahl von Buchreihen hervor</target>
+            </trans-unit>
+            <trans-unit id="GxCNpps">
+                <source>label.block_series_variant</source>
+                <target>Darstellung</target>
+            </trans-unit>
+            <trans-unit id="AAnX1ww">
+                <source>label.block_series_variant_cards</source>
+                <target>Karten (Titelbild mit Titel darunter)</target>
+            </trans-unit>
+            <trans-unit id="8ZjOfwb">
+                <source>label.block_series_variant_help</source>
+                <target>Kacheln und Miniaturbilder zeigen auch die Anzahl der erschienenen Bücher und die Sprache.</target>
+            </trans-unit>
+            <trans-unit id="1pXr8c_">
+                <source>label.block_series_variant_thumbnails</source>
+                <target>Quadratische Miniaturbilder</target>
+            </trans-unit>
+            <trans-unit id="KfUKmgL">
+                <source>label.block_series_variant_tiles</source>
+                <target>Kacheln (Titelbild füllt den Rahmen)</target>
+            </trans-unit>
+            <trans-unit id="t9d9.Qz">
+                <source>label.block_title</source>
+                <target>Titel</target>
+            </trans-unit>
+            <trans-unit id="_LI5GD2">
+                <source>label.block_to_be_published</source>
+                <target>Demnächst erscheinende Bücher</target>
+            </trans-unit>
+            <trans-unit id="fDNeD9v">
+                <source>label.block_to_be_published_description</source>
+                <target>Listet die demnächst erscheinenden Bücher auf</target>
+            </trans-unit>
+            <trans-unit id="OncQEBy">
+                <source>label.blocks</source>
+                <target>Blöcke</target>
+            </trans-unit>
+            <trans-unit id="I7CDqV3">
+                <source>label.blocks-help</source>
+                <target>Inhaltsblöcke zur Seite hinzufügen</target>
+            </trans-unit>
+            <trans-unit id="5VjVcR3">
+                <source>label.book</source>
+                <target>Buch</target>
+            </trans-unit>
+            <trans-unit id="8UAq6ua">
+                <source>label.book_contributor</source>
+                <target>Person</target>
+            </trans-unit>
+            <trans-unit id="N.7q3_l">
+                <source>label.book_contributors</source>
+                <target>Mitwirkende</target>
+            </trans-unit>
+            <trans-unit id="7OjFZVA">
+                <source>label.book_contributors-help</source>
+                <target>Wer sonst noch am Buch mitgewirkt hat – die Stimme, die es gelesen, die Feder, die es in eine andere Sprache gebracht hat. Eine Zeile pro Person und Rolle. Autor und Illustrator werden nicht hier eingetragen: Sie haben weiter oben jeweils ihr eigenes Feld und werden aus der Reihe übernommen, wenn das Buch keine nennt</target>
+            </trans-unit>
+            <trans-unit id="Cva7dGG">
+                <source>label.book_cover-help</source>
+                <target>Vorderer Umschlag des Buchs, der oben auf der Seite angezeigt wird</target>
+            </trans-unit>
+            <trans-unit id="ZJlIbsN">
+                <source>label.book_released_discover</source>
+                <target>Buch entdecken</target>
+            </trans-unit>
+            <trans-unit id="O4guNPz">
+                <source>label.book_released_intro</source>
+                <target>Sie wollten über das Erscheinen von %book% benachrichtigt werden: Es ist jetzt erhältlich.</target>
+            </trans-unit>
+            <trans-unit id="GmpNcwY">
+                <source>label.book_released_last</source>
+                <target>Dies ist die einzige Nachricht, die Sie zu diesem Buch erhalten, und Ihre Adresse wurde soeben aus der Liste gelöscht.</target>
+            </trans-unit>
+            <trans-unit id="QfsBeGk">
+                <source>label.book_released_subject</source>
+                <target>Das von Ihnen erwartete Buch ist erschienen</target>
+            </trans-unit>
+            <trans-unit id="o_KHEEL">
+                <source>label.book_sample_book_hours_summary</source>
+                <target>Der nächste Roman von Camille Ferrand, in Vorbereitung.</target>
+            </trans-unit>
+            <trans-unit id="eARFLwk">
+                <source>label.book_sample_book_hours_title</source>
+                <target>Die hellen Stunden</target>
+            </trans-unit>
+            <trans-unit id="lVqHnfz">
+                <source>label.book_sample_book_quay_summary</source>
+                <target>Ein Sommer, ein Haus am Wasser und drei Kinder, die beschließen, den Erwachsenen nichts zu sagen.</target>
+            </trans-unit>
+            <trans-unit id="OZJrY2w">
+                <source>label.book_sample_book_quay_title</source>
+                <target>Das Haus am Kai</target>
+            </trans-unit>
+            <trans-unit id="AkT5ebM">
+                <source>label.book_sample_book_thread_one_summary</source>
+                <target>Eine Trödelhändlerin erbt eine Schreinerwerkstatt und die Hälfte einer Geschichte, die ihr nie jemand erzählt hat.</target>
+            </trans-unit>
+            <trans-unit id="OaSfxTQ">
+                <source>label.book_sample_book_thread_one_title</source>
+                <target>Der rote Faden, Band 1</target>
+            </trans-unit>
+            <trans-unit id="UXsWG9O">
+                <source>label.book_sample_book_thread_two_summary</source>
+                <target>Die Werkstatt läuft wieder, aber die Aufträge kommen von Leuten, die nur zu gut wissen, was sie suchen.</target>
+            </trans-unit>
+            <trans-unit id="FBNwI7B">
+                <source>label.book_sample_book_thread_two_title</source>
+                <target>Der rote Faden, Band 2</target>
+            </trans-unit>
+            <trans-unit id="npvrC4Q">
+                <source>label.book_sample_category_notebooks_summary</source>
+                <target>Was neben der Arbeit entsteht: Notizen, Skizzen, Versuche.</target>
+            </trans-unit>
+            <trans-unit id="mnq9cHw">
+                <source>label.book_sample_category_notebooks_title</source>
+                <target>Notizbücher</target>
+            </trans-unit>
+            <trans-unit id="SaArtop">
+                <source>label.book_sample_category_novels_summary</source>
+                <target>Erzählungen mit langem Atem, für alle, die sich gern Zeit nehmen.</target>
+            </trans-unit>
+            <trans-unit id="HLHXP1Y">
+                <source>label.book_sample_category_novels_title</source>
+                <target>Romane</target>
+            </trans-unit>
+            <trans-unit id="aeOZ3vV">
+                <source>label.book_sample_category_youth_summary</source>
+                <target>Geschichten zum Alleinlesen oder zu zweit, schon ab den ersten umgeblätterten Seiten.</target>
+            </trans-unit>
+            <trans-unit id="n.WVegE">
+                <source>label.book_sample_category_youth_title</source>
+                <target>Kinderbücher</target>
+            </trans-unit>
+            <trans-unit id="L4zYmvJ">
+                <source>label.book_sample_language</source>
+                <target>de</target>
+            </trans-unit>
+            <trans-unit id="9TgzrBS">
+                <source>label.book_sample_serie_strips_summary</source>
+                <target>Kurze Comicstrips, jeder mit einer Pointe am Ende.</target>
+            </trans-unit>
+            <trans-unit id="8TBl25o">
+                <source>label.book_sample_serie_strips_title</source>
+                <target>Kleine Panels</target>
+            </trans-unit>
+            <trans-unit id="H0it.SZ">
+                <source>label.book_sample_serie_thread_summary</source>
+                <target>Zwei Bände rund um ein und dieselbe Werkstatt, in der repariert wird, was andere wegwerfen.</target>
+            </trans-unit>
+            <trans-unit id="K2gvseK">
+                <source>label.book_sample_serie_thread_title</source>
+                <target>Der rote Faden</target>
+            </trans-unit>
+            <trans-unit id="daUoDco">
+                <source>label.book_sample_serie_workshop_summary</source>
+                <target>Kurze Erzählungen aus dem, was man hört, wenn man mit den Händen arbeitet.</target>
+            </trans-unit>
+            <trans-unit id="jGzZzdP">
+                <source>label.book_sample_serie_workshop_title</source>
+                <target>Werkstattnotizen</target>
+            </trans-unit>
+            <trans-unit id="8mwJdHJ">
+                <source>label.book_sample_strip_title</source>
+                <target>Comicstrip %number%</target>
+            </trans-unit>
+            <trans-unit id="l.w15Mh">
+                <source>label.book_search</source>
+                <target>Buch suchen</target>
+            </trans-unit>
+            <trans-unit id="du_dLxG">
+                <source>label.book_social</source>
+                <target>Soziale Netzwerke</target>
+            </trans-unit>
+            <trans-unit id="u9gMY6p">
+                <source>label.book_social_date_format</source>
+                <target>d.m.</target>
+            </trans-unit>
+            <trans-unit id="8.5cP6T">
+                <source>label.book_social_published</source>
+                <target>Veröffentlicht %date%</target>
+            </trans-unit>
+            <trans-unit id="g_ZrDBE">
+                <source>label.book_social_reserved</source>
+                <target>Reserviert %date%</target>
+            </trans-unit>
+            <trans-unit id="QMoEfWk">
+                <source>label.books</source>
+                <target>Bücher</target>
+            </trans-unit>
+            <trans-unit id="sKLYBAY">
+                <source>label.books_index</source>
+                <target>Seite der Bücher</target>
+            </trans-unit>
+            <trans-unit id="pSpJ2NZ">
+                <source>label.books_index_blocks-help</source>
+                <target>Was die Seite der Bücher über ihrer Liste sagt</target>
+            </trans-unit>
+            <trans-unit id="sZVAwlI">
+                <source>label.books_more</source>
+                <target>Entdecken Sie alle unsere Bücher</target>
+            </trans-unit>
+            <trans-unit id="eCcX0_G">
+                <source>label.breadcrumb</source>
+                <target>Brotkrümelnavigation</target>
+            </trans-unit>
+            <trans-unit id="MJfK172">
+                <source>label.buy</source>
+                <target>Kaufen</target>
+            </trans-unit>
+            <trans-unit id="cr038xh">
+                <source>label.buy-intro</source>
+                <target>Dieses Buch ist unter den folgenden Adressen erhältlich.</target>
+            </trans-unit>
+            <trans-unit id="lJESZdW">
+                <source>label.buy_links-help</source>
+                <target>Die Buchhandlungen, in denen das Buch zu kaufen ist, und der Shop der Website selbst, auf der Seite hervorgehoben.</target>
+            </trans-unit>
+            <trans-unit id="hGAxJ_T">
+                <source>label.catalog</source>
+                <target>Katalog</target>
+            </trans-unit>
+            <trans-unit id="7qqvm2o">
+                <source>label.categories</source>
+                <target>Kategorien</target>
+            </trans-unit>
+            <trans-unit id="ptxe5V2">
+                <source>label.categories-help</source>
+                <target>Wovon das Buch handelt. Ein Buch kann mehrere Kategorien haben oder keine.</target>
+            </trans-unit>
+            <trans-unit id="s.qKVcQ">
+                <source>label.categories_all</source>
+                <target>Alle unsere Kategorien</target>
+            </trans-unit>
+            <trans-unit id="My2i5PY">
+                <source>label.categories_more</source>
+                <target>Entdecken Sie alle unsere Kategorien</target>
+            </trans-unit>
+            <trans-unit id="xS4pB3k">
+                <source>label.category</source>
+                <target>Kategorie</target>
+            </trans-unit>
+            <trans-unit id="xhVIWY9">
+                <source>label.category_books</source>
+                <target>Bücher</target>
+            </trans-unit>
+            <trans-unit id="eRCGjDU">
+                <source>label.category_code</source>
+                <target>Klassifikationscodes</target>
+            </trans-unit>
+            <trans-unit id="GmMf4lO">
+                <source>label.category_code-help</source>
+                <target>Die Codes der Kategorie in den Klassifikationen der Branche, vom ONIX-Feed an die Online-Buchhandlungen übermittelt. Leer lassen, wenn Sie sie nicht brauchen.</target>
+            </trans-unit>
+            <trans-unit id="6ewv1y0">
+                <source>label.category_summary-help</source>
+                <target>Der Satz, der die Kategorie vorstellt, am Anfang ihrer Seite und in den Suchergebnissen.</target>
+            </trans-unit>
+            <trans-unit id="DvKtdHA">
+                <source>label.channel_apple</source>
+                <target>Apple Books</target>
+            </trans-unit>
+            <trans-unit id="1pJuIYl">
+                <source>label.channel_google</source>
+                <target>Google Play Bücher</target>
+            </trans-unit>
+            <trans-unit id="Pjyoz6K">
+                <source>label.channel_onix</source>
+                <target>Öffentlicher ONIX-Feed (Buchhandlungen)</target>
+            </trans-unit>
+            <trans-unit id="eUavIn2">
+                <source>label.channel_shop</source>
+                <target>Shop der Website</target>
+            </trans-unit>
+            <trans-unit id="OcWTEKZ">
+                <source>label.character</source>
+                <target>Figur</target>
+            </trans-unit>
+            <trans-unit id="T.DlcMr">
+                <source>label.character_group</source>
+                <target>Gruppe</target>
+            </trans-unit>
+            <trans-unit id="hufLBdF">
+                <source>label.character_slug-help</source>
+                <target>Was die Comicstrips und die Adressen verwenden: Eine Umbenennung verschiebt alle Links, die diese Figur nennen.</target>
+            </trans-unit>
+            <trans-unit id="J2ePCOx">
+                <source>label.characters</source>
+                <target>Figuren</target>
+            </trans-unit>
+            <trans-unit id="qkNRraw">
+                <source>label.characters-help</source>
+                <target>Ein Bild pro Figur, benannt nach der dargestellten Figur: Das Badge in der Suche zeigt dann dieses Gesicht statt nur den Namen.</target>
+            </trans-unit>
+            <trans-unit id="Hoz1eZl">
+                <source>label.characters_section</source>
+                <target>Wer sind sie?</target>
+            </trans-unit>
+            <trans-unit id="HRhFPBo">
+                <source>label.coloring</source>
+                <target>Zeichnung (PNG)</target>
+            </trans-unit>
+            <trans-unit id="LbArub9">
+                <source>label.coloring_crayons</source>
+                <target>Buntstifte</target>
+            </trans-unit>
+            <trans-unit id="oIfQzXw">
+                <source>label.coloring_no_kind</source>
+                <target>Ohne Niveau</target>
+            </trans-unit>
+            <trans-unit id="G15OnOu">
+                <source>label.coloring_out_now</source>
+                <target>Sichtbar</target>
+            </trans-unit>
+            <trans-unit id="IafW00u">
+                <source>label.coloring_out_on</source>
+                <target>Erscheint am %date%</target>
+            </trans-unit>
+            <trans-unit id="bTwRHdo">
+                <source>label.coloring_published_on-help</source>
+                <target>Leer: sichtbar ab dem Speichern. Ein Datum: Die Zeichnung erscheint an diesem Tag ganz von selbst.</target>
+            </trans-unit>
+            <trans-unit id="ZbWw4qC">
+                <source>label.coloring_source</source>
+                <target>Farbige Illustration</target>
+            </trans-unit>
+            <trans-unit id="ZS5yTJO">
+                <source>label.coloring_source-help</source>
+                <target>Die Illustration, aus der die Zeichnung stammt: Ihre Farben ergeben die Buntstifte, danach wird sie nicht aufbewahrt. Erneutes Hochladen berechnet die Buntstifte neu.</target>
+            </trans-unit>
+            <trans-unit id="lB9667S">
+                <source>label.colorings</source>
+                <target>Am Bildschirm ausmalen</target>
+            </trans-unit>
+            <trans-unit id="sD3Jww1">
+                <source>label.colorings-help</source>
+                <target>Zeichnungen als PNG, schwarze Linien auf weißem Grund, die Kinder in der App mit einer Berührung ausmalen.</target>
+            </trans-unit>
+            <trans-unit id="Z5EF8Ps">
+                <source>label.colorings_preview</source>
+                <target>Ausmalbilder: %title%</target>
+            </trans-unit>
+            <trans-unit id="SPyzAHG">
+                <source>label.colorings_preview-help</source>
+                <target>So, wie die App sie zeigen wird, einschließlich derer, die noch auf ihren Tag warten.</target>
+            </trans-unit>
+            <trans-unit id="2uyvh3r">
+                <source>label.colorings_preview_none</source>
+                <target>Dieses Buch hat keine Zeichnung zum Ausmalen am Bildschirm.</target>
+            </trans-unit>
+            <trans-unit id="fBgQMYT">
+                <source>label.contributor</source>
+                <target>Autor/Illustrator</target>
+            </trans-unit>
+            <trans-unit id="sQ8j0Zw">
+                <source>label.contributor_books</source>
+                <target>Bücher dieser Person</target>
+            </trans-unit>
+            <trans-unit id="iEFxilh">
+                <source>label.contributor_buy</source>
+                <target>Kaufen</target>
+            </trans-unit>
+            <trans-unit id="nSTkSch">
+                <source>label.contributor_link_url-help</source>
+                <target>Die Adresse der Seite dieser Person auf der Plattform, unverändert eingefügt – ihre Autorenseite, nicht die eines Buchs.</target>
+            </trans-unit>
+            <trans-unit id="CkEdMQp">
+                <source>label.contributor_links-help</source>
+                <target>Die Plattformen, auf denen die Bücher der Person zu finden sind, und der Shop der Website selbst, auf der Seite hervorgehoben.</target>
+            </trans-unit>
+            <trans-unit id="NpZVHh8">
+                <source>label.contributor_series</source>
+                <target>Reihen dieser Person</target>
+            </trans-unit>
+            <trans-unit id="fHT3Bmp">
+                <source>label.contributor_summary-help</source>
+                <target>Wer diese Person ist, in wenigen Sätzen: Dieser Text eröffnet ihre Seite und dient den sozialen Netzwerken als Beschreibung.</target>
+            </trans-unit>
+            <trans-unit id="C5TwOKs">
+                <source>label.contributors</source>
+                <target>Autoren/Illustratoren</target>
+            </trans-unit>
+            <trans-unit id="qv.kxFP">
+                <source>label.contributors_all</source>
+                <target>Alle unsere Autoren und Illustratoren</target>
+            </trans-unit>
+            <trans-unit id="s7LRnf0">
+                <source>label.contributors_more</source>
+                <target>Entdecken Sie alle unsere Autoren</target>
+            </trans-unit>
+            <trans-unit id="eyjXZ2b">
+                <source>label.copy_suffix</source>
+                <target>Kopie</target>
+            </trans-unit>
+            <trans-unit id="iFh7z4x">
+                <source>label.cover</source>
+                <target>Titelbild</target>
+            </trans-unit>
+            <trans-unit id="J918vOD">
+                <source>label.cover-help</source>
+                <target>Titelbild der Reihe</target>
+            </trans-unit>
+            <trans-unit id="emPIlPf">
+                <source>label.creation</source>
+                <target>Erstellt am</target>
+            </trans-unit>
+            <trans-unit id="65YupRM">
+                <source>label.crowdfunding</source>
+                <target>Crowdfunding</target>
+            </trans-unit>
+            <trans-unit id="fC9uyAS">
+                <source>label.crowdfunding_end_date</source>
+                <target>Enddatum des Crowdfundings</target>
+            </trans-unit>
+            <trans-unit id="x5e1r02">
+                <source>label.crowdfunding_ended</source>
+                <target>Kampagne beendet</target>
+            </trans-unit>
+            <trans-unit id="vFl.DpO">
+                <source>label.crowdfunding_support</source>
+                <target>Buch unterstützen</target>
+            </trans-unit>
+            <trans-unit id="QDj0v.K">
+                <source>label.cues-help</source>
+                <target>Eine WebVTT-Datei (.vtt): wann jede Seite in der Aufnahme beginnt, wobei die Kennung jeder Zeitmarke die Seitennummer ist. Mit ihr lässt die Hörseite die Seiten im Rhythmus der Stimme mitlaufen.</target>
+            </trans-unit>
+            <trans-unit id="aIZFxNx">
+                <source>label.data</source>
+                <target>Eigene Angaben der Website</target>
+            </trans-unit>
+            <trans-unit id="TdQ3Sze">
+                <source>label.edition</source>
+                <target>Format</target>
+            </trans-unit>
+            <trans-unit id="gFCcRcr">
+                <source>label.edition_apple_delivered_at</source>
+                <target>An Apple Books geliefert am</target>
+            </trans-unit>
+            <trans-unit id="fkuJAKg">
+                <source>label.edition_apple_vendor_id</source>
+                <target>Apple-Books-Kennung</target>
+            </trans-unit>
+            <trans-unit id="Q0IAhm2">
+                <source>label.edition_apple_vendor_id-help</source>
+                <target>Wird bei der Lieferung an Apple Books ausgefüllt; nur einzutragen bei einem auf der Apple-Website angelegten Buch, wenn sein Apple-Books-Link fehlt</target>
+            </trans-unit>
+            <trans-unit id="fC_vJAg">
+                <source>label.edition_audio</source>
+                <target>Audio</target>
+            </trans-unit>
+            <trans-unit id="m_M6n_4">
+                <source>label.edition_channels</source>
+                <target>Vertrieb</target>
+            </trans-unit>
+            <trans-unit id="vIcKNIZ">
+                <source>label.edition_channels-help</source>
+                <target>Wohin diese Ausgabe gesendet wird. Die Dateien liegen außerhalb des öffentlichen Zugriffs und werden in jeden angekreuzten Kanal kopiert.</target>
+            </trans-unit>
+            <trans-unit id="bCtPwn9">
+                <source>label.edition_currency</source>
+                <target>Währung</target>
+            </trans-unit>
+            <trans-unit id="RSLhjze">
+                <source>label.edition_digital</source>
+                <target>Digital</target>
+            </trans-unit>
+            <trans-unit id="Kfl8WNl">
+                <source>label.edition_file_audio</source>
+                <target>Audiodatei (MP3)</target>
+            </trans-unit>
+            <trans-unit id="Pi3nbdx">
+                <source>label.edition_file_booklet</source>
+                <target>PDF-Booklet</target>
+            </trans-unit>
+            <trans-unit id="jECCFRS">
+                <source>label.edition_file_cover_back</source>
+                <target>Hinterer Umschlag (JPEG)</target>
+            </trans-unit>
+            <trans-unit id="Ge_gKv4">
+                <source>label.edition_file_cover_front</source>
+                <target>Vorderer Umschlag (JPEG)</target>
+            </trans-unit>
+            <trans-unit id="1zVyB1K">
+                <source>label.edition_file_cover_front-help</source>
+                <target>So, wie er gestaltet wurde, mindestens 1024 Pixel auf der kürzeren Seite, 1400 für das an Apple Books gelieferte EPUB: Buchhandlungen und Shop erhalten ihn und passen die Größe selbst an</target>
+            </trans-unit>
+            <trans-unit id="5sApxF0">
+                <source>label.edition_file_earlier_version</source>
+                <target>%title% Originalversion</target>
+            </trans-unit>
+            <trans-unit id="xpZYJz1">
+                <source>label.edition_file_epub</source>
+                <target>EPUB-Datei</target>
+            </trans-unit>
+            <trans-unit id="_nDuLPZ">
+                <source>label.edition_file_epub_read_aloud</source>
+                <target>Vorgelesene EPUB-Datei</target>
+            </trans-unit>
+            <trans-unit id="d6syFiI">
+                <source>label.edition_file_epub_sample</source>
+                <target>EPUB-Leseprobe</target>
+            </trans-unit>
+            <trans-unit id="rYPH10H">
+                <source>label.edition_file_epub_sample-help</source>
+                <target>Die ersten Seiten des vorgelesenen EPUBs mit ihrem Ton: Apple Books lehnt ein solches Buch ohne Leseprobe ab. Nie verkauft</target>
+            </trans-unit>
+            <trans-unit id="61LczxL">
+                <source>label.edition_file_pdf</source>
+                <target>PDF-Datei</target>
+            </trans-unit>
+            <trans-unit id="m8NP.UV">
+                <source>label.edition_file_price</source>
+                <target>Shop-Preis</target>
+            </trans-unit>
+            <trans-unit id="9gyzQZp">
+                <source>label.edition_file_price-help</source>
+                <target>Preis dieser Datei inkl. MwSt. im Shop der Website, 0 für eine kostenlose Datei, gültig sobald die Datei hochgeladen ist. Der ONIX-Feed gibt den Preis der Ausgabe an.</target>
+            </trans-unit>
+            <trans-unit id="jcIPZDZ">
+                <source>label.edition_file_read_aloud</source>
+                <target>Vorgelesen</target>
+            </trans-unit>
+            <trans-unit id="PYHsetH">
+                <source>label.edition_file_read_aloud-help</source>
+                <target>Das EPUB liest seine Seiten parallel zum Text vor. Wird Käufern im Shop mitgeteilt.</target>
+            </trans-unit>
+            <trans-unit id="8EpoZoD">
+                <source>label.edition_file_read_aloud_description</source>
+                <target>Vorgelesenes EPUB: Der Text wird angezeigt und von einer Stimme gelesen, Seite für Seite. Das Vorlesen lässt sich in den Einstellungen des E-Readers abschalten.</target>
+            </trans-unit>
+            <trans-unit id="JsXZydc">
+                <source>label.edition_format-help</source>
+                <target>In welcher Form dieses Format vorliegt: 15 x 21 cm, PDF, MP3…</target>
+            </trans-unit>
+            <trans-unit id="l9nCA.O">
+                <source>label.edition_kind</source>
+                <target>Format</target>
+            </trans-unit>
+            <trans-unit id="N1XBJc6">
+                <source>label.edition_links-help</source>
+                <target>Die Plattformen, die dieses Format verkaufen oder verbreiten – eine Zeile pro Plattform. Bei der gedruckten Fassung ist es die Adresse des Shops, in dem sie zu bestellen ist</target>
+            </trans-unit>
+            <trans-unit id="ouaKwGN">
+                <source>label.edition_medias-help</source>
+                <target>Die Dateien nur dieses Formats – seine Seiten, seine Aufnahme, sein Titelbild</target>
+            </trans-unit>
+            <trans-unit id="OWlt0ni">
+                <source>label.edition_out_of_print</source>
+                <target>Vergriffen</target>
+            </trans-unit>
+            <trans-unit id="CgtmpOn">
+                <source>label.edition_out_of_print-help</source>
+                <target>Die Ausgabe wird nicht mehr verkauft: Der Shop entfernt sie, der ONIX-Feed meldet sie als vergriffen, die Buchhandlungen behalten ihren Eintrag, ohne sie zum Kauf anzubieten, und Apple Books nimmt sie aus dem Verkauf.</target>
+            </trans-unit>
+            <trans-unit id="7FRsJeY">
+                <source>label.edition_pages-help</source>
+                <target>Die Seitenzahl dieser Version</target>
+            </trans-unit>
+            <trans-unit id="cC9wtp5">
+                <source>label.edition_paper</source>
+                <target>Gedruckt</target>
+            </trans-unit>
+            <trans-unit id="F3toTwm">
+                <source>label.edition_price</source>
+                <target>Preis</target>
+            </trans-unit>
+            <trans-unit id="cnPlkIL">
+                <source>label.edition_price-help</source>
+                <target>Ladenpreis inkl. MwSt., den der ONIX-Feed den Online-Buchhandlungen angibt. 0 für ein kostenloses Buch. Leer wird die Ausgabe ohne Preis angekündigt.</target>
+            </trans-unit>
+            <trans-unit id="NbK0Mua">
+                <source>label.editions</source>
+                <target>Formate</target>
+            </trans-unit>
+            <trans-unit id="dA4zsHN">
+                <source>label.editions-help</source>
+                <target>Jedes Format, in dem das Buch erscheint – als Hörausgabe, digital, gedruckt –, hier aufgeklappt mit ISBN, Datum, Dateien und Plattformen. Ein neu geschriebener, überarbeiteter oder neu illustrierter Text ist kein Format: Es ist ein eigenes Buch, mit diesem durch „Ersetzt durch“ verbunden. Ein Format zu löschen löscht auch seine Dateien</target>
+            </trans-unit>
+            <trans-unit id="J2sBc_e">
+                <source>label.export</source>
+                <target>Exportieren</target>
+            </trans-unit>
+            <trans-unit id="qn48T.y">
+                <source>label.export_csv</source>
+                <target>CSV</target>
+            </trans-unit>
+            <trans-unit id="eofHajn">
+                <source>label.export_json</source>
+                <target>JSON</target>
+            </trans-unit>
+            <trans-unit id="D3JAAvE">
+                <source>label.export_selection</source>
+                <target>Auswahl exportieren</target>
+            </trans-unit>
+            <trans-unit id="u_a7b8K">
+                <source>label.export_sql</source>
+                <target>SQL</target>
+            </trans-unit>
+            <trans-unit id="FY6ur3b">
+                <source>label.feed_books</source>
+                <target>Neue Bücher</target>
+            </trans-unit>
+            <trans-unit id="3fSWto9">
+                <source>label.feed_strips</source>
+                <target>Neueste Comicstrips</target>
+            </trans-unit>
+            <trans-unit id="LHpZe.c">
+                <source>label.fieldset_this_language</source>
+                <target>In dieser Sprache (%language%)</target>
+            </trans-unit>
+            <trans-unit id="p8XUdUk">
+                <source>label.fieldset_this_language_help</source>
+                <target>Diese Texte gehören nur zu dieser Sprache. Die übrigen Felder – Nummer, Slug, ISBN, Daten, Verkaufslinks – sind überall gleich und werden in der Ansicht der Ausgangssprache geändert.</target>
+            </trans-unit>
+            <trans-unit id="Na2sWb9">
+                <source>label.flipbook</source>
+                <target>Blättervorschau</target>
+            </trans-unit>
+            <trans-unit id="tqRCFmw">
+                <source>label.flipbook-help</source>
+                <target>Das Video, in dem die Seiten des Buchs umgeblättert werden. Eine mp4-Datei. Die Blättervorschau eines Bilderbuchs gehört zu der Ausgabe, die es veröffentlicht hat, und wird dort hinzugefügt.</target>
+            </trans-unit>
+            <trans-unit id="3W1V4Dv">
+                <source>label.flyer</source>
+                <target>Flyer</target>
+            </trans-unit>
+            <trans-unit id="LGIQaI0">
+                <source>label.flyer-help</source>
+                <target>Der Flyer der Reihe als PDF, unten auf ihrer Seite zum Herunterladen angeboten (automatisch flyer-{slug}.pdf benannt)</target>
+            </trans-unit>
+            <trans-unit id="T_NhlJ6">
+                <source>label.flyer_download</source>
+                <target>Flyer herunterladen</target>
+            </trans-unit>
+            <trans-unit id="9MH_2LN">
+                <source>label.flyer_intro</source>
+                <target>Die ganze Reihe auf einen Blick, zum Drucken oder Teilen.</target>
+            </trans-unit>
+            <trans-unit id="gv8hrJY">
+                <source>label.format</source>
+                <target>Darstellung</target>
+            </trans-unit>
+            <trans-unit id="bNuzkC8">
+                <source>label.gallery_showcase_book_books</source>
+                <target>Bücher (Block)</target>
+            </trans-unit>
+            <trans-unit id="E2G1hsf">
+                <source>label.gallery_showcase_book_books_description</source>
+                <target>Liste der neuesten veröffentlichten Bücher</target>
+            </trans-unit>
+            <trans-unit id="ZQmWP93">
+                <source>label.gallery_showcase_book_categories</source>
+                <target>Kategorien (Block)</target>
+            </trans-unit>
+            <trans-unit id="m1A0orl">
+                <source>label.gallery_showcase_book_categories_description</source>
+                <target>Liste der Kategorien des Katalogs</target>
+            </trans-unit>
+            <trans-unit id="6WoIf1t">
+                <source>label.gallery_showcase_book_serie_strips</source>
+                <target>Comicstrips einer Reihe (Block)</target>
+            </trans-unit>
+            <trans-unit id="kTjDJpb">
+                <source>label.gallery_showcase_book_serie_strips_description</source>
+                <target>Liste der veröffentlichten Comicstrips einer Reihe</target>
+            </trans-unit>
+            <trans-unit id="dt0pFIs">
+                <source>label.gallery_showcase_book_series</source>
+                <target>Reihen (Block)</target>
+            </trans-unit>
+            <trans-unit id="dGn5mKO">
+                <source>label.gallery_showcase_book_series_description</source>
+                <target>Liste der Comic- oder Buchreihen</target>
+            </trans-unit>
+            <trans-unit id="IwPUWI9">
+                <source>label.gallery_showcase_book_to_be_published</source>
+                <target>Demnächst erscheinende Bücher (Block)</target>
+            </trans-unit>
+            <trans-unit id="4VaL1RS">
+                <source>label.gallery_showcase_book_to_be_published_description</source>
+                <target>Liste der Bücher, deren Veröffentlichung ansteht</target>
+            </trans-unit>
+            <trans-unit id="jwfpzUj">
+                <source>label.get_free</source>
+                <target>Kostenlos erhalten</target>
+            </trans-unit>
+            <trans-unit id="kX5XMTj">
+                <source>label.get_free-intro</source>
+                <target>Die digitale Version dieses Buchs ist unter den folgenden Adressen kostenlos erhältlich.</target>
+            </trans-unit>
+            <trans-unit id="A0pNxaG">
+                <source>label.guided_project_book_apple_delivery</source>
+                <target>E-Books an Apple Books liefern</target>
+            </trans-unit>
+            <trans-unit id="oPngwpd">
+                <source>label.guided_project_book_category_creation</source>
+                <target>Eine Kategorie erstellen</target>
+            </trans-unit>
+            <trans-unit id="aTTwAAP">
+                <source>label.guided_project_book_character_creation</source>
+                <target>Eine Reihe mit Figuren bevölkern</target>
+            </trans-unit>
+            <trans-unit id="8CSwMvy">
+                <source>label.guided_project_book_colorings</source>
+                <target>Ausmalbilder für den Bildschirm anbieten</target>
+            </trans-unit>
+            <trans-unit id="xHGOxRr">
+                <source>label.guided_project_book_composition</source>
+                <target>Die Seite eines Buchs ausbauen</target>
+            </trans-unit>
+            <trans-unit id="ys9Iyq_">
+                <source>label.guided_project_book_contributor_creation</source>
+                <target>Einen Autor oder Illustrator hinzufügen</target>
+            </trans-unit>
+            <trans-unit id="MTgV_FZ">
+                <source>label.guided_project_book_creation</source>
+                <target>Ein Buch veröffentlichen</target>
+            </trans-unit>
+            <trans-unit id="2Cx7Ddy">
+                <source>label.guided_project_book_duplication</source>
+                <target>Ein Buch kopieren statt neu erfassen</target>
+            </trans-unit>
+            <trans-unit id="_2ZkC5e">
+                <source>label.guided_project_book_edition_sale</source>
+                <target>Eine Ausgabe als Dateien verkaufen</target>
+            </trans-unit>
+            <trans-unit id="JPFRtvT">
+                <source>label.guided_project_book_edition_withdrawal</source>
+                <target>Eine Ausgabe aus dem Verkauf nehmen</target>
+            </trans-unit>
+            <trans-unit id="TUyJ6vi">
+                <source>label.guided_project_book_export</source>
+                <target>Den Katalog als Datei mitnehmen</target>
+            </trans-unit>
+            <trans-unit id="oyXCY_1">
+                <source>label.guided_project_book_hidden</source>
+                <target>Ein Buch von der Website nehmen</target>
+            </trans-unit>
+            <trans-unit id="pn5Sg_O">
+                <source>label.guided_project_book_index</source>
+                <target>Die Seite der Bücher einrichten</target>
+            </trans-unit>
+            <trans-unit id="lwr0zp0">
+                <source>label.guided_project_book_listen</source>
+                <target>Ein Buch zum Anhören anbieten</target>
+            </trans-unit>
+            <trans-unit id="TJaUAmd">
+                <source>label.guided_project_book_media_move</source>
+                <target>Eine Datei von einer Liste in eine andere verschieben</target>
+            </trans-unit>
+            <trans-unit id="pid02Cs">
+                <source>label.guided_project_book_onix_feed</source>
+                <target>Den Katalog für Buchhandlungen öffnen (ONIX)</target>
+            </trans-unit>
+            <trans-unit id="pT1QbYD">
+                <source>label.guided_project_book_printables</source>
+                <target>Dokumente zum Drucken anbieten</target>
+            </trans-unit>
+            <trans-unit id="j9o3bim">
+                <source>label.guided_project_book_reader</source>
+                <target>Den mitblätternden Player einrichten</target>
+            </trans-unit>
+            <trans-unit id="fp0G5g8">
+                <source>label.guided_project_book_serie_creation</source>
+                <target>Eine Reihe erstellen</target>
+            </trans-unit>
+            <trans-unit id="i17PpOE">
+                <source>label.guided_project_book_sorting</source>
+                <target>Die Reihenfolge der Listen festlegen</target>
+            </trans-unit>
+            <trans-unit id="9Q84XCP">
+                <source>label.guided_project_book_strip_creation</source>
+                <target>Einen Comicstrip veröffentlichen</target>
+            </trans-unit>
+            <trans-unit id="qwcFsNd">
+                <source>label.guided_project_book_translation</source>
+                <target>Ein Buch übersetzen</target>
+            </trans-unit>
+            <trans-unit id="dMs_Dy.">
+                <source>label.guided_project_book_trash</source>
+                <target>Ein Buch in den Papierkorb verschieben</target>
+            </trans-unit>
+            <trans-unit id="a0rsniN">
+                <source>label.guided_project_book_version_publication</source>
+                <target>Neue Version veröffentlichen</target>
+            </trans-unit>
+            <trans-unit id="B1nyFL3">
+                <source>label.guided_project_book_video</source>
+                <target>Ein Video zu einem Buch hinzufügen</target>
+            </trans-unit>
+            <trans-unit id="YYyofAp">
+                <source>label.guided_step_book_apple_delivery_account</source>
+                <target>Anbieter und Konto</target>
+            </trans-unit>
+            <trans-unit id="OoYAjhu">
+                <source>label.guided_step_book_apple_delivery_done</source>
+                <target>Die Lieferung ist eingerichtet</target>
+            </trans-unit>
+            <trans-unit id="2Qk6ksm">
+                <source>label.guided_step_book_apple_delivery_edit</source>
+                <target>Eine Einstellung bearbeiten</target>
+            </trans-unit>
+            <trans-unit id="yrcDu3g">
+                <source>label.guided_step_book_apple_delivery_editions</source>
+                <target>Die zu liefernden Ausgaben</target>
+            </trans-unit>
+            <trans-unit id="EYQUYwz">
+                <source>label.guided_step_book_apple_delivery_open</source>
+                <target>Die Einstellungen für Apple Books</target>
+            </trans-unit>
+            <trans-unit id="yQf.53Q">
+                <source>label.guided_step_book_apple_delivery_transporter</source>
+                <target>Der Pfad von Transporter</target>
+            </trans-unit>
+            <trans-unit id="CsL_Bx8">
+                <source>label.guided_step_book_category_creation_code</source>
+                <target>Die Klassifikationscodes</target>
+            </trans-unit>
+            <trans-unit id="brfTO8G">
+                <source>label.guided_step_book_category_creation_done</source>
+                <target>Fertig</target>
+            </trans-unit>
+            <trans-unit id="JHMjd6m">
+                <source>label.guided_step_book_category_creation_new</source>
+                <target>Erstellen</target>
+            </trans-unit>
+            <trans-unit id="magZAfd">
+                <source>label.guided_step_book_category_creation_open</source>
+                <target>Kategorien öffnen</target>
+            </trans-unit>
+            <trans-unit id="0q5di8m">
+                <source>label.guided_step_book_category_creation_save</source>
+                <target>Speichern</target>
+            </trans-unit>
+            <trans-unit id="kNKbB.o">
+                <source>label.guided_step_book_category_creation_summary</source>
+                <target>Die Vorstellung</target>
+            </trans-unit>
+            <trans-unit id="XfYYiRM">
+                <source>label.guided_step_book_category_creation_title</source>
+                <target>Der Name</target>
+            </trans-unit>
+            <trans-unit id="98hgU5A">
+                <source>label.guided_step_book_character_creation_done</source>
+                <target>Die Reihe ist mit Figuren bevölkert</target>
+            </trans-unit>
+            <trans-unit id="jRhfcsm">
+                <source>label.guided_step_book_character_creation_group</source>
+                <target>Bei Bedarf einordnen</target>
+            </trans-unit>
+            <trans-unit id="T3y7829">
+                <source>label.guided_step_book_character_creation_name</source>
+                <target>Der Figur einen Namen geben</target>
+            </trans-unit>
+            <trans-unit id="16jqOCM">
+                <source>label.guided_step_book_character_creation_new</source>
+                <target>Eine Figur erstellen</target>
+            </trans-unit>
+            <trans-unit id="FaVl9Mo">
+                <source>label.guided_step_book_character_creation_open</source>
+                <target>Figuren öffnen</target>
+            </trans-unit>
+            <trans-unit id="EHfTCTO">
+                <source>label.guided_step_book_character_creation_portrait</source>
+                <target>Der Figur ein Gesicht geben</target>
+            </trans-unit>
+            <trans-unit id="Ie2Pt6y">
+                <source>label.guided_step_book_character_creation_presentation</source>
+                <target>Die Figur vorstellen</target>
+            </trans-unit>
+            <trans-unit id="D7KTHA7">
+                <source>label.guided_step_book_character_creation_save</source>
+                <target>Speichern</target>
+            </trans-unit>
+            <trans-unit id="LmEfPv4">
+                <source>label.guided_step_book_character_creation_serie</source>
+                <target>Die Figur ihrer Reihe zuordnen</target>
+            </trans-unit>
+            <trans-unit id="rJJeM9m">
+                <source>label.guided_step_book_character_creation_slug</source>
+                <target>Die Adresse prüfen</target>
+            </trans-unit>
+            <trans-unit id="a3gAtCW">
+                <source>label.guided_step_book_colorings_list</source>
+                <target>Zeichnungen hinzufügen</target>
+            </trans-unit>
+            <trans-unit id="Yx5Zlct">
+                <source>label.guided_step_book_colorings_preview</source>
+                <target>Vor dem Erscheinen prüfen</target>
+            </trans-unit>
+            <trans-unit id="8EtrFFM">
+                <source>label.guided_step_book_composition_add</source>
+                <target>Einen Block hinzufügen</target>
+            </trans-unit>
+            <trans-unit id="EAWPGoE">
+                <source>label.guided_step_book_composition_done</source>
+                <target>Die Seite ist aufgebaut</target>
+            </trans-unit>
+            <trans-unit id="LCHRmAw">
+                <source>label.guided_step_book_composition_edit</source>
+                <target>Ein Buch bearbeiten</target>
+            </trans-unit>
+            <trans-unit id="s0X0VjJ">
+                <source>label.guided_step_book_composition_heading</source>
+                <target>Den Vorspann im Block schreiben</target>
+            </trans-unit>
+            <trans-unit id="XUDzoXg">
+                <source>label.guided_step_book_composition_listing</source>
+                <target>Eine Auflistung des Katalogs wählen</target>
+            </trans-unit>
+            <trans-unit id="hiz8WZC">
+                <source>label.guided_step_book_composition_open</source>
+                <target>Bücher öffnen</target>
+            </trans-unit>
+            <trans-unit id="PDm39I8">
+                <source>label.guided_step_book_composition_save</source>
+                <target>Buch speichern</target>
+            </trans-unit>
+            <trans-unit id="llAwvx2">
+                <source>label.guided_step_book_composition_tab</source>
+                <target>Tab „Blöcke“ öffnen</target>
+            </trans-unit>
+            <trans-unit id="ezePHfM">
+                <source>label.guided_step_book_contributor_creation_done</source>
+                <target>Die Person ist im Katalog</target>
+            </trans-unit>
+            <trans-unit id="T7ttjxD">
+                <source>label.guided_step_book_contributor_creation_links</source>
+                <target>Wo die Bücher erhältlich sind</target>
+            </trans-unit>
+            <trans-unit id="W2.gBd2">
+                <source>label.guided_step_book_contributor_creation_name</source>
+                <target>Namen eingeben</target>
+            </trans-unit>
+            <trans-unit id="dK1LnYl">
+                <source>label.guided_step_book_contributor_creation_new</source>
+                <target>Auf „Hinzufügen“ klicken</target>
+            </trans-unit>
+            <trans-unit id="Nj3zdsg">
+                <source>label.guided_step_book_contributor_creation_open</source>
+                <target>„Autoren/Illustratoren“ öffnen</target>
+            </trans-unit>
+            <trans-unit id="L9u2_8t">
+                <source>label.guided_step_book_contributor_creation_portrait</source>
+                <target>Porträt hochladen</target>
+            </trans-unit>
+            <trans-unit id="y0guhNO">
+                <source>label.guided_step_book_contributor_creation_save</source>
+                <target>Speichern</target>
+            </trans-unit>
+            <trans-unit id="GcLYalj">
+                <source>label.guided_step_book_contributor_creation_summary</source>
+                <target>Biografie verfassen</target>
+            </trans-unit>
+            <trans-unit id="Fs4JtHA">
+                <source>label.guided_step_book_contributor_creation_website</source>
+                <target>Website angeben</target>
+            </trans-unit>
+            <trans-unit id="kBrZaFD">
+                <source>label.guided_step_book_creation_author</source>
+                <target>Urheber nennen</target>
+            </trans-unit>
+            <trans-unit id="_VVsFwO">
+                <source>label.guided_step_book_creation_categories</source>
+                <target>Die Kategorien</target>
+            </trans-unit>
+            <trans-unit id="r3JBrmu">
+                <source>label.guided_step_book_creation_contributors</source>
+                <target>Die anderen Mitwirkenden nennen</target>
+            </trans-unit>
+            <trans-unit id="AHQWS0V">
+                <source>label.guided_step_book_creation_done</source>
+                <target>Das Buch ist veröffentlicht</target>
+            </trans-unit>
+            <trans-unit id="GgaitM0">
+                <source>label.guided_step_book_creation_edition_channels</source>
+                <target>Kanäle wählen</target>
+            </trans-unit>
+            <trans-unit id="PwRtO8d">
+                <source>label.guided_step_book_creation_editions</source>
+                <target>Ausgaben hinzufügen</target>
+            </trans-unit>
+            <trans-unit id="kHcVJom">
+                <source>label.guided_step_book_creation_editions_add</source>
+                <target>Eine Ausgabe hinzufügen</target>
+            </trans-unit>
+            <trans-unit id="bCq2l8L">
+                <source>label.guided_step_book_creation_new</source>
+                <target>Ein Buch erstellen</target>
+            </trans-unit>
+            <trans-unit id="Wmxx5wx">
+                <source>label.guided_step_book_creation_open</source>
+                <target>Bücher öffnen</target>
+            </trans-unit>
+            <trans-unit id="HeNzTmi">
+                <source>label.guided_step_book_creation_page_tab</source>
+                <target>Tab „Seite“ öffnen</target>
+            </trans-unit>
+            <trans-unit id="WRbMRY9">
+                <source>label.guided_step_book_creation_published</source>
+                <target>Erscheinungsdatum festlegen</target>
+            </trans-unit>
+            <trans-unit id="St9PERz">
+                <source>label.guided_step_book_creation_report</source>
+                <target>Meldungen öffnen oder schließen</target>
+            </trans-unit>
+            <trans-unit id="X0hP6co">
+                <source>label.guided_step_book_creation_save</source>
+                <target>Buch speichern</target>
+            </trans-unit>
+            <trans-unit id="Q6u5St9">
+                <source>label.guided_step_book_creation_serie</source>
+                <target>Einer Reihe zuordnen</target>
+            </trans-unit>
+            <trans-unit id="r8dIS66">
+                <source>label.guided_step_book_creation_title</source>
+                <target>Einen Titel vergeben</target>
+            </trans-unit>
+            <trans-unit id="uaCOur8">
+                <source>label.guided_step_book_duplication_done</source>
+                <target>Die Kopie ist ein eigenständiges Buch</target>
+            </trans-unit>
+            <trans-unit id="iEuaVgv">
+                <source>label.guided_step_book_duplication_duplicate</source>
+                <target>Auf „Duplizieren“ klicken</target>
+            </trans-unit>
+            <trans-unit id="MZ4szrN">
+                <source>label.guided_step_book_duplication_open</source>
+                <target>„Bücher“ öffnen</target>
+            </trans-unit>
+            <trans-unit id="u2VTaV1">
+                <source>label.guided_step_book_duplication_save</source>
+                <target>Speichern</target>
+            </trans-unit>
+            <trans-unit id="t8L9Ndy">
+                <source>label.guided_step_book_duplication_title</source>
+                <target>Kopie umbenennen</target>
+            </trans-unit>
+            <trans-unit id="8ksUY7n">
+                <source>label.guided_step_book_edition_sale_channels</source>
+                <target>Kanäle ankreuzen</target>
+            </trans-unit>
+            <trans-unit id="nyyUER3">
+                <source>label.guided_step_book_edition_sale_covers</source>
+                <target>Umschläge hochladen</target>
+            </trans-unit>
+            <trans-unit id="WecJhTI">
+                <source>label.guided_step_book_edition_sale_done</source>
+                <target>Die Ausgabe ist im Verkauf</target>
+            </trans-unit>
+            <trans-unit id="1iQb8Z2">
+                <source>label.guided_step_book_edition_sale_edit</source>
+                <target>Buch bearbeiten</target>
+            </trans-unit>
+            <trans-unit id="XhoSfGm">
+                <source>label.guided_step_book_edition_sale_files</source>
+                <target>Dateien und Preise eintragen</target>
+            </trans-unit>
+            <trans-unit id="4Pewzfi">
+                <source>label.guided_step_book_edition_sale_open</source>
+                <target>„Bücher“ öffnen</target>
+            </trans-unit>
+            <trans-unit id="lXoSolY">
+                <source>label.guided_step_book_edition_sale_save</source>
+                <target>Buch speichern</target>
+            </trans-unit>
+            <trans-unit id="DYcLftq">
+                <source>label.guided_step_book_edition_sale_tab</source>
+                <target>Tab „Seite“ öffnen</target>
+            </trans-unit>
+            <trans-unit id="tghcDPW">
+                <source>label.guided_step_book_edition_sale_unfold</source>
+                <target>Ausgabe aufklappen</target>
+            </trans-unit>
+            <trans-unit id="vzfT2bF">
+                <source>label.guided_step_book_edition_withdrawal_done</source>
+                <target>Die Ausgabe ist vergriffen</target>
+            </trans-unit>
+            <trans-unit id="1tWrgXi">
+                <source>label.guided_step_book_edition_withdrawal_edit</source>
+                <target>Buch bearbeiten</target>
+            </trans-unit>
+            <trans-unit id="v2XZDc2">
+                <source>label.guided_step_book_edition_withdrawal_open</source>
+                <target>„Bücher“ öffnen</target>
+            </trans-unit>
+            <trans-unit id="40uX7Qf">
+                <source>label.guided_step_book_edition_withdrawal_out_of_print</source>
+                <target>„Vergriffen“ ankreuzen</target>
+            </trans-unit>
+            <trans-unit id="3hmcziC">
+                <source>label.guided_step_book_edition_withdrawal_save</source>
+                <target>Buch speichern</target>
+            </trans-unit>
+            <trans-unit id="m4XDwgO">
+                <source>label.guided_step_book_edition_withdrawal_tab</source>
+                <target>Tab „Seite“ öffnen</target>
+            </trans-unit>
+            <trans-unit id="0uXQKs.">
+                <source>label.guided_step_book_edition_withdrawal_unfold</source>
+                <target>Ausgabe aufklappen</target>
+            </trans-unit>
+            <trans-unit id="._biBpn">
+                <source>label.guided_step_book_export_done</source>
+                <target>Die Datei ist auf Ihrem Computer</target>
+            </trans-unit>
+            <trans-unit id="ULdRQkW">
+                <source>label.guided_step_book_export_format</source>
+                <target>Ein Format wählen</target>
+            </trans-unit>
+            <trans-unit id="dUz.hdf">
+                <source>label.guided_step_book_export_group</source>
+                <target>„Export“ aufklappen</target>
+            </trans-unit>
+            <trans-unit id="l8fxUAK">
+                <source>label.guided_step_book_export_open</source>
+                <target>„Bücher“ öffnen</target>
+            </trans-unit>
+            <trans-unit id="iNRwswL">
+                <source>label.guided_step_book_export_select</source>
+                <target>Zeilen ankreuzen</target>
+            </trans-unit>
+            <trans-unit id="Gzulau8">
+                <source>label.guided_step_book_export_selection</source>
+                <target>Auswahl exportieren</target>
+            </trans-unit>
+            <trans-unit id="DPrkE93">
+                <source>label.guided_step_book_hidden_done</source>
+                <target>Das Buch ist von der Website genommen</target>
+            </trans-unit>
+            <trans-unit id="oSG6SO3">
+                <source>label.guided_step_book_hidden_edit</source>
+                <target>Buch öffnen</target>
+            </trans-unit>
+            <trans-unit id="bGUB4rq">
+                <source>label.guided_step_book_hidden_field</source>
+                <target>Den Schalter „Ausgeblendet“ finden</target>
+            </trans-unit>
+            <trans-unit id="FcFWNoI">
+                <source>label.guided_step_book_hidden_open</source>
+                <target>Katalog öffnen</target>
+            </trans-unit>
+            <trans-unit id="BWLwocj">
+                <source>label.guided_step_book_hidden_save</source>
+                <target>Buch speichern</target>
+            </trans-unit>
+            <trans-unit id="gVP4uae">
+                <source>label.guided_step_book_hidden_switch</source>
+                <target>Die Zeile auf „Ausgeblendet“ schalten</target>
+            </trans-unit>
+            <trans-unit id="31MTdyQ">
+                <source>label.guided_step_book_index_blocks</source>
+                <target>Zusammenstellen, was über der Liste steht</target>
+            </trans-unit>
+            <trans-unit id="pn9Tn0T">
+                <source>label.guided_step_book_index_intro</source>
+                <target>Begrüßungssatz schreiben</target>
+            </trans-unit>
+            <trans-unit id="LUl78yT">
+                <source>label.guided_step_book_index_open</source>
+                <target>Seite der Bücher öffnen</target>
+            </trans-unit>
+            <trans-unit id="wRYLiMx">
+                <source>label.guided_step_book_index_save</source>
+                <target>Speichern</target>
+            </trans-unit>
+            <trans-unit id="k5fy8jR">
+                <source>label.guided_step_book_listen_audios</source>
+                <target>Aufnahme hochladen</target>
+            </trans-unit>
+            <trans-unit id="gqnjuSc">
+                <source>label.guided_step_book_listen_cues</source>
+                <target>Timecodes hochladen</target>
+            </trans-unit>
+            <trans-unit id="uXd2u7h">
+                <source>label.guided_step_book_listen_done</source>
+                <target>Das Buch lässt sich anhören</target>
+            </trans-unit>
+            <trans-unit id="FWaDppm">
+                <source>label.guided_step_book_listen_edit</source>
+                <target>Ein vorhandenes Buch bearbeiten</target>
+            </trans-unit>
+            <trans-unit id="V2owBho">
+                <source>label.guided_step_book_listen_open</source>
+                <target>Katalog öffnen</target>
+            </trans-unit>
+            <trans-unit id="ezskkFE">
+                <source>label.guided_step_book_listen_pages</source>
+                <target>Seiten hochladen</target>
+            </trans-unit>
+            <trans-unit id="IPn5pmX">
+                <source>label.guided_step_book_listen_save</source>
+                <target>Speichern</target>
+            </trans-unit>
+            <trans-unit id="q3nYC.p">
+                <source>label.guided_step_book_listen_tab</source>
+                <target>Tab „Seite“ öffnen</target>
+            </trans-unit>
+            <trans-unit id="gyflFGQ">
+                <source>label.guided_step_book_media_move_done</source>
+                <target>Die Datei hat die Liste gewechselt</target>
+            </trans-unit>
+            <trans-unit id="q8b9XiV">
+                <source>label.guided_step_book_media_move_edit</source>
+                <target>Ein vorhandenes Buch bearbeiten</target>
+            </trans-unit>
+            <trans-unit id="cbJARJb">
+                <source>label.guided_step_book_media_move_handle</source>
+                <target>Eine Zeile am Griff fassen</target>
+            </trans-unit>
+            <trans-unit id="YJB04Qd">
+                <source>label.guided_step_book_media_move_open</source>
+                <target>„Bücher“ öffnen</target>
+            </trans-unit>
+            <trans-unit id="vwfszAl">
+                <source>label.guided_step_book_media_move_pages</source>
+                <target>Die Seiten finden</target>
+            </trans-unit>
+            <trans-unit id="tpdpeQW">
+                <source>label.guided_step_book_media_move_tab</source>
+                <target>Tab „Seite“ öffnen</target>
+            </trans-unit>
+            <trans-unit id="kqliaXO">
+                <source>label.guided_step_book_onix_feed_codes</source>
+                <target>Die Codes der Kategorien</target>
+            </trans-unit>
+            <trans-unit id="NXtCHE5">
+                <source>label.guided_step_book_onix_feed_done</source>
+                <target>Der Feed ist geöffnet</target>
+            </trans-unit>
+            <trans-unit id="1EEfXJp">
+                <source>label.guided_step_book_onix_feed_edit</source>
+                <target>Eine Einstellung bearbeiten</target>
+            </trans-unit>
+            <trans-unit id="9NwuK0O">
+                <source>label.guided_step_book_onix_feed_open</source>
+                <target>Die Einstellungen des Feeds</target>
+            </trans-unit>
+            <trans-unit id="MVORvCk">
+                <source>label.guided_step_book_onix_feed_price</source>
+                <target>Der Preis jeder Ausgabe</target>
+            </trans-unit>
+            <trans-unit id="g69EUAU">
+                <source>label.guided_step_book_onix_feed_publisher</source>
+                <target>Der Name des Verlags</target>
+            </trans-unit>
+            <trans-unit id="wGrW78y">
+                <source>label.guided_step_book_onix_feed_route</source>
+                <target>Die Adresse des Feeds</target>
+            </trans-unit>
+            <trans-unit id="lo66gRg">
+                <source>label.guided_step_book_printables_done</source>
+                <target>Speichern</target>
+            </trans-unit>
+            <trans-unit id="fsw4ulY">
+                <source>label.guided_step_book_printables_edit</source>
+                <target>Ein Buch bearbeiten</target>
+            </trans-unit>
+            <trans-unit id="wWx6YW7">
+                <source>label.guided_step_book_printables_list</source>
+                <target>PDFs hinzufügen</target>
+            </trans-unit>
+            <trans-unit id="IJR7QyX">
+                <source>label.guided_step_book_printables_open</source>
+                <target>Liste der Bücher öffnen</target>
+            </trans-unit>
+            <trans-unit id="9s_P1GA">
+                <source>label.guided_step_book_printables_tab</source>
+                <target>Tab „Seite“ öffnen</target>
+            </trans-unit>
+            <trans-unit id="yilasXR">
+                <source>label.guided_step_book_reader_add</source>
+                <target>Einen Block hinzufügen</target>
+            </trans-unit>
+            <trans-unit id="sMLYucH">
+                <source>label.guided_step_book_reader_auto_advance</source>
+                <target>Die Stimme die Seiten umblättern lassen</target>
+            </trans-unit>
+            <trans-unit id="Bj0THum">
+                <source>label.guided_step_book_reader_cues</source>
+                <target>Zeiten der Seiten festlegen</target>
+            </trans-unit>
+            <trans-unit id="59KYh2N">
+                <source>label.guided_step_book_reader_done</source>
+                <target>Der Player ist eingerichtet</target>
+            </trans-unit>
+            <trans-unit id="aDR2EaP">
+                <source>label.guided_step_book_reader_edit</source>
+                <target>Buch bearbeiten</target>
+            </trans-unit>
+            <trans-unit id="QnJi367">
+                <source>label.guided_step_book_reader_id</source>
+                <target>Player benennen</target>
+            </trans-unit>
+            <trans-unit id="RjacHFG">
+                <source>label.guided_step_book_reader_kind</source>
+                <target>Player auswählen</target>
+            </trans-unit>
+            <trans-unit id="Ca.4d_U">
+                <source>label.guided_step_book_reader_listen</source>
+                <target>Und die Hörseite?</target>
+            </trans-unit>
+            <trans-unit id="p84J8SH">
+                <source>label.guided_step_book_reader_medias</source>
+                <target>Seiten und Aufnahme anhängen</target>
+            </trans-unit>
+            <trans-unit id="95a8yt3">
+                <source>label.guided_step_book_reader_open</source>
+                <target>Katalog öffnen</target>
+            </trans-unit>
+            <trans-unit id="i_.kfxi">
+                <source>label.guided_step_book_reader_save</source>
+                <target>Speichern</target>
+            </trans-unit>
+            <trans-unit id="GF.Nu1N">
+                <source>label.guided_step_book_reader_tab</source>
+                <target>Zu den Blöcken wechseln</target>
+            </trans-unit>
+            <trans-unit id="vxlTXH9">
+                <source>label.guided_step_book_serie_creation_author</source>
+                <target>Urheber nennen</target>
+            </trans-unit>
+            <trans-unit id="rA2nQBx">
+                <source>label.guided_step_book_serie_creation_covers</source>
+                <target>Titelbild hochladen</target>
+            </trans-unit>
+            <trans-unit id="wm4.DVG">
+                <source>label.guided_step_book_serie_creation_done</source>
+                <target>Die Reihe ist erstellt</target>
+            </trans-unit>
+            <trans-unit id="LYxNJbH">
+                <source>label.guided_step_book_serie_creation_flyer</source>
+                <target>Flyer hochladen</target>
+            </trans-unit>
+            <trans-unit id="cS2j7Cd">
+                <source>label.guided_step_book_serie_creation_kind</source>
+                <target>Typ auswählen</target>
+            </trans-unit>
+            <trans-unit id="X7WOJ_w">
+                <source>label.guided_step_book_serie_creation_new</source>
+                <target>Eine Reihe erstellen</target>
+            </trans-unit>
+            <trans-unit id="uIiGkw2">
+                <source>label.guided_step_book_serie_creation_open</source>
+                <target>Reihen öffnen</target>
+            </trans-unit>
+            <trans-unit id="uuhUdEM">
+                <source>label.guided_step_book_serie_creation_save</source>
+                <target>Reihe speichern</target>
+            </trans-unit>
+            <trans-unit id="U9U3glF">
+                <source>label.guided_step_book_serie_creation_summary</source>
+                <target>Zusammenfassung schreiben</target>
+            </trans-unit>
+            <trans-unit id="2IxEFDa">
+                <source>label.guided_step_book_serie_creation_title</source>
+                <target>Einen Titel vergeben</target>
+            </trans-unit>
+            <trans-unit id="6oYJgSV">
+                <source>label.guided_step_book_sorting_column</source>
+                <target>Die Spalte „Position“ ansehen</target>
+            </trans-unit>
+            <trans-unit id="E6Vuuwp">
+                <source>label.guided_step_book_sorting_done</source>
+                <target>Die Website folgt dieser Reihenfolge</target>
+            </trans-unit>
+            <trans-unit id="SMsJMZH">
+                <source>label.guided_step_book_sorting_handle</source>
+                <target>Eine Zeile am Griff ziehen</target>
+            </trans-unit>
+            <trans-unit id="Yb79XfM">
+                <source>label.guided_step_book_sorting_open</source>
+                <target>„Reihen“ öffnen</target>
+            </trans-unit>
+            <trans-unit id="0LQKKD8">
+                <source>label.guided_step_book_strip_creation_characters</source>
+                <target>Angeben, wer spricht</target>
+            </trans-unit>
+            <trans-unit id="KCK8HEk">
+                <source>label.guided_step_book_strip_creation_done</source>
+                <target>Der Comicstrip ist online</target>
+            </trans-unit>
+            <trans-unit id="iqbMk5d">
+                <source>label.guided_step_book_strip_creation_media_tab</source>
+                <target>Tab „Medien“ öffnen</target>
+            </trans-unit>
+            <trans-unit id="Et9Ju5b">
+                <source>label.guided_step_book_strip_creation_medias</source>
+                <target>Zeichnung hochladen</target>
+            </trans-unit>
+            <trans-unit id="KQ_EU6l">
+                <source>label.guided_step_book_strip_creation_new</source>
+                <target>Einen Comicstrip erstellen</target>
+            </trans-unit>
+            <trans-unit id="cdYPadH">
+                <source>label.guided_step_book_strip_creation_number</source>
+                <target>Comicstrip nummerieren</target>
+            </trans-unit>
+            <trans-unit id="mUJ6X4C">
+                <source>label.guided_step_book_strip_creation_open</source>
+                <target>Comicstrips öffnen</target>
+            </trans-unit>
+            <trans-unit id="ibSAfpH">
+                <source>label.guided_step_book_strip_creation_published</source>
+                <target>Erscheinungsdatum festlegen</target>
+            </trans-unit>
+            <trans-unit id="Lvu9crm">
+                <source>label.guided_step_book_strip_creation_save</source>
+                <target>Speichern</target>
+            </trans-unit>
+            <trans-unit id="V_B.uPO">
+                <source>label.guided_step_book_strip_creation_serie</source>
+                <target>Der Reihe zuordnen</target>
+            </trans-unit>
+            <trans-unit id="eJnKowv">
+                <source>label.guided_step_book_strip_creation_title</source>
+                <target>Einen Titel geben</target>
+            </trans-unit>
+            <trans-unit id="BFz211V">
+                <source>label.guided_step_book_translation_action</source>
+                <target>Sprachansicht öffnen</target>
+            </trans-unit>
+            <trans-unit id="f2sd9FI">
+                <source>label.guided_step_book_translation_done</source>
+                <target>Das Buch ist in dieser Sprache lesbar</target>
+            </trans-unit>
+            <trans-unit id="zYWWz4X">
+                <source>label.guided_step_book_translation_locale</source>
+                <target>Sprache wählen</target>
+            </trans-unit>
+            <trans-unit id="QqkW.Ip">
+                <source>label.guided_step_book_translation_open</source>
+                <target>Katalog öffnen</target>
+            </trans-unit>
+            <trans-unit id="7hk52yW">
+                <source>label.guided_step_book_translation_save</source>
+                <target>Speichern</target>
+            </trans-unit>
+            <trans-unit id="WadSqJk">
+                <source>label.guided_step_book_translation_summary</source>
+                <target>Zusammenfassung übersetzen</target>
+            </trans-unit>
+            <trans-unit id="M.t_Yip">
+                <source>label.guided_step_book_translation_title</source>
+                <target>Titel übersetzen</target>
+            </trans-unit>
+            <trans-unit id="omgz67L">
+                <source>label.guided_step_book_trash_delete</source>
+                <target>Buch in den Papierkorb verschieben</target>
+            </trans-unit>
+            <trans-unit id="pA9ispE">
+                <source>label.guided_step_book_trash_done</source>
+                <target>Das Buch ist im Papierkorb</target>
+            </trans-unit>
+            <trans-unit id="tw899tf">
+                <source>label.guided_step_book_trash_open</source>
+                <target>Katalog öffnen</target>
+            </trans-unit>
+            <trans-unit id="zTUSiEd">
+                <source>label.guided_step_book_trash_switch</source>
+                <target>Papierkorb ansehen</target>
+            </trans-unit>
+            <trans-unit id="6nOpxha">
+                <source>label.guided_step_book_version_publication_done</source>
+                <target>Die neue Version ist erschienen</target>
+            </trans-unit>
+            <trans-unit id="7ej4vQO">
+                <source>label.guided_step_book_version_publication_editions</source>
+                <target>Das neue Format angeben</target>
+            </trans-unit>
+            <trans-unit id="IXNadIW">
+                <source>label.guided_step_book_version_publication_open</source>
+                <target>Katalog öffnen</target>
+            </trans-unit>
+            <trans-unit id="SecFyj3">
+                <source>label.guided_step_book_version_publication_page_tab</source>
+                <target>Tab „Seite“ öffnen</target>
+            </trans-unit>
+            <trans-unit id="DMk5Xgn">
+                <source>label.guided_step_book_version_publication_pages</source>
+                <target>Die neuen Seiten hochladen</target>
+            </trans-unit>
+            <trans-unit id="IreQ5kh">
+                <source>label.guided_step_book_version_publication_previous</source>
+                <target>Den Zwilling prüfen</target>
+            </trans-unit>
+            <trans-unit id="9CpPQbg">
+                <source>label.guided_step_book_version_publication_publish</source>
+                <target>Neue Version des Buchs anlegen</target>
+            </trans-unit>
+            <trans-unit id="zsR1kmI">
+                <source>label.guided_step_book_version_publication_save</source>
+                <target>Speichern</target>
+            </trans-unit>
+            <trans-unit id="2E2NOD8">
+                <source>label.guided_step_book_video_add</source>
+                <target>Ein Video hinzufügen</target>
+            </trans-unit>
+            <trans-unit id="D1IGu3B">
+                <source>label.guided_step_book_video_done</source>
+                <target>Das Video ist online</target>
+            </trans-unit>
+            <trans-unit id=".0mqGSz">
+                <source>label.guided_step_book_video_edit</source>
+                <target>Buch bearbeiten</target>
+            </trans-unit>
+            <trans-unit id="c7.mb6v">
+                <source>label.guided_step_book_video_open</source>
+                <target>„Bücher“ öffnen</target>
+            </trans-unit>
+            <trans-unit id="gV6CARg">
+                <source>label.guided_step_book_video_save</source>
+                <target>Buch speichern</target>
+            </trans-unit>
+            <trans-unit id="Jhq1dKn">
+                <source>label.guided_step_book_video_tab</source>
+                <target>Tab „Seite“ öffnen</target>
+            </trans-unit>
+            <trans-unit id="c2c4Uz4">
+                <source>label.guided_step_book_video_url</source>
+                <target>Adresse einfügen</target>
+            </trans-unit>
+            <trans-unit id="T5sqP.N">
+                <source>label.health_check_link_broken</source>
+                <target>Defekter Link (HTTP %code%)</target>
+            </trans-unit>
+            <trans-unit id="DOJ7pMz">
+                <source>label.health_check_link_internal</source>
+                <target>Adresse der Website selbst: Es gibt nichts zu prüfen, solange die Adresse der Website nicht angegeben ist.</target>
+            </trans-unit>
+            <trans-unit id="7cT9Emx">
+                <source>label.health_check_link_invalid</source>
+                <target>Ungültige Adresse: Eine Plattform wird mit ihrer vollständigen Adresse angegeben, einschließlich Protokoll</target>
+            </trans-unit>
+            <trans-unit id="0Mnj4tJ">
+                <source>label.health_check_link_ok</source>
+                <target>Link erreichbar (HTTP %code%)</target>
+            </trans-unit>
+            <trans-unit id="7QuGHmg">
+                <source>label.health_check_link_refused</source>
+                <target>Die Plattform lehnt automatische Prüfungen ab (HTTP %code%)</target>
+            </trans-unit>
+            <trans-unit id="CXF8rlr">
+                <source>label.health_check_link_unreachable</source>
+                <target>Keine Antwort: Zeitüberschreitung, Domain nicht gefunden oder Verbindung abgelehnt</target>
+            </trans-unit>
+            <trans-unit id="F3Oy_bs">
+                <source>label.hero</source>
+                <target>Kopfbereich</target>
+            </trans-unit>
+            <trans-unit id="w3xdU2K">
+                <source>label.hidden</source>
+                <target>Ausgeblendet</target>
+            </trans-unit>
+            <trans-unit id="lnkpGAh">
+                <source>label.hidden-help</source>
+                <target>Ausgeblendet bleibt der Eintrag mit seinem gesamten Inhalt hier, erscheint aber weder auf der Website noch in der Sitemap ab deren nächster Erstellung</target>
+            </trans-unit>
+            <trans-unit id="n8eShlM">
+                <source>label.illustrator</source>
+                <target>Illustrator</target>
+            </trans-unit>
+            <trans-unit id="96Owpzg">
+                <source>label.illustrator-help</source>
+                <target>Leer gelassen, nennt das Buch den Illustrator seiner Reihe.</target>
+            </trans-unit>
+            <trans-unit id="ak4Wfta">
+                <source>label.illustrator_website</source>
+                <target>Website des Illustrators</target>
+            </trans-unit>
+            <trans-unit id="vdNqq8K">
+                <source>label.info_book</source>
+                <target>Liste aller veröffentlichten Bücher. Erstellen, bearbeiten oder löschen Sie ein Buch: Angaben, Autor, Illustrator, Verkaufslinks, Marketing, Presse und Inhaltsblöcke.</target>
+            </trans-unit>
+            <trans-unit id="4A6KvGV">
+                <source>label.info_books_index</source>
+                <target>Die Übersichtsseite der Bücher: was sie über den aufgelisteten Büchern sagt, aus denselben Blöcken aufgebaut wie eine Buchseite.</target>
+            </trans-unit>
+            <trans-unit id="rBI9eRF">
+                <source>label.info_category</source>
+                <target>Liste aller Kategorien des Katalogs. Erstellen, bearbeiten oder löschen Sie eine Kategorie; auch die Inhaltsblöcke ihrer Seite werden hier verwaltet. Ein Buch erhält in seinem eigenen Formular so viele wie nötig.</target>
+            </trans-unit>
+            <trans-unit id="_GRvq0D">
+                <source>label.info_character</source>
+                <target>Wer Ihre Reihen bevölkert: Eine Figur hat ihr Gesicht, ihre Vorstellung und den Slug, nach dem ihre Comicstrips gefiltert werden.</target>
+            </trans-unit>
+            <trans-unit id="nD1o3ug">
+                <source>label.info_contributor</source>
+                <target>Die Autoren und Illustratoren des Katalogs. Alle haben eine eigene Seite, die ihre Werke auflistet. Ein Buch oder eine Reihe wählt sie aus dieser Liste, statt den Namen neu einzutippen.</target>
+            </trans-unit>
+            <trans-unit id="GnG1EEx">
+                <source>label.info_serie</source>
+                <target>Liste aller verfügbaren Reihen (Bücher oder Comicstrips). Erstellen, bearbeiten oder löschen Sie eine Reihe; auch Titelbilder, Logos und Inhaltsblöcke werden hier verwaltet.</target>
+            </trans-unit>
+            <trans-unit id="5jiWcnN">
+                <source>label.info_strip</source>
+                <target>Liste aller veröffentlichten Comicstrips. Erstellen, bearbeiten oder löschen Sie einen Comicstrip, der seiner Reihe zugeordnet ist; auch Medien und Inhaltsblöcke werden hier verwaltet.</target>
+            </trans-unit>
+            <trans-unit id="JiCbNQT">
+                <source>label.info_versions</source>
+                <target>PDF-, EPUB- und Audioversionen im Shop erhältlich</target>
+            </trans-unit>
+            <trans-unit id="4meBJqw">
+                <source>label.informations</source>
+                <target>Informationen</target>
+            </trans-unit>
+            <trans-unit id="YtqDGiK">
+                <source>label.intro</source>
+                <target>Einleitungssatz</target>
+            </trans-unit>
+            <trans-unit id="e9WnV3E">
+                <source>label.intro-help</source>
+                <target>Der Satz, den der Katalog über allem anderen sagt; bleibt er leer, zeigt die Seite den Standardsatz</target>
+            </trans-unit>
+            <trans-unit id="epzp_XV">
+                <source>label.isbn</source>
+                <target>ISBN</target>
+            </trans-unit>
+            <trans-unit id="NdoELG0">
+                <source>label.kind</source>
+                <target>Typ</target>
+            </trans-unit>
+            <trans-unit id="Ogsv.lD">
+                <source>label.language</source>
+                <target>Sprache</target>
+            </trans-unit>
+            <trans-unit id="O2cYnja">
+                <source>label.link_kind</source>
+                <target>Plattform</target>
+            </trans-unit>
+            <trans-unit id="1o36fiC">
+                <source>label.link_shop</source>
+                <target>Unser Shop</target>
+            </trans-unit>
+            <trans-unit id="a_COAJl">
+                <source>label.link_url</source>
+                <target>Adresse</target>
+            </trans-unit>
+            <trans-unit id="QFClv0P">
+                <source>label.link_url-help</source>
+                <target>Die Adresse der Seite des Buchs auf der Plattform, unverändert kopiert</target>
+            </trans-unit>
+            <trans-unit id="7BYqEbj">
+                <source>label.links</source>
+                <target>Links</target>
+            </trans-unit>
+            <trans-unit id="cmegPzc">
+                <source>label.listen_book_page</source>
+                <target>Seite des Buchs ansehen</target>
+            </trans-unit>
+            <trans-unit id="lEOK178">
+                <source>label.listen_download</source>
+                <target>Zum Offline-Hören herunterladen</target>
+            </trans-unit>
+            <trans-unit id="dlHaEys">
+                <source>label.listen_empty</source>
+                <target>Derzeit kein Buch zum Anhören.</target>
+            </trans-unit>
+            <trans-unit id="m_ePHcV">
+                <source>label.listen_index</source>
+                <target>Zum Anhören</target>
+            </trans-unit>
+            <trans-unit id="GJrzplD">
+                <source>label.listen_links-help</source>
+                <target>Die Podcast-Apps und Hörbuchhandlungen, in denen das Buch zu hören ist.</target>
+            </trans-unit>
+            <trans-unit id="S_Q22.F">
+                <source>label.listen_plays</source>
+                <target>%count% Wiedergabe|%count% Wiedergaben</target>
+            </trans-unit>
+            <trans-unit id="3GxSEoz">
+                <source>label.listen_to</source>
+                <target>%title% anhören</target>
+            </trans-unit>
+            <trans-unit id="QTcROVI">
+                <source>label.listen_with_pages</source>
+                <target>Beim Anhören die Seiten mitverfolgen</target>
+            </trans-unit>
+            <trans-unit id="knMSD8.">
+                <source>label.load_more</source>
+                <target>Mehr anzeigen</target>
+            </trans-unit>
+            <trans-unit id="CicLx_A">
+                <source>label.logo</source>
+                <target>Logo</target>
+            </trans-unit>
+            <trans-unit id="pHhCyEQ">
+                <source>label.logo-help</source>
+                <target>Logo der Reihe (automatisch logo-{slug}.webp benannt)</target>
+            </trans-unit>
+            <trans-unit id="Tvz9Ozb">
+                <source>label.marketing</source>
+                <target>Marketing</target>
+            </trans-unit>
+            <trans-unit id="hC0xs1.">
+                <source>label.media</source>
+                <target>Medien</target>
+            </trans-unit>
+            <trans-unit id="NjiEgem">
+                <source>label.media_audio_mp3</source>
+                <target>MP3-Audio</target>
+            </trans-unit>
+            <trans-unit id="Toeh2vi">
+                <source>label.media_audio_ogg</source>
+                <target>OGG-Audio</target>
+            </trans-unit>
+            <trans-unit id="N.4jGcp">
+                <source>label.media_background</source>
+                <target>Seitenhintergrund</target>
+            </trans-unit>
+            <trans-unit id="KVlWaEg">
+                <source>label.media_cover</source>
+                <target>Titelbild</target>
+            </trans-unit>
+            <trans-unit id="q.6gwge">
+                <source>label.media_cover_back</source>
+                <target>Buchrückseite</target>
+            </trans-unit>
+            <trans-unit id="UlP8A1b">
+                <source>label.media_cues</source>
+                <target>Timecodes der Seiten (VTT)</target>
+            </trans-unit>
+            <trans-unit id="JkZCnc5">
+                <source>label.media_flipbook</source>
+                <target>Blättervorschau</target>
+            </trans-unit>
+            <trans-unit id="RrU6t5I">
+                <source>label.media_kind</source>
+                <target>Dateityp</target>
+            </trans-unit>
+            <trans-unit id="gNZs8lY">
+                <source>label.media_page</source>
+                <target>Seite</target>
+            </trans-unit>
+            <trans-unit id="ePhkkFg">
+                <source>label.media_video_cover</source>
+                <target>Miniaturbild des Videos</target>
+            </trans-unit>
+            <trans-unit id="baXk6pr">
+                <source>label.modification</source>
+                <target>Geändert am</target>
+            </trans-unit>
+            <trans-unit id="aSiMEIt">
+                <source>label.name</source>
+                <target>Name</target>
+            </trans-unit>
+            <trans-unit id="h4VMNLj">
+                <source>label.newer_version</source>
+                <target>Ersetzt durch</target>
+            </trans-unit>
+            <trans-unit id="uNwDDu9">
+                <source>label.newer_version-help</source>
+                <target>Das Buch, das dieses ersetzt – eine neu illustrierte, überarbeitete oder neu gesetzte Version. Ausgefüllt verlässt dieses Buch den Katalog, behält aber seine Seite, seine ISBN und seinen Platz in der Sitemap: Es ist von dem Buch aus erreichbar, das es ersetzt. Erst beim Veröffentlichen der neuen Version verknüpfen: Es verlässt den Katalog sofort, auch wenn diese noch ausgeblendet ist oder erst erscheint.</target>
+            </trans-unit>
+            <trans-unit id="C62419s">
+                <source>label.next</source>
+                <target>Weiter</target>
+            </trans-unit>
+            <trans-unit id="hNBabny">
+                <source>label.next_strip</source>
+                <target>Nächster Comicstrip</target>
+            </trans-unit>
+            <trans-unit id="soosUuE">
+                <source>label.no_result</source>
+                <target>Zu Ihrer Suche wurde kein Ergebnis gefunden.</target>
+            </trans-unit>
+            <trans-unit id="ETm69DF">
+                <source>label.number</source>
+                <target>Nummer</target>
+            </trans-unit>
+            <trans-unit id="_uPHbFb">
+                <source>label.number-help</source>
+                <target>Die Nummer des Bandes in der Reihe</target>
+            </trans-unit>
+            <trans-unit id="NO1olHI">
+                <source>label.other_links-help</source>
+                <target>Plattformen, deren Art nicht zum Vokabular dieses Bundles gehört: Keine Karte der Seite gibt sie aus.</target>
+            </trans-unit>
+            <trans-unit id="NNJfHkT">
+                <source>label.other_shops</source>
+                <target>Weitere Shops</target>
+            </trans-unit>
+            <trans-unit id="v3vowTX">
+                <source>label.other_versions</source>
+                <target>Weitere Versionen</target>
+            </trans-unit>
+            <trans-unit id="OmyXHwr">
+                <source>label.page</source>
+                <target>Seite</target>
+            </trans-unit>
+            <trans-unit id="dfCuHTM">
+                <source>label.pages</source>
+                <target>Seiten</target>
+            </trans-unit>
+            <trans-unit id="_lq_oHy">
+                <source>label.pages-help</source>
+                <target>Die Seiten, die das Buch zeigt: einige zum Durchblättern vor dem Kauf oder alle. Mit einer Timecode-Datei (VTT) sind es die, die mit der Aufnahme mitlaufen.</target>
+            </trans-unit>
+            <trans-unit id="Nupwtac">
+                <source>label.podcasts</source>
+                <target>Anhören</target>
+            </trans-unit>
+            <trans-unit id="G6x7ccq">
+                <source>label.podcasts-intro</source>
+                <target>Hören Sie dieses Buch vorgelesen, nehmen Sie die Aufnahme mit oder folgen Sie ihr in Ihrer Podcast-App.</target>
+            </trans-unit>
+            <trans-unit id="LFTVZ7g">
+                <source>label.portrait</source>
+                <target>Porträt</target>
+            </trans-unit>
+            <trans-unit id="ZfZHbC.">
+                <source>label.portrait-help</source>
+                <target>Das Foto, das den Eintrag der Person bebildert und ihre Seite eröffnet. Nur eines: Eine andere Datei hochzuladen ersetzt es.</target>
+            </trans-unit>
+            <trans-unit id="Rfi.GLm">
+                <source>label.position</source>
+                <target>Position</target>
+            </trans-unit>
+            <trans-unit id="Q1eLOqX">
+                <source>label.presentation</source>
+                <target>Darstellung</target>
+            </trans-unit>
+            <trans-unit id="Sf1AIVC">
+                <source>label.presse</source>
+                <target>Presse</target>
+            </trans-unit>
+            <trans-unit id="qRwFlMY">
+                <source>label.previous</source>
+                <target>Zurück</target>
+            </trans-unit>
+            <trans-unit id="NP8UY1s">
+                <source>label.previous_strip</source>
+                <target>Vorheriger Comicstrip</target>
+            </trans-unit>
+            <trans-unit id="iRGRYsw">
+                <source>label.previous_version</source>
+                <target>Ersetzt</target>
+            </trans-unit>
+            <trans-unit id="zqt.DUP">
+                <source>label.previous_version-help</source>
+                <target>Das Buch, das von diesem ersetzt wird – die Version, bevor es illustriert, überarbeitet oder neu gesetzt wurde. Es ist dieselbe Verknüpfung wie „Ersetzt durch“, vom anderen Ende gesehen: Sie hier auszufüllen entspricht dem Eintrag im anderen Buch.</target>
+            </trans-unit>
+            <trans-unit id="._9LubL">
+                <source>label.previous_version_suffix</source>
+                <target>⟦ – vorherige Version⟧</target>
+            </trans-unit>
+            <trans-unit id="RhmJhza">
+                <source>label.printable</source>
+                <target>Dokument zum Drucken (PDF)</target>
+            </trans-unit>
+            <trans-unit id="ytPF5.m">
+                <source>label.printable_kind</source>
+                <target>Niveau</target>
+            </trans-unit>
+            <trans-unit id="DQzNWp0">
+                <source>label.printable_published_on</source>
+                <target>Veröffentlicht am</target>
+            </trans-unit>
+            <trans-unit id="dD69zYv">
+                <source>label.printable_published_on-help</source>
+                <target>Leer: sichtbar ab dem Speichern. Ein Datum: Das Dokument erscheint an diesem Tag ganz von selbst.</target>
+            </trans-unit>
+            <trans-unit id="buEZzM2">
+                <source>label.printables</source>
+                <target>Zum Drucken</target>
+            </trans-unit>
+            <trans-unit id="oELlJcB">
+                <source>label.printables-intro</source>
+                <target>Kostenlose Dokumente zu diesem Buch, zum Ausdrucken zu Hause.</target>
+            </trans-unit>
+            <trans-unit id="JNo2Slc">
+                <source>label.published</source>
+                <target>Veröffentlicht</target>
+            </trans-unit>
+            <trans-unit id="mjjW62t">
+                <source>label.published_date</source>
+                <target>Veröffentlichungsdatum</target>
+            </trans-unit>
+            <trans-unit id="beGy9uw">
+                <source>label.published_on</source>
+                <target>Veröffentlicht am</target>
+            </trans-unit>
+            <trans-unit id="MbC7mHW">
+                <source>label.read</source>
+                <target>Lesen</target>
+            </trans-unit>
+            <trans-unit id="WJDa7ZT">
+                <source>label.read-intro</source>
+                <target>Blättern Sie durch die ersten Seiten dieses Buchs.</target>
+            </trans-unit>
+            <trans-unit id="pqqOcjv">
+                <source>label.release_alert_confirmation_intro</source>
+                <target>Sie werden per E-Mail benachrichtigt, sobald %book% erscheint.</target>
+            </trans-unit>
+            <trans-unit id="4YQFjgT">
+                <source>label.release_alert_confirmation_once</source>
+                <target>Sie erhalten nur eine einzige Nachricht, die zum Erscheinen, und sonst nichts.</target>
+            </trans-unit>
+            <trans-unit id="gk.U.BZ">
+                <source>label.release_alert_confirmation_subject</source>
+                <target>Sie werden über das Erscheinen benachrichtigt</target>
+            </trans-unit>
+            <trans-unit id="QM7PYkW">
+                <source>label.release_alert_confirmation_unsubscribe</source>
+                <target>Sie haben nichts angefordert oder es sich anders überlegt? Hier können Sie sich abmelden: %url%</target>
+            </trans-unit>
+            <trans-unit id="1MkoJRR">
+                <source>label.release_alert_email</source>
+                <target>Ihre E-Mail-Adresse</target>
+            </trans-unit>
+            <trans-unit id="5VP4hMt">
+                <source>label.release_alert_email_help</source>
+                <target>Sie dient nur dazu, Sie über dieses Erscheinen zu benachrichtigen.</target>
+            </trans-unit>
+            <trans-unit id="8_vS6eM">
+                <source>label.release_alert_intro</source>
+                <target>Geben Sie Ihre Adresse an, um benachrichtigt zu werden, sobald %book% erscheint.</target>
+            </trans-unit>
+            <trans-unit id="bZs81Nz">
+                <source>label.release_alert_notify_me</source>
+                <target>Bei Erscheinen benachrichtigen</target>
+            </trans-unit>
+            <trans-unit id="ru2YlIe">
+                <source>label.release_alert_submit</source>
+                <target>Mich benachrichtigen</target>
+            </trans-unit>
+            <trans-unit id="kKub2X9">
+                <source>label.release_alert_title</source>
+                <target>Über das Erscheinen von %book% benachrichtigt werden</target>
+            </trans-unit>
+            <trans-unit id="0WA254k">
+                <source>label.release_alert_unsubscribe_submit</source>
+                <target>Abmeldung bestätigen</target>
+            </trans-unit>
+            <trans-unit id="j6qQsJz">
+                <source>label.release_alert_unsubscribe_title</source>
+                <target>Abmeldung von der Erscheinungsbenachrichtigung</target>
+            </trans-unit>
+            <trans-unit id="vduZRt9">
+                <source>label.release_alert_unsubscribed_title</source>
+                <target>Abmeldung</target>
+            </trans-unit>
+            <trans-unit id="Gj4Ca1d">
+                <source>label.role</source>
+                <target>Rolle</target>
+            </trans-unit>
+            <trans-unit id="8Ss6PNi">
+                <source>label.role_narrator</source>
+                <target>Sprecher</target>
+            </trans-unit>
+            <trans-unit id="z3jpW2W">
+                <source>label.role_translator</source>
+                <target>Übersetzer</target>
+            </trans-unit>
+            <trans-unit id="wuLVBeQ">
+                <source>label.search_placeholder</source>
+                <target>Suchbegriff eingeben</target>
+            </trans-unit>
+            <trans-unit id="LqQIe5o">
+                <source>label.section_background</source>
+                <target>Hintergrund des Abschnitts</target>
+            </trans-unit>
+            <trans-unit id="S3aOJc1">
+                <source>label.section_background_dark</source>
+                <target>Dunkel</target>
+            </trans-unit>
+            <trans-unit id="dG59CiC">
+                <source>label.section_background_help</source>
+                <target>Färbt den Abschnitt vollflächig über die gesamte Breite – die enthaltenen Texte, Linien und Schaltflächen werden automatisch umgekehrt, damit sie lesbar bleiben.</target>
+            </trans-unit>
+            <trans-unit id="gxWXTr3">
+                <source>label.section_background_muted</source>
+                <target>Hellgrau</target>
+            </trans-unit>
+            <trans-unit id="UcA_IiR">
+                <source>label.section_background_none</source>
+                <target>Keiner (Seitenhintergrund)</target>
+            </trans-unit>
+            <trans-unit id="r82HE3G">
+                <source>label.section_background_primary</source>
+                <target>Primärfarbe</target>
+            </trans-unit>
+            <trans-unit id="k_6r8.5">
+                <source>label.serie</source>
+                <target>Reihe</target>
+            </trans-unit>
+            <trans-unit id="PGie5WM">
+                <source>label.serie_books</source>
+                <target>Bücher der Reihe</target>
+            </trans-unit>
+            <trans-unit id="_9bIEnd">
+                <source>label.series</source>
+                <target>Reihen</target>
+            </trans-unit>
+            <trans-unit id="0_AR.rM">
+                <source>label.series_all</source>
+                <target>Alle unsere Reihen</target>
+            </trans-unit>
+            <trans-unit id="5zU4NCz">
+                <source>label.series_more</source>
+                <target>Entdecken Sie alle unsere Reihen</target>
+            </trans-unit>
+            <trans-unit id="0kGqgMZ">
+                <source>label.slug</source>
+                <target>Slug</target>
+            </trans-unit>
+            <trans-unit id="cAzQ79U">
+                <source>label.source_url</source>
+                <target>Quell-URL</target>
+            </trans-unit>
+            <trans-unit id="RTbheVs">
+                <source>label.source_url_link</source>
+                <target>Quelle ansehen</target>
+            </trans-unit>
+            <trans-unit id="zKIDThO">
+                <source>label.strip</source>
+                <target>Comicstrip</target>
+            </trans-unit>
+            <trans-unit id="pXlAsPE">
+                <source>label.strip_cases</source>
+                <target>Panel für Panel</target>
+            </trans-unit>
+            <trans-unit id="JtBKS58">
+                <source>label.strip_media_card</source>
+                <target>Karte</target>
+            </trans-unit>
+            <trans-unit id=".wVoLZE">
+                <source>label.strip_media_case</source>
+                <target>Panel</target>
+            </trans-unit>
+            <trans-unit id="axhBYPd">
+                <source>label.strip_media_gallery</source>
+                <target>Keine Rolle (Galerie)</target>
+            </trans-unit>
+            <trans-unit id=".weY5CM">
+                <source>label.strip_media_gallery-help</source>
+                <target>Was die beiden Rubriken oben nicht beanspruchen: ein Comicstrip, bei dem jedes Bild als Ganzes gelesen wird, und die von den Befehlen abgelegten Bilder. Ohne Rolle werden sie als eine einzige Galerie ausgegeben.</target>
+            </trans-unit>
+            <trans-unit id="oo4oP63">
+                <source>label.strip_media_page</source>
+                <target>Ganze Comicseite</target>
+            </trans-unit>
+            <trans-unit id="VEcCTny">
+                <source>label.strip_media_thumbnail</source>
+                <target>Miniaturbild</target>
+            </trans-unit>
+            <trans-unit id="EEBE_JH">
+                <source>label.strip_page</source>
+                <target>Ganze Comicseite</target>
+            </trans-unit>
+            <trans-unit id="Ek58H82">
+                <source>label.strip_read_serie</source>
+                <target>Comicstrips aus %serie% lesen</target>
+            </trans-unit>
+            <trans-unit id="ggs_2Ko">
+                <source>label.strip_released_intro</source>
+                <target>Sie wollten über das Erscheinen von %strip% benachrichtigt werden: Der Comicstrip ist online.</target>
+            </trans-unit>
+            <trans-unit id="uiP2FBD">
+                <source>label.strip_released_last</source>
+                <target>Dies ist die einzige Nachricht, die Sie zu diesem Comicstrip erhalten, und Ihre Adresse wurde soeben aus der Liste gelöscht.</target>
+            </trans-unit>
+            <trans-unit id="MDSgnQp">
+                <source>label.strip_released_read</source>
+                <target>Comicstrip lesen</target>
+            </trans-unit>
+            <trans-unit id="PKyQJzb">
+                <source>label.strip_released_subject</source>
+                <target>Der von Ihnen erwartete Comicstrip ist erschienen</target>
+            </trans-unit>
+            <trans-unit id="DSj269.">
+                <source>label.strip_search</source>
+                <target>Comicstrip suchen</target>
+            </trans-unit>
+            <trans-unit id="iXv7ipA">
+                <source>label.strip_social</source>
+                <target>Soziale Netzwerke</target>
+            </trans-unit>
+            <trans-unit id="O3AIz2a">
+                <source>label.strip_social_date_format</source>
+                <target>d.m.</target>
+            </trans-unit>
+            <trans-unit id="DeDP9.R">
+                <source>label.strip_social_published</source>
+                <target>Veröffentlicht am %date%</target>
+            </trans-unit>
+            <trans-unit id="RyLMKF9">
+                <source>label.strip_social_reserved</source>
+                <target>Vorgemerkt für den %date%</target>
+            </trans-unit>
+            <trans-unit id="dMmVK80">
+                <source>label.strip_to_be_published</source>
+                <target>Demnächst erscheinender Comicstrip</target>
+            </trans-unit>
+            <trans-unit id="D88P91q">
+                <source>label.strip_transcription</source>
+                <target>Transkription</target>
+            </trans-unit>
+            <trans-unit id="3ORIptn">
+                <source>label.strips</source>
+                <target>Comicstrips</target>
+            </trans-unit>
+            <trans-unit id="rU_RhF3">
+                <source>label.strips_series</source>
+                <target>Comicstrip-Reihen</target>
+            </trans-unit>
+            <trans-unit id="vE2_pUg">
+                <source>label.subject_scheme_bisac</source>
+                <target>BISAC</target>
+            </trans-unit>
+            <trans-unit id="yBNXJ5e">
+                <source>label.subject_scheme_bisac-help</source>
+                <target>Amerikanische Klassifikation, von Apple, Kobo und Google gelesen, z. B. JUV010000.</target>
+            </trans-unit>
+            <trans-unit id="S0ZcehE">
+                <source>label.subject_scheme_clil</source>
+                <target>CLIL</target>
+            </trans-unit>
+            <trans-unit id="bOqvwUX">
+                <source>label.subject_scheme_clil-help</source>
+                <target>Buchklassifikation in Frankreich, z. B. 3730 (Albums).</target>
+            </trans-unit>
+            <trans-unit id="OcszL82">
+                <source>label.subject_scheme_thema</source>
+                <target>Thema</target>
+            </trans-unit>
+            <trans-unit id="zFoM9WY">
+                <source>label.subject_scheme_thema-help</source>
+                <target>Internationale Klassifikation: das Thema und dann seine Qualifikatoren, durch ein Leerzeichen getrennt, z. B. YBCS1 5AC.</target>
+            </trans-unit>
+            <trans-unit id="WuyBhau">
+                <source>label.summary</source>
+                <target>Zusammenfassung</target>
+            </trans-unit>
+            <trans-unit id="ZIbme0L">
+                <source>label.title</source>
+                <target>Titel</target>
+            </trans-unit>
+            <trans-unit id="ILdbCR.">
+                <source>label.to_be_published</source>
+                <target>Demnächst</target>
+            </trans-unit>
+            <trans-unit id="R_14dQa">
+                <source>label.translations</source>
+                <target>Übersetzungen</target>
+            </trans-unit>
+            <trans-unit id="m8LmJYp">
+                <source>label.video</source>
+                <target>Video</target>
+            </trans-unit>
+            <trans-unit id="WFlu1B4">
+                <source>label.video_cover-help</source>
+                <target>Bild im Format 16:9, das die Apps vor dem Abspielen des Buchvideos zeigen; auf der Seite der Website erscheint es nicht.</target>
+            </trans-unit>
+            <trans-unit id="J3JiqWF">
+                <source>label.video_upload_date</source>
+                <target>Datum der Veröffentlichung</target>
+            </trans-unit>
+            <trans-unit id="XLTn4A2">
+                <source>label.video_upload_date-help</source>
+                <target>Tag, an dem das Video auf seiner Plattform veröffentlicht wurde, ausgefüllt vom Befehl c975l:book:video-upload-dates; er datiert das Video für Google, andernfalls gilt das Erscheinungsdatum des Buchs</target>
+            </trans-unit>
+            <trans-unit id="eRXVDgZ">
+                <source>label.videos</source>
+                <target>Videos</target>
+            </trans-unit>
+            <trans-unit id="bihMliu">
+                <source>label.videos-help</source>
+                <target>Die Videos des Buchs: eine hochgeladene Datei, die Adresse eines gehosteten Videos oder beides, wobei die Seite dann das gehostete Video zeigt.</target>
+            </trans-unit>
+            <trans-unit id="m7mVNh_">
+                <source>label.watch</source>
+                <target>Ansehen</target>
+            </trans-unit>
+            <trans-unit id="haFwvlg">
+                <source>label.watch-intro</source>
+                <target>Sehen Sie dieses Buch in Bildern: seine Videos.</target>
+            </trans-unit>
+            <trans-unit id="KIMWThR">
+                <source>label.watch_links-help</source>
+                <target>Die Plattformen, auf denen das Buch zu sehen ist.</target>
+            </trans-unit>
+            <trans-unit id="yNfDnqa">
+                <source>label.watch_on_youtube</source>
+                <target>Auf YouTube ansehen</target>
+            </trans-unit>
+            <trans-unit id="rJFIqnF">
+                <source>label.website</source>
+                <target>Website</target>
+            </trans-unit>
+            <trans-unit id="mRRxT4w">
+                <source>text.books_explanation</source>
+                <target>Diese Bücher sind auf verschiedenen Plattformen und in verschiedenen Formaten erhältlich. Wählen Sie ein Buch aus, um die Angaben dazu zu sehen.</target>
+            </trans-unit>
+            <trans-unit id="fuR_yEp">
+                <source>text.meta_books</source>
+                <target>Alle von %site% veröffentlichten Bücher: Zusammenfassungen entdecken, Seiten durchblättern und online bestellen.</target>
+            </trans-unit>
+            <trans-unit id="KBPaYJS">
+                <source>text.meta_categories</source>
+                <target>Die Buchkategorien von %site%, um den gesamten Katalog nach Genre und Thema zu durchstöbern.</target>
+            </trans-unit>
+            <trans-unit id="9zvmHg9">
+                <source>text.meta_contributor</source>
+                <target>%name%, veröffentlicht von %site%: Vorstellung und Liste der Bücher.</target>
+            </trans-unit>
+            <trans-unit id="GG.83Id">
+                <source>text.meta_contributors</source>
+                <target>Die von %site% veröffentlichten Autoren und Illustratoren, mit Biografie und Liste ihrer Bücher.</target>
+            </trans-unit>
+            <trans-unit id="a8Qr9ym">
+                <source>text.meta_listen</source>
+                <target>Die Bücher zum Anhören von %site%: vorgelesene Geschichten, direkt online zu hören.</target>
+            </trans-unit>
+            <trans-unit id="Xd9p5cD">
+                <source>text.meta_series</source>
+                <target>Alle Buchreihen von %site%, jede mit ihren Bänden, ihrer Welt und ihrer Zusammenfassung.</target>
+            </trans-unit>
+            <trans-unit id="mF9uVqb">
+                <source>text.meta_strip</source>
+                <target>%title%, ein Comicstrip von %site%, online zu lesen. %summary%</target>
+            </trans-unit>
+            <trans-unit id="P.DE_dT">
+                <source>text.meta_strips</source>
+                <target>Alle Comicstrip-Reihen von %site%, Strip für Strip online zu lesen.</target>
+            </trans-unit>
+            <trans-unit id="SYzuLh_">
+                <source>text.release_alert_already_published</source>
+                <target>Dieses Buch ist bereits erschienen: Sie können es sofort entdecken.</target>
+            </trans-unit>
+            <trans-unit id="Ga3wjSz">
+                <source>text.release_alert_privacy</source>
+                <target>Ihre Adresse wird nur gespeichert, um Ihnen dieses Erscheinen anzukündigen, und direkt nach dem Versand gelöscht. Sie erhalten sofort eine Bestätigungs-E-Mail mit dem Link zur Abmeldung.</target>
+            </trans-unit>
+            <trans-unit id="A3vhiwv">
+                <source>text.release_alert_subscribed</source>
+                <target>Notiert: Sie werden benachrichtigt, sobald das Buch erscheint. Eine Bestätigungs-E-Mail wurde soeben an Sie gesendet.</target>
+            </trans-unit>
+            <trans-unit id="qfS4PRc">
+                <source>text.release_alert_unavailable</source>
+                <target>Dieses Buch ist nicht mehr im Katalog, es wird keine E-Mail zum Erscheinen gesendet.</target>
+            </trans-unit>
+            <trans-unit id="dxjjuJP">
+                <source>text.release_alert_unsubscribe_confirm</source>
+                <target>Ein Klick, und Ihre Adresse verlässt diese Warteliste: Sie werden über dieses Erscheinen nicht benachrichtigt.</target>
+            </trans-unit>
+            <trans-unit id="ofTxT19">
+                <source>text.release_alert_unsubscribed</source>
+                <target>Ihre Adresse wurde gelöscht: Sie erhalten keine Ankündigung zum Erscheinen.</target>
+            </trans-unit>
+            <trans-unit id="7TID4un">
+                <source>text.series</source>
+                <target>Diese Geschichte gehört zu unserer Reihe</target>
+            </trans-unit>
+            <trans-unit id="vHINqha">
+                <source>text.strip_release_alert_already_published</source>
+                <target>Dieser Comicstrip ist bereits erschienen: Sie können ihn sofort lesen.</target>
+            </trans-unit>
+            <trans-unit id="X24pGlU">
+                <source>text.strip_release_alert_unavailable</source>
+                <target>Dieser Comicstrip ist nicht mehr online, es wird keine E-Mail zum Erscheinen gesendet.</target>
+            </trans-unit>
+            <trans-unit id="qkILXsD">
+                <source>text.strip_release_date</source>
+                <target>Erscheint am %date%</target>
+            </trans-unit>
+        </body>
+    </file>
+</xliff>

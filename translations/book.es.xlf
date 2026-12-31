@@ -628,7 +628,7 @@
             </trans-unit>
             <trans-unit id="1LAfhmB">
                 <source>description.guided_step_book_reader_kind</source>
-                <target>En la paleta, la casilla llamada «Lector»: su silueta muestra una página y una barra de reproducción.</target>
+                <target>En la paleta, la casilla llamada «Lector ilustrado»: su silueta muestra una página y una barra de reproducción.</target>
             </trans-unit>
             <trans-unit id="jHORAYN">
                 <source>description.guided_step_book_reader_listen</source>
@@ -1754,10 +1754,6 @@
                 <source>label.editions-help</source>
                 <target>Cada formato en el que aparece el libro — audio, digital, papel — desplegado aquí mismo con su ISBN, su fecha, sus archivos y sus plataformas. Un texto reescrito, revisado o recién ilustrado no es un formato: es un libro aparte, vinculado a este por «Sustituido por». Borrar un formato borra también sus archivos</target>
             </trans-unit>
-            <trans-unit id="Qlj16Mb">
-                <source>label.english</source>
-                <target>Inglés</target>
-            </trans-unit>
             <trans-unit id="J2sBc_e">
                 <source>label.export</source>
                 <target>Exportar</target>
@@ -1821,10 +1817,6 @@
             <trans-unit id="gv8hrJY">
                 <source>label.format</source>
                 <target>Presentación</target>
-            </trans-unit>
-            <trans-unit id="GtyZWrj">
-                <source>label.french</source>
-                <target>Francés</target>
             </trans-unit>
             <trans-unit id="bNuzkC8">
                 <source>label.gallery_showcase_book_books</source>
@@ -3197,10 +3189,6 @@
             <trans-unit id="RTbheVs">
                 <source>label.source_url_link</source>
                 <target>Ver la fuente</target>
-            </trans-unit>
-            <trans-unit id="ZoszVGs">
-                <source>label.spanish</source>
-                <target>Español</target>
             </trans-unit>
             <trans-unit id="zKIDThO">
                 <source>label.strip</source>

@@ -1,0 +1,279 @@
+<?xml version="1.0"?>
+<xliff version="1.2" xmlns="urn:oasis:names:tc:xliff:document:1.2">
+    <file source-language="en" target-language="nl" datatype="plaintext" original="site_config.fr.xlf">
+        <body>
+            <trans-unit id="ns87f4F">
+                <source>description.book_apple_password</source>
+                <target>Appspecifiek wachtwoord van deze Apple ID (account.apple.com, Inloggen en beveiliging), waarmee de code voor tweefactorauthenticatie niet nodig is</target>
+            </trans-unit>
+            <trans-unit id="E1Ag1vx">
+                <source>description.book_apple_provider</source>
+                <target>Korte naam van de iTunes Connect-provider van de uitgever, zoals “iTMSTransporter -m provider” hem vermeldt</target>
+            </trans-unit>
+            <trans-unit id="mpxXzGR">
+                <source>description.book_apple_store</source>
+                <target>Tweeletterige code van het land waarvan de Apple Books-winkel elke nacht wordt bevraagd en waar de links bij de boeken naar verwijzen, standaard “fr”</target>
+            </trans-unit>
+            <trans-unit id="806Ksia">
+                <source>description.book_apple_transporter</source>
+                <target>Absoluut pad van iTMSTransporter op de server (bijvoorbeeld /home/compte/itms/bin/iTMSTransporter, geïnstalleerd vanuit iTunes Connect), dat de edities waarbij “Apple Books” is aangevinkt aan Apple Books levert; leeg wordt er niets geleverd</target>
+            </trans-unit>
+            <trans-unit id="Af2ueAE">
+                <source>description.book_apple_user</source>
+                <target>Apple ID van het iTunes Connect-account dat de boeken levert</target>
+            </trans-unit>
+            <trans-unit id="Q6bTgHt">
+                <source>description.book_catalog_title</source>
+                <target>Het woord waaronder de pagina met de boeken zich presenteert (“De verhalen”, “Onze prentenboeken”). Laat u dit leeg, dan houdt ze het woord van de bundle.</target>
+            </trans-unit>
+            <trans-unit id="0kXsg9a">
+                <source>description.book_confetti</source>
+                <target>Laat confetti neerdwarrelen wanneer de pagina van een boek opent. Bij een bezoeker die om minder animaties heeft gevraagd, gebeurt er niets.</target>
+            </trans-unit>
+            <trans-unit id="kH1_oBJ">
+                <source>description.book_google_collection</source>
+                <target>De collectiecode die Google Play Boeken aan de uitgever heeft toegekend (Partnercentrum, Sjablonen beheren, Geavanceerd), bijv. “337R84F”. Hij geeft de opgehaalde mappen hun naam.</target>
+            </trans-unit>
+            <trans-unit id="UocoDeC">
+                <source>description.book_google_password</source>
+                <target>Het wachtwoord dat u met de gebruikersnaam aan Google geeft, alleen letters en cijfers. Zonder gebruikersnaam of wachtwoord wordt er niets aangeboden.</target>
+            </trans-unit>
+            <trans-unit id="17JmN_c">
+                <source>description.book_google_user</source>
+                <target>De gebruikersnaam die de uitgever aan Google geeft om de mappen op te halen, alleen letters en cijfers.</target>
+            </trans-unit>
+            <trans-unit id="HC5m5kS">
+                <source>description.book_gplay_affiliate</source>
+                <target>Toegevoegd aan de Google Play-adressen van de boeken, zodat verkopen via de site aan u worden toegeschreven. Laat u dit leeg, dan opent een adres zoals het is opgeslagen</target>
+            </trans-unit>
+            <trans-unit id="4hRTGMu">
+                <source>description.book_isbn_prefixes</source>
+                <target>De ISBN-stammen van de uitgeverij, één per regel en met hun streepjes, bijv. “978-2-488750”. Waar een ISBN wordt onderbroken, valt niet uit het nummer af te leiden: dat komt uit de officiële reeksen van het Internationaal ISBN-agentschap. Een nummer dat met geen enkele opgegeven stam begint, wordt zonder streepjes getoond.</target>
+            </trans-unit>
+            <trans-unit id="sauDePq">
+                <source>description.book_listen_data</source>
+                <target>Eigen velden van de site (gescheiden door komma’s, bijvoorbeeld idea) die de pagina Beluisteren in JSON aan de mobiele apps geeft. Leeg: geen</target>
+            </trans-unit>
+            <trans-unit id="L6F9Rf2">
+                <source>description.book_onix_publisher</source>
+                <target>De naam van de uitgever in de ONIX-feed, bijv. “Éditions Lolant”. Laat u dit leeg, dan is dat de naam van de site.</target>
+            </trans-unit>
+            <trans-unit id="J.AoxnV">
+                <source>description.book_page_sound</source>
+                <target>Speelt een kort geluid af wanneer de opname van een boek op de luisterpagina de pagina omslaat</target>
+            </trans-unit>
+            <trans-unit id="0QyXXPC">
+                <source>description.book_plays_minimum</source>
+                <target>Aantal keren beluisterd (site en apps) vanaf waar een verhaal zijn totaal op zijn luisterpagina en op zijn eigen pagina toont</target>
+            </trans-unit>
+            <trans-unit id="DXvp5yF">
+                <source>description.book_rating</source>
+                <target>Toont de beoordeling van de lezers op de pagina van een boek, een reeks en een strip, en op elke miniatuur in de lijsten met boeken en strips. Een boek dat nog moet verschijnen, toont er geen vóór de dag van verschijning. Het pictogram en de schaal stelt u in de instellingen van UiBundle in.</target>
+            </trans-unit>
+            <trans-unit id="FVHF9Tx">
+                <source>description.book_route_book</source>
+                <target>Eerste segment van de URL van een boek, bijv. "livre" voor /livre/mijn-titel. Laat u dit leeg, dan wordt de pagina helemaal niet meer aangeboden.</target>
+            </trans-unit>
+            <trans-unit id="JLsjBEA">
+                <source>description.book_route_book_shortcut</source>
+                <target>Letter van de korte link waarmee een boek wordt gedeeld, bijv. “b” voor /b3, waarbij het getal het nummer van het boek is. Handig op een sociaal netwerk, waar een kort adres wordt gelezen en overgetypt. Laat u dit leeg, dan wordt geen enkel adres van dit soort aangeboden.</target>
+            </trans-unit>
+            <trans-unit id="sKxO26f">
+                <source>description.book_route_books</source>
+                <target>Eerste segment van de URL met de lijst van boeken, bijv. "livres" voor /livres. De wijziging werkt meteen, maar de oude URL’s geven dan een pagina die niet wordt gevonden: stel een doorverwijzing in als ze zijn geïndexeerd. Laat u dit leeg, dan wordt de pagina helemaal niet meer aangeboden - dat kiest een site waarvan de boeken onder zijn eigen adressen worden gelezen.</target>
+            </trans-unit>
+            <trans-unit id="S.gP_be">
+                <source>description.book_route_categories</source>
+                <target>Eerste segment van de URL met de lijst van categorieën van de catalogus, bijv. "categories", en van de pagina van elke categorie daaronder (/categories/romans). Laat u dit leeg, dan worden de pagina’s niet aangeboden: de categorieën blijven op de fiches van de boeken staan, als gewone trefwoorden.</target>
+            </trans-unit>
+            <trans-unit id="TzhcPoc">
+                <source>description.book_route_contributor</source>
+                <target>Eerste segment van de URL van de pagina van elke auteur of illustrator, bijv. "auteur" (/auteur/naam). Laat u dit leeg, dan worden de pagina’s helemaal niet meer aangeboden.</target>
+            </trans-unit>
+            <trans-unit id="jPP.wp2">
+                <source>description.book_route_contributors</source>
+                <target>Eerste segment van de URL met de lijst van auteurs en illustratoren, bijv. "auteurs". Laat u dit leeg, dan wordt de lijst helemaal niet meer aangeboden.</target>
+            </trans-unit>
+            <trans-unit id="jXRXnlN">
+                <source>description.book_route_google</source>
+                <target>Adressegment van de mappen die Google Play Boeken zelf ophaalt (“automated content fetching”), bijv. “google-livres” (/google-livres/onix/ en /google-livres/ebooks/). Laat u dit leeg, dan wordt er niets aangeboden.</target>
+            </trans-unit>
+            <trans-unit id="qIHKFOC">
+                <source>description.book_route_listen</source>
+                <target>Eerste segment van de URL met de lijst van boeken die een opname hebben, bijv. "ecouter", en van de speler van elk boek daaronder (/ecouter/mijn-boek), waarvan de pagina’s met de audio meelopen als er een tijdcodebestand is. Laat u dit leeg, dan worden de pagina’s niet aangeboden.</target>
+            </trans-unit>
+            <trans-unit id="U0yqlO4">
+                <source>description.book_route_onix</source>
+                <target>Adres van de ONIX 3.0-feed van de catalogus, bijv. "onix.xml" (/onix.xml), inclusief de boeken die nog moeten verschijnen, gelezen door online boekhandels en uploadscripts. Laat u dit leeg, dan wordt de feed niet aangeboden.</target>
+            </trans-unit>
+            <trans-unit id=".Lh8WS.">
+                <source>description.book_route_series</source>
+                <target>Eerste segment van de URL met de lijst van boekenreeksen, bijv. "series", en van de pagina van elke reeks daaronder (/series/mijn-reeks). Laat u dit leeg, dan worden de pagina’s helemaal niet meer aangeboden.</target>
+            </trans-unit>
+            <trans-unit id="WHOfVA_">
+                <source>description.book_route_strip</source>
+                <target>Eerste segment van de URL van een strip, bijv. "strip" voor /strip/mijn-strip. Laat u dit leeg, dan wordt de pagina helemaal niet meer aangeboden.</target>
+            </trans-unit>
+            <trans-unit id="1VPI5Vc">
+                <source>description.book_route_strip_shortcut</source>
+                <target>Letter van de korte link waarmee een strip wordt gedeeld, bijv. “s” voor /s3, waarbij het getal het nummer van de strip is. Laat u dit leeg, dan wordt geen enkel adres van dit soort aangeboden.</target>
+            </trans-unit>
+            <trans-unit id="dSr9fKF">
+                <source>description.book_route_strips</source>
+                <target>Eerste segment van de URL met de lijst van stripreeksen, bijv. "strips", en van de pagina van elke reeks daaronder (/strips/mijn-reeks). Een strip leest u in zijn reeks, nooit hier. Laat u dit leeg, dan worden de pagina’s helemaal niet meer aangeboden.</target>
+            </trans-unit>
+            <trans-unit id="sM83c.J">
+                <source>description.book_serie_blocks</source>
+                <target>Waar de in de backoffice samengestelde blokken op de pagina van een reeks staan: "after" onder de lijst van wat ze bevat, "before" erboven.</target>
+            </trans-unit>
+            <trans-unit id="50YtJwJ">
+                <source>description.book_strip_card</source>
+                <target>Wat de kaart van een strip in de lijst toont: "image" de tekening, "text" de samenvatting, "both" allebei, "thumbnail" de strip als aanklikbare miniatuur met de titel, zonder kaart eromheen.</target>
+            </trans-unit>
+            <trans-unit id="V3_94QE">
+                <source>description.book_strip_card_icon</source>
+                <target>Het bestand van het merkteken op een stripkaart, bijv. "logo.webp". Laat u dit leeg, dan draagt de kaart er geen.</target>
+            </trans-unit>
+            <trans-unit id="97tKwDe">
+                <source>description.book_strip_rating_icon</source>
+                <target>Het pictogram waarmee een strip wordt beoordeeld, als dat moet verschillen van dat van de rest van de site. Laat u dit leeg, dan volgt de strip de algemene instelling.</target>
+            </trans-unit>
+            <trans-unit id="rqRLEqH">
+                <source>label.book_apple_password</source>
+                <target>Apple Books: appspecifiek wachtwoord</target>
+            </trans-unit>
+            <trans-unit id="YlDH4rN">
+                <source>label.book_apple_provider</source>
+                <target>Apple Books: provider</target>
+            </trans-unit>
+            <trans-unit id="cWsWYsN">
+                <source>label.book_apple_store</source>
+                <target>Apple Books: land van de winkel</target>
+            </trans-unit>
+            <trans-unit id="ZbWPSYt">
+                <source>label.book_apple_transporter</source>
+                <target>Apple Books: Transporter</target>
+            </trans-unit>
+            <trans-unit id="4ly76J2">
+                <source>label.book_apple_user</source>
+                <target>Apple Books: Apple ID</target>
+            </trans-unit>
+            <trans-unit id="71hczgd">
+                <source>label.book_catalog_title</source>
+                <target>Titel van de catalogus</target>
+            </trans-unit>
+            <trans-unit id="YqtsJyE">
+                <source>label.book_confetti</source>
+                <target>Confetti bij het openen</target>
+            </trans-unit>
+            <trans-unit id="mnx3AbU">
+                <source>label.book_google_collection</source>
+                <target>Google-collectiecode</target>
+            </trans-unit>
+            <trans-unit id="C1QsqbV">
+                <source>label.book_google_password</source>
+                <target>Wachtwoord voor Google Play Boeken</target>
+            </trans-unit>
+            <trans-unit id="OoLCZk_">
+                <source>label.book_google_user</source>
+                <target>Gebruikersnaam voor Google Play Boeken</target>
+            </trans-unit>
+            <trans-unit id="pasNlFf">
+                <source>label.book_gplay_affiliate</source>
+                <target>Affiliate-ID van Google Play</target>
+            </trans-unit>
+            <trans-unit id="S6xSPpL">
+                <source>label.book_isbn_prefixes</source>
+                <target>ISBN-stammen</target>
+            </trans-unit>
+            <trans-unit id="NPmHruI">
+                <source>label.book_listen_data</source>
+                <target>Eigen velden voor de apps</target>
+            </trans-unit>
+            <trans-unit id="rGKmHO2">
+                <source>label.book_onix_publisher</source>
+                <target>ONIX-uitgever</target>
+            </trans-unit>
+            <trans-unit id="4VFjkIr">
+                <source>label.book_page_sound</source>
+                <target>Paginageluid</target>
+            </trans-unit>
+            <trans-unit id="90IkMeu">
+                <source>label.book_plays_minimum</source>
+                <target>Aantal keren beluisterd tonen vanaf</target>
+            </trans-unit>
+            <trans-unit id="ZRe0eUt">
+                <source>label.book_rating</source>
+                <target>Beoordelingen van lezers</target>
+            </trans-unit>
+            <trans-unit id="WO0oclL">
+                <source>label.book_route_book</source>
+                <target>URL-voorvoegsel van de pagina van een boek</target>
+            </trans-unit>
+            <trans-unit id="KF3jgYn">
+                <source>label.book_route_book_shortcut</source>
+                <target>Letter van de korte link van een boek</target>
+            </trans-unit>
+            <trans-unit id="MGsjb2q">
+                <source>label.book_route_books</source>
+                <target>URL-voorvoegsel van de lijst met boeken</target>
+            </trans-unit>
+            <trans-unit id="zIWscEd">
+                <source>label.book_route_categories</source>
+                <target>URL-voorvoegsel van de lijst met boekcategorieën</target>
+            </trans-unit>
+            <trans-unit id="77RpenE">
+                <source>label.book_route_contributor</source>
+                <target>URL-voorvoegsel van de pagina van een auteur</target>
+            </trans-unit>
+            <trans-unit id="Q28nR8K">
+                <source>label.book_route_contributors</source>
+                <target>URL-voorvoegsel van de lijst met auteurs</target>
+            </trans-unit>
+            <trans-unit id="drYsZpv">
+                <source>label.book_route_google</source>
+                <target>Map voor Google Play Boeken</target>
+            </trans-unit>
+            <trans-unit id="Cn3xAEJ">
+                <source>label.book_route_listen</source>
+                <target>URL-voorvoegsel van de luisterboeken</target>
+            </trans-unit>
+            <trans-unit id="fOYZtyV">
+                <source>label.book_route_onix</source>
+                <target>Adres van de ONIX-feed</target>
+            </trans-unit>
+            <trans-unit id="2Rx4Gha">
+                <source>label.book_route_series</source>
+                <target>URL-voorvoegsel van de lijst met boekenreeksen</target>
+            </trans-unit>
+            <trans-unit id="HBhNDc6">
+                <source>label.book_route_strip</source>
+                <target>URL-voorvoegsel van de pagina van een strip</target>
+            </trans-unit>
+            <trans-unit id="3xRtgFn">
+                <source>label.book_route_strip_shortcut</source>
+                <target>Letter van de korte link van een strip</target>
+            </trans-unit>
+            <trans-unit id="hLojFlN">
+                <source>label.book_route_strips</source>
+                <target>URL-voorvoegsel van de lijst met stripreeksen</target>
+            </trans-unit>
+            <trans-unit id="MiScnGM">
+                <source>label.book_serie_blocks</source>
+                <target>Blokken van een reeks</target>
+            </trans-unit>
+            <trans-unit id="V.QanLq">
+                <source>label.book_strip_card</source>
+                <target>Kaart van een strip</target>
+            </trans-unit>
+            <trans-unit id="eTyg50T">
+                <source>label.book_strip_card_icon</source>
+                <target>Merkteken van de stripkaarten</target>
+            </trans-unit>
+            <trans-unit id="QBcKIBY">
+                <source>label.book_strip_rating_icon</source>
+                <target>Pictogram voor de beoordelingen van strips</target>
+            </trans-unit>
+        </body>
+    </file>
+</xliff>

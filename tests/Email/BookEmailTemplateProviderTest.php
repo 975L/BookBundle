@@ -20,7 +20,9 @@ use Symfony\Component\Translation\Translator;
 // Checks seeded emails against real catalogues, since a mistyped key would be seeded and mailed as is
 class BookEmailTemplateProviderTest extends TestCase
 {
-    // The two halves of each promise, a book's and a planche's, written in the three languages this bundle ships
+    private const array LOCALES = ['fr', 'en', 'es', 'it', 'no', 'pt', 'sv', 'nl', 'de', 'fi'];
+
+    // The two halves of each promise, a book's and a planche's, written in every language this bundle ships
     public function testEveryEmailIsDeclaredInEveryLanguageTheBundleShips(): void
     {
         $templates = $this->provider()->getEmailTemplates();
@@ -36,14 +38,14 @@ class BookEmailTemplateProviderTest extends TestCase
         );
 
         foreach ($templates as $blocksByLocale) {
-            $this->assertSame(['fr', 'en', 'es'], array_keys($blocksByLocale));
+            $this->assertSame(self::LOCALES, array_keys($blocksByLocale));
         }
     }
 
-    // German is offered but not shipped, French and Spanish are shipped but not offered
+    // Japanese is offered but not shipped, French and Spanish are shipped but not offered
     public function testAnEmailIsDeclaredInTheLanguagesBothOfferedAndShippedOnly(): void
     {
-        foreach ($this->provider(['en', 'de'])->getEmailTemplates() as $blocksByLocale) {
+        foreach ($this->provider(['en', 'ja'])->getEmailTemplates() as $blocksByLocale) {
             $this->assertSame(['en'], array_keys($blocksByLocale));
         }
     }
@@ -115,11 +117,11 @@ class BookEmailTemplateProviderTest extends TestCase
 
     // Read from translations/, so a catalogue and a declaration cannot drift
     /** @param non-empty-list<string> $siteLocales */
-    private function provider(array $siteLocales = ['fr', 'en', 'es']): BookEmailTemplateProvider
+    private function provider(array $siteLocales = self::LOCALES): BookEmailTemplateProvider
     {
         $translator = new Translator('fr');
         $translator->addLoader('xlf', new XliffFileLoader());
-        foreach (['fr', 'en', 'es'] as $locale) {
+        foreach (self::LOCALES as $locale) {
             $translator->addResource('xlf', __DIR__ . '/../../translations/book.' . $locale . '.xlf', $locale, 'book');
         }
 

@@ -1,0 +1,279 @@
+<?xml version="1.0"?>
+<xliff version="1.2" xmlns="urn:oasis:names:tc:xliff:document:1.2">
+    <file source-language="en" target-language="it" datatype="plaintext" original="site_config.fr.xlf">
+        <body>
+            <trans-unit id="ns87f4F">
+                <source>description.book_apple_password</source>
+                <target>Password specifica per l'app di questo ID (account.apple.com, Accesso e sicurezza), che evita il codice di autenticazione a due fattori</target>
+            </trans-unit>
+            <trans-unit id="E1Ag1vx">
+                <source>description.book_apple_provider</source>
+                <target>Nome breve del fornitore iTunes Connect dell'editore, così come lo elenca «iTMSTransporter -m provider»</target>
+            </trans-unit>
+            <trans-unit id="mpxXzGR">
+                <source>description.book_apple_store</source>
+                <target>Codice a due lettere del paese il cui negozio Apple Books viene interrogato ogni notte e verso cui puntano i link aggiunti ai libri, «fr» come impostazione predefinita</target>
+            </trans-unit>
+            <trans-unit id="806Ksia">
+                <source>description.book_apple_transporter</source>
+                <target>Percorso assoluto di iTMSTransporter sul server (per esempio /home/compte/itms/bin/iTMSTransporter, installato da iTunes Connect), che consegna ad Apple Books le edizioni contrassegnate «Apple Books»; se è vuoto, non viene consegnato nulla</target>
+            </trans-unit>
+            <trans-unit id="Af2ueAE">
+                <source>description.book_apple_user</source>
+                <target>ID Apple dell'account iTunes Connect che consegna i libri</target>
+            </trans-unit>
+            <trans-unit id="Q6bTgHt">
+                <source>description.book_catalog_title</source>
+                <target>La parola con cui si presenta la pagina che elenca i libri («Le storie», «I nostri albi»). Se è vuoto, mantiene la parola del bundle.</target>
+            </trans-unit>
+            <trans-unit id="0kXsg9a">
+                <source>description.book_confetti</source>
+                <target>Lancia una pioggia di coriandoli all'apertura della pagina di un libro. Non si attiva nulla per un visitatore che ha chiesto meno animazioni.</target>
+            </trans-unit>
+            <trans-unit id="kH1_oBJ">
+                <source>description.book_google_collection</source>
+                <target>Il codice di raccolta che Google Play Libri ha attribuito all'editore (Centro partner, Gestisci modelli, Avanzate), per es. «337R84F». Dà il nome alle cartelle prelevate.</target>
+            </trans-unit>
+            <trans-unit id="UocoDeC">
+                <source>description.book_google_password</source>
+                <target>La password data a Google insieme al nome utente, solo in lettere e cifre. Senza nome utente né password, non viene servito nulla.</target>
+            </trans-unit>
+            <trans-unit id="17JmN_c">
+                <source>description.book_google_user</source>
+                <target>Il nome utente che l'editore dà a Google per prelevare le sue cartelle, solo in lettere e cifre.</target>
+            </trans-unit>
+            <trans-unit id="HC5m5kS">
+                <source>description.book_gplay_affiliate</source>
+                <target>Aggiunta agli indirizzi Google Play dei libri, perché le vendite provenienti dal sito ti vengano attribuite. Se è vuoto, un indirizzo si apre così com'è salvato</target>
+            </trans-unit>
+            <trans-unit id="4hRTGMu">
+                <source>description.book_isbn_prefixes</source>
+                <target>Le radici ISBN della casa editrice, una per riga e con i loro trattini, es. «978-2-488750». La suddivisione di un ISBN non si ricava dal numero: viene dagli intervalli ufficiali dell'Agenzia internazionale ISBN. Un numero che non comincia con nessuna radice dichiarata viene mostrato senza trattini.</target>
+            </trans-unit>
+            <trans-unit id="sauDePq">
+                <source>description.book_listen_data</source>
+                <target>Campi propri del sito (separati da virgole, per esempio idea) che la pagina di ascolto in JSON dà alle app mobili. Vuoto: nessuno</target>
+            </trans-unit>
+            <trans-unit id="L6F9Rf2">
+                <source>description.book_onix_publisher</source>
+                <target>Il nome dell'editore annunciato nel feed ONIX, es. «Éditions Lolant». Se è vuoto, è il nome del sito.</target>
+            </trans-unit>
+            <trans-unit id="J.AoxnV">
+                <source>description.book_page_sound</source>
+                <target>Riproduce un piccolo suono quando la registrazione di un libro gira la pagina nella pagina di ascolto</target>
+            </trans-unit>
+            <trans-unit id="0QyXXPC">
+                <source>description.book_plays_minimum</source>
+                <target>Numero di ascolti (sito e app) a partire dal quale una storia mostra il suo totale nella sua pagina di ascolto e nella sua pagina</target>
+            </trans-unit>
+            <trans-unit id="DXvp5yF">
+                <source>description.book_rating</source>
+                <target>Mostra il voto dei lettori nella pagina di un libro, di una serie e di una striscia, e su ogni miniatura degli elenchi di libri e di strisce. Un libro di prossima uscita non ne mostra nessuno prima del giorno della sua uscita. L'icona e la scala si impostano nelle impostazioni di UiBundle.</target>
+            </trans-unit>
+            <trans-unit id="FVHF9Tx">
+                <source>description.book_route_book</source>
+                <target>Primo segmento dell'URL di un libro, es. "livre" per /livre/mon-titre. Se è vuoto, la pagina non viene più servita affatto.</target>
+            </trans-unit>
+            <trans-unit id="JLsjBEA">
+                <source>description.book_route_book_shortcut</source>
+                <target>Lettera del link breve con cui si condivide un libro, es. «b» per /b3, dove il numero è quello del libro. Comodo su un social, dove un indirizzo breve si legge e si digita. Se è vuoto, non viene servito nessun indirizzo di questo tipo.</target>
+            </trans-unit>
+            <trans-unit id="sKxO26f">
+                <source>description.book_route_books</source>
+                <target>Primo segmento dell'URL che elenca i libri, es. "livres" per /livres. La modifica è immediata, ma i vecchi URL danno una pagina non trovata: prevedi un reindirizzamento se sono indicizzati. Se è vuoto, la pagina non viene più servita affatto - è ciò che imposta un sito i cui libri si leggono ai propri indirizzi.</target>
+            </trans-unit>
+            <trans-unit id="S.gP_be">
+                <source>description.book_route_categories</source>
+                <target>Primo segmento dell'URL che elenca le categorie del catalogo, es. "categories", e della pagina di ogni categoria al di sotto (/categories/romans). Se è vuoto, le pagine non vengono servite: le categorie restano mostrate sulle schede dei libri, come semplici parole chiave.</target>
+            </trans-unit>
+            <trans-unit id="TzhcPoc">
+                <source>description.book_route_contributor</source>
+                <target>Primo segmento dell'URL della pagina di ogni autore o illustratore, es. "auteur" (/auteur/son-nom). Se è vuoto, le pagine non vengono più servite affatto.</target>
+            </trans-unit>
+            <trans-unit id="jPP.wp2">
+                <source>description.book_route_contributors</source>
+                <target>Primo segmento dell'URL che elenca gli autori e illustratori, es. "auteurs". Se è vuoto, l'elenco non viene più servito affatto.</target>
+            </trans-unit>
+            <trans-unit id="jXRXnlN">
+                <source>description.book_route_google</source>
+                <target>Segmento di indirizzo delle cartelle che Google Play Libri preleva da solo («automated content fetching»), per es. «google-livres» (/google-livres/onix/ e /google-livres/ebooks/). Se è vuoto, non viene servito nulla.</target>
+            </trans-unit>
+            <trans-unit id="qIHKFOC">
+                <source>description.book_route_listen</source>
+                <target>Primo segmento dell'URL che elenca i libri che hanno una registrazione, es. "ecouter", e del lettore di ogni libro al di sotto (/ecouter/mon-livre), le cui pagine scorrono con l'audio quando c'è un file di timecode. Se è vuoto, le pagine non vengono servite.</target>
+            </trans-unit>
+            <trans-unit id="U0yqlO4">
+                <source>description.book_route_onix</source>
+                <target>Indirizzo del feed ONIX 3.0 del catalogo, es. "onix.xml" (/onix.xml), libri di prossima uscita compresi, letto dalle librerie online e dagli script di deposito. Se è vuoto, il feed non viene servito.</target>
+            </trans-unit>
+            <trans-unit id=".Lh8WS.">
+                <source>description.book_route_series</source>
+                <target>Primo segmento dell'URL che elenca le serie di libri, es. "series", e della pagina di ogni serie al di sotto (/series/ma-serie). Se è vuoto, le pagine non vengono più servite affatto.</target>
+            </trans-unit>
+            <trans-unit id="WHOfVA_">
+                <source>description.book_route_strip</source>
+                <target>Primo segmento dell'URL di una striscia, es. "strip" per /strip/ma-planche. Se è vuoto, la pagina non viene più servita affatto.</target>
+            </trans-unit>
+            <trans-unit id="1VPI5Vc">
+                <source>description.book_route_strip_shortcut</source>
+                <target>Lettera del link breve con cui si condivide una striscia, es. «s» per /s3, dove il numero è quello della striscia. Se è vuoto, non viene servito nessun indirizzo di questo tipo.</target>
+            </trans-unit>
+            <trans-unit id="dSr9fKF">
+                <source>description.book_route_strips</source>
+                <target>Primo segmento dell'URL che elenca le serie di strisce, es. "strips", e della pagina di ogni serie al di sotto (/strips/ma-serie). Una striscia si legge nella sua serie, mai qui. Se è vuoto, le pagine non vengono più servite affatto.</target>
+            </trans-unit>
+            <trans-unit id="sM83c.J">
+                <source>description.book_serie_blocks</source>
+                <target>Dove si leggono i blocchi composti nel back office nella pagina di una serie: "after" sotto l'elenco di ciò che contiene, "before" sopra.</target>
+            </trans-unit>
+            <trans-unit id="50YtJwJ">
+                <source>description.book_strip_card</source>
+                <target>Ciò che mostra il riquadro di una striscia nell'elenco: "image" il suo disegno, "text" il suo riassunto, "both" entrambi, "thumbnail" la striscia come miniatura cliccabile con il suo titolo, senza riquadro attorno.</target>
+            </trans-unit>
+            <trans-unit id="V3_94QE">
+                <source>description.book_strip_card_icon</source>
+                <target>Il file del marchio apposto su un riquadro di striscia, es. "logo.webp". Se è vuoto, il riquadro non ne porta nessuno.</target>
+            </trans-unit>
+            <trans-unit id="97tKwDe">
+                <source>description.book_strip_rating_icon</source>
+                <target>L'icona con cui si vota una striscia, quando deve distinguersi da quella del resto del sito. Se è vuoto, la striscia segue l'impostazione generale.</target>
+            </trans-unit>
+            <trans-unit id="rqRLEqH">
+                <source>label.book_apple_password</source>
+                <target>Apple Books: password specifica per l'app</target>
+            </trans-unit>
+            <trans-unit id="YlDH4rN">
+                <source>label.book_apple_provider</source>
+                <target>Apple Books: fornitore</target>
+            </trans-unit>
+            <trans-unit id="cWsWYsN">
+                <source>label.book_apple_store</source>
+                <target>Apple Books: paese del negozio</target>
+            </trans-unit>
+            <trans-unit id="ZbWPSYt">
+                <source>label.book_apple_transporter</source>
+                <target>Apple Books: Transporter</target>
+            </trans-unit>
+            <trans-unit id="4ly76J2">
+                <source>label.book_apple_user</source>
+                <target>Apple Books: ID Apple</target>
+            </trans-unit>
+            <trans-unit id="71hczgd">
+                <source>label.book_catalog_title</source>
+                <target>Titolo del catalogo</target>
+            </trans-unit>
+            <trans-unit id="YqtsJyE">
+                <source>label.book_confetti</source>
+                <target>Coriandoli all'apertura</target>
+            </trans-unit>
+            <trans-unit id="mnx3AbU">
+                <source>label.book_google_collection</source>
+                <target>Codice di raccolta Google</target>
+            </trans-unit>
+            <trans-unit id="C1QsqbV">
+                <source>label.book_google_password</source>
+                <target>Password Google Play Libri</target>
+            </trans-unit>
+            <trans-unit id="OoLCZk_">
+                <source>label.book_google_user</source>
+                <target>Nome utente Google Play Libri</target>
+            </trans-unit>
+            <trans-unit id="pasNlFf">
+                <source>label.book_gplay_affiliate</source>
+                <target>Identificativo di affiliazione Google Play</target>
+            </trans-unit>
+            <trans-unit id="S6xSPpL">
+                <source>label.book_isbn_prefixes</source>
+                <target>Radici ISBN</target>
+            </trans-unit>
+            <trans-unit id="NPmHruI">
+                <source>label.book_listen_data</source>
+                <target>Campi propri forniti alle app</target>
+            </trans-unit>
+            <trans-unit id="rGKmHO2">
+                <source>label.book_onix_publisher</source>
+                <target>Editore ONIX</target>
+            </trans-unit>
+            <trans-unit id="4VFjkIr">
+                <source>label.book_page_sound</source>
+                <target>Suono della pagina</target>
+            </trans-unit>
+            <trans-unit id="90IkMeu">
+                <source>label.book_plays_minimum</source>
+                <target>Ascolti mostrati a partire da</target>
+            </trans-unit>
+            <trans-unit id="ZRe0eUt">
+                <source>label.book_rating</source>
+                <target>Voti dei lettori</target>
+            </trans-unit>
+            <trans-unit id="WO0oclL">
+                <source>label.book_route_book</source>
+                <target>Prefisso URL della pagina di un libro</target>
+            </trans-unit>
+            <trans-unit id="KF3jgYn">
+                <source>label.book_route_book_shortcut</source>
+                <target>Lettera del link breve di un libro</target>
+            </trans-unit>
+            <trans-unit id="MGsjb2q">
+                <source>label.book_route_books</source>
+                <target>Prefisso URL dell'elenco dei libri</target>
+            </trans-unit>
+            <trans-unit id="zIWscEd">
+                <source>label.book_route_categories</source>
+                <target>Prefisso URL dell'elenco delle categorie di libri</target>
+            </trans-unit>
+            <trans-unit id="77RpenE">
+                <source>label.book_route_contributor</source>
+                <target>Prefisso URL della pagina di un autore</target>
+            </trans-unit>
+            <trans-unit id="Q28nR8K">
+                <source>label.book_route_contributors</source>
+                <target>Prefisso URL dell'elenco degli autori</target>
+            </trans-unit>
+            <trans-unit id="drYsZpv">
+                <source>label.book_route_google</source>
+                <target>Cartella Google Play Libri</target>
+            </trans-unit>
+            <trans-unit id="Cn3xAEJ">
+                <source>label.book_route_listen</source>
+                <target>Prefisso URL dei libri da ascoltare</target>
+            </trans-unit>
+            <trans-unit id="fOYZtyV">
+                <source>label.book_route_onix</source>
+                <target>Indirizzo del feed ONIX</target>
+            </trans-unit>
+            <trans-unit id="2Rx4Gha">
+                <source>label.book_route_series</source>
+                <target>Prefisso URL dell'elenco delle serie di libri</target>
+            </trans-unit>
+            <trans-unit id="HBhNDc6">
+                <source>label.book_route_strip</source>
+                <target>Prefisso URL della pagina di una striscia</target>
+            </trans-unit>
+            <trans-unit id="3xRtgFn">
+                <source>label.book_route_strip_shortcut</source>
+                <target>Lettera del link breve di una striscia</target>
+            </trans-unit>
+            <trans-unit id="hLojFlN">
+                <source>label.book_route_strips</source>
+                <target>Prefisso URL dell'elenco delle serie di strisce</target>
+            </trans-unit>
+            <trans-unit id="MiScnGM">
+                <source>label.book_serie_blocks</source>
+                <target>Blocchi di una serie</target>
+            </trans-unit>
+            <trans-unit id="V.QanLq">
+                <source>label.book_strip_card</source>
+                <target>Riquadro di una striscia</target>
+            </trans-unit>
+            <trans-unit id="eTyg50T">
+                <source>label.book_strip_card_icon</source>
+                <target>Marchio dei riquadri delle strisce</target>
+            </trans-unit>
+            <trans-unit id="QBcKIBY">
+                <source>label.book_strip_rating_icon</source>
+                <target>Icona dei voti delle strisce</target>
+            </trans-unit>
+        </body>
+    </file>
+</xliff>

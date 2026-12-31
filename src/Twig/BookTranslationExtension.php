@@ -65,4 +65,16 @@ class BookTranslationExtension
 
         return mb_strtoupper(mb_substr($name, 0, 1)) . mb_substr($name, 1);
     }
+
+    // The languages a book or a serie is written in, named in the language of the screen for its select
+    /** @return array<string, string> */
+    public static function languageChoices(): array
+    {
+        $choices = [];
+        foreach (Book::LANGUAGES as $language) {
+            $choices[self::languageName($language, \Locale::getDefault())] = $language;
+        }
+
+        return $choices;
+    }
 }

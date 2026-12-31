@@ -56,7 +56,7 @@ class SerieTools
      * @param string  $title       title of the serie
      * @param ?string $summary     its summary, html allowed
      * @param ?string $kind        what it tells: book or strip
-     * @param ?string $language    the language it is written in: fr, en or es
+     * @param ?string $language    the language it is written in: fr, en, es, it, no, pt, sv, nl, de or fi
      * @param ?int    $author      id of its author, a contributor
      * @param ?int    $illustrator id of its illustrator, a contributor
      * @param ?int    $position    its rank among the series
@@ -80,7 +80,7 @@ class SerieTools
      * @param ?string $title       new title
      * @param ?string $summary     new summary, html allowed, empty to clear it
      * @param ?string $kind        what it tells: book or strip
-     * @param ?string $language    the language it is written in: fr, en or es
+     * @param ?string $language    the language it is written in: fr, en, es, it, no, pt, sv, nl, de or fi
      * @param ?int    $author      id of its author, a contributor, 0 to clear it
      * @param ?int    $illustrator id of its illustrator, a contributor, 0 to clear it
      * @param ?int    $position    its rank among the series

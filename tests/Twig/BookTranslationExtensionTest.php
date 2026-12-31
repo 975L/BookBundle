@@ -78,6 +78,22 @@ class BookTranslationExtensionTest extends TestCase
         $this->assertSame('', BookTranslationExtension::languageName(null, 'fr'));
     }
 
+    // The select of a book and of a serie offers every language, named in the one of the screen
+    public function testEveryLanguageIsOfferedUnderItsName(): void
+    {
+        $locale = \Locale::getDefault();
+        \Locale::setDefault('fr');
+
+        try {
+            $choices = BookTranslationExtension::languageChoices();
+        } finally {
+            \Locale::setDefault($locale);
+        }
+
+        $this->assertSame(Book::LANGUAGES, array_values($choices));
+        $this->assertSame('de', $choices['Allemand']);
+    }
+
     // The language the url reads is the one this bundle's own words follow: a Spanish url printing French labels around a Spanish title is a page half translated
     public function testTheLanguageBeingReadWinsOverTheRowsOwn(): void
     {
