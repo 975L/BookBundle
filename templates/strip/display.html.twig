@@ -8,7 +8,8 @@
 {# An upcoming planche reveals neither reply nor drawing in its metas, and stays out of search engines #}
 {% set summarySocialNetwork = not isPublished ? null : (summaryText|length >= 50 ? strip.summary : ('text.meta_strip'|trans({'%title%': strip.title, '%site%': config('site-name'), '%summary%': summaryText}, 'book'))|trim) %}
 {# What a share shows, read by role and no longer by rank (see Strip::getShareMedia()) #}
-{% set ogImage = isPublished ? absolute_url(asset(strip.shareMedia ?: "bundles/c975lbook/images/no-cover.webp")) : null %}
+{% set shareUrl = isPublished and strip.shareMedia ? absolute_url(asset(strip.shareMedia)) : null %}
+{% set ogImage = shareUrl %}
 {% set robots = isPublished ? null : 'noindex, follow' %}
 {% set language = strip.serie ? strip.serie.language : null %}
 
@@ -93,7 +94,7 @@
     </div>
 
     {# The strip's structured data, built by BookSnippetBuilder; captured rather than set, which keeps the function's is_safe marking - the builder escaping what could close the tag #}
-    {% set jsonLd %}{{ strip_json_ld(strip, ogImage, url('strip_display', {'slug': strip.slug})) }}{% endset %}
+    {% set jsonLd %}{{ strip_json_ld(strip, shareUrl, url('strip_display', {'slug': strip.slug})) }}{% endset %}
     {% if jsonLd %}
         <script type="application/ld+json">{{ jsonLd }}</script>
     {% endif %}

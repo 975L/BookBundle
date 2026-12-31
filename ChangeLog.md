@@ -1,5 +1,11 @@
 # Changelog
 
+## v2.56.1
+
+Pages without a picture share the site's image
+
+- Contributors, series, books, listening pages and planches without a picture share the site's own image instead of a placeholder (31/12/2026)
+
 ## v2.56.0
 
 Interface in Danish and Polish

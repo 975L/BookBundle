@@ -3,7 +3,7 @@
 {# Defines specific variables #}
 {% set title = book.title %}
 {% set summarySocialNetwork = book.summary %}
-{% set ogImage = absolute_url(asset(book_cover(book) ?: "bundles/c975lbook/images/no-cover.webp")) %}
+{% set ogImage = book_cover(book) ? absolute_url(asset(book_cover(book))) : null %}
 {% set locale = book.language %}
 
 {# The book played with page turns when it has timecodes, else cover and player alone #}

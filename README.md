@@ -1036,13 +1036,16 @@ The four listings — the catalog, the series, the planches and the people — p
 Overriding a display template keeps the markup, which is a Twig function rather than a template of its own:
 
 ```twig
-{% set jsonLd = book_json_ld(book, ogImage, url('book_display', {'slug': book.slug}), config('book-rating')|to_bool and not book.isToBePublished) %}
+{% set shareUrl = book_cover(book) ? absolute_url(asset(book_cover(book))) : null %}
+{% set jsonLd %}{{ book_json_ld(book, shareUrl, url('book_display', {'slug': book.slug}), config('book-rating')|to_bool and not book.isToBePublished) }}{% endset %}
 {% if jsonLd %}
     <script type="application/ld+json">{{ jsonLd }}</script>
 {% endif %}
 ```
 
-The fourth argument, `withRating`, adds the readers' `aggregateRating`: pass the condition your page shows the rating widget on, a rating the visitor cannot see being what Google penalizes. `serie_json_ld(serie, ogImage, url)` and `strip_json_ld(strip, imageUrl, url)` are called the same way.
+The fourth argument, `withRating`, adds the readers' `aggregateRating`: pass the condition your page shows the rating widget on, a rating the visitor cannot see being what Google penalizes. `serie_json_ld(serie, imageUrl, url)` and `strip_json_ld(strip, imageUrl, url)` are called the same way.
+
+Pass the page's own picture and not `ogImage`: left null by a page without a picture, `ogImage` is filled by the layout with the site's image, which would then be published as the cover.
 
 The `Person` node of an author and of an illustrator carries the url of their own page here, the site they
 hold off ours being read on that page rather than in the graph of every book they signed.

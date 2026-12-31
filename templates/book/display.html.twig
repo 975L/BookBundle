@@ -4,7 +4,8 @@
 {% set title = book.title %}
 {% set summarySocialNetwork = book.summary %}
 {# The cover, which is also what social networks make the link's card of: a book has no two images to introduce itself #}
-{% set ogImage = absolute_url(asset(book_cover(book) ?: "bundles/c975lbook/images/no-cover.webp")) %}
+{% set shareUrl = book_cover(book) ? absolute_url(asset(book_cover(book))) : null %}
+{% set ogImage = shareUrl %}
 {% set locale = book.language %}
 {# Alternate language links so a book and its translation are not read as duplicate pages #}
 {% set alternates = book_alternates(book) %}
@@ -76,7 +77,7 @@
     </div>
 
     {# The book's structured data, built by BookSnippetBuilder; captured rather than set, which keeps the function's is_safe marking - the builder escaping what could close the tag #}
-    {% set jsonLd %}{{ book_json_ld(book, ogImage, url('book_display', {'slug': book.slug}), config('book-rating')|to_bool and not book.isToBePublished) }}{% endset %}
+    {% set jsonLd %}{{ book_json_ld(book, shareUrl, url('book_display', {'slug': book.slug}), config('book-rating')|to_bool and not book.isToBePublished) }}{% endset %}
     {% if jsonLd %}
         <script type="application/ld+json">{{ jsonLd }}</script>
     {% endif %}

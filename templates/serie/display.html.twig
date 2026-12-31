@@ -3,7 +3,9 @@
 {# Defines specific variables #}
 {% set title = serie.title %}
 {% set summarySocialNetwork = serie.summary %}
-{% set ogImage = absolute_url(asset(serie.covers|first != false ? serie.covers|first : "bundles/c975lbook/images/no-cover.webp")) %}
+{# Null without a cover: the layout then shares the site's own image #}
+{% set coverUrl = serie.covers|first ? absolute_url(asset(serie.covers|first)) : null %}
+{% set ogImage = coverUrl %}
 
 {# The hero carries the page's only h1, inside the container where the cover can stand beside it #}
 {% block heading %}{% endblock %}
@@ -84,7 +86,7 @@
     </div>
 
     {# The serie's structured data, whose hasPart says "tome 1 of 12" to a machine; captured rather than set, which keeps the function's is_safe marking - the builder escaping what could close the tag #}
-    {% set jsonLd %}{{ serie_json_ld(serie, ogImage, serie_url(serie)) }}{% endset %}
+    {% set jsonLd %}{{ serie_json_ld(serie, coverUrl, serie_url(serie)) }}{% endset %}
     {% if jsonLd %}
         <script type="application/ld+json">{{ jsonLd }}</script>
     {% endif %}

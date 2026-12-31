@@ -3,6 +3,11 @@
         "date": "2026-12-31",
         "description": [
             {
+                "en": "Books: a book, a serie, a planche or a contributor without a picture now shares the site's own image on social networks, no longer a placeholder.",
+                "fr": "Livres : un livre, une série, une planche ou un contributeur sans image partage désormais l'image du site sur les réseaux, et non plus une image d'attente.",
+                "es": "Libros: un libro, una serie, una lámina o un colaborador sin imagen comparte ahora la imagen del sitio en las redes, y ya no una imagen provisional."
+            },
+            {
                 "en": "Books: a book or a serie can now be declared in Danish or Polish too.",
                 "fr": "Livres : un livre ou une série peut désormais être déclaré aussi en danois ou en polonais.",
                 "es": "Libros: un libro o una serie puede declararse ahora también en danés o en polaco."

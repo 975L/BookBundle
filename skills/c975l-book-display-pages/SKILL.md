@@ -279,6 +279,10 @@ is shown without a zoom rather than with one leading to a 404, and one no wider 
 then card, then whatever comes first — and the page's `og:image` reads `Strip::getShareMedia()`, page, then card, then the first: two
 different orders, and neither is `medias|first`.
 
+**A page without a picture leaves `ogImage` null**, never a placeholder: the layout then shares the site's own image. The
+`*_json_ld()` functions take the page's own picture (`shareUrl`, `coverUrl`, `portraitUrl`) and not `ogImage`, which the layout has
+filled by the time the blocks render.
+
 ## The editor's pencil
 
 `book_edit_urls(book)`, `serie_edit_urls(serie)`, `contributor_edit_urls(contributor)` and
