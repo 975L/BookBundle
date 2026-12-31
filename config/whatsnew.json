@@ -3,6 +3,11 @@
         "date": "2026-12-31",
         "description": [
             {
+                "en": "Books: a book or a serie can now be declared in Danish or Polish too.",
+                "fr": "Livres : un livre ou une série peut désormais être déclaré aussi en danois ou en polonais.",
+                "es": "Libros: un libro o una serie puede declararse ahora también en danés o en polaco."
+            },
+            {
                 "en": "Books: a book or a serie can now be declared in Italian, Norwegian, Portuguese, Swedish, Dutch, German or Finnish too.",
                 "fr": "Livres : un livre ou une série peut désormais être déclaré aussi en italien, norvégien, portugais, suédois, néerlandais, allemand ou finnois.",
                 "es": "Libros: un libro o una serie puede declararse ahora también en italiano, noruego, portugués, sueco, neerlandés, alemán o finés."

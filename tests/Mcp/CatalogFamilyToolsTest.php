@@ -18,6 +18,7 @@ use c975L\BookBundle\Entity\Contributor;
 use c975L\BookBundle\Entity\Serie;
 use c975L\BookBundle\Entity\SerieMedia;
 use c975L\BookBundle\Entity\Strip;
+use c975L\BookBundle\Mcp\BookMcpProvider;
 use c975L\BookBundle\Mcp\CategoryTools;
 use c975L\BookBundle\Mcp\CharacterTools;
 use c975L\BookBundle\Mcp\ContributorTools;
@@ -48,6 +49,17 @@ class CatalogFamilyToolsTest extends TestCase
         $this->assertStringContainsString('book or strip', $this->refusal(static fn (): array => $tools->create('item-2', kind: 'novel')));
         $this->assertStringContainsString('fr, en, es', $this->refusal(static fn (): array => $tools->create('item-2', language: 'xx')));
         $this->assertStringContainsString('empty', $this->refusal(static fn (): array => $tools->create(' ')));
+    }
+
+    // Every language a book is written in is named in the description an agent reads
+    public function testEveryLanguageIsNamedToTheAgent(): void
+    {
+        foreach ([BookMcpProvider::class, SerieTools::class] as $class) {
+            foreach (['create', 'edit'] as $method) {
+                $this->assertSame(1, preg_match('/\$language +[^:]+: (.+)$/m', (string) new \ReflectionMethod($class, $method)->getDocComment(), $matches));
+                $this->assertSame(Book::LANGUAGES, preg_split('/, | or /', $matches[1]), $class . '::' . $method);
+            }
+        }
     }
 
     // A serie's people cleared by 0, its title kept when none is given, its summary cleared by an empty text

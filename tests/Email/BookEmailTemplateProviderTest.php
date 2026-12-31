@@ -20,7 +20,7 @@ use Symfony\Component\Translation\Translator;
 // Checks seeded emails against real catalogues, since a mistyped key would be seeded and mailed as is
 class BookEmailTemplateProviderTest extends TestCase
 {
-    private const array LOCALES = ['fr', 'en', 'es', 'it', 'no', 'pt', 'sv', 'nl', 'de', 'fi'];
+    private const array LOCALES = ['fr', 'en', 'es', 'it', 'no', 'pt', 'sv', 'nl', 'de', 'fi', 'da', 'pl'];
 
     // The two halves of each promise, a book's and a planche's, written in every language this bundle ships
     public function testEveryEmailIsDeclaredInEveryLanguageTheBundleShips(): void

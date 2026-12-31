@@ -1,0 +1,279 @@
+<?xml version="1.0"?>
+<xliff version="1.2" xmlns="urn:oasis:names:tc:xliff:document:1.2">
+    <file source-language="en" target-language="pl" datatype="plaintext" original="site_config.fr.xlf">
+        <body>
+            <trans-unit id="ns87f4F">
+                <source>description.book_apple_password</source>
+                <target>Hasło do aplikacji dla tego Apple ID (account.apple.com, Logowanie i bezpieczeństwo), dzięki któremu nie jest potrzebny kod uwierzytelniania dwupoziomowego</target>
+            </trans-unit>
+            <trans-unit id="E1Ag1vx">
+                <source>description.book_apple_provider</source>
+                <target>Krótka nazwa dostawcy iTunes Connect wydawcy, taka jak na liście „iTMSTransporter -m provider”</target>
+            </trans-unit>
+            <trans-unit id="mpxXzGR">
+                <source>description.book_apple_store</source>
+                <target>Dwuliterowy kod kraju, którego sklep Apple Books jest co noc odpytywany i do którego prowadzą linki dodawane do książek, domyślnie „fr”</target>
+            </trans-unit>
+            <trans-unit id="806Ksia">
+                <source>description.book_apple_transporter</source>
+                <target>Pełna ścieżka do iTMSTransporter na serwerze (na przykład /home/konto/itms/bin/iTMSTransporter, zainstalowany z iTunes Connect), który dostarcza do Apple Books wydania z zaznaczonym „Apple Books”; gdy pusta, nic nie jest dostarczane</target>
+            </trans-unit>
+            <trans-unit id="Af2ueAE">
+                <source>description.book_apple_user</source>
+                <target>Apple ID konta iTunes Connect, które dostarcza książki</target>
+            </trans-unit>
+            <trans-unit id="Q6bTgHt">
+                <source>description.book_catalog_title</source>
+                <target>Nazwa, pod którą przedstawia się strona z listą książek („Opowieści”, „Nasze albumy”). Gdy puste, zachowuje nazwę z pakietu.</target>
+            </trans-unit>
+            <trans-unit id="0kXsg9a">
+                <source>description.book_confetti</source>
+                <target>Uruchamia deszcz konfetti przy otwarciu strony książki. Nic się nie dzieje u odwiedzającego, który ustawił ograniczenie animacji.</target>
+            </trans-unit>
+            <trans-unit id="kH1_oBJ">
+                <source>description.book_google_collection</source>
+                <target>Kod kolekcji, który Książki Google Play przypisały wydawcy (Centrum partnerów, zarządzanie szablonami, ustawienia zaawansowane), np. „337R84F”. Określa nazwy pobieranych folderów.</target>
+            </trans-unit>
+            <trans-unit id="UocoDeC">
+                <source>description.book_google_password</source>
+                <target>Hasło podane Google razem z identyfikatorem, złożone tylko z liter i cyfr. Bez identyfikatora i hasła nic nie jest udostępniane.</target>
+            </trans-unit>
+            <trans-unit id="17JmN_c">
+                <source>description.book_google_user</source>
+                <target>Identyfikator, który wydawca podaje Google do pobierania folderów, złożony tylko z liter i cyfr.</target>
+            </trans-unit>
+            <trans-unit id="HC5m5kS">
+                <source>description.book_gplay_affiliate</source>
+                <target>Dodawany do adresów książek w Google Play, aby sprzedaż pochodząca z witryny była przypisana do Ciebie. Gdy pusty, adres otwiera się w zapisanej postaci</target>
+            </trans-unit>
+            <trans-unit id="4hRTGMu">
+                <source>description.book_isbn_prefixes</source>
+                <target>Prefiksy ISBN wydawnictwa, po jednym w wierszu, z łącznikami, np. „978-2-488750”. Podziału numeru ISBN nie da się odczytać z samego numeru: wynika z oficjalnych zakresów Międzynarodowej Agencji ISBN. Numer, który nie zaczyna się od żadnego podanego prefiksu, jest wyświetlany bez łączników.</target>
+            </trans-unit>
+            <trans-unit id="sauDePq">
+                <source>description.book_listen_data</source>
+                <target>Własne pola witryny (oddzielone przecinkami, na przykład idea), które strona słuchania w formacie JSON przekazuje aplikacjom mobilnym. Puste: żadne</target>
+            </trans-unit>
+            <trans-unit id="L6F9Rf2">
+                <source>description.book_onix_publisher</source>
+                <target>Nazwa wydawcy podawana w kanale ONIX, np. „Éditions Lolant”. Gdy pusta, jest to nazwa witryny.</target>
+            </trans-unit>
+            <trans-unit id="J.AoxnV">
+                <source>description.book_page_sound</source>
+                <target>Odtwarza krótki dźwięk, gdy nagranie książki przewraca stronę na stronie słuchania</target>
+            </trans-unit>
+            <trans-unit id="0QyXXPC">
+                <source>description.book_plays_minimum</source>
+                <target>Liczba odsłuchań (witryna i aplikacje), od której opowieść pokazuje ich sumę na swojej stronie słuchania i na swojej stronie</target>
+            </trans-unit>
+            <trans-unit id="DXvp5yF">
+                <source>description.book_rating</source>
+                <target>Wyświetla ocenę czytelników na stronie książki, serii i planszy oraz na każdej miniaturze list książek i plansz. Zapowiedziana książka nie pokazuje żadnej oceny przed dniem wydania. Ikonę i skalę ustala się w ustawieniach UiBundle.</target>
+            </trans-unit>
+            <trans-unit id="FVHF9Tx">
+                <source>description.book_route_book</source>
+                <target>Pierwszy segment adresu URL książki, np. „ksiazka” dla /ksiazka/moj-tytul. Gdy pusty, strona nie jest w ogóle udostępniana.</target>
+            </trans-unit>
+            <trans-unit id="JLsjBEA">
+                <source>description.book_route_book_shortcut</source>
+                <target>Litera krótkiego linku, którym udostępnia się książkę, np. „b” dla /b3, gdzie liczba to numer książki. Wygodne w sieci społecznościowej, gdzie krótki adres łatwo przeczytać i przepisać. Gdy pusta, żaden taki adres nie jest udostępniany.</target>
+            </trans-unit>
+            <trans-unit id="sKxO26f">
+                <source>description.book_route_books</source>
+                <target>Pierwszy segment adresu URL listy książek, np. „ksiazki” dla /ksiazki. Zmiana działa natychmiast, ale stare adresy URL zwracają brak strony: przewidź przekierowanie, jeśli są zaindeksowane. Gdy pusty, strona nie jest w ogóle udostępniana - tak ustawia to witryna, której książki czyta się pod jej własnymi adresami.</target>
+            </trans-unit>
+            <trans-unit id="S.gP_be">
+                <source>description.book_route_categories</source>
+                <target>Pierwszy segment adresu URL listy kategorii katalogu, np. „kategorie”, a pod nim strony każdej kategorii (/kategorie/powiesci). Gdy pusty, strony nie są udostępniane: kategorie nadal widać na kartach książek jako zwykłe słowa kluczowe.</target>
+            </trans-unit>
+            <trans-unit id="TzhcPoc">
+                <source>description.book_route_contributor</source>
+                <target>Pierwszy segment adresu URL strony każdego autora lub ilustratora, np. „autor” (/autor/imie-nazwisko). Gdy pusty, strony nie są w ogóle udostępniane.</target>
+            </trans-unit>
+            <trans-unit id="jPP.wp2">
+                <source>description.book_route_contributors</source>
+                <target>Pierwszy segment adresu URL listy autorów i ilustratorów, np. „autorzy”. Gdy pusty, lista nie jest w ogóle udostępniana.</target>
+            </trans-unit>
+            <trans-unit id="jXRXnlN">
+                <source>description.book_route_google</source>
+                <target>Segment adresu folderów, które Książki Google Play pobierają samodzielnie („automated content fetching”), np. „google-ksiazki” (/google-ksiazki/onix/ i /google-ksiazki/ebooks/). Gdy pusty, nic nie jest udostępniane.</target>
+            </trans-unit>
+            <trans-unit id="qIHKFOC">
+                <source>description.book_route_listen</source>
+                <target>Pierwszy segment adresu URL listy książek z nagraniem, np. „sluchaj”, a pod nim odtwarzacza każdej książki (/sluchaj/moja-ksiazka), którego strony przesuwają się razem z dźwiękiem, gdy ma on plik kodów czasu. Gdy pusty, strony nie są udostępniane.</target>
+            </trans-unit>
+            <trans-unit id="U0yqlO4">
+                <source>description.book_route_onix</source>
+                <target>Adres kanału ONIX 3.0 katalogu, np. „onix.xml” (/onix.xml), łącznie z zapowiedziami książek; czytają go księgarnie internetowe i skrypty dostarczające pliki. Gdy pusty, kanał nie jest udostępniany.</target>
+            </trans-unit>
+            <trans-unit id=".Lh8WS.">
+                <source>description.book_route_series</source>
+                <target>Pierwszy segment adresu URL listy serii książek, np. „serie”, a pod nim strony każdej serii (/serie/moja-seria). Gdy pusty, strony nie są w ogóle udostępniane.</target>
+            </trans-unit>
+            <trans-unit id="WHOfVA_">
+                <source>description.book_route_strip</source>
+                <target>Pierwszy segment adresu URL planszy, np. „strip” dla /strip/moja-plansza. Gdy pusty, strona nie jest w ogóle udostępniana.</target>
+            </trans-unit>
+            <trans-unit id="1VPI5Vc">
+                <source>description.book_route_strip_shortcut</source>
+                <target>Litera krótkiego linku, którym udostępnia się planszę, np. „s” dla /s3, gdzie liczba to numer planszy. Gdy pusta, żaden taki adres nie jest udostępniany.</target>
+            </trans-unit>
+            <trans-unit id="dSr9fKF">
+                <source>description.book_route_strips</source>
+                <target>Pierwszy segment adresu URL listy serii plansz, np. „strips”, a pod nim strony każdej serii (/strips/moja-seria). Planszę czyta się w jej serii, nigdy tutaj. Gdy pusty, strony nie są w ogóle udostępniane.</target>
+            </trans-unit>
+            <trans-unit id="sM83c.J">
+                <source>description.book_serie_blocks</source>
+                <target>Gdzie na stronie serii pojawiają się bloki ułożone w panelu administracyjnym: „after” pod listą jej zawartości, „before” nad nią.</target>
+            </trans-unit>
+            <trans-unit id="50YtJwJ">
+                <source>description.book_strip_card</source>
+                <target>Co pokazuje karta planszy na liście: „image” rysunek, „text” streszczenie, „both” jedno i drugie, „thumbnail” planszę jako klikalną miniaturę z tytułem, bez karty wokół.</target>
+            </trans-unit>
+            <trans-unit id="V3_94QE">
+                <source>description.book_strip_card_icon</source>
+                <target>Plik znaku umieszczanego na karcie planszy, np. „logo.webp”. Gdy pusty, karta nie ma żadnego.</target>
+            </trans-unit>
+            <trans-unit id="97tKwDe">
+                <source>description.book_strip_rating_icon</source>
+                <target>Ikona, którą ocenia się planszę, gdy ma się różnić od ikony w reszcie witryny. Gdy pusta, plansza stosuje ustawienie ogólne.</target>
+            </trans-unit>
+            <trans-unit id="rqRLEqH">
+                <source>label.book_apple_password</source>
+                <target>Apple Books: hasło do aplikacji</target>
+            </trans-unit>
+            <trans-unit id="YlDH4rN">
+                <source>label.book_apple_provider</source>
+                <target>Apple Books: dostawca</target>
+            </trans-unit>
+            <trans-unit id="cWsWYsN">
+                <source>label.book_apple_store</source>
+                <target>Apple Books: kraj sklepu</target>
+            </trans-unit>
+            <trans-unit id="ZbWPSYt">
+                <source>label.book_apple_transporter</source>
+                <target>Apple Books: Transporter</target>
+            </trans-unit>
+            <trans-unit id="4ly76J2">
+                <source>label.book_apple_user</source>
+                <target>Apple Books: Apple ID</target>
+            </trans-unit>
+            <trans-unit id="71hczgd">
+                <source>label.book_catalog_title</source>
+                <target>Tytuł katalogu</target>
+            </trans-unit>
+            <trans-unit id="YqtsJyE">
+                <source>label.book_confetti</source>
+                <target>Konfetti przy otwarciu</target>
+            </trans-unit>
+            <trans-unit id="mnx3AbU">
+                <source>label.book_google_collection</source>
+                <target>Kod kolekcji Google</target>
+            </trans-unit>
+            <trans-unit id="C1QsqbV">
+                <source>label.book_google_password</source>
+                <target>Hasło Książek Google Play</target>
+            </trans-unit>
+            <trans-unit id="OoLCZk_">
+                <source>label.book_google_user</source>
+                <target>Identyfikator Książek Google Play</target>
+            </trans-unit>
+            <trans-unit id="pasNlFf">
+                <source>label.book_gplay_affiliate</source>
+                <target>Identyfikator partnerski Google Play</target>
+            </trans-unit>
+            <trans-unit id="S6xSPpL">
+                <source>label.book_isbn_prefixes</source>
+                <target>Prefiksy ISBN</target>
+            </trans-unit>
+            <trans-unit id="NPmHruI">
+                <source>label.book_listen_data</source>
+                <target>Własne pola przekazywane aplikacjom</target>
+            </trans-unit>
+            <trans-unit id="rGKmHO2">
+                <source>label.book_onix_publisher</source>
+                <target>Wydawca ONIX</target>
+            </trans-unit>
+            <trans-unit id="4VFjkIr">
+                <source>label.book_page_sound</source>
+                <target>Dźwięk przewracanej strony</target>
+            </trans-unit>
+            <trans-unit id="90IkMeu">
+                <source>label.book_plays_minimum</source>
+                <target>Odsłuchania wyświetlane od</target>
+            </trans-unit>
+            <trans-unit id="ZRe0eUt">
+                <source>label.book_rating</source>
+                <target>Oceny czytelników</target>
+            </trans-unit>
+            <trans-unit id="WO0oclL">
+                <source>label.book_route_book</source>
+                <target>Prefiks URL strony książki</target>
+            </trans-unit>
+            <trans-unit id="KF3jgYn">
+                <source>label.book_route_book_shortcut</source>
+                <target>Litera krótkiego linku książki</target>
+            </trans-unit>
+            <trans-unit id="MGsjb2q">
+                <source>label.book_route_books</source>
+                <target>Prefiks URL listy książek</target>
+            </trans-unit>
+            <trans-unit id="zIWscEd">
+                <source>label.book_route_categories</source>
+                <target>Prefiks URL listy kategorii książek</target>
+            </trans-unit>
+            <trans-unit id="77RpenE">
+                <source>label.book_route_contributor</source>
+                <target>Prefiks URL strony autora</target>
+            </trans-unit>
+            <trans-unit id="Q28nR8K">
+                <source>label.book_route_contributors</source>
+                <target>Prefiks URL listy autorów</target>
+            </trans-unit>
+            <trans-unit id="drYsZpv">
+                <source>label.book_route_google</source>
+                <target>Folder Książek Google Play</target>
+            </trans-unit>
+            <trans-unit id="Cn3xAEJ">
+                <source>label.book_route_listen</source>
+                <target>Prefiks URL książek do słuchania</target>
+            </trans-unit>
+            <trans-unit id="fOYZtyV">
+                <source>label.book_route_onix</source>
+                <target>Adres kanału ONIX</target>
+            </trans-unit>
+            <trans-unit id="2Rx4Gha">
+                <source>label.book_route_series</source>
+                <target>Prefiks URL listy serii książek</target>
+            </trans-unit>
+            <trans-unit id="HBhNDc6">
+                <source>label.book_route_strip</source>
+                <target>Prefiks URL strony planszy</target>
+            </trans-unit>
+            <trans-unit id="3xRtgFn">
+                <source>label.book_route_strip_shortcut</source>
+                <target>Litera krótkiego linku planszy</target>
+            </trans-unit>
+            <trans-unit id="hLojFlN">
+                <source>label.book_route_strips</source>
+                <target>Prefiks URL listy serii plansz</target>
+            </trans-unit>
+            <trans-unit id="MiScnGM">
+                <source>label.book_serie_blocks</source>
+                <target>Bloki serii</target>
+            </trans-unit>
+            <trans-unit id="V.QanLq">
+                <source>label.book_strip_card</source>
+                <target>Karta planszy</target>
+            </trans-unit>
+            <trans-unit id="eTyg50T">
+                <source>label.book_strip_card_icon</source>
+                <target>Znak na kartach plansz</target>
+            </trans-unit>
+            <trans-unit id="QBcKIBY">
+                <source>label.book_strip_rating_icon</source>
+                <target>Ikona ocen plansz</target>
+            </trans-unit>
+        </body>
+    </file>
+</xliff>

@@ -1,5 +1,13 @@
 # Changelog
 
+## v2.56.0
+
+Interface in Danish and Polish
+
+- Interface in Danish and Polish, the spoken narrations staying in English, French and Spanish (31/12/2026)
+- Books and series: written in Danish or Polish too, on the back office, by MCP and by `c975l:book:publish` (31/12/2026)
+- Books: message shown on publishing a version of a book already replaced corrected in English and Spanish (31/12/2026)
+
 ## v2.55.0
 
 Interface in seven more languages

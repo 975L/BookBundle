@@ -924,7 +924,7 @@
             </trans-unit>
             <trans-unit id="bVh5q5f">
                 <source>flash.version_already_published</source>
-                <target>Este libro ya aparta una versión: un libro solo sustituye a una</target>
+                <target>Este libro ya está sustituido por una versión más reciente: es esa la que da lugar a la siguiente</target>
             </trans-unit>
             <trans-unit id="HZ5ISPs">
                 <source>flash.version_published</source>

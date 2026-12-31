@@ -924,7 +924,7 @@
             </trans-unit>
             <trans-unit id="bVh5q5f">
                 <source>flash.version_already_published</source>
-                <target>This book already sets a version aside: a book replaces only one</target>
+                <target>This book is already replaced by a newer version: that one is what gets a new version in turn</target>
             </trans-unit>
             <trans-unit id="HZ5ISPs">
                 <source>flash.version_published</source>

@@ -1,0 +1,279 @@
+<?xml version="1.0"?>
+<xliff version="1.2" xmlns="urn:oasis:names:tc:xliff:document:1.2">
+    <file source-language="en" target-language="da" datatype="plaintext" original="site_config.fr.xlf">
+        <body>
+            <trans-unit id="ns87f4F">
+                <source>description.book_apple_password</source>
+                <target>App-adgangskode til dette Apple-id (account.apple.com, Log ind og sikkerhed), som gør koden til tofaktorgodkendelse unødvendig</target>
+            </trans-unit>
+            <trans-unit id="E1Ag1vx">
+                <source>description.book_apple_provider</source>
+                <target>Kort navn på forlagets iTunes Connect-udbyder, som ”iTMSTransporter -m provider” viser det</target>
+            </trans-unit>
+            <trans-unit id="mpxXzGR">
+                <source>description.book_apple_store</source>
+                <target>Koden på to bogstaver for det land, hvis Apple Books-butik forespørges hver nat, og som de links, der føjes til bøgerne, peger på, som standard ”fr”</target>
+            </trans-unit>
+            <trans-unit id="806Ksia">
+                <source>description.book_apple_transporter</source>
+                <target>Absolut sti til iTMSTransporter på serveren (for eksempel /home/konto/itms/bin/iTMSTransporter, installeret fra iTunes Connect), som leverer de udgaver, der har flueben ved ”Apple Books”, til Apple Books; er feltet tomt, leveres intet</target>
+            </trans-unit>
+            <trans-unit id="Af2ueAE">
+                <source>description.book_apple_user</source>
+                <target>Apple-id for den iTunes Connect-konto, der leverer bøgerne</target>
+            </trans-unit>
+            <trans-unit id="Q6bTgHt">
+                <source>description.book_catalog_title</source>
+                <target>Det ord, som siden med bøgerne præsenterer sig under (”Historierne”, ”Vores billedbøger”). Er feltet tomt, beholder den bundlets ord.</target>
+            </trans-unit>
+            <trans-unit id="0kXsg9a">
+                <source>description.book_confetti</source>
+                <target>Udløser en konfettiregn, når en bogs side åbnes. Intet sker hos en besøgende, der har bedt om færre animationer.</target>
+            </trans-unit>
+            <trans-unit id="kH1_oBJ">
+                <source>description.book_google_collection</source>
+                <target>Den samlingskode, som Google Play Bøger har givet forlaget (Partnercenter, Administrer skabeloner, Avanceret), f.eks. ”337R84F”. Den navngiver de mapper, der hentes.</target>
+            </trans-unit>
+            <trans-unit id="UocoDeC">
+                <source>description.book_google_password</source>
+                <target>Adgangskoden, der er givet til Google sammen med brugernavnet, kun med bogstaver og tal. Uden brugernavn og adgangskode udgives intet.</target>
+            </trans-unit>
+            <trans-unit id="17JmN_c">
+                <source>description.book_google_user</source>
+                <target>Det brugernavn, forlaget giver Google til at hente sine mapper, kun med bogstaver og tal.</target>
+            </trans-unit>
+            <trans-unit id="HC5m5kS">
+                <source>description.book_gplay_affiliate</source>
+                <target>Føjes til bøgernes Google Play-adresser, så salg, der kommer fra webstedet, knyttes til dig. Er feltet tomt, åbnes en adresse, som den er gemt</target>
+            </trans-unit>
+            <trans-unit id="4hRTGMu">
+                <source>description.book_isbn_prefixes</source>
+                <target>Forlagets ISBN-præfikser, ét pr. linje og med bindestreger, f.eks. ”978-2-488750”. Opdelingen af et ISBN kan ikke udledes af nummeret: den følger de officielle serier fra Det Internationale ISBN-Agentur. Et nummer, der ikke begynder med et af de angivne præfikser, vises uden bindestreger.</target>
+            </trans-unit>
+            <trans-unit id="sauDePq">
+                <source>description.book_listen_data</source>
+                <target>Webstedets egne felter (adskilt af kommaer, for eksempel idea), som siden Lyt som JSON giver til mobilappene. Tomt: ingen</target>
+            </trans-unit>
+            <trans-unit id="L6F9Rf2">
+                <source>description.book_onix_publisher</source>
+                <target>Det forlagsnavn, der oplyses i ONIX-feedet, f.eks. ”Éditions Lolant”. Er feltet tomt, er det webstedets navn.</target>
+            </trans-unit>
+            <trans-unit id="J.AoxnV">
+                <source>description.book_page_sound</source>
+                <target>Afspiller en lille lyd, når indspilningen af en bog vender siden på lyttesiden</target>
+            </trans-unit>
+            <trans-unit id="0QyXXPC">
+                <source>description.book_plays_minimum</source>
+                <target>Antal afspilninger (websted og apps), før en historie viser sit samlede antal på sin lytteside og på sin side</target>
+            </trans-unit>
+            <trans-unit id="DXvp5yF">
+                <source>description.book_rating</source>
+                <target>Viser læsernes bedømmelse på siden for en bog, en serie og en stribe samt på hver miniature i listerne over bøger og striber. En kommende bog viser ingen før udgivelsesdagen. Ikonet og skalaen indstilles i UiBundles indstillinger.</target>
+            </trans-unit>
+            <trans-unit id="FVHF9Tx">
+                <source>description.book_route_book</source>
+                <target>Første led i en bogs URL, f.eks. "bog" for /bog/min-titel. Er feltet tomt, udgives siden slet ikke længere.</target>
+            </trans-unit>
+            <trans-unit id="JLsjBEA">
+                <source>description.book_route_book_shortcut</source>
+                <target>Bogstavet i det korte link, som en bog deles med, f.eks. ”b” for /b3, hvor tallet er bogens nummer. Praktisk på et socialt medie, hvor en kort adresse er let at læse og skrive. Er feltet tomt, udgives ingen adresse af den slags.</target>
+            </trans-unit>
+            <trans-unit id="sKxO26f">
+                <source>description.book_route_books</source>
+                <target>Første led i den URL, der viser bøgerne, f.eks. "boeger" for /boeger. Ændringen gælder straks, men de gamle URL’er giver en side, der ikke findes: sørg for en omdirigering, hvis de er indekseret. Er feltet tomt, udgives siden slet ikke længere - det vælger et websted, hvis bøger læses på dets egne adresser.</target>
+            </trans-unit>
+            <trans-unit id="S.gP_be">
+                <source>description.book_route_categories</source>
+                <target>Første led i den URL, der viser katalogets kategorier, f.eks. "kategorier", og i siden for hver kategori under den (/kategorier/romaner). Er feltet tomt, udgives siderne ikke: kategorierne vises stadig på bøgernes sider som almindelige nøgleord.</target>
+            </trans-unit>
+            <trans-unit id="TzhcPoc">
+                <source>description.book_route_contributor</source>
+                <target>Første led i URL’en til siden for hver forfatter eller illustrator, f.eks. "forfatter" (/forfatter/navn). Er feltet tomt, udgives siderne slet ikke længere.</target>
+            </trans-unit>
+            <trans-unit id="jPP.wp2">
+                <source>description.book_route_contributors</source>
+                <target>Første led i den URL, der viser forfatterne og illustratorerne, f.eks. "forfattere". Er feltet tomt, udgives listen slet ikke længere.</target>
+            </trans-unit>
+            <trans-unit id="jXRXnlN">
+                <source>description.book_route_google</source>
+                <target>Adresseled for de mapper, som Google Play Bøger selv henter (”automated content fetching”), f.eks. ”google-boeger” (/google-boeger/onix/ og /google-boeger/ebooks/). Er feltet tomt, udgives intet.</target>
+            </trans-unit>
+            <trans-unit id="qIHKFOC">
+                <source>description.book_route_listen</source>
+                <target>Første led i den URL, der viser de bøger, der har en indspilning, f.eks. "lyt", og i hver bogs afspiller under den (/lyt/min-bog), hvor siderne skifter med lyden, når den har en fil med tidskoder. Er feltet tomt, udgives siderne ikke.</target>
+            </trans-unit>
+            <trans-unit id="U0yqlO4">
+                <source>description.book_route_onix</source>
+                <target>Adressen på katalogets ONIX 3.0-feed, f.eks. "onix.xml" (/onix.xml), kommende bøger medregnet, som netboghandlerne og leveringsscripterne læser. Er feltet tomt, udgives feedet ikke.</target>
+            </trans-unit>
+            <trans-unit id=".Lh8WS.">
+                <source>description.book_route_series</source>
+                <target>Første led i den URL, der viser bogserierne, f.eks. "serier", og i siden for hver serie under den (/serier/min-serie). Er feltet tomt, udgives siderne slet ikke længere.</target>
+            </trans-unit>
+            <trans-unit id="WHOfVA_">
+                <source>description.book_route_strip</source>
+                <target>Første led i en stribes URL, f.eks. "stribe" for /stribe/min-stribe. Er feltet tomt, udgives siden slet ikke længere.</target>
+            </trans-unit>
+            <trans-unit id="1VPI5Vc">
+                <source>description.book_route_strip_shortcut</source>
+                <target>Bogstavet i det korte link, som en stribe deles med, f.eks. ”s” for /s3, hvor tallet er stribens nummer. Er feltet tomt, udgives ingen adresse af den slags.</target>
+            </trans-unit>
+            <trans-unit id="dSr9fKF">
+                <source>description.book_route_strips</source>
+                <target>Første led i den URL, der viser serierne med striber, f.eks. "striber", og i siden for hver serie under den (/striber/min-serie). En stribe læses i sin serie, aldrig her. Er feltet tomt, udgives siderne slet ikke længere.</target>
+            </trans-unit>
+            <trans-unit id="sM83c.J">
+                <source>description.book_serie_blocks</source>
+                <target>Hvor de blokke, der er sat sammen i administrationen, læses på en series side: "after" under listen over dens indhold, "before" over den.</target>
+            </trans-unit>
+            <trans-unit id="50YtJwJ">
+                <source>description.book_strip_card</source>
+                <target>Det, en stribes kort viser i listen: "image" dens tegning, "text" dens resumé, "both" begge dele, "thumbnail" striben som en klikbar miniature med sin titel, uden kort omkring.</target>
+            </trans-unit>
+            <trans-unit id="V3_94QE">
+                <source>description.book_strip_card_icon</source>
+                <target>Filen med det mærke, der sættes på en stribes kort, f.eks. "logo.webp". Er feltet tomt, har kortet intet mærke.</target>
+            </trans-unit>
+            <trans-unit id="97tKwDe">
+                <source>description.book_strip_rating_icon</source>
+                <target>Det ikon, en stribe bedømmes med, når det skal adskille sig fra resten af webstedets. Er feltet tomt, følger striben den generelle indstilling.</target>
+            </trans-unit>
+            <trans-unit id="rqRLEqH">
+                <source>label.book_apple_password</source>
+                <target>Apple Books: app-adgangskode</target>
+            </trans-unit>
+            <trans-unit id="YlDH4rN">
+                <source>label.book_apple_provider</source>
+                <target>Apple Books: udbyder</target>
+            </trans-unit>
+            <trans-unit id="cWsWYsN">
+                <source>label.book_apple_store</source>
+                <target>Apple Books: butikkens land</target>
+            </trans-unit>
+            <trans-unit id="ZbWPSYt">
+                <source>label.book_apple_transporter</source>
+                <target>Apple Books: Transporter</target>
+            </trans-unit>
+            <trans-unit id="4ly76J2">
+                <source>label.book_apple_user</source>
+                <target>Apple Books: Apple-id</target>
+            </trans-unit>
+            <trans-unit id="71hczgd">
+                <source>label.book_catalog_title</source>
+                <target>Katalogets titel</target>
+            </trans-unit>
+            <trans-unit id="YqtsJyE">
+                <source>label.book_confetti</source>
+                <target>Konfetti ved åbning</target>
+            </trans-unit>
+            <trans-unit id="mnx3AbU">
+                <source>label.book_google_collection</source>
+                <target>Googles samlingskode</target>
+            </trans-unit>
+            <trans-unit id="C1QsqbV">
+                <source>label.book_google_password</source>
+                <target>Adgangskode til Google Play Bøger</target>
+            </trans-unit>
+            <trans-unit id="OoLCZk_">
+                <source>label.book_google_user</source>
+                <target>Brugernavn til Google Play Bøger</target>
+            </trans-unit>
+            <trans-unit id="pasNlFf">
+                <source>label.book_gplay_affiliate</source>
+                <target>Affiliate-id til Google Play</target>
+            </trans-unit>
+            <trans-unit id="S6xSPpL">
+                <source>label.book_isbn_prefixes</source>
+                <target>ISBN-præfikser</target>
+            </trans-unit>
+            <trans-unit id="NPmHruI">
+                <source>label.book_listen_data</source>
+                <target>Egne felter givet til appene</target>
+            </trans-unit>
+            <trans-unit id="rGKmHO2">
+                <source>label.book_onix_publisher</source>
+                <target>ONIX-forlag</target>
+            </trans-unit>
+            <trans-unit id="4VFjkIr">
+                <source>label.book_page_sound</source>
+                <target>Lyd ved sideskift</target>
+            </trans-unit>
+            <trans-unit id="90IkMeu">
+                <source>label.book_plays_minimum</source>
+                <target>Afspilninger vises fra</target>
+            </trans-unit>
+            <trans-unit id="ZRe0eUt">
+                <source>label.book_rating</source>
+                <target>Læsernes bedømmelser</target>
+            </trans-unit>
+            <trans-unit id="WO0oclL">
+                <source>label.book_route_book</source>
+                <target>URL-præfiks for en bogs side</target>
+            </trans-unit>
+            <trans-unit id="KF3jgYn">
+                <source>label.book_route_book_shortcut</source>
+                <target>Bogstav i en bogs korte link</target>
+            </trans-unit>
+            <trans-unit id="MGsjb2q">
+                <source>label.book_route_books</source>
+                <target>URL-præfiks for listen over bøger</target>
+            </trans-unit>
+            <trans-unit id="zIWscEd">
+                <source>label.book_route_categories</source>
+                <target>URL-præfiks for listen over bogkategorier</target>
+            </trans-unit>
+            <trans-unit id="77RpenE">
+                <source>label.book_route_contributor</source>
+                <target>URL-præfiks for en forfatters side</target>
+            </trans-unit>
+            <trans-unit id="Q28nR8K">
+                <source>label.book_route_contributors</source>
+                <target>URL-præfiks for listen over forfattere</target>
+            </trans-unit>
+            <trans-unit id="drYsZpv">
+                <source>label.book_route_google</source>
+                <target>Mappe til Google Play Bøger</target>
+            </trans-unit>
+            <trans-unit id="Cn3xAEJ">
+                <source>label.book_route_listen</source>
+                <target>URL-præfiks for lydbøger</target>
+            </trans-unit>
+            <trans-unit id="fOYZtyV">
+                <source>label.book_route_onix</source>
+                <target>ONIX-feedets adresse</target>
+            </trans-unit>
+            <trans-unit id="2Rx4Gha">
+                <source>label.book_route_series</source>
+                <target>URL-præfiks for listen over bogserier</target>
+            </trans-unit>
+            <trans-unit id="HBhNDc6">
+                <source>label.book_route_strip</source>
+                <target>URL-præfiks for en stribes side</target>
+            </trans-unit>
+            <trans-unit id="3xRtgFn">
+                <source>label.book_route_strip_shortcut</source>
+                <target>Bogstav i en stribes korte link</target>
+            </trans-unit>
+            <trans-unit id="hLojFlN">
+                <source>label.book_route_strips</source>
+                <target>URL-præfiks for listen over serier med striber</target>
+            </trans-unit>
+            <trans-unit id="MiScnGM">
+                <source>label.book_serie_blocks</source>
+                <target>En series blokke</target>
+            </trans-unit>
+            <trans-unit id="V.QanLq">
+                <source>label.book_strip_card</source>
+                <target>En stribes kort</target>
+            </trans-unit>
+            <trans-unit id="eTyg50T">
+                <source>label.book_strip_card_icon</source>
+                <target>Mærke på stribernes kort</target>
+            </trans-unit>
+            <trans-unit id="QBcKIBY">
+                <source>label.book_strip_rating_icon</source>
+                <target>Ikon for bedømmelse af striber</target>
+            </trans-unit>
+        </body>
+    </file>
+</xliff>
