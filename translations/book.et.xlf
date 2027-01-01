@@ -1,0 +1,3447 @@
+<?xml version="1.0"?>
+<xliff version="1.2" xmlns="urn:oasis:names:tc:xliff:document:1.2">
+    <file source-language="en" target-language="et" datatype="plaintext" original="book.en.xlf">
+        <body>
+            <trans-unit id="IzBoXOt">
+                <source>action.duplicate</source>
+                <target>Tee koopia</target>
+            </trans-unit>
+            <trans-unit id="dmZnPi4">
+                <source>action.preview_colorings</source>
+                <target>Vaata värvimispilte</target>
+            </trans-unit>
+            <trans-unit id="cm16A9p">
+                <source>action.publish_new_version</source>
+                <target>Avalda uus versioon</target>
+            </trans-unit>
+            <trans-unit id="He.mYrO">
+                <source>action.publish_new_version_disabled</source>
+                <target>Selle raamatu on juba asendanud uuem versioon – järgmine uus versioon tehakse juba sellest</target>
+            </trans-unit>
+            <trans-unit id="KrzhzB_">
+                <source>action.restore</source>
+                <target>Taasta</target>
+            </trans-unit>
+            <trans-unit id="VOwL1H0">
+                <source>action.translate</source>
+                <target>Tõlgi</target>
+            </trans-unit>
+            <trans-unit id="8w7xgsI">
+                <source>action.trash</source>
+                <target>Prügikast</target>
+            </trans-unit>
+            <trans-unit id="CTyRVpC">
+                <source>action.view_on_site</source>
+                <target>Vaata saidil</target>
+            </trans-unit>
+            <trans-unit id="X4j.TeG">
+                <source>confirm.delete_permanently</source>
+                <target>Kas kustutada „%title%“ ja kõik selle failid jäädavalt? Selle aadress vastab edaspidi alati koodiga 410.</target>
+            </trans-unit>
+            <trans-unit id="gtzKxeG">
+                <source>confirm.duplicate</source>
+                <target>Kas luua raamatust „%title%“ koopia koos kogu sisuga?</target>
+            </trans-unit>
+            <trans-unit id="dm8sVDz">
+                <source>confirm.move_to_trash</source>
+                <target>Kas teisaldada „%title%“ prügikasti? Selle lehte enam ei kuvata, kuid midagi ei lähe kaotsi: kõik saab taastada.</target>
+            </trans-unit>
+            <trans-unit id="2pKncNB">
+                <source>confirm.publish_new_version</source>
+                <target>Kas panna kõrvale see, mida see raamat on seni avaldanud? Luuakse kaksikraamat, mis saab ilmunud formaadid koos failide ja platvormidega; sellele raamatule jäävad aadress, hinnangud ja tõlked ning selle formaadid saab uuesti täita. Kaksik jääb oma ISBN-i all müüki, ainult kataloogist see kaob.</target>
+            </trans-unit>
+            <trans-unit id="C1W6ukw">
+                <source>description.guided_project_book_apple_delivery</source>
+                <target>Apple Books ei tule ise midagi võtma: kataloog saadab talle igal ööl e-raamatud, millel on märge „Apple Books“, serverisse paigaldatud Transporteri kaudu. Ainult administraatorile: seda seadistatakse konfiguratsioonis.</target>
+            </trans-unit>
+            <trans-unit id="Q5BJ8Ui">
+                <source>description.guided_project_book_category_creation</source>
+                <target>Kataloogi korraldamine teemade järgi: kategooria, seda tutvustav lause ja raamatud, mis lisatakse sinna hiljem nende endi lehelt. Pole vajalik, kui teie raamatud on korraldatud ainult sarjade järgi.</target>
+            </trans-unit>
+            <trans-unit id="g4K6Jac">
+                <source>description.guided_project_book_character_creation</source>
+                <target>Kes koomiksilehtedel räägib: tegelane, tema portree ja teda tutvustav lause.</target>
+            </trans-unit>
+            <trans-unit id="V9Li2YL">
+                <source>description.guided_project_book_colorings</source>
+                <target>Lisage raamatule PNG-vormingus joonistused ja iga joonistuse juurde illustratsioon: rakenduses saab neid ühe puudutusega värvida, loo enda värvidega.</target>
+            </trans-unit>
+            <trans-unit id="YT.YFdA">
+                <source>description.guided_project_book_composition</source>
+                <target>Lisaks oma väljadele koosneb raamatu leht plokkidest: bänner, tekst, galerii, üleskutse.</target>
+            </trans-unit>
+            <trans-unit id="CP6tvUt">
+                <source>description.guided_project_book_contributor_creation</source>
+                <target>Isik on kirje kataloogis ja tal on oma leht, kus on loetletud tema tööd. Looge ta kõigepealt: seejärel saab ta sellest loendist sarja või raamatu autoriks valida.</target>
+            </trans-unit>
+            <trans-unit id="5r9vpv2">
+                <source>description.guided_project_book_creation</source>
+                <target>Raamat, selle sari, ilmumiskuupäev ja kaanepilt: kõik, mida on vaja, et selle leht olemas oleks.</target>
+            </trans-unit>
+            <trans-unit id="IVy93Pr">
+                <source>description.guided_project_book_duplication</source>
+                <target>Raamat, mis sarnaneb teisega – sama sari, sama ülesehitus, samad lingid –, kopeeritakse ühe klõpsuga ja nimetatakse siis ümber. Sama nupp on ka sarjadel, koomiksilehtedel ja isikutel.</target>
+            </trans-unit>
+            <trans-unit id="HjeId48">
+                <source>description.guided_project_book_edition_sale</source>
+                <target>Digi- või audioväljaannet müüakse failidena – EPUB, PDF, vihik, MP3: kui failid on koos hinnaga üles laaditud ja märgitud on „Pood“, lisatakse need raamatu salvestamisel saidi poodi.</target>
+            </trans-unit>
+            <trans-unit id="UE7K7rp">
+                <source>description.guided_project_book_edition_withdrawal</source>
+                <target>Väljaanne, mida enam ei müüda, märgitakse läbimüüduks: pood eemaldab selle, ONIX-i voog teatab sellest raamatupoodidele, kes hoiavad selle kirje alles, kuid ei paku ostmiseks, ja Apple Books võtab selle müügilt maha.</target>
+            </trans-unit>
+            <trans-unit id="jlCH.8q">
+                <source>description.guided_project_book_export</source>
+                <target>Kataloogi saab saidilt välja viia SQL-, CSV- või JSON-vormingus – varukoopiaks, teisele saidile kolimiseks või tabelarvutuses lugemiseks. Ainult administraatorile: välja läheb kogu tabel.</target>
+            </trans-unit>
+            <trans-unit id="d0sG8Yc">
+                <source>description.guided_project_book_hidden</source>
+                <target>Peidetud raamat jääb koos failidega kataloogi, kuid avalikult ei näidata seda enam kusagil.</target>
+            </trans-unit>
+            <trans-unit id="kQFItdn">
+                <source>description.guided_project_book_index</source>
+                <target>Leht, millega kataloog avaneb: külastajat tervitav lause ja loendi kohale paigutatud plokid.</target>
+            </trans-unit>
+            <trans-unit id="eCev1E_">
+                <source>description.guided_project_book_listen</source>
+                <target>Kuulamisleht mängib raamatu salvestist ja keerab lehti sellega kaasa, ühtegi plokki pole vaja lisada.</target>
+            </trans-unit>
+            <trans-unit id="FJkrFzq">
+                <source>description.guided_project_book_media_move</source>
+                <target>Valesse loendisse pandud faili saab lohistada õigesse, fail ise jääb samaks – seda pole vaja kustutada ja uuesti üles laadida.</target>
+            </trans-unit>
+            <trans-unit id="0usgzut">
+                <source>description.guided_project_book_onix_feed</source>
+                <target>ONIX 3.0 voog kirjeldab veebiraamatupoodidele ja levitajatele iga ISBN-13 koodiga väljaannet – hind, saadavus, kestus, liigitus. Ainult administraatorile: seda seadistatakse konfiguratsioonis.</target>
+            </trans-unit>
+            <trans-unit id="GaHpoWp">
+                <source>description.guided_project_book_printables</source>
+                <target>Värvimispildid, töölehed, lõiked: lisage raamatule PDF-failid ja selle leht pakub neid kohe printimiseks.</target>
+            </trans-unit>
+            <trans-unit id="qKPaJ8x">
+                <source>description.guided_project_book_reader</source>
+                <target>Pleier mängib pildiraamatu salvestist ja keerab lehti sellega kaasa teie määratud sekunditel.</target>
+            </trans-unit>
+            <trans-unit id="vfRiQY8">
+                <source>description.guided_project_book_serie_creation</source>
+                <target>Sari koondab ühe kogu raamatud või koomiksilehed. Kui loote selle kõigepealt, ei pea te hiljem iga raamatu juurde tagasi minema, et see sarjaga siduda.</target>
+            </trans-unit>
+            <trans-unit id="MDctu1g">
+                <source>description.guided_project_book_sorting</source>
+                <target>Sarjad, isikud, kategooriad ja tegelased on saidil järjekorras, mille määrate siin ridu lohistades – ekraanil seda kusagil ei öelda ja veeru järgi sortimine muudab ainult seda, mida ise vaatate.</target>
+            </trans-unit>
+            <trans-unit id="0ebzwCX">
+                <source>description.guided_project_book_strip_creation</source>
+                <target>Koomiksileht, sari, kuhu see kuulub, järjekoht ja joonistus: kõik, mida on avaldamiseks vaja.</target>
+            </trans-unit>
+            <trans-unit id="Sr_0fZh">
+                <source>description.guided_project_book_translation</source>
+                <target>Sama raamat teises keeles: pealkiri ja kokkuvõte on selle keele omad, number, väljaanded ja müügilingid on kõikjal samad.</target>
+            </trans-unit>
+            <trans-unit id="pNsC2xL">
+                <source>description.guided_project_book_trash</source>
+                <target>Ühe klõpsuga ei kao midagi: prügikasti teisaldatud raamatu leht ja failid jäävad alles ning sama leht näitab, mis prügikastis on.</target>
+            </trans-unit>
+            <trans-unit id="5xAALK6">
+                <source>description.guided_project_book_version_publication</source>
+                <target>Seni ilmunu pannakse kõrvale kaksikusse, raamatule aga jäävad aadress, hinnangud ja tõlked, et võtta vastu uus tekst.</target>
+            </trans-unit>
+            <trans-unit id="V_kgLDK">
+                <source>description.guided_project_book_video</source>
+                <target>Treiler, ettelugemine, intervjuu: YouTube’is majutatud või üles laaditud video kuvatakse raamatu lehel ja sellest antakse teada otsingumootoritele.</target>
+            </trans-unit>
+            <trans-unit id="aGA6z6B">
+                <source>description.guided_step_book_apple_delivery_account</source>
+                <target>Teenusepakkuja nii, nagu Transporter selle loetleb, Apple’i konto ja rakenduse parool, mis on loodud saidil account.apple.com: ühtegi SMS-koodi ei küsita.</target>
+            </trans-unit>
+            <trans-unit id="V5yCiMz">
+                <source>description.guided_step_book_apple_delivery_done</source>
+                <target>Igal ööl lähevad Apple’ile märgitud väljaanded, mille mõni fail on muutunud; raamat, mida Apple’il veel ei ole, luuakse: tasuta raamat on müügil alates oma kuupäevast, tasuline ei ole müügil enne, kui selle hind on iTunes Connectis valitud. Apple Booksi link lisatakse raamatule seejärel ise, kohe kui Apple seda müüb.</target>
+            </trans-unit>
+            <trans-unit id="8I_Y7hc">
+                <source>description.guided_step_book_apple_delivery_edit</source>
+                <target>Alustage Transporterist, teised järgnevad.</target>
+            </trans-unit>
+            <trans-unit id="LUbahVj">
+                <source>description.guided_step_book_apple_delivery_editions</source>
+                <target>Märkige iga raamatu digiväljaande juures „Apple Books“ ja lisage EPUB, vähemalt 1400-piksline esikaas ning ettelugemisega EPUB-i puhul katkend.</target>
+            </trans-unit>
+            <trans-unit id="Xon1aHX">
+                <source>description.guided_step_book_apple_delivery_open</source>
+                <target>Apple Booksi neli seadistust: Transporter, teenusepakkuja, Apple’i konto ja rakenduse parool.</target>
+            </trans-unit>
+            <trans-unit id="UeW8pUN">
+                <source>description.guided_step_book_apple_delivery_transporter</source>
+                <target>iTMSTransporteri täielik tee serveris, näiteks /home/account/itms/bin/iTMSTransporter. Kui väli on tühi, ei saadeta midagi. Salvestage.</target>
+            </trans-unit>
+            <trans-unit id="5kHBelb">
+                <source>description.guided_step_book_category_creation_code</source>
+                <target>Raamatuvaldkonna koodid (CLIL, Thema, BISAC), iga liigituse jaoks üks väli; ONIX-i voog edastab need veebiraamatupoodidele. Jätke tühjaks, kui te neid ei vaja.</target>
+            </trans-unit>
+            <trans-unit id="R8Rp9q8">
+                <source>description.guided_step_book_category_creation_done</source>
+                <target>Kategooria on olemas. Lisage sinna raamatuid nende endi lehelt ja kui soovite, et kategoorial oleks oma leht, täitke konfiguratsioonis „Raamatukategooriate loendi URL-i eesliide“: ilma selleta on kategooria nimi raamatu lehel näha, kuid sellel ei saa klõpsata.</target>
+            </trans-unit>
+            <trans-unit id="0KowA7R">
+                <source>description.guided_step_book_category_creation_new</source>
+                <target>Nupp avab loomisvormi.</target>
+            </trans-unit>
+            <trans-unit id="SrfnwAx">
+                <source>description.guided_step_book_category_creation_open</source>
+                <target>Leht loetleb kataloogi kategooriad. Kategooria ütleb, millest raamat räägib, sari aga, kuhu see kuulub: raamatul võib olla nii palju kategooriaid, kui see väärib, või mitte ühtegi.</target>
+            </trans-unit>
+            <trans-unit id="aBC4DCa">
+                <source>description.guided_step_book_category_creation_summary</source>
+                <target>Lause kategooria lehe alguses, mida näidatakse ka otsingutulemustes. Loend, millel pole ühtegi oma sõna, on leht ilma oma sisuta.</target>
+            </trans-unit>
+            <trans-unit id="e8YAjV3">
+                <source>description.guided_step_book_category_creation_title</source>
+                <target>Sõna, mille alt lugejad need raamatud leiavad: „Romaanid“, „Lasteraamatud“, „Märkmikud“. Selle põhjal koostatakse lehe aadress.</target>
+            </trans-unit>
+            <trans-unit id="ZOKSiW4">
+                <source>description.guided_step_book_character_creation_done</source>
+                <target>Nüüd saab koomiksilehel öelda, kes räägib, valides tegelase sellest loendist.</target>
+            </trans-unit>
+            <trans-unit id="FcCmxJl">
+                <source>description.guided_step_book_character_creation_group</source>
+                <target>„Kangelased“, „Pahad“: see jagab sarja lehe mitmeks reaks. Tühjaks jätmisel mahuvad kõik ühele reale.</target>
+            </trans-unit>
+            <trans-unit id="MpAo1.W">
+                <source>description.guided_step_book_character_creation_name</source>
+                <target>Nimi nii, nagu seda koomiksilehtedel kasutatakse: see on kirjas märgistel.</target>
+            </trans-unit>
+            <trans-unit id="nkDuwic">
+                <source>description.guided_step_book_character_creation_new</source>
+                <target>Nupp avab tegelase tühja lehe.</target>
+            </trans-unit>
+            <trans-unit id="YyikeqZ">
+                <source>description.guided_step_book_character_creation_open</source>
+                <target>„Tegelased“ loetleb kõigi sarjade tegelased, igaüks oma sarja juures.</target>
+            </trans-unit>
+            <trans-unit id="R4qHwEG">
+                <source>description.guided_step_book_character_creation_portrait</source>
+                <target>Portree, mida kasutatakse kõigil koomiksilehtedel, kus tegelane räägib; see laaditakse üles ainult üks kord.</target>
+            </trans-unit>
+            <trans-unit id="xSCoGJX">
+                <source>description.guided_step_book_character_creation_presentation</source>
+                <target>Lause, mis on sarja lehel tegelase portree all.</target>
+            </trans-unit>
+            <trans-unit id="BhLOSNP">
+                <source>description.guided_step_book_character_creation_serie</source>
+                <target>Tegelane kuulub ühte sarja: kahel sarjal võib kummalgi olla oma „Issi“.</target>
+            </trans-unit>
+            <trans-unit id="v6XO8dt">
+                <source>description.guided_step_book_character_creation_slug</source>
+                <target>Nimest tuletatud slug, mille järgi koomiksilehtede loendit filtreeritakse. Muutke seda enne esimest avaldamist, mitte pärast.</target>
+            </trans-unit>
+            <trans-unit id="Ek0rtWb">
+                <source>description.guided_step_book_colorings_done</source>
+                <target>Kui raamat on ilmunud, pakub rakendus selle avaldatud joonistusi, igaüht oma pliiatsitega.</target>
+            </trans-unit>
+            <trans-unit id="eDpofr.">
+                <source>description.guided_step_book_colorings_edit</source>
+                <target>Valige raamat, millele joonistused lisatakse.</target>
+            </trans-unit>
+            <trans-unit id="In7m337">
+                <source>description.guided_step_book_colorings_list</source>
+                <target>Iga joonistuse kohta üks rida: pealkiri, mustade joontega PNG ja värviline illustratsioon, millest joonistus on tehtud ja mis annab pliiatsite värvid, ning kui teie sait neid pakub, siis ka tase. Avaldamiskuupäeva korral ilmub joonistus sel päeval ise.</target>
+            </trans-unit>
+            <trans-unit id="8OkeSWe">
+                <source>description.guided_step_book_colorings_open</source>
+                <target>Värvimispildid lisatakse raamatule, millest need pärinevad.</target>
+            </trans-unit>
+            <trans-unit id="G_OK2fs">
+                <source>description.guided_step_book_colorings_preview</source>
+                <target>See nupp näitab kõiki raamatu joonistusi tasemete kaupa koos pealkirja, päeva ja pliiatsitega, ka neid, mis pole veel ilmunud.</target>
+            </trans-unit>
+            <trans-unit id="QmMk4WE">
+                <source>description.guided_step_book_composition_add</source>
+                <target>Igal plokil on oma liik ja oma vorm ning need paigutuvad üksteise alla lehe järjekorras.</target>
+            </trans-unit>
+            <trans-unit id="X53.ITK">
+                <source>description.guided_step_book_composition_done</source>
+                <target>Plokid kuvatakse raamatu avalikul lehel raamatu andmete all.</target>
+            </trans-unit>
+            <trans-unit id="wF6oKEe">
+                <source>description.guided_step_book_composition_edit</source>
+                <target>Pliiats avab juba loodud raamatu vormi.</target>
+            </trans-unit>
+            <trans-unit id=".WXSibX">
+                <source>description.guided_step_book_composition_heading</source>
+                <target>Loendil on nüüd oma ülapealkiri, pealkiri, lõik ja taustavärv: ruudustiku kohale pole enam vaja panna plokki „Tekstijaotis“.</target>
+            </trans-unit>
+            <trans-unit id="acTCj2X">
+                <source>description.guided_step_book_composition_listing</source>
+                <target>Loendiplokid – raamatud, sarjad, kategooriad, isikud, ilmumas, koomiksilehed – võtavad oma ruudustiku kataloogist ja püsivad ise ajakohased.</target>
+            </trans-unit>
+            <trans-unit id="xM7BPum">
+                <source>description.guided_step_book_composition_open</source>
+                <target>Raamatute leht loetleb kogu kataloogi.</target>
+            </trans-unit>
+            <trans-unit id=".GfS8Qj">
+                <source>description.guided_step_book_composition_tab</source>
+                <target>Lehe plokid on vormi viimasel vahekaardil.</target>
+            </trans-unit>
+            <trans-unit id="YJAmTzg">
+                <source>description.guided_step_book_contributor_creation_done</source>
+                <target>Isiku leht on avaldatud, kuid seal pole veel ühtegi tööd. Nüüd saab ta sarja või raamatu väljadel „Autor“ ja „Illustraator“ valida ning ta ilmub sinna ise.</target>
+            </trans-unit>
+            <trans-unit id="BloTzU.">
+                <source>description.guided_step_book_contributor_creation_links</source>
+                <target>Iga platvormi kohta üks rida, mis viitab lehele, kus on loetletud kõik tema tööd – tema enda, mitte ühe raamatu lehele. Iga link vajab platvormi ja täielikku aadressi.</target>
+            </trans-unit>
+            <trans-unit id="ZZSrxfd">
+                <source>description.guided_step_book_contributor_creation_name</source>
+                <target>Nimi, mis on tema lehel ja iga tema raamatu all – selle põhjal koostatakse ka lehe aadress.</target>
+            </trans-unit>
+            <trans-unit id="QWKuofP">
+                <source>description.guided_step_book_contributor_creation_new</source>
+                <target>Nupp avab uue isiku vormi.</target>
+            </trans-unit>
+            <trans-unit id="lHJ5XhH">
+                <source>description.guided_step_book_contributor_creation_open</source>
+                <target>Leht, mis loetleb kõik kataloogis autoritena märgitud isikud.</target>
+            </trans-unit>
+            <trans-unit id="TabWxmg">
+                <source>description.guided_step_book_contributor_creation_portrait</source>
+                <target>Ainult üks pilt, mida kuvatakse tema lehe alguses – kui lisate olemasolevale reale teise faili, asendab see senise.</target>
+            </trans-unit>
+            <trans-unit id="Tot.bTt">
+                <source>description.guided_step_book_contributor_creation_summary</source>
+                <target>Mõni rida tema lehe alguses, enne tööde loendit.</target>
+            </trans-unit>
+            <trans-unit id="3W3CD9A">
+                <source>description.guided_step_book_contributor_creation_website</source>
+                <target>Tema enda veebiaadress, millele tema leht viitab – teda autorina märkiv raamat seda enam ei sisalda.</target>
+            </trans-unit>
+            <trans-unit id="jpNzYRk">
+                <source>description.guided_step_book_creation_author</source>
+                <target>Sama loend mis sarjal. Tühjaks jätmisel on sarja kuuluval raamatul sama autor mis sarjal – täitke see ainult siis, kui raamatu on kirjutanud keegi teine.</target>
+            </trans-unit>
+            <trans-unit id="OKcYtbC">
+                <source>description.guided_step_book_creation_categories</source>
+                <target>Millest raamat räägib: nii palju kategooriaid, kui see väärib, või mitte ühtegi. Ülalolev sari ütleb, kuhu raamat kuulub, ja see on teine küsimus.</target>
+            </trans-unit>
+            <trans-unit id="aQ0akEr">
+                <source>description.guided_step_book_creation_contributors</source>
+                <target>Kes veel on kaasa aidanud – hääl, mis luges, sulg, mis tõlkis – üks rida iga isiku ja rolli kohta</target>
+            </trans-unit>
+            <trans-unit id="rlVv156">
+                <source>description.guided_step_book_creation_done</source>
+                <target>Raamatu leht on avaldatud ja saidikaart teatab sellest järgmisel uuendamisel; selle otsetee on töölaual.</target>
+            </trans-unit>
+            <trans-unit id="9uBK1xq">
+                <source>description.guided_step_book_creation_edition_channels</source>
+                <target>Märkige, kuhu väljaanne läheb: saidi poodi, raamatupoodide loetavasse ONIX-i voogu, Google Play Booksi</target>
+            </trans-unit>
+            <trans-unit id="QLpGkWa">
+                <source>description.guided_step_book_creation_editions</source>
+                <target>Raamatu iga avaldatud vorm – paber, digi, audio – koos ISBN-i ja ilmumiskuupäevaga, avaneb sealsamas</target>
+            </trans-unit>
+            <trans-unit id="6qon4AP">
+                <source>description.guided_step_book_creation_editions_add</source>
+                <target>Nupp avab veel ühe väljaande: selle hind, müüdavad failid ja müügikanalid määratakse samas paneelis</target>
+            </trans-unit>
+            <trans-unit id=".KDAbfg">
+                <source>description.guided_step_book_creation_new</source>
+                <target>Lisamisnupp avab tühja raamatu vormi.</target>
+            </trans-unit>
+            <trans-unit id="A3d48nx">
+                <source>description.guided_step_book_creation_open</source>
+                <target>Raamatute leht loetleb kogu kataloogi.</target>
+            </trans-unit>
+            <trans-unit id="2Y_mLVH">
+                <source>description.guided_step_book_creation_page_tab</source>
+                <target>Vormi teine vahekaart, kus on väljaanded ja ühisrahastus</target>
+            </trans-unit>
+            <trans-unit id="veI3Jgo">
+                <source>description.guided_step_book_creation_published</source>
+                <target>Raamat, millel kuupäeva pole või mille kuupäev on alles ees, ei ole avalikes loendites, vaid ilmuvate raamatute seas.</target>
+            </trans-unit>
+            <trans-unit id="qKmbdpy">
+                <source>description.guided_step_book_creation_report</source>
+                <target>Külastajad saavad raamatu lehe all probleemist teatada, kui teatamine on avatud. Üldise seadistuse korral järgib raamat probleemiteadete seadeid, kus raamatute puhul on teatamine suletud, kuni te selle avate.</target>
+            </trans-unit>
+            <trans-unit id="Gcj9PEQ">
+                <source>description.guided_step_book_creation_serie</source>
+                <target>Raamat saab oma koha sarjas, mille leht loetleb siis selle köited.</target>
+            </trans-unit>
+            <trans-unit id="x5k_Kqu">
+                <source>description.guided_step_book_creation_title</source>
+                <target>Pealkiri täidab kohe selle all oleva slug’i, mis on raamatu lehe aadress.</target>
+            </trans-unit>
+            <trans-unit id="MsQoDAS">
+                <source>description.guided_step_book_duplication_done</source>
+                <target>Originaaliga ei seo seda enam miski: ühe muutmine jätab teise puutumata.</target>
+            </trans-unit>
+            <trans-unit id="Pu.1HXm">
+                <source>description.guided_step_book_duplication_duplicate</source>
+                <target>Kinnitage ja koopia salvestatakse kohe peidetuna koos failide, linkide ja plokkidega ning avaneb oma muutmislehel: kui olete selle ümber töötanud, eemaldage märge „Peidetud“. Sarja raamatuid koos sarjaga kunagi ei kopeerita: raamatu kopeerimine on eraldi otsus.</target>
+            </trans-unit>
+            <trans-unit id="NmG1rVc">
+                <source>description.guided_step_book_duplication_open</source>
+                <target>Kataloog, kust valite kopeeritava raamatu.</target>
+            </trans-unit>
+            <trans-unit id="5z2N2SP">
+                <source>description.guided_step_book_duplication_title</source>
+                <target>Pealkiri ja aadress on märgitud koopiaks, et need originaaliga kokku ei langeks – mõlemad tuleb teil ümber kirjutada.</target>
+            </trans-unit>
+            <trans-unit id="ScFOzvw">
+                <source>description.guided_step_book_edition_sale_channels</source>
+                <target>„Pood“ paneb selle saidil müüki; ONIX ja Google teevad selle teatavaks raamatupoodidele ja Google Play Booksile.</target>
+            </trans-unit>
+            <trans-unit id="iXIngu.">
+                <source>description.guided_step_book_edition_sale_covers</source>
+                <target>Esi- ja tagakaas nii, nagu need on kujundatud; neid ei müüda kunagi: need esindavad raamatut poes ja Google’is. Audioväljaanne vajab ruudukujulist kaant, ilma selleta seda Google’ile ei saadeta.</target>
+            </trans-unit>
+            <trans-unit id="S5uubtb">
+                <source>description.guided_step_book_edition_sale_done</source>
+                <target>Raamatu toode lisatakse poodi, iga faili kohta üks kaup; Google tuleb e-raamatutele ja audioraamatutele ise järele.</target>
+            </trans-unit>
+            <trans-unit id="O.G..T1">
+                <source>description.guided_step_book_edition_sale_edit</source>
+                <target>Raamat, mille digi- või audioväljaanne on müügiks valmis.</target>
+            </trans-unit>
+            <trans-unit id="LgOc2qn">
+                <source>description.guided_step_book_edition_sale_files</source>
+                <target>Iga müüdava faili jaoks on üks koht, igaühel oma hind koos käibemaksuga: digiväljaandel on EPUB (märkige „Ettelugemisega“, kui see oma teksti ette loeb), PDF ja vihik, audioväljaandel MP3. Kui digiväljaande avalik hind failide kohal on 0, on raamat tasuta: selle lehel on siis kirjas „Hangi tasuta“.</target>
+            </trans-unit>
+            <trans-unit id="wdXHhRC">
+                <source>description.guided_step_book_edition_sale_open</source>
+                <target>Kataloog, kust valite müüdava raamatu.</target>
+            </trans-unit>
+            <trans-unit id="4_lptoQ">
+                <source>description.guided_step_book_edition_sale_tab</source>
+                <target>Vahekaart, kus on raamatu väljaanded.</target>
+            </trans-unit>
+            <trans-unit id="FRdlJpz">
+                <source>description.guided_step_book_edition_sale_unfold</source>
+                <target>Klõpsake müüdava väljaande pealkirjal: avaneb selle paneel.</target>
+            </trans-unit>
+            <trans-unit id="ywSsFKr">
+                <source>description.guided_step_book_edition_withdrawal_done</source>
+                <target>Pood eemaldab selle, ONIX-i voog teatab nüüdsest, et see on läbi müüdud, ja Apple Books võtab selle täna öösel müügilt maha; raamatupoodides jääb kirje alles, kuid osta seda ei saa.</target>
+            </trans-unit>
+            <trans-unit id="xG0xtYi">
+                <source>description.guided_step_book_edition_withdrawal_edit</source>
+                <target>Raamat, mille väljaannet enam ei müüda.</target>
+            </trans-unit>
+            <trans-unit id="ChsQGND">
+                <source>description.guided_step_book_edition_withdrawal_open</source>
+                <target>Kataloog, kust raamat valitakse.</target>
+            </trans-unit>
+            <trans-unit id="iEQFDqb">
+                <source>description.guided_step_book_edition_withdrawal_out_of_print</source>
+                <target>Päev, millest alates väljaannet enam ei müüda.</target>
+            </trans-unit>
+            <trans-unit id="xkLH2qO">
+                <source>description.guided_step_book_edition_withdrawal_tab</source>
+                <target>Vahekaart, kus on raamatu väljaanded.</target>
+            </trans-unit>
+            <trans-unit id="e4QQ7dn">
+                <source>description.guided_step_book_edition_withdrawal_unfold</source>
+                <target>Klõpsake selle väljaande pealkirjal, mille soovite müügilt maha võtta: avaneb selle paneel.</target>
+            </trans-unit>
+            <trans-unit id="_tWJalT">
+                <source>description.guided_step_book_export_done</source>
+                <target>JSON-i saab tagasi lugeda teise saidi impordiga, mis loeb samu võtmeid, mille see sait kirjutas.</target>
+            </trans-unit>
+            <trans-unit id="bpp2yWI">
+                <source>description.guided_step_book_export_format</source>
+                <target>CSV avaneb tabelarvutuses, JSON-i loeb tagasi import, SQL taastab tabeli täpselt sellisena, nagu see on. Fail laaditakse kohe alla.</target>
+            </trans-unit>
+            <trans-unit id="5u7hs_M">
+                <source>description.guided_step_book_export_group</source>
+                <target>Nupp koondab kolm vormingut ühte menüüsse.</target>
+            </trans-unit>
+            <trans-unit id="H48OCeo">
+                <source>description.guided_step_book_export_open</source>
+                <target>Samad nupud on ka sarjadel, koomiksilehtedel ja isikutel; igaüks ekspordib oma tabeli.</target>
+            </trans-unit>
+            <trans-unit id="73hHOCy">
+                <source>description.guided_step_book_export_select</source>
+                <target>Kui soovite kogu tabeli asemel ainult mõnda raamatut, märkige need – päises olev märkeruut valib korraga terve lehe.</target>
+            </trans-unit>
+            <trans-unit id="EYOLNre">
+                <source>description.guided_step_book_export_selection</source>
+                <target>Riba ilmub kohe, kui mõni rida on märgitud, ja eksporditakse ainult märgitu.</target>
+            </trans-unit>
+            <trans-unit id="xivBkbL">
+                <source>description.guided_step_book_hidden_done</source>
+                <target>Raamatu leht vastab koodiga 404 ja midagi pole eemaldatud: see ei ole prügikast.</target>
+            </trans-unit>
+            <trans-unit id="CRFYTFB">
+                <source>description.guided_step_book_hidden_edit</source>
+                <target>Sama lüliti on ka vormis, kus selle mõju on kirjas lüliti all.</target>
+            </trans-unit>
+            <trans-unit id="vY1T86z">
+                <source>description.guided_step_book_hidden_field</source>
+                <target>Esimesel vahekaardil „Avaldatud“ kõrval: abitekst ütleb, mida peidetud raamat enam ei näita.</target>
+            </trans-unit>
+            <trans-unit id="pK3uZII">
+                <source>description.guided_step_book_hidden_open</source>
+                <target>Raamatute loend, kus lüliti on igal real.</target>
+            </trans-unit>
+            <trans-unit id="nlryHN4">
+                <source>description.guided_step_book_hidden_switch</source>
+                <target>Üks klõps eemaldab raamatu saidilt, teine toob tagasi, midagi muud pole vaja salvestada.</target>
+            </trans-unit>
+            <trans-unit id="7lewQY3">
+                <source>description.guided_step_book_index_blocks</source>
+                <target>Uudisteos, müügiargumendid, tervitussõnum: samad plokiliigid mis saidi lehel.</target>
+            </trans-unit>
+            <trans-unit id="gLdlRhn">
+                <source>description.guided_step_book_index_intro</source>
+                <target>Kataloogi enda lause, mida kuvatakse kõige muu kohal; tühjaks jätmisel kasutab leht seda lauset, mis seal on alati olnud.</target>
+            </trans-unit>
+            <trans-unit id="TbW_RRv">
+                <source>description.guided_step_book_index_open</source>
+                <target>Vaade ühe rea jaoks, mis avaneb kohe vormina: siin ei ole midagi loetleda.</target>
+            </trans-unit>
+            <trans-unit id="u4mVPl1">
+                <source>description.guided_step_book_index_save</source>
+                <target>Raamatute leht näitab lauset ja plokke kohe, kui rida on salvestatud.</target>
+            </trans-unit>
+            <trans-unit id="uM1RqSY">
+                <source>description.guided_step_book_listen_audios</source>
+                <target>Raamatut lugev hääl vormingus mp3, ogg, m4a või wav.</target>
+            </trans-unit>
+            <trans-unit id="Nq1TAE5">
+                <source>description.guided_step_book_listen_cues</source>
+                <target>WebVTT-fail: sekund, millal iga leht salvestises algab. Selle abil vahetuvad lehed hääle rütmis.</target>
+            </trans-unit>
+            <trans-unit id="u7M2BLI">
+                <source>description.guided_step_book_listen_done</source>
+                <target>Kuulamisleht vastab ainult siis, kui sait on sellele aadressi andnud: konfiguratsioonis on selleks „Kuulatavate raamatute URL-i eesliide“. Leht avaneb alles raamatu ilmumisel: seni on raamatu lehel ainult lingid taskuhäälingurakendustesse. Seadistus „Lehe heli“ lisab lühikese heli iga kord, kui hääl lehte keerab. Iga lõpuni kuulatud kord läheb arvesse; arv ilmub raamatu lehele ja kuulamislehele kohe, kui see jõuab seadistuses „Kuulamisi kuvatakse alates“ määratud väärtuseni.</target>
+            </trans-unit>
+            <trans-unit id="GBg0WvF">
+                <source>description.guided_step_book_listen_edit</source>
+                <target>Juba salvestatud raamat, mille lehed ja salvestis on teil käepärast.</target>
+            </trans-unit>
+            <trans-unit id="z1BcUAF">
+                <source>description.guided_step_book_listen_open</source>
+                <target>Raamatute loend, kust avate kuulatavaks tehtava raamatu.</target>
+            </trans-unit>
+            <trans-unit id="IpcXafE">
+                <source>description.guided_step_book_listen_pages</source>
+                <target>Iga lehe kohta üks pilt lugemise järjekorras: just need vahetuvad kuulamise ajal.</target>
+            </trans-unit>
+            <trans-unit id="GpzK0KT">
+                <source>description.guided_step_book_listen_tab</source>
+                <target>Teine vahekaart, kus on raamatu failid.</target>
+            </trans-unit>
+            <trans-unit id="xJJ7KLd">
+                <source>description.guided_step_book_media_move_done</source>
+                <target>Fail jääb oma raamatusse: teise raamatu loendisse seda lohistada ei saa, isegi kui see näib võimalik.</target>
+            </trans-unit>
+            <trans-unit id="gn8tH8A">
+                <source>description.guided_step_book_media_move_edit</source>
+                <target>Seda saab teha ainult juba salvestatud raamatuga: loomisel oleval raamatul pole veel ühtegi teisaldatavat faili.</target>
+            </trans-unit>
+            <trans-unit id="MDyaxOd">
+                <source>description.guided_step_book_media_move_handle</source>
+                <target>Lohistage see teise loendisse ja laske lahti: leht laaditakse uuesti ja fail on teises loendis, ilma et oleks raamatust lahkunud.</target>
+            </trans-unit>
+            <trans-unit id="Dg0w7Ly">
+                <source>description.guided_step_book_media_move_open</source>
+                <target>Kataloog, kust valite raamatu, millel see fail on.</target>
+            </trans-unit>
+            <trans-unit id="GTYiCCL">
+                <source>description.guided_step_book_media_move_pages</source>
+                <target>Loend, kust fail lahkub või kuhu see jõuab – kohe selle kohal olev sirvimisloend võtab vastu samu faile, mis teebki vahetuse võimalikuks.</target>
+            </trans-unit>
+            <trans-unit id="WK1Sl_R">
+                <source>description.guided_step_book_media_move_tab</source>
+                <target>Vahekaart, kus on raamatu failid: sirvimislehed, lehed, helifailid ja videod.</target>
+            </trans-unit>
+            <trans-unit id="AJb3MDd">
+                <source>description.guided_step_book_onix_feed_codes</source>
+                <target>Igal kategoorial on oma CLIL-, Thema- ja BISAC-koodid: nende järgi paigutatakse raamat raamatupoe riiulitele.</target>
+            </trans-unit>
+            <trans-unit id="9DG6nJ7">
+                <source>description.guided_step_book_onix_feed_done</source>
+                <target>Andke voo aadress oma raamatupoodidele ja levitajatele. Seal on ainult need väljaanded, millel on ISBN-13.</target>
+            </trans-unit>
+            <trans-unit id="LZhbLfT">
+                <source>description.guided_step_book_onix_feed_edit</source>
+                <target>Avage kõigepealt voo aadress, kirjastuse juurde tulete hiljem tagasi.</target>
+            </trans-unit>
+            <trans-unit id="bAVzUr_">
+                <source>description.guided_step_book_onix_feed_open</source>
+                <target>Konfiguratsiooni leht näitab ainult ONIX-i voo kahte seadistust: selle aadressi ja kirjastuse nime.</target>
+            </trans-unit>
+            <trans-unit id="ndiNCCV">
+                <source>description.guided_step_book_onix_feed_price</source>
+                <target>Raamatu väljaannete seas määratakse igaühele hind koos käibemaksuga ja valuuta. Ilma hinnata teatab voog, et väljaanne on ilmumas või et hinda tuleb küsida kirjastuselt.</target>
+            </trans-unit>
+            <trans-unit id="oAm3W89">
+                <source>description.guided_step_book_onix_feed_publisher</source>
+                <target>Tehke sama ONIX-i kirjastusega: see on nimi, mis antakse raamatupoodidele. Tühjaks jätmisel kasutatakse saidi nime.</target>
+            </trans-unit>
+            <trans-unit id="b3IBzk8">
+                <source>description.guided_step_book_onix_feed_route</source>
+                <target>Aadressi „onix.xml“ korral on voog kättesaadav aadressil /onix.xml. Tühjaks jätmisel voogu ei väljastata. Salvestage.</target>
+            </trans-unit>
+            <trans-unit id="s.UyuGM">
+                <source>description.guided_step_book_printables_done</source>
+                <target>Kui raamat on ilmunud, lisandub selle lehele jaotis kohe enne raamatu andmeid ja plokiga saab kõik need raamatud saidi lehel loetleda.</target>
+            </trans-unit>
+            <trans-unit id="EhuWwah">
+                <source>description.guided_step_book_printables_edit</source>
+                <target>Valige raamat, millele dokumendid lisatakse.</target>
+            </trans-unit>
+            <trans-unit id="9ADdrUI">
+                <source>description.guided_step_book_printables_list</source>
+                <target>Iga dokumendi kohta üks rida: pealkiri, PDF-fail ja kui teie sait neid pakub, siis ka tase. Pisipilt tehakse PDF-i esimesest lehest. Avaldamiskuupäeva korral ilmub dokument sel päeval ise: nii saate värvimispilte ükshaaval välja anda.</target>
+            </trans-unit>
+            <trans-unit id="XhT2pVC">
+                <source>description.guided_step_book_printables_open</source>
+                <target>Prinditavad dokumendid lisatakse raamatule, millest need pärinevad.</target>
+            </trans-unit>
+            <trans-unit id="6aPMgWR">
+                <source>description.guided_step_book_printables_tab</source>
+                <target>Teine vahekaart, kus on raamatu failid.</target>
+            </trans-unit>
+            <trans-unit id="rjCPwF3">
+                <source>description.guided_step_book_reader_add</source>
+                <target>Uus rida avab plokiliikide valiku ise.</target>
+            </trans-unit>
+            <trans-unit id="2XM.fH2">
+                <source>description.guided_step_book_reader_auto_advance</source>
+                <target>Kui see on märkimata, kasutatakse ajamärke ainult käsitsi liikumiseks.</target>
+            </trans-unit>
+            <trans-unit id="__.ujDX">
+                <source>description.guided_step_book_reader_cues</source>
+                <target>Iga lehe kohta üks rida: lehe number ja salvestise sekund, millal see keeratakse. Tühjaks jätmisel keerab pleier lehti ise.</target>
+            </trans-unit>
+            <trans-unit id="qeISV6S">
+                <source>description.guided_step_book_reader_done</source>
+                <target>Avage avalik leht: salvestis mängib ja pildiraamatu lehed keeruvad ise.</target>
+            </trans-unit>
+            <trans-unit id="kGIrCrq">
+                <source>description.guided_step_book_reader_edit</source>
+                <target>Avage raamat, mille lehed ja salvestis on teil käepärast.</target>
+            </trans-unit>
+            <trans-unit id="MtEL4oD">
+                <source>description.guided_step_book_reader_id</source>
+                <target>See tunnus on pleieri ankur lehel ja seda saab kasutada ainult üks pleier.</target>
+            </trans-unit>
+            <trans-unit id="1LAfhmB">
+                <source>description.guided_step_book_reader_kind</source>
+                <target>Valikus on paan nimega „Piltidega pleier“: selle joonisel on leht ja esitusriba.</target>
+            </trans-unit>
+            <trans-unit id="jHORAYN">
+                <source>description.guided_step_book_reader_listen</source>
+                <target>Kuulamisleht seda plokki ei kasuta: see keerab lehti ajakoodide faili järgi, mis on raamatule lisatud vahekaardil „Leht“.</target>
+            </trans-unit>
+            <trans-unit id="98v3aXG">
+                <source>description.guided_step_book_reader_medias</source>
+                <target>Kõik laaditakse üles korraga: pildid on lehed õiges järjekorras ja helifail on salvestis.</target>
+            </trans-unit>
+            <trans-unit id="c3yi.Qb">
+                <source>description.guided_step_book_reader_open</source>
+                <target>Pleier on raamatu lehe plokk, seega alustage raamatust, kus pildiraamatu lehed on.</target>
+            </trans-unit>
+            <trans-unit id="SGm84w6">
+                <source>description.guided_step_book_reader_save</source>
+                <target>Plokk salvestatakse koos lehega ja selle failid viiakse nende lõplikku kohta.</target>
+            </trans-unit>
+            <trans-unit id="4fD3sJ1">
+                <source>description.guided_step_book_reader_tab</source>
+                <target>Vormi viimasel vahekaardil koostatakse leht.</target>
+            </trans-unit>
+            <trans-unit id="7HxJV3F">
+                <source>description.guided_step_book_serie_creation_author</source>
+                <target>Kirjutage mõni täht ja valige autor kataloogi isikute seast – iga sarja raamat kasutab sama autorit, kui selle juures pole nimetatud teist. Illustraator märgitakse samamoodi kohe selle all.</target>
+            </trans-unit>
+            <trans-unit id="nhaVq7U">
+                <source>description.guided_step_book_serie_creation_covers</source>
+                <target>Sarja pilte kasutatakse loendites pisipildina ja sotsiaalmeedias jagatava pildina.</target>
+            </trans-unit>
+            <trans-unit id="VHKDJqm">
+                <source>description.guided_step_book_serie_creation_done</source>
+                <target>Nüüd saab sarja lisada raamatuid ja valida selle saidi menüü sihtkohaks.</target>
+            </trans-unit>
+            <trans-unit id="DTcVNVp">
+                <source>description.guided_step_book_serie_creation_flyer</source>
+                <target>Valikuline: sarja tutvustav PDF, mille külastajad saavad lehe lõpus alla laadida.</target>
+            </trans-unit>
+            <trans-unit id="CxMs4Xs">
+                <source>description.guided_step_book_serie_creation_kind</source>
+                <target>Sari koondab kas raamatuid või koomiksilehti ning sellest oleneb, milline leht seda loetleb.</target>
+            </trans-unit>
+            <trans-unit id="ffxeW1q">
+                <source>description.guided_step_book_serie_creation_new</source>
+                <target>Lisamisnupp avab tühja sarja vormi.</target>
+            </trans-unit>
+            <trans-unit id="G.Rq1Gq">
+                <source>description.guided_step_book_serie_creation_open</source>
+                <target>Sarjade leht loetleb kataloogi kogud.</target>
+            </trans-unit>
+            <trans-unit id="cNn2kWY">
+                <source>description.guided_step_book_serie_creation_summary</source>
+                <target>See tekst tutvustab sarja selle avalikul lehel.</target>
+            </trans-unit>
+            <trans-unit id="5iS67WA">
+                <source>description.guided_step_book_serie_creation_title</source>
+                <target>Pealkirja kasutatakse sarja avalikul lehel ja sellele viitavates menüüdes.</target>
+            </trans-unit>
+            <trans-unit id="2.9gtX9">
+                <source>description.guided_step_book_sorting_column</source>
+                <target>Siin kuvatavat numbrit järgivad avalikud lehed – see kirjutatakse allpool lohistades, mitte kunagi siia sisestades.</target>
+            </trans-unit>
+            <trans-unit id="CbkLAuu">
+                <source>description.guided_step_book_sorting_done</source>
+                <target>Selle nägemiseks laadige uuesti mõni avalik leht, kus sarjad on loetletud. Hiljem lisatud sari läheb lõppu ja ootab, kuni selle oma kohale lohistate.</target>
+            </trans-unit>
+            <trans-unit id="4fZEPut">
+                <source>description.guided_step_book_sorting_handle</source>
+                <target>Laske see lahti seal, kuhu soovite: uus järjekord salvestatakse kohe, ühtegi nuppu pole vaja vajutada.</target>
+            </trans-unit>
+            <trans-unit id="tmNeMsJ">
+                <source>description.guided_step_book_sorting_open</source>
+                <target>Sarjade loend. Autorite ja illustraatorite, kategooriate ja tegelaste loendit järjestatakse täpselt samamoodi, tegelasi oma sarja sees.</target>
+            </trans-unit>
+            <trans-unit id="hualbfA">
+                <source>description.guided_step_book_strip_creation_characters</source>
+                <target>Valige need sarja tegelaste seast: loomisel näitab loend kõigi sarjade tegelasi, piiratud loendi saate koomiksilehte uuesti avades.</target>
+            </trans-unit>
+            <trans-unit id="i_zWQS3">
+                <source>description.guided_step_book_strip_creation_done</source>
+                <target>Koomiksilehte saab lugeda oma sarjas, filtreerida tegelaste järgi ja avada numbri järgi.</target>
+            </trans-unit>
+            <trans-unit id="0L78Tsk">
+                <source>description.guided_step_book_strip_creation_media_tab</source>
+                <target>Vormi teine vahekaart, kuhu lisatakse joonistus.</target>
+            </trans-unit>
+            <trans-unit id="354TFBQ">
+                <source>description.guided_step_book_strip_creation_medias</source>
+                <target>Seda pilti näitab leht suurelt ja kaart väikeselt.</target>
+            </trans-unit>
+            <trans-unit id="2AOvCAN">
+                <source>description.guided_step_book_strip_creation_new</source>
+                <target>Nupp „Loo“ avab tühja koomiksilehe vormi.</target>
+            </trans-unit>
+            <trans-unit id="sk.4dMp">
+                <source>description.guided_step_book_strip_creation_number</source>
+                <target>Number näitab kohta sarjas ja toimib ka lühikese aadressina.</target>
+            </trans-unit>
+            <trans-unit id="1JBYG2.">
+                <source>description.guided_step_book_strip_creation_open</source>
+                <target>Kõigi koomiksilehtede loend, kust luuakse järgmine.</target>
+            </trans-unit>
+            <trans-unit id="DlIbzRk">
+                <source>description.guided_step_book_strip_creation_published</source>
+                <target>Tulevase kuupäeva korral koomiksileht loendites ei ole: selle leht teatab ilmumiskuupäeva ja pakub lugejatele võimalust saada ilmumisest teade.</target>
+            </trans-unit>
+            <trans-unit id="JL9wRS1">
+                <source>description.guided_step_book_strip_creation_serie</source>
+                <target>Tänu sarjale loetakse seda teiste järel ja lingirada viib tagasi sarja juurde.</target>
+            </trans-unit>
+            <trans-unit id="FckYTEl">
+                <source>description.guided_step_book_strip_creation_title</source>
+                <target>Pealkiri on koomiksilehe nimi kõikjal, kus see on loetletud, ja selle põhjal koostatakse aadress.</target>
+            </trans-unit>
+            <trans-unit id="_wv.XJy">
+                <source>description.guided_step_book_translation_action</source>
+                <target>Nupp avab raamatu kohe esimeses tõlgitavas keeles. See on nähtav ainult siis, kui saidil on rohkem kui üks keel.</target>
+            </trans-unit>
+            <trans-unit id="TUsX0g7">
+                <source>description.guided_step_book_translation_done</source>
+                <target>Avage raamatu leht selle keele aadressil: algkeelse pealkirja ja kokkuvõtte asemel on seal tõlgitud.</target>
+            </trans-unit>
+            <trans-unit id="mQxATAo">
+                <source>description.guided_step_book_translation_locale</source>
+                <target>Vahekaartidega saab liikuda ühest keelest teise; esimene on keel, milles raamat kirjutati.</target>
+            </trans-unit>
+            <trans-unit id="i2PSx7s">
+                <source>description.guided_step_book_translation_open</source>
+                <target>Tõlkimine algab raamatute loendist.</target>
+            </trans-unit>
+            <trans-unit id="9mQftLS">
+                <source>description.guided_step_book_translation_summary</source>
+                <target>Algkeelne kokkuvõte pakutakse nurksulgudes ja Donovan saab selle välja all ümber sõnastada.</target>
+            </trans-unit>
+            <trans-unit id="sHdWjPg">
+                <source>description.guided_step_book_translation_title</source>
+                <target>Nurksulgudes pealkiri on kirjutamiskeele oma: see jääb nähtavale, kuni midagi sisestatakse.</target>
+            </trans-unit>
+            <trans-unit id="Kl4RXD0">
+                <source>description.guided_step_book_trash_delete</source>
+                <target>Ikoon küsib kinnitust; raamat kaob kataloogist, midagi muud ei lähe kaotsi. Mitme raamatu korraga teisaldamiseks märkige need.</target>
+            </trans-unit>
+            <trans-unit id="jd8UjNW">
+                <source>description.guided_step_book_trash_done</source>
+                <target>Raamatu taastamine või jäädavalt kustutamine on saidi administraatori ülesanne; ta saab märkida ka mitu raamatut, et prügikast korraga tühjendada.</target>
+            </trans-unit>
+            <trans-unit id="Tgr4TqW">
+                <source>description.guided_step_book_trash_open</source>
+                <target>Raamatute loend, kust tegevus algab ja kuhu see tagasi jõuab.</target>
+            </trans-unit>
+            <trans-unit id="Qzxgk28">
+                <source>description.guided_step_book_trash_switch</source>
+                <target>Sama leht näitab prügikasti sisu ja teine klõps toob tagasi.</target>
+            </trans-unit>
+            <trans-unit id="W_pjSq.">
+                <source>description.guided_step_book_version_publication_done</source>
+                <target>Raamatule jäävad aadress ja lugejad ning eelmisele versioonile pääseb selle kaudu.</target>
+            </trans-unit>
+            <trans-unit id="A7nY5mN">
+                <source>description.guided_step_book_version_publication_editions</source>
+                <target>Väljaande ISBN ja ilmumiskuupäev: nendega uus tekst ilmubki.</target>
+            </trans-unit>
+            <trans-unit id="b3DtjTg">
+                <source>description.guided_step_book_version_publication_open</source>
+                <target>Raamatute loend, kus uue versiooni saab teha igal real.</target>
+            </trans-unit>
+            <trans-unit id="sz4ha5a">
+                <source>description.guided_step_book_version_publication_page_tab</source>
+                <target>Vormi teine vahekaart, kus määratakse formaadid.</target>
+            </trans-unit>
+            <trans-unit id="_.gaGuJ">
+                <source>description.guided_step_book_version_publication_pages</source>
+                <target>Lehed, sirvimislehed ja ajakoodid läksid kaksikuga kaasa: need näitasid varasemat teksti.</target>
+            </trans-unit>
+            <trans-unit id="BgcIQsS">
+                <source>description.guided_step_book_version_publication_previous</source>
+                <target>Väljal „Asendab“ on kõrvale pandud versiooni nimi: sellele jäävad oma leht ja ISBN, ainult kataloogist see kaob.</target>
+            </trans-unit>
+            <trans-unit id="RYYQFGu">
+                <source>description.guided_step_book_version_publication_publish</source>
+                <target>Nupp küsib kinnitust ja avab siis alles jääva raamatu – formaatideta, sest need läksid kaksikuga kaasa.</target>
+            </trans-unit>
+            <trans-unit id="pVaCw8n">
+                <source>description.guided_step_book_video_add</source>
+                <target>Juba lisatud videote alla avaneb uus rida.</target>
+            </trans-unit>
+            <trans-unit id="sRWHL8F">
+                <source>description.guided_step_book_video_done</source>
+                <target>Videot saab vaadata raamatu lehel; tühjaks jäetud üleslaadimiskuupäeva küsitakse platvormilt.</target>
+            </trans-unit>
+            <trans-unit id="gyncYWQ">
+                <source>description.guided_step_book_video_edit</source>
+                <target>Raamat, millest video räägib.</target>
+            </trans-unit>
+            <trans-unit id="3pVj_YG">
+                <source>description.guided_step_book_video_open</source>
+                <target>Kataloog, kust raamat valitakse.</target>
+            </trans-unit>
+            <trans-unit id="gICn1kT">
+                <source>description.guided_step_book_video_tab</source>
+                <target>Vahekaart, kus on raamatu videod, pealkirja „Vaata“ all.</target>
+            </trans-unit>
+            <trans-unit id="FXS4Ghj">
+                <source>description.guided_step_book_video_url</source>
+                <target>Majutatud video aadress; võite selle ka tühjaks jätta ja lisada allpool faili. Pisipilt, mida rakendused näitavad, lisatakse videote all.</target>
+            </trans-unit>
+            <trans-unit id="YKVN37A">
+                <source>flash.book_deleted_permanently</source>
+                <target>Raamat on jäädavalt kustutatud</target>
+            </trans-unit>
+            <trans-unit id="0Mn0vSP">
+                <source>flash.book_duplicated</source>
+                <target>Raamatust on tehtud koopia, muudate nüüd seda</target>
+            </trans-unit>
+            <trans-unit id="eSzpG8h">
+                <source>flash.book_restored</source>
+                <target>Raamat on taastatud</target>
+            </trans-unit>
+            <trans-unit id="NihCQZ4">
+                <source>flash.category_deleted_permanently</source>
+                <target>Kategooria on jäädavalt kustutatud</target>
+            </trans-unit>
+            <trans-unit id="530kFU8">
+                <source>flash.category_duplicated</source>
+                <target>Kategooriast on tehtud koopia, muudate nüüd seda</target>
+            </trans-unit>
+            <trans-unit id="GKjtT3u">
+                <source>flash.category_restored</source>
+                <target>Kategooria on taastatud</target>
+            </trans-unit>
+            <trans-unit id="conGOGB">
+                <source>flash.contributor_deleted_permanently</source>
+                <target>Autor/illustraator on jäädavalt kustutatud.</target>
+            </trans-unit>
+            <trans-unit id="DSEdkBV">
+                <source>flash.contributor_duplicated</source>
+                <target>Autorist/illustraatorist on tehtud koopia.</target>
+            </trans-unit>
+            <trans-unit id="5bnN6NN">
+                <source>flash.contributor_holds_content</source>
+                <target>Ei ole võimalik: mõni raamat või sari nimetab teda veel autorina.</target>
+            </trans-unit>
+            <trans-unit id="LZHMnfn">
+                <source>flash.contributor_holds_shown_content</source>
+                <target>Teda ei saa peita: mõni nähtav raamat või sari nimetab teda veel autorina.</target>
+            </trans-unit>
+            <trans-unit id="zlKuted">
+                <source>flash.contributor_restored</source>
+                <target>Autor/illustraator on taastatud.</target>
+            </trans-unit>
+            <trans-unit id="GaG0Yzc">
+                <source>flash.import_waiting_serie</source>
+                <target>Sari on loodud peidetuna, kuni see ise imporditakse, koos sellega, mis seda ootab: %list%</target>
+            </trans-unit>
+            <trans-unit id="eNUVmpk">
+                <source>flash.media_move_failed</source>
+                <target>Faili ei õnnestunud teisaldada</target>
+            </trans-unit>
+            <trans-unit id="eqbgrdb">
+                <source>flash.media_moved</source>
+                <target>Fail on teisaldatud</target>
+            </trans-unit>
+            <trans-unit id="NRvx77P">
+                <source>flash.serie_deleted_permanently</source>
+                <target>Sari on jäädavalt kustutatud</target>
+            </trans-unit>
+            <trans-unit id="QU4rm78">
+                <source>flash.serie_duplicated</source>
+                <target>Sarjast on tehtud koopia, muudate nüüd seda</target>
+            </trans-unit>
+            <trans-unit id="6yEyPcO">
+                <source>flash.serie_holds_content</source>
+                <target>Selles sarjas on veel raamatuid või koomiksilehti: viige need enne mujale või kustutage</target>
+            </trans-unit>
+            <trans-unit id="2LQn9_H">
+                <source>flash.serie_holds_shown_content</source>
+                <target>Selles sarjas on veel nähtavaid raamatuid või koomiksilehti: peitke need enne, muidu viitaks nende leht sarjale, mida ei leita</target>
+            </trans-unit>
+            <trans-unit id="cBZeBZe">
+                <source>flash.serie_restored</source>
+                <target>Sari on taastatud</target>
+            </trans-unit>
+            <trans-unit id="9FAEA3k">
+                <source>flash.strip_deleted_permanently</source>
+                <target>Koomiksileht on jäädavalt kustutatud</target>
+            </trans-unit>
+            <trans-unit id="5_bZbvB">
+                <source>flash.strip_duplicated</source>
+                <target>Koomiksilehest on tehtud koopia, muudate nüüd seda</target>
+            </trans-unit>
+            <trans-unit id="0cOiVcE">
+                <source>flash.strip_restored</source>
+                <target>Koomiksileht on taastatud</target>
+            </trans-unit>
+            <trans-unit id="bVh5q5f">
+                <source>flash.version_already_published</source>
+                <target>Selle raamatu on juba asendanud uuem versioon: järgmine uus versioon tehakse juba sellest</target>
+            </trans-unit>
+            <trans-unit id="HZ5ISPs">
+                <source>flash.version_published</source>
+                <target>Eelmine versioon on nüüd „%title%“ – täitke siin uue versiooni formaadid</target>
+            </trans-unit>
+            <trans-unit id="dnzVgba">
+                <source>label.age</source>
+                <target>Vanus</target>
+            </trans-unit>
+            <trans-unit id="mI27.Xt">
+                <source>label.age-help</source>
+                <target>Lugejad, kellele raamat on mõeldud, kirja pandud nii, nagu otsingumootorid seda loevad: „3-6“, „7-10“. Ainult numbrid, ilma sõnata „aastat“: ühik on andmetes juba olemas.</target>
+            </trans-unit>
+            <trans-unit id="PmT6SQr">
+                <source>label.anchor</source>
+                <target>Ankur</target>
+            </trans-unit>
+            <trans-unit id="ufovuez">
+                <source>label.anchor_help</source>
+                <target>Lühike tunnus, millega menüü selle jaotisega siduda (nt "series"). Tühi = tuletatakse pealkirjast.</target>
+            </trans-unit>
+            <trans-unit id="cUeKXyD">
+                <source>label.audios-help</source>
+                <target>Raamatu salvestis kõigis vormingutes, mille lugeja saab kaasa võtta. See kuulub raamatule: allpool olev audioformaat ütleb ainult ISBN-i, mille all see ilmub.</target>
+            </trans-unit>
+            <trans-unit id="J2_zmdF">
+                <source>label.author</source>
+                <target>Autor</target>
+            </trans-unit>
+            <trans-unit id="XlAvQVJ">
+                <source>label.author-help</source>
+                <target>Tühjaks jätmisel on raamatu autor sama mis sarjal.</target>
+            </trans-unit>
+            <trans-unit id="qoFIukP">
+                <source>label.author_website</source>
+                <target>Autori veebisait</target>
+            </trans-unit>
+            <trans-unit id="BOFffHi">
+                <source>label.back_cover</source>
+                <target>Tagakaas</target>
+            </trans-unit>
+            <trans-unit id="8GWFHc0">
+                <source>label.back_cover-help</source>
+                <target>Tagakaas. Kui see on siia lisatud, pöördub kaas klõpsamisel ja näitab seda</target>
+            </trans-unit>
+            <trans-unit id="LsBidrc">
+                <source>label.background</source>
+                <target>Hero taust</target>
+            </trans-unit>
+            <trans-unit id="N42gEu7">
+                <source>label.background-help</source>
+                <target>Raamatu lehe päise taustapilt. Ilma selleta jääb päis saidi taustale</target>
+            </trans-unit>
+            <trans-unit id="_qvWPOd">
+                <source>label.block_books</source>
+                <target>Avaldatud raamatud</target>
+            </trans-unit>
+            <trans-unit id="UcMKySL">
+                <source>label.block_books_description</source>
+                <target>Tõstab esile valiku raamatuid</target>
+            </trans-unit>
+            <trans-unit id="9OUEqIr">
+                <source>label.block_books_variant</source>
+                <target>Kujundus telefonis</target>
+            </trans-unit>
+            <trans-unit id="jq7_iQ.">
+                <source>label.block_books_variant_grid</source>
+                <target>Ruudustik</target>
+            </trans-unit>
+            <trans-unit id=".WKGHr8">
+                <source>label.block_books_variant_help</source>
+                <target>Telefonist suuremal ekraanil on mõlemad kujundused samasugune ruudustik.</target>
+            </trans-unit>
+            <trans-unit id="mYRriul">
+                <source>label.block_books_variant_rail</source>
+                <target>Keritav rida</target>
+            </trans-unit>
+            <trans-unit id="8T9Q76Z">
+                <source>label.block_categories</source>
+                <target>Kategooriad</target>
+            </trans-unit>
+            <trans-unit id="g7.CWul">
+                <source>label.block_categories_description</source>
+                <target>Tõstab esile valiku kataloogi kategooriaid</target>
+            </trans-unit>
+            <trans-unit id="8EhvItE">
+                <source>label.block_category_slug</source>
+                <target>Kategooria slug</target>
+            </trans-unit>
+            <trans-unit id="L6HeG8y">
+                <source>label.block_category_slug_help</source>
+                <target>Jätke tühjaks, et kuvada kogu kataloog</target>
+            </trans-unit>
+            <trans-unit id="diEBoLH">
+                <source>label.block_content</source>
+                <target>Kirjeldus</target>
+            </trans-unit>
+            <trans-unit id="cC4x2kn">
+                <source>label.block_contributors</source>
+                <target>Autorid/illustraatorid</target>
+            </trans-unit>
+            <trans-unit id="4j9p1.J">
+                <source>label.block_contributors_description</source>
+                <target>Kataloogi autorite ja illustraatorite ruudustik, igaüks viib oma lehele.</target>
+            </trans-unit>
+            <trans-unit id="8iWTa1A">
+                <source>label.block_display_more_books</source>
+                <target>Kuva link „Kõik raamatud“</target>
+            </trans-unit>
+            <trans-unit id="Kse8UC4">
+                <source>label.block_display_more_categories</source>
+                <target>Kuva link „Kõik kategooriad“</target>
+            </trans-unit>
+            <trans-unit id="9S1iovi">
+                <source>label.block_display_more_contributors</source>
+                <target>Kuva link „Kõik meie autorid“</target>
+            </trans-unit>
+            <trans-unit id="GqUll0x">
+                <source>label.block_display_more_series</source>
+                <target>Kuva link „Kõik sarjad“</target>
+            </trans-unit>
+            <trans-unit id="EOPRqPX">
+                <source>label.block_eyebrow</source>
+                <target>Ülapealkiri</target>
+            </trans-unit>
+            <trans-unit id="XvzdMRN">
+                <source>label.block_link_label</source>
+                <target>Jaotise lingi tekst</target>
+            </trans-unit>
+            <trans-unit id="lUsV6nU">
+                <source>label.block_link_url</source>
+                <target>Jaotise lingi aadress</target>
+            </trans-unit>
+            <trans-unit id="TbQrtiQ">
+                <source>label.block_link_url_help</source>
+                <target>Link asub pealkirjarea lõpus. Vaja on mõlemat välja: ainult ühega ei kuvata midagi.</target>
+            </trans-unit>
+            <trans-unit id="yNut8oi">
+                <source>label.block_max_books</source>
+                <target>Raamatute arv (tühi = kõik)</target>
+            </trans-unit>
+            <trans-unit id="AvLaFXa">
+                <source>label.block_max_categories</source>
+                <target>Kategooriate arv (tühi = kõik)</target>
+            </trans-unit>
+            <trans-unit id="0Nk6p4_">
+                <source>label.block_max_contributors</source>
+                <target>Autorite/illustraatorite arv (tühi = kõik)</target>
+            </trans-unit>
+            <trans-unit id="TL.Ew3D">
+                <source>label.block_max_series</source>
+                <target>Sarjade arv (tühi = kõik)</target>
+            </trans-unit>
+            <trans-unit id="ZN0TBrD">
+                <source>label.block_max_strips</source>
+                <target>Koomiksilehtede arv (tühi = kõik)</target>
+            </trans-unit>
+            <trans-unit id="R1IgHIW">
+                <source>label.block_printables</source>
+                <target>Prinditavate dokumentidega raamatud</target>
+            </trans-unit>
+            <trans-unit id="Gd1Ntn7">
+                <source>label.block_printables_description</source>
+                <target>Loetleb avaldatud raamatud, millel on prinditavaid dokumente; igaüks viib oma jaotise juurde</target>
+            </trans-unit>
+            <trans-unit id="LUKicrM">
+                <source>label.block_random</source>
+                <target>Juhuslik valik</target>
+            </trans-unit>
+            <trans-unit id="uSfEtPG">
+                <source>label.block_random_help</source>
+                <target>Koos suurima arvuga valib juhuslikult kogu kataloogist ja uuendab valikut igal kuvamisel.</target>
+            </trans-unit>
+            <trans-unit id="w8_6t_3">
+                <source>label.block_reader</source>
+                <target>Piltidega pleier</target>
+            </trans-unit>
+            <trans-unit id="Db44GbH">
+                <source>label.block_reader_auto_advance</source>
+                <target>Hääl keerab lehti</target>
+            </trans-unit>
+            <trans-unit id="Gmwn8yZ">
+                <source>label.block_reader_auto_advance_help</source>
+                <target>Kui see on märkimata, kasutatakse ajamärke ainult käsitsi liikumiseks</target>
+            </trans-unit>
+            <trans-unit id="30VcDCA">
+                <source>label.block_reader_cue_page</source>
+                <target>Leht</target>
+            </trans-unit>
+            <trans-unit id="sdcC2.A">
+                <source>label.block_reader_cue_start</source>
+                <target>Helisalvestise sekund</target>
+            </trans-unit>
+            <trans-unit id="7UDDPMp">
+                <source>label.block_reader_cues</source>
+                <target>Ajamärgid</target>
+            </trans-unit>
+            <trans-unit id="0sdtoPO">
+                <source>label.block_reader_cues_help</source>
+                <target>Millisel helisalvestise sekundil iga leht keeratakse</target>
+            </trans-unit>
+            <trans-unit id="bvfK8ka">
+                <source>label.block_reader_description</source>
+                <target>Keerab pildiraamatu lehti helisalvestise järgi</target>
+            </trans-unit>
+            <trans-unit id="Ik.O_zA">
+                <source>label.block_reader_id</source>
+                <target>Pleieri tunnus</target>
+            </trans-unit>
+            <trans-unit id="78jgvf1">
+                <source>label.block_reader_id_help</source>
+                <target>Kasutatakse lehel ankruna, iga tunnuse kohta üks pleier</target>
+            </trans-unit>
+            <trans-unit id="us3SJ0p">
+                <source>label.block_reader_media_help</source>
+                <target>Pildiraamatu lehed õiges järjekorras, seejärel helisalvestis</target>
+            </trans-unit>
+            <trans-unit id="MwGdaKc">
+                <source>label.block_reader_title</source>
+                <target>Helisalvestise pealkiri</target>
+            </trans-unit>
+            <trans-unit id="XWzsDqO">
+                <source>label.block_serie_slug</source>
+                <target>Sarja slug</target>
+            </trans-unit>
+            <trans-unit id="LQ52FLt">
+                <source>label.block_serie_slug_help</source>
+                <target>Üks sari või mitu komaga eraldatud sarja – koomiksilehtede arv kehtib siis igaühe kohta.</target>
+            </trans-unit>
+            <trans-unit id="3B_b.1f">
+                <source>label.block_serie_slugs</source>
+                <target>Näidatavad sarjad (komaga eraldatud slug’id)</target>
+            </trans-unit>
+            <trans-unit id="IyQ939Z">
+                <source>label.block_serie_slugs_help</source>
+                <target>Tühi = kogu kataloog. Muul juhul näidatakse nimetatud sarju kirjutatud järjekorras.</target>
+            </trans-unit>
+            <trans-unit id="aVV8G4w">
+                <source>label.block_serie_strips</source>
+                <target>Ühe sarja koomiksiribad</target>
+            </trans-unit>
+            <trans-unit id="prMBnWg">
+                <source>label.block_serie_strips_description</source>
+                <target>Kuvab ühe koomiksisarja ribad (koomiksilehed)</target>
+            </trans-unit>
+            <trans-unit id="k3lHlz1">
+                <source>label.block_series</source>
+                <target>Sarjad</target>
+            </trans-unit>
+            <trans-unit id="vb..Vuq">
+                <source>label.block_series_description</source>
+                <target>Tõstab esile valiku raamatusarju</target>
+            </trans-unit>
+            <trans-unit id="GxCNpps">
+                <source>label.block_series_variant</source>
+                <target>Kujundus</target>
+            </trans-unit>
+            <trans-unit id="AAnX1ww">
+                <source>label.block_series_variant_cards</source>
+                <target>Kaardid (kaanepilt ja selle all pealkiri)</target>
+            </trans-unit>
+            <trans-unit id="8ZjOfwb">
+                <source>label.block_series_variant_help</source>
+                <target>Paanid ja pisipildid näitavad ka ilmunud raamatute arvu ja keelt.</target>
+            </trans-unit>
+            <trans-unit id="1pXr8c_">
+                <source>label.block_series_variant_thumbnails</source>
+                <target>Ruudukujulised pisipildid</target>
+            </trans-unit>
+            <trans-unit id="KfUKmgL">
+                <source>label.block_series_variant_tiles</source>
+                <target>Paanid (kaanepilt täidab kogu raami)</target>
+            </trans-unit>
+            <trans-unit id="t9d9.Qz">
+                <source>label.block_title</source>
+                <target>Pealkiri</target>
+            </trans-unit>
+            <trans-unit id="_LI5GD2">
+                <source>label.block_to_be_published</source>
+                <target>Ilmuvad raamatud</target>
+            </trans-unit>
+            <trans-unit id="fDNeD9v">
+                <source>label.block_to_be_published_description</source>
+                <target>Loetleb raamatud, mis on ilmumas</target>
+            </trans-unit>
+            <trans-unit id="OncQEBy">
+                <source>label.blocks</source>
+                <target>Plokid</target>
+            </trans-unit>
+            <trans-unit id="I7CDqV3">
+                <source>label.blocks-help</source>
+                <target>Lisage lehele sisuplokke</target>
+            </trans-unit>
+            <trans-unit id="5VjVcR3">
+                <source>label.book</source>
+                <target>Raamat</target>
+            </trans-unit>
+            <trans-unit id="8UAq6ua">
+                <source>label.book_contributor</source>
+                <target>Isik</target>
+            </trans-unit>
+            <trans-unit id="N.7q3_l">
+                <source>label.book_contributors</source>
+                <target>Kaasautorid</target>
+            </trans-unit>
+            <trans-unit id="7OjFZVA">
+                <source>label.book_contributors-help</source>
+                <target>Kes veel on raamatu valmimisele kaasa aidanud – hääl, mis luges, sulg, mis viis selle teise keelde. Üks rida iga isiku ja rolli kohta. Autorit ja illustraatorit siia ei kirjutata: kummalgi on ülalpool oma väli ja kui raamatul neid ei ole, võetakse need sarjalt</target>
+            </trans-unit>
+            <trans-unit id="Cva7dGG">
+                <source>label.book_cover-help</source>
+                <target>Raamatu esikaas, mida kuvatakse lehe alguses</target>
+            </trans-unit>
+            <trans-unit id="ZJlIbsN">
+                <source>label.book_released_discover</source>
+                <target>Tutvu raamatuga</target>
+            </trans-unit>
+            <trans-unit id="O4guNPz">
+                <source>label.book_released_intro</source>
+                <target>Soovisite teadet, kui %book% ilmub: raamat on nüüd saadaval.</target>
+            </trans-unit>
+            <trans-unit id="GmpNcwY">
+                <source>label.book_released_last</source>
+                <target>See on ainus kiri, mille selle raamatu kohta saate, ja teie aadress on loendist juba kustutatud.</target>
+            </trans-unit>
+            <trans-unit id="QfsBeGk">
+                <source>label.book_released_subject</source>
+                <target>Raamat, mida ootasite, on ilmunud</target>
+            </trans-unit>
+            <trans-unit id="o_KHEEL">
+                <source>label.book_sample_book_hours_summary</source>
+                <target>Camille Ferrandi järgmine romaan, praegu valmimisel.</target>
+            </trans-unit>
+            <trans-unit id="eARFLwk">
+                <source>label.book_sample_book_hours_title</source>
+                <target>Helged tunnid</target>
+            </trans-unit>
+            <trans-unit id="lVqHnfz">
+                <source>label.book_sample_book_quay_summary</source>
+                <target>Üks suvi, maja vee ääres ja kolm last, kes otsustavad täiskasvanutele midagi mitte öelda.</target>
+            </trans-unit>
+            <trans-unit id="OZJrY2w">
+                <source>label.book_sample_book_quay_title</source>
+                <target>Maja kai ääres</target>
+            </trans-unit>
+            <trans-unit id="AkT5ebM">
+                <source>label.book_sample_book_thread_one_summary</source>
+                <target>Vanakraamikaupmees pärib puusepatöökoja ja poole loost, mida talle pole kunagi räägitud.</target>
+            </trans-unit>
+            <trans-unit id="OaSfxTQ">
+                <source>label.book_sample_book_thread_one_title</source>
+                <target>Punane lõng, 1. köide</target>
+            </trans-unit>
+            <trans-unit id="UXsWG9O">
+                <source>label.book_sample_book_thread_two_summary</source>
+                <target>Töökoda töötab jälle, kuid tellimused tulevad inimestelt, kes teavad liigagi hästi, mida nad otsivad.</target>
+            </trans-unit>
+            <trans-unit id="FBNwI7B">
+                <source>label.book_sample_book_thread_two_title</source>
+                <target>Punane lõng, 2. köide</target>
+            </trans-unit>
+            <trans-unit id="npvrC4Q">
+                <source>label.book_sample_category_notebooks_summary</source>
+                <target>See, mis sünnib töö kõrvalt: märkmed, visandid, esseed.</target>
+            </trans-unit>
+            <trans-unit id="mnq9cHw">
+                <source>label.book_sample_category_notebooks_title</source>
+                <target>Märkmikud</target>
+            </trans-unit>
+            <trans-unit id="SaArtop">
+                <source>label.book_sample_category_novels_summary</source>
+                <target>Pikad lood neile, kes ei armasta kiirustada.</target>
+            </trans-unit>
+            <trans-unit id="HLHXP1Y">
+                <source>label.book_sample_category_novels_title</source>
+                <target>Romaanid</target>
+            </trans-unit>
+            <trans-unit id="aeOZ3vV">
+                <source>label.book_sample_category_youth_summary</source>
+                <target>Lood, mida lugeda üksi või kahekesi, juba esimestest lehekülgedest peale.</target>
+            </trans-unit>
+            <trans-unit id="n.WVegE">
+                <source>label.book_sample_category_youth_title</source>
+                <target>Lasteraamatud</target>
+            </trans-unit>
+            <trans-unit id="L4zYmvJ">
+                <source>label.book_sample_language</source>
+                <target>et</target>
+            </trans-unit>
+            <trans-unit id="9TgzrBS">
+                <source>label.book_sample_serie_strips_summary</source>
+                <target>Lühikesed koomiksilehed, iga lehe lõpus puänt.</target>
+            </trans-unit>
+            <trans-unit id="8TBl25o">
+                <source>label.book_sample_serie_strips_title</source>
+                <target>Väikesed kaadrid</target>
+            </trans-unit>
+            <trans-unit id="H0it.SZ">
+                <source>label.book_sample_serie_thread_summary</source>
+                <target>Kaks köidet ühest töökojast, kus parandatakse seda, mille teised ära viskavad.</target>
+            </trans-unit>
+            <trans-unit id="K2gvseK">
+                <source>label.book_sample_serie_thread_title</source>
+                <target>Punane lõng</target>
+            </trans-unit>
+            <trans-unit id="daUoDco">
+                <source>label.book_sample_serie_workshop_summary</source>
+                <target>Lühikesed lood sellest, mida kuuleb siis, kui käed on tööd täis.</target>
+            </trans-unit>
+            <trans-unit id="jGzZzdP">
+                <source>label.book_sample_serie_workshop_title</source>
+                <target>Töökoja märkmikud</target>
+            </trans-unit>
+            <trans-unit id="8mwJdHJ">
+                <source>label.book_sample_strip_title</source>
+                <target>Koomiksileht %number%</target>
+            </trans-unit>
+            <trans-unit id="l.w15Mh">
+                <source>label.book_search</source>
+                <target>Otsi raamatut</target>
+            </trans-unit>
+            <trans-unit id="du_dLxG">
+                <source>label.book_social</source>
+                <target>Sotsiaalvõrgustikud</target>
+            </trans-unit>
+            <trans-unit id="u9gMY6p">
+                <source>label.book_social_date_format</source>
+                <target>d.m</target>
+            </trans-unit>
+            <trans-unit id="8.5cP6T">
+                <source>label.book_social_published</source>
+                <target>Avaldatud %date%</target>
+            </trans-unit>
+            <trans-unit id="g_ZrDBE">
+                <source>label.book_social_reserved</source>
+                <target>Reserveeritud %date%</target>
+            </trans-unit>
+            <trans-unit id="QMoEfWk">
+                <source>label.books</source>
+                <target>Raamatud</target>
+            </trans-unit>
+            <trans-unit id="sKLYBAY">
+                <source>label.books_index</source>
+                <target>Raamatute leht</target>
+            </trans-unit>
+            <trans-unit id="pSpJ2NZ">
+                <source>label.books_index_blocks-help</source>
+                <target>Mida raamatute leht oma loendi kohal ütleb</target>
+            </trans-unit>
+            <trans-unit id="sZVAwlI">
+                <source>label.books_more</source>
+                <target>Tutvu kõigi meie raamatutega</target>
+            </trans-unit>
+            <trans-unit id="eCcX0_G">
+                <source>label.breadcrumb</source>
+                <target>Lingirada</target>
+            </trans-unit>
+            <trans-unit id="MJfK172">
+                <source>label.buy</source>
+                <target>Osta</target>
+            </trans-unit>
+            <trans-unit id="cr038xh">
+                <source>label.buy-intro</source>
+                <target>See raamat on müügil allolevatel aadressidel.</target>
+            </trans-unit>
+            <trans-unit id="lJESZdW">
+                <source>label.buy_links-help</source>
+                <target>Raamatupoed, kust raamatut osta saab, ja saidi enda pood, mis on lehel esile tõstetud.</target>
+            </trans-unit>
+            <trans-unit id="hGAxJ_T">
+                <source>label.catalog</source>
+                <target>Kataloog</target>
+            </trans-unit>
+            <trans-unit id="7qqvm2o">
+                <source>label.categories</source>
+                <target>Kategooriad</target>
+            </trans-unit>
+            <trans-unit id="ptxe5V2">
+                <source>label.categories-help</source>
+                <target>Millest raamat räägib. Raamatul võib olla mitu kategooriat või mitte ühtegi.</target>
+            </trans-unit>
+            <trans-unit id="s.qKVcQ">
+                <source>label.categories_all</source>
+                <target>Kõik meie kategooriad</target>
+            </trans-unit>
+            <trans-unit id="My2i5PY">
+                <source>label.categories_more</source>
+                <target>Tutvu kõigi meie kategooriatega</target>
+            </trans-unit>
+            <trans-unit id="xS4pB3k">
+                <source>label.category</source>
+                <target>Kategooria</target>
+            </trans-unit>
+            <trans-unit id="xhVIWY9">
+                <source>label.category_books</source>
+                <target>Raamatud</target>
+            </trans-unit>
+            <trans-unit id="eRCGjDU">
+                <source>label.category_code</source>
+                <target>Liigituskoodid</target>
+            </trans-unit>
+            <trans-unit id="GmMf4lO">
+                <source>label.category_code-help</source>
+                <target>Kategooria koodid raamatuvaldkonna liigitustes, mille ONIX-i voog edastab veebiraamatupoodidele. Jätke tühjaks, kui te neid ei vaja.</target>
+            </trans-unit>
+            <trans-unit id="6ewv1y0">
+                <source>label.category_summary-help</source>
+                <target>Kategooriat tutvustav lause selle lehe alguses ja otsingutulemustes.</target>
+            </trans-unit>
+            <trans-unit id="DvKtdHA">
+                <source>label.channel_apple</source>
+                <target>Apple Books</target>
+            </trans-unit>
+            <trans-unit id="1pJuIYl">
+                <source>label.channel_google</source>
+                <target>Google Play Books</target>
+            </trans-unit>
+            <trans-unit id="Pjyoz6K">
+                <source>label.channel_onix</source>
+                <target>Avalik ONIX-i voog (raamatupoed)</target>
+            </trans-unit>
+            <trans-unit id="eUavIn2">
+                <source>label.channel_shop</source>
+                <target>Saidi pood</target>
+            </trans-unit>
+            <trans-unit id="OcWTEKZ">
+                <source>label.character</source>
+                <target>Tegelane</target>
+            </trans-unit>
+            <trans-unit id="T.DlcMr">
+                <source>label.character_group</source>
+                <target>Rühm</target>
+            </trans-unit>
+            <trans-unit id="hufLBdF">
+                <source>label.character_slug-help</source>
+                <target>See on koomiksilehtedel ja aadressides: ümbernimetamine muudab kõiki linke, milles see tegelane on.</target>
+            </trans-unit>
+            <trans-unit id="J2ePCOx">
+                <source>label.characters</source>
+                <target>Tegelased</target>
+            </trans-unit>
+            <trans-unit id="qkNRraw">
+                <source>label.characters-help</source>
+                <target>Iga tegelase kohta üks pilt, mille nimeks on kujutatud tegelane: otsingumärgisel on siis pelga nime asemel see nägu.</target>
+            </trans-unit>
+            <trans-unit id="Hoz1eZl">
+                <source>label.characters_section</source>
+                <target>Kes nad on?</target>
+            </trans-unit>
+            <trans-unit id="HRhFPBo">
+                <source>label.coloring</source>
+                <target>Joonistus (PNG)</target>
+            </trans-unit>
+            <trans-unit id="LbArub9">
+                <source>label.coloring_crayons</source>
+                <target>Pliiatsid</target>
+            </trans-unit>
+            <trans-unit id="oIfQzXw">
+                <source>label.coloring_no_kind</source>
+                <target>Tasemeta</target>
+            </trans-unit>
+            <trans-unit id="G15OnOu">
+                <source>label.coloring_out_now</source>
+                <target>Nähtav</target>
+            </trans-unit>
+            <trans-unit id="IafW00u">
+                <source>label.coloring_out_on</source>
+                <target>Ilmub: %date%</target>
+            </trans-unit>
+            <trans-unit id="bTwRHdo">
+                <source>label.coloring_published_on-help</source>
+                <target>Tühi: nähtav kohe pärast salvestamist. Kuupäev: joonistus ilmub sel päeval ise.</target>
+            </trans-unit>
+            <trans-unit id="ZbWw4qC">
+                <source>label.coloring_source</source>
+                <target>Värviline illustratsioon</target>
+            </trans-unit>
+            <trans-unit id="ZS5yTJO">
+                <source>label.coloring_source-help</source>
+                <target>Illustratsioon, millest joonistus on tehtud: selle värvid annavad pliiatsid, seejärel seda alles ei hoita. Uuesti saatmisel arvutatakse pliiatsid uuesti.</target>
+            </trans-unit>
+            <trans-unit id="lB9667S">
+                <source>label.colorings</source>
+                <target>Ekraanil värvimiseks</target>
+            </trans-unit>
+            <trans-unit id="sD3Jww1">
+                <source>label.colorings-help</source>
+                <target>PNG-vormingus joonistused, mustad jooned valgel taustal, mida laps värvib rakenduses ühe puudutusega.</target>
+            </trans-unit>
+            <trans-unit id="Z5EF8Ps">
+                <source>label.colorings_preview</source>
+                <target>Värvimispildid: %title%</target>
+            </trans-unit>
+            <trans-unit id="SPyzAHG">
+                <source>label.colorings_preview-help</source>
+                <target>Nii nagu rakendus neid näitab, ka need, mis alles ootavad oma päeva.</target>
+            </trans-unit>
+            <trans-unit id="2uyvh3r">
+                <source>label.colorings_preview_none</source>
+                <target>Sellel raamatul pole ühtegi ekraanil värvitavat joonistust.</target>
+            </trans-unit>
+            <trans-unit id="fBgQMYT">
+                <source>label.contributor</source>
+                <target>Autor/illustraator</target>
+            </trans-unit>
+            <trans-unit id="sQ8j0Zw">
+                <source>label.contributor_books</source>
+                <target>Tema raamatud</target>
+            </trans-unit>
+            <trans-unit id="iEFxilh">
+                <source>label.contributor_buy</source>
+                <target>Osta</target>
+            </trans-unit>
+            <trans-unit id="nSTkSch">
+                <source>label.contributor_link_url-help</source>
+                <target>Selle isiku lehe aadress platvormil, kleebitud täpselt nii, nagu see antakse – tema autorileht, mitte mõne raamatu leht.</target>
+            </trans-unit>
+            <trans-unit id="CkEdMQp">
+                <source>label.contributor_links-help</source>
+                <target>Platvormid, kust tema raamatuid leiab, ja saidi enda pood, mis on lehel esile tõstetud.</target>
+            </trans-unit>
+            <trans-unit id="NpZVHh8">
+                <source>label.contributor_series</source>
+                <target>Tema sarjad</target>
+            </trans-unit>
+            <trans-unit id="fHT3Bmp">
+                <source>label.contributor_summary-help</source>
+                <target>Kes see isik on, mõne lausega: see tekst avab tema lehe ja on kirjelduseks sotsiaalmeedias.</target>
+            </trans-unit>
+            <trans-unit id="C5TwOKs">
+                <source>label.contributors</source>
+                <target>Autorid/illustraatorid</target>
+            </trans-unit>
+            <trans-unit id="qv.kxFP">
+                <source>label.contributors_all</source>
+                <target>Kõik meie autorid ja illustraatorid</target>
+            </trans-unit>
+            <trans-unit id="s7LRnf0">
+                <source>label.contributors_more</source>
+                <target>Tutvu kõigi meie autoritega</target>
+            </trans-unit>
+            <trans-unit id="eyjXZ2b">
+                <source>label.copy_suffix</source>
+                <target>koopia</target>
+            </trans-unit>
+            <trans-unit id="iFh7z4x">
+                <source>label.cover</source>
+                <target>Kaanepilt</target>
+            </trans-unit>
+            <trans-unit id="J918vOD">
+                <source>label.cover-help</source>
+                <target>Sarja kaanepilt</target>
+            </trans-unit>
+            <trans-unit id="emPIlPf">
+                <source>label.creation</source>
+                <target>Loodud</target>
+            </trans-unit>
+            <trans-unit id="65YupRM">
+                <source>label.crowdfunding</source>
+                <target>Ühisrahastus</target>
+            </trans-unit>
+            <trans-unit id="fC9uyAS">
+                <source>label.crowdfunding_end_date</source>
+                <target>Ühisrahastuse lõppkuupäev</target>
+            </trans-unit>
+            <trans-unit id="x5e1r02">
+                <source>label.crowdfunding_ended</source>
+                <target>Kampaania on lõppenud</target>
+            </trans-unit>
+            <trans-unit id="vFl.DpO">
+                <source>label.crowdfunding_support</source>
+                <target>Toeta raamatut</target>
+            </trans-unit>
+            <trans-unit id="QDj0v.K">
+                <source>label.cues-help</source>
+                <target>WebVTT-fail (.vtt): millal iga leht salvestises algab; iga ajamärgi tunnus on lehe number. Selle abil keerab kuulamisleht lehti hääle rütmis.</target>
+            </trans-unit>
+            <trans-unit id="aIZFxNx">
+                <source>label.data</source>
+                <target>Saidi enda andmed</target>
+            </trans-unit>
+            <trans-unit id="TdQ3Sze">
+                <source>label.edition</source>
+                <target>Vorming</target>
+            </trans-unit>
+            <trans-unit id="gFCcRcr">
+                <source>label.edition_apple_delivered_at</source>
+                <target>Apple Booksi saadetud</target>
+            </trans-unit>
+            <trans-unit id="fkuJAKg">
+                <source>label.edition_apple_vendor_id</source>
+                <target>Apple Booksi tunnus</target>
+            </trans-unit>
+            <trans-unit id="Q0IAhm2">
+                <source>label.edition_apple_vendor_id-help</source>
+                <target>Täidetakse Apple Booksi saatmisel; sisestage ise ainult siis, kui raamat loodi Apple’i saidil ja selle Apple Booksi link puudub</target>
+            </trans-unit>
+            <trans-unit id="fC_vJAg">
+                <source>label.edition_audio</source>
+                <target>Heli</target>
+            </trans-unit>
+            <trans-unit id="m_M6n_4">
+                <source>label.edition_channels</source>
+                <target>Levitamine</target>
+            </trans-unit>
+            <trans-unit id="vIcKNIZ">
+                <source>label.edition_channels-help</source>
+                <target>Kuhu see väljaanne saadetakse. Failid hoitakse avalikkusele kättesaamatus kohas ja kopeeritakse igasse märgitud kanalisse.</target>
+            </trans-unit>
+            <trans-unit id="bCtPwn9">
+                <source>label.edition_currency</source>
+                <target>Valuuta</target>
+            </trans-unit>
+            <trans-unit id="RSLhjze">
+                <source>label.edition_digital</source>
+                <target>Digitaalne</target>
+            </trans-unit>
+            <trans-unit id="Kfl8WNl">
+                <source>label.edition_file_audio</source>
+                <target>Helifail (MP3)</target>
+            </trans-unit>
+            <trans-unit id="Pi3nbdx">
+                <source>label.edition_file_booklet</source>
+                <target>PDF-vihik</target>
+            </trans-unit>
+            <trans-unit id="jECCFRS">
+                <source>label.edition_file_cover_back</source>
+                <target>Tagakaas (JPEG)</target>
+            </trans-unit>
+            <trans-unit id="Ge_gKv4">
+                <source>label.edition_file_cover_front</source>
+                <target>Esikaas (JPEG)</target>
+            </trans-unit>
+            <trans-unit id="1zVyB1K">
+                <source>label.edition_file_cover_front-help</source>
+                <target>Nii nagu see on kujundatud, lühem külg vähemalt 1024 pikslit, Apple Booksi saadetava EPUB-i puhul 1400: raamatupoed ja pood saavad selle ja muudavad suurust ise</target>
+            </trans-unit>
+            <trans-unit id="5sApxF0">
+                <source>label.edition_file_earlier_version</source>
+                <target>%title% (algne versioon)</target>
+            </trans-unit>
+            <trans-unit id="xpZYJz1">
+                <source>label.edition_file_epub</source>
+                <target>EPUB-fail</target>
+            </trans-unit>
+            <trans-unit id="_nDuLPZ">
+                <source>label.edition_file_epub_read_aloud</source>
+                <target>Ettelugemisega EPUB-fail</target>
+            </trans-unit>
+            <trans-unit id="d6syFiI">
+                <source>label.edition_file_epub_sample</source>
+                <target>EPUB-i katkend</target>
+            </trans-unit>
+            <trans-unit id="rYPH10H">
+                <source>label.edition_file_epub_sample-help</source>
+                <target>Ettelugemisega EPUB-i esimesed lehed koos heliga: ilma katkendita Apple Books sellist raamatut vastu ei võta. Seda ei müüda kunagi</target>
+            </trans-unit>
+            <trans-unit id="61LczxL">
+                <source>label.edition_file_pdf</source>
+                <target>PDF-fail</target>
+            </trans-unit>
+            <trans-unit id="m8NP.UV">
+                <source>label.edition_file_price</source>
+                <target>Hind poes</target>
+            </trans-unit>
+            <trans-unit id="9gyzQZp">
+                <source>label.edition_file_price-help</source>
+                <target>Selle faili hind saidi poes koos käibemaksuga, tasuta faili puhul 0; see hakkab kehtima, kui fail on üles laaditud. ONIX-i voog teatab väljaande hinna.</target>
+            </trans-unit>
+            <trans-unit id="jcIPZDZ">
+                <source>label.edition_file_read_aloud</source>
+                <target>Ettelugemisega</target>
+            </trans-unit>
+            <trans-unit id="PYHsetH">
+                <source>label.edition_file_read_aloud-help</source>
+                <target>EPUB loeb oma lehti ette samal ajal, kui tekst on näha. Ostjale öeldakse see poes.</target>
+            </trans-unit>
+            <trans-unit id="8EpoZoD">
+                <source>label.edition_file_read_aloud_description</source>
+                <target>Ettelugemisega EPUB: tekst on ekraanil ja hääl loeb seda leht lehe järel. Ettelugemise saab e-lugeri seadetes välja lülitada.</target>
+            </trans-unit>
+            <trans-unit id="JsXZydc">
+                <source>label.edition_format-help</source>
+                <target>Millisel kujul see formaat on: 15 x 21 cm, PDF, MP3…</target>
+            </trans-unit>
+            <trans-unit id="l9nCA.O">
+                <source>label.edition_kind</source>
+                <target>Vorming</target>
+            </trans-unit>
+            <trans-unit id="N1XBJc6">
+                <source>label.edition_links-help</source>
+                <target>Platvormid, mis seda formaati müüvad või levitavad – üks rida platvormi kohta. Paberraamatu puhul on see selle poe aadress, kust raamatut tellida saab</target>
+            </trans-unit>
+            <trans-unit id="ouaKwGN">
+                <source>label.edition_medias-help</source>
+                <target>Ainult selle formaadi failid – selle lehed, salvestis ja kaanepilt</target>
+            </trans-unit>
+            <trans-unit id="OWlt0ni">
+                <source>label.edition_out_of_print</source>
+                <target>Läbi müüdud</target>
+            </trans-unit>
+            <trans-unit id="CgtmpOn">
+                <source>label.edition_out_of_print-help</source>
+                <target>Väljaannet enam ei müüda: pood võtab selle müügilt, ONIX-i voog teatab, et see on läbi müüdud, raamatupoed jätavad selle kirje alles, kuid osta seda ei paku, ja Apple Books lõpetab selle müügi.</target>
+            </trans-unit>
+            <trans-unit id="7FRsJeY">
+                <source>label.edition_pages-help</source>
+                <target>Selle versiooni lehekülgede arv</target>
+            </trans-unit>
+            <trans-unit id="cC9wtp5">
+                <source>label.edition_paper</source>
+                <target>Paberraamat</target>
+            </trans-unit>
+            <trans-unit id="F3toTwm">
+                <source>label.edition_price</source>
+                <target>Hind</target>
+            </trans-unit>
+            <trans-unit id="cnPlkIL">
+                <source>label.edition_price-help</source>
+                <target>Jaehind koos käibemaksuga, mille ONIX-i voog teatab veebiraamatupoodidele. Tasuta raamatu puhul 0. Tühjaks jätmisel teatatakse väljaandest ilma hinnata.</target>
+            </trans-unit>
+            <trans-unit id="NbK0Mua">
+                <source>label.editions</source>
+                <target>Formaadid</target>
+            </trans-unit>
+            <trans-unit id="dA4zsHN">
+                <source>label.editions-help</source>
+                <target>Kõik formaadid, milles raamat ilmub – audio, digitaalne, paber – avanevad siinsamas koos oma ISBN-i, kuupäeva, failide ja platvormidega. Ümber kirjutatud, üle vaadatud või uute illustratsioonidega tekst ei ole formaat: see on omaette raamat, mis on selle raamatuga seotud välja „Asendaja“ kaudu. Formaadi kustutamisel kustutatakse ka selle failid</target>
+            </trans-unit>
+            <trans-unit id="J2sBc_e">
+                <source>label.export</source>
+                <target>Ekspordi</target>
+            </trans-unit>
+            <trans-unit id="qn48T.y">
+                <source>label.export_csv</source>
+                <target>CSV</target>
+            </trans-unit>
+            <trans-unit id="eofHajn">
+                <source>label.export_json</source>
+                <target>JSON</target>
+            </trans-unit>
+            <trans-unit id="D3JAAvE">
+                <source>label.export_selection</source>
+                <target>Ekspordi valitud</target>
+            </trans-unit>
+            <trans-unit id="u_a7b8K">
+                <source>label.export_sql</source>
+                <target>SQL</target>
+            </trans-unit>
+            <trans-unit id="FY6ur3b">
+                <source>label.feed_books</source>
+                <target>Uued raamatud</target>
+            </trans-unit>
+            <trans-unit id="3fSWto9">
+                <source>label.feed_strips</source>
+                <target>Viimased koomiksilehed</target>
+            </trans-unit>
+            <trans-unit id="LHpZe.c">
+                <source>label.fieldset_this_language</source>
+                <target>Selles keeles (%language%)</target>
+            </trans-unit>
+            <trans-unit id="p8XUdUk">
+                <source>label.fieldset_this_language_help</source>
+                <target>Need tekstid kuuluvad ainult sellele keelele. Ülejäänud väljad – number, slug, ISBN, kuupäevad, müügilingid – on kõikjal samad ja neid muudetakse kirjutamiskeele ekraanil.</target>
+            </trans-unit>
+            <trans-unit id="Na2sWb9">
+                <source>label.flipbook</source>
+                <target>Sirvimine</target>
+            </trans-unit>
+            <trans-unit id="tqRCFmw">
+                <source>label.flipbook-help</source>
+                <target>Video, mis keerab raamatu lehti. Mp4-fail. Pildiraamatu sirvimisvideo kuulub väljaandele, milles see avaldati, ja lisatakse sellele väljaandele.</target>
+            </trans-unit>
+            <trans-unit id="3W1V4Dv">
+                <source>label.flyer</source>
+                <target>Flaier</target>
+            </trans-unit>
+            <trans-unit id="LGIQaI0">
+                <source>label.flyer-help</source>
+                <target>Sarja flaier PDF-failina, mida saab alla laadida sarja lehe lõpust (nimi pannakse automaatselt: flyer-{slug}.pdf)</target>
+            </trans-unit>
+            <trans-unit id="T_NhlJ6">
+                <source>label.flyer_download</source>
+                <target>Laadi flaier alla</target>
+            </trans-unit>
+            <trans-unit id="9MH_2LN">
+                <source>label.flyer_intro</source>
+                <target>Kogu sari ühe pilguga – printimiseks või jagamiseks.</target>
+            </trans-unit>
+            <trans-unit id="gv8hrJY">
+                <source>label.format</source>
+                <target>Esitus</target>
+            </trans-unit>
+            <trans-unit id="bNuzkC8">
+                <source>label.gallery_showcase_book_books</source>
+                <target>Raamatud (plokk)</target>
+            </trans-unit>
+            <trans-unit id="E2G1hsf">
+                <source>label.gallery_showcase_book_books_description</source>
+                <target>Viimati avaldatud raamatute loend</target>
+            </trans-unit>
+            <trans-unit id="ZQmWP93">
+                <source>label.gallery_showcase_book_categories</source>
+                <target>Kategooriad (plokk)</target>
+            </trans-unit>
+            <trans-unit id="m1A0orl">
+                <source>label.gallery_showcase_book_categories_description</source>
+                <target>Kataloogi kategooriate loend</target>
+            </trans-unit>
+            <trans-unit id="6WoIf1t">
+                <source>label.gallery_showcase_book_serie_strips</source>
+                <target>Sarja koomiksilehed (plokk)</target>
+            </trans-unit>
+            <trans-unit id="kTjDJpb">
+                <source>label.gallery_showcase_book_serie_strips_description</source>
+                <target>Ühe sarja avaldatud koomiksilehtede loend</target>
+            </trans-unit>
+            <trans-unit id="dt0pFIs">
+                <source>label.gallery_showcase_book_series</source>
+                <target>Sarjad (plokk)</target>
+            </trans-unit>
+            <trans-unit id="dGn5mKO">
+                <source>label.gallery_showcase_book_series_description</source>
+                <target>Koomiksi- või raamatusarjade loend</target>
+            </trans-unit>
+            <trans-unit id="IwPUWI9">
+                <source>label.gallery_showcase_book_to_be_published</source>
+                <target>Ilmuvad raamatud (plokk)</target>
+            </trans-unit>
+            <trans-unit id="4VaL1RS">
+                <source>label.gallery_showcase_book_to_be_published_description</source>
+                <target>Peagi ilmuvate raamatute loend</target>
+            </trans-unit>
+            <trans-unit id="jwfpzUj">
+                <source>label.get_free</source>
+                <target>Hangi tasuta</target>
+            </trans-unit>
+            <trans-unit id="kX5XMTj">
+                <source>label.get_free-intro</source>
+                <target>Selle raamatu digiversioon on allolevatel aadressidel tasuta.</target>
+            </trans-unit>
+            <trans-unit id="A0pNxaG">
+                <source>label.guided_project_book_apple_delivery</source>
+                <target>Saada e-raamatud Apple Booksi</target>
+            </trans-unit>
+            <trans-unit id="oPngwpd">
+                <source>label.guided_project_book_category_creation</source>
+                <target>Loo kategooria</target>
+            </trans-unit>
+            <trans-unit id="aTTwAAP">
+                <source>label.guided_project_book_character_creation</source>
+                <target>Lisa sarjale tegelased</target>
+            </trans-unit>
+            <trans-unit id="8CSwMvy">
+                <source>label.guided_project_book_colorings</source>
+                <target>Paku ekraanil värvitavaid pilte</target>
+            </trans-unit>
+            <trans-unit id="xHGOxRr">
+                <source>label.guided_project_book_composition</source>
+                <target>Täienda raamatu lehte</target>
+            </trans-unit>
+            <trans-unit id="ys9Iyq_">
+                <source>label.guided_project_book_contributor_creation</source>
+                <target>Lisa autor või illustraator</target>
+            </trans-unit>
+            <trans-unit id="MTgV_FZ">
+                <source>label.guided_project_book_creation</source>
+                <target>Avalda raamat</target>
+            </trans-unit>
+            <trans-unit id="2Cx7Ddy">
+                <source>label.guided_project_book_duplication</source>
+                <target>Kopeeri raamat, selle asemel et kõik uuesti sisestada</target>
+            </trans-unit>
+            <trans-unit id="_2ZkC5e">
+                <source>label.guided_project_book_edition_sale</source>
+                <target>Müü väljaannet failidena</target>
+            </trans-unit>
+            <trans-unit id="JPFRtvT">
+                <source>label.guided_project_book_edition_withdrawal</source>
+                <target>Võta väljaanne müügilt</target>
+            </trans-unit>
+            <trans-unit id="TUyJ6vi">
+                <source>label.guided_project_book_export</source>
+                <target>Võta kataloog failina kaasa</target>
+            </trans-unit>
+            <trans-unit id="oyXCY_1">
+                <source>label.guided_project_book_hidden</source>
+                <target>Eemalda raamat saidilt</target>
+            </trans-unit>
+            <trans-unit id="pn5Sg_O">
+                <source>label.guided_project_book_index</source>
+                <target>Seadista raamatute leht</target>
+            </trans-unit>
+            <trans-unit id="lwr0zp0">
+                <source>label.guided_project_book_listen</source>
+                <target>Paku raamatut kuulamiseks</target>
+            </trans-unit>
+            <trans-unit id="TJaUAmd">
+                <source>label.guided_project_book_media_move</source>
+                <target>Teisalda fail ühest loendist teise</target>
+            </trans-unit>
+            <trans-unit id="pid02Cs">
+                <source>label.guided_project_book_onix_feed</source>
+                <target>Ava kataloog raamatupoodidele (ONIX)</target>
+            </trans-unit>
+            <trans-unit id="pT1QbYD">
+                <source>label.guided_project_book_printables</source>
+                <target>Paku prinditavaid dokumente</target>
+            </trans-unit>
+            <trans-unit id="j9o3bim">
+                <source>label.guided_project_book_reader</source>
+                <target>Pane tööle lehthaaval keeratav pleier</target>
+            </trans-unit>
+            <trans-unit id="fp0G5g8">
+                <source>label.guided_project_book_serie_creation</source>
+                <target>Loo sari</target>
+            </trans-unit>
+            <trans-unit id="i17PpOE">
+                <source>label.guided_project_book_sorting</source>
+                <target>Määra loendite järjekord</target>
+            </trans-unit>
+            <trans-unit id="9Q84XCP">
+                <source>label.guided_project_book_strip_creation</source>
+                <target>Avalda koomiksileht</target>
+            </trans-unit>
+            <trans-unit id="qwcFsNd">
+                <source>label.guided_project_book_translation</source>
+                <target>Tõlgi raamat</target>
+            </trans-unit>
+            <trans-unit id="dMs_Dy.">
+                <source>label.guided_project_book_trash</source>
+                <target>Teisalda raamat prügikasti</target>
+            </trans-unit>
+            <trans-unit id="a0rsniN">
+                <source>label.guided_project_book_version_publication</source>
+                <target>Avalda uus versioon</target>
+            </trans-unit>
+            <trans-unit id="B1nyFL3">
+                <source>label.guided_project_book_video</source>
+                <target>Lisa raamatule video</target>
+            </trans-unit>
+            <trans-unit id="YYyofAp">
+                <source>label.guided_step_book_apple_delivery_account</source>
+                <target>Teenusepakkuja ja konto</target>
+            </trans-unit>
+            <trans-unit id="OoYAjhu">
+                <source>label.guided_step_book_apple_delivery_done</source>
+                <target>Saatmine on seadistatud</target>
+            </trans-unit>
+            <trans-unit id="2Qk6ksm">
+                <source>label.guided_step_book_apple_delivery_edit</source>
+                <target>Muuda seadistust</target>
+            </trans-unit>
+            <trans-unit id="yrcDu3g">
+                <source>label.guided_step_book_apple_delivery_editions</source>
+                <target>Saadetavad väljaanded</target>
+            </trans-unit>
+            <trans-unit id="EYQUYwz">
+                <source>label.guided_step_book_apple_delivery_open</source>
+                <target>Apple Booksi seaded</target>
+            </trans-unit>
+            <trans-unit id="yQf.53Q">
+                <source>label.guided_step_book_apple_delivery_transporter</source>
+                <target>Transporteri asukoht</target>
+            </trans-unit>
+            <trans-unit id="CsL_Bx8">
+                <source>label.guided_step_book_category_creation_code</source>
+                <target>Liigituskoodid</target>
+            </trans-unit>
+            <trans-unit id="brfTO8G">
+                <source>label.guided_step_book_category_creation_done</source>
+                <target>Valmis</target>
+            </trans-unit>
+            <trans-unit id="JHMjd6m">
+                <source>label.guided_step_book_category_creation_new</source>
+                <target>Loo</target>
+            </trans-unit>
+            <trans-unit id="magZAfd">
+                <source>label.guided_step_book_category_creation_open</source>
+                <target>Ava kategooriad</target>
+            </trans-unit>
+            <trans-unit id="0q5di8m">
+                <source>label.guided_step_book_category_creation_save</source>
+                <target>Salvesta</target>
+            </trans-unit>
+            <trans-unit id="kNKbB.o">
+                <source>label.guided_step_book_category_creation_summary</source>
+                <target>Tutvustus</target>
+            </trans-unit>
+            <trans-unit id="XfYYiRM">
+                <source>label.guided_step_book_category_creation_title</source>
+                <target>Nimi</target>
+            </trans-unit>
+            <trans-unit id="98hgU5A">
+                <source>label.guided_step_book_character_creation_done</source>
+                <target>Sarjal on tegelased</target>
+            </trans-unit>
+            <trans-unit id="jRhfcsm">
+                <source>label.guided_step_book_character_creation_group</source>
+                <target>Määra vajaduse korral rühm</target>
+            </trans-unit>
+            <trans-unit id="T3y7829">
+                <source>label.guided_step_book_character_creation_name</source>
+                <target>Anna tegelasele nimi</target>
+            </trans-unit>
+            <trans-unit id="16jqOCM">
+                <source>label.guided_step_book_character_creation_new</source>
+                <target>Loo tegelane</target>
+            </trans-unit>
+            <trans-unit id="FaVl9Mo">
+                <source>label.guided_step_book_character_creation_open</source>
+                <target>Ava tegelased</target>
+            </trans-unit>
+            <trans-unit id="EHfTCTO">
+                <source>label.guided_step_book_character_creation_portrait</source>
+                <target>Anna tegelasele nägu</target>
+            </trans-unit>
+            <trans-unit id="Ie2Pt6y">
+                <source>label.guided_step_book_character_creation_presentation</source>
+                <target>Tutvusta tegelast</target>
+            </trans-unit>
+            <trans-unit id="D7KTHA7">
+                <source>label.guided_step_book_character_creation_save</source>
+                <target>Salvesta</target>
+            </trans-unit>
+            <trans-unit id="LmEfPv4">
+                <source>label.guided_step_book_character_creation_serie</source>
+                <target>Seo tegelane sarjaga</target>
+            </trans-unit>
+            <trans-unit id="rJJeM9m">
+                <source>label.guided_step_book_character_creation_slug</source>
+                <target>Kontrolli tegelase aadressi</target>
+            </trans-unit>
+            <trans-unit id="a3gAtCW">
+                <source>label.guided_step_book_colorings_list</source>
+                <target>Lisa oma joonistused</target>
+            </trans-unit>
+            <trans-unit id="Yx5Zlct">
+                <source>label.guided_step_book_colorings_preview</source>
+                <target>Kontrolli joonistusi enne ilmumist</target>
+            </trans-unit>
+            <trans-unit id="8EtrFFM">
+                <source>label.guided_step_book_composition_add</source>
+                <target>Lisa plokk</target>
+            </trans-unit>
+            <trans-unit id="EAWPGoE">
+                <source>label.guided_step_book_composition_done</source>
+                <target>Leht on koostatud</target>
+            </trans-unit>
+            <trans-unit id="LCHRmAw">
+                <source>label.guided_step_book_composition_edit</source>
+                <target>Muuda raamatut</target>
+            </trans-unit>
+            <trans-unit id="s0X0VjJ">
+                <source>label.guided_step_book_composition_heading</source>
+                <target>Kirjuta ülapealkiri plokki</target>
+            </trans-unit>
+            <trans-unit id="XUDzoXg">
+                <source>label.guided_step_book_composition_listing</source>
+                <target>Vali kataloogi loend</target>
+            </trans-unit>
+            <trans-unit id="hiz8WZC">
+                <source>label.guided_step_book_composition_open</source>
+                <target>Ava raamatud</target>
+            </trans-unit>
+            <trans-unit id="PDm39I8">
+                <source>label.guided_step_book_composition_save</source>
+                <target>Salvesta raamat</target>
+            </trans-unit>
+            <trans-unit id="llAwvx2">
+                <source>label.guided_step_book_composition_tab</source>
+                <target>Ava vahekaart Plokid</target>
+            </trans-unit>
+            <trans-unit id="ezePHfM">
+                <source>label.guided_step_book_contributor_creation_done</source>
+                <target>Isik on kataloogis</target>
+            </trans-unit>
+            <trans-unit id="T7ttjxD">
+                <source>label.guided_step_book_contributor_creation_links</source>
+                <target>Kus tema raamatuid müüakse</target>
+            </trans-unit>
+            <trans-unit id="W2.gBd2">
+                <source>label.guided_step_book_contributor_creation_name</source>
+                <target>Sisesta nimi</target>
+            </trans-unit>
+            <trans-unit id="dK1LnYl">
+                <source>label.guided_step_book_contributor_creation_new</source>
+                <target>Klõpsa „Lisa“</target>
+            </trans-unit>
+            <trans-unit id="Nj3zdsg">
+                <source>label.guided_step_book_contributor_creation_open</source>
+                <target>Ava „Autorid/illustraatorid“</target>
+            </trans-unit>
+            <trans-unit id="L9u2_8t">
+                <source>label.guided_step_book_contributor_creation_portrait</source>
+                <target>Lisa portree</target>
+            </trans-unit>
+            <trans-unit id="y0guhNO">
+                <source>label.guided_step_book_contributor_creation_save</source>
+                <target>Salvesta</target>
+            </trans-unit>
+            <trans-unit id="GcLYalj">
+                <source>label.guided_step_book_contributor_creation_summary</source>
+                <target>Kirjuta elulugu</target>
+            </trans-unit>
+            <trans-unit id="Fs4JtHA">
+                <source>label.guided_step_book_contributor_creation_website</source>
+                <target>Lisa veebisait</target>
+            </trans-unit>
+            <trans-unit id="kBrZaFD">
+                <source>label.guided_step_book_creation_author</source>
+                <target>Märgi autor</target>
+            </trans-unit>
+            <trans-unit id="_VVsFwO">
+                <source>label.guided_step_book_creation_categories</source>
+                <target>Kategooriad</target>
+            </trans-unit>
+            <trans-unit id="r3JBrmu">
+                <source>label.guided_step_book_creation_contributors</source>
+                <target>Märgi ära teised kaasautorid</target>
+            </trans-unit>
+            <trans-unit id="AHQWS0V">
+                <source>label.guided_step_book_creation_done</source>
+                <target>Raamat on avaldatud</target>
+            </trans-unit>
+            <trans-unit id="GgaitM0">
+                <source>label.guided_step_book_creation_edition_channels</source>
+                <target>Vali levituskanalid</target>
+            </trans-unit>
+            <trans-unit id="PwRtO8d">
+                <source>label.guided_step_book_creation_editions</source>
+                <target>Lisa väljaanded</target>
+            </trans-unit>
+            <trans-unit id="kHcVJom">
+                <source>label.guided_step_book_creation_editions_add</source>
+                <target>Lisa väljaanne</target>
+            </trans-unit>
+            <trans-unit id="bCq2l8L">
+                <source>label.guided_step_book_creation_new</source>
+                <target>Loo raamat</target>
+            </trans-unit>
+            <trans-unit id="Wmxx5wx">
+                <source>label.guided_step_book_creation_open</source>
+                <target>Ava raamatud</target>
+            </trans-unit>
+            <trans-unit id="HeNzTmi">
+                <source>label.guided_step_book_creation_page_tab</source>
+                <target>Ava vahekaart „Leht“</target>
+            </trans-unit>
+            <trans-unit id="WRbMRY9">
+                <source>label.guided_step_book_creation_published</source>
+                <target>Määra ilmumiskuupäev</target>
+            </trans-unit>
+            <trans-unit id="St9PERz">
+                <source>label.guided_step_book_creation_report</source>
+                <target>Ava või sulge probleemiteated</target>
+            </trans-unit>
+            <trans-unit id="X0hP6co">
+                <source>label.guided_step_book_creation_save</source>
+                <target>Salvesta raamat</target>
+            </trans-unit>
+            <trans-unit id="Q6u5St9">
+                <source>label.guided_step_book_creation_serie</source>
+                <target>Seo sarjaga</target>
+            </trans-unit>
+            <trans-unit id="r8dIS66">
+                <source>label.guided_step_book_creation_title</source>
+                <target>Anna pealkiri</target>
+            </trans-unit>
+            <trans-unit id="uaCOur8">
+                <source>label.guided_step_book_duplication_done</source>
+                <target>Koopia on omaette raamat</target>
+            </trans-unit>
+            <trans-unit id="iEuaVgv">
+                <source>label.guided_step_book_duplication_duplicate</source>
+                <target>Klõpsa „Tee koopia“</target>
+            </trans-unit>
+            <trans-unit id="MZ4szrN">
+                <source>label.guided_step_book_duplication_open</source>
+                <target>Ava „Raamatud“</target>
+            </trans-unit>
+            <trans-unit id="u2VTaV1">
+                <source>label.guided_step_book_duplication_save</source>
+                <target>Salvesta</target>
+            </trans-unit>
+            <trans-unit id="t8L9Ndy">
+                <source>label.guided_step_book_duplication_title</source>
+                <target>Nimeta koopia ümber</target>
+            </trans-unit>
+            <trans-unit id="8ksUY7n">
+                <source>label.guided_step_book_edition_sale_channels</source>
+                <target>Märgi levituskanalid</target>
+            </trans-unit>
+            <trans-unit id="nyyUER3">
+                <source>label.guided_step_book_edition_sale_covers</source>
+                <target>Laadi üles kaanepildid</target>
+            </trans-unit>
+            <trans-unit id="WecJhTI">
+                <source>label.guided_step_book_edition_sale_done</source>
+                <target>Väljaanne on müügil</target>
+            </trans-unit>
+            <trans-unit id="1iQb8Z2">
+                <source>label.guided_step_book_edition_sale_edit</source>
+                <target>Muuda raamatut</target>
+            </trans-unit>
+            <trans-unit id="XhoSfGm">
+                <source>label.guided_step_book_edition_sale_files</source>
+                <target>Laadi üles failid ja määra hinnad</target>
+            </trans-unit>
+            <trans-unit id="4Pewzfi">
+                <source>label.guided_step_book_edition_sale_open</source>
+                <target>Ava „Raamatud“</target>
+            </trans-unit>
+            <trans-unit id="lXoSolY">
+                <source>label.guided_step_book_edition_sale_save</source>
+                <target>Salvesta raamat</target>
+            </trans-unit>
+            <trans-unit id="DYcLftq">
+                <source>label.guided_step_book_edition_sale_tab</source>
+                <target>Ava vahekaart „Leht“</target>
+            </trans-unit>
+            <trans-unit id="tghcDPW">
+                <source>label.guided_step_book_edition_sale_unfold</source>
+                <target>Ava väljaande andmed</target>
+            </trans-unit>
+            <trans-unit id="vzfT2bF">
+                <source>label.guided_step_book_edition_withdrawal_done</source>
+                <target>Väljaanne on läbi müüdud</target>
+            </trans-unit>
+            <trans-unit id="1tWrgXi">
+                <source>label.guided_step_book_edition_withdrawal_edit</source>
+                <target>Muuda raamatut</target>
+            </trans-unit>
+            <trans-unit id="v2XZDc2">
+                <source>label.guided_step_book_edition_withdrawal_open</source>
+                <target>Ava „Raamatud“</target>
+            </trans-unit>
+            <trans-unit id="40uX7Qf">
+                <source>label.guided_step_book_edition_withdrawal_out_of_print</source>
+                <target>Märgi „Läbi müüdud“</target>
+            </trans-unit>
+            <trans-unit id="3hmcziC">
+                <source>label.guided_step_book_edition_withdrawal_save</source>
+                <target>Salvesta raamat</target>
+            </trans-unit>
+            <trans-unit id="m4XDwgO">
+                <source>label.guided_step_book_edition_withdrawal_tab</source>
+                <target>Ava vahekaart „Leht“</target>
+            </trans-unit>
+            <trans-unit id="0uXQKs.">
+                <source>label.guided_step_book_edition_withdrawal_unfold</source>
+                <target>Ava väljaande andmed</target>
+            </trans-unit>
+            <trans-unit id="._biBpn">
+                <source>label.guided_step_book_export_done</source>
+                <target>Fail on teie arvutis</target>
+            </trans-unit>
+            <trans-unit id="ULdRQkW">
+                <source>label.guided_step_book_export_format</source>
+                <target>Vali vorming</target>
+            </trans-unit>
+            <trans-unit id="dUz.hdf">
+                <source>label.guided_step_book_export_group</source>
+                <target>Ava „Ekspordi“</target>
+            </trans-unit>
+            <trans-unit id="l8fxUAK">
+                <source>label.guided_step_book_export_open</source>
+                <target>Ava „Raamatud“</target>
+            </trans-unit>
+            <trans-unit id="iNRwswL">
+                <source>label.guided_step_book_export_select</source>
+                <target>Märgi read</target>
+            </trans-unit>
+            <trans-unit id="Gzulau8">
+                <source>label.guided_step_book_export_selection</source>
+                <target>Ekspordi valitud read</target>
+            </trans-unit>
+            <trans-unit id="DPrkE93">
+                <source>label.guided_step_book_hidden_done</source>
+                <target>Raamat on saidilt eemaldatud</target>
+            </trans-unit>
+            <trans-unit id="oSG6SO3">
+                <source>label.guided_step_book_hidden_edit</source>
+                <target>Ava raamat</target>
+            </trans-unit>
+            <trans-unit id="bGUB4rq">
+                <source>label.guided_step_book_hidden_field</source>
+                <target>Leia lüliti Peidetud</target>
+            </trans-unit>
+            <trans-unit id="FcFWNoI">
+                <source>label.guided_step_book_hidden_open</source>
+                <target>Ava kataloog</target>
+            </trans-unit>
+            <trans-unit id="BWLwocj">
+                <source>label.guided_step_book_hidden_save</source>
+                <target>Salvesta raamat</target>
+            </trans-unit>
+            <trans-unit id="gVP4uae">
+                <source>label.guided_step_book_hidden_switch</source>
+                <target>Lülita rida peidetuks</target>
+            </trans-unit>
+            <trans-unit id="31MTdyQ">
+                <source>label.guided_step_book_index_blocks</source>
+                <target>Koosta loendi kohal olev osa</target>
+            </trans-unit>
+            <trans-unit id="pn9Tn0T">
+                <source>label.guided_step_book_index_intro</source>
+                <target>Kirjuta tervituslause</target>
+            </trans-unit>
+            <trans-unit id="LUl78yT">
+                <source>label.guided_step_book_index_open</source>
+                <target>Ava raamatute leht</target>
+            </trans-unit>
+            <trans-unit id="wRYLiMx">
+                <source>label.guided_step_book_index_save</source>
+                <target>Salvesta</target>
+            </trans-unit>
+            <trans-unit id="k5fy8jR">
+                <source>label.guided_step_book_listen_audios</source>
+                <target>Laadi üles salvestis</target>
+            </trans-unit>
+            <trans-unit id="gqnjuSc">
+                <source>label.guided_step_book_listen_cues</source>
+                <target>Laadi üles ajakoodid</target>
+            </trans-unit>
+            <trans-unit id="uXd2u7h">
+                <source>label.guided_step_book_listen_done</source>
+                <target>Raamatut saab kuulata</target>
+            </trans-unit>
+            <trans-unit id="FWaDppm">
+                <source>label.guided_step_book_listen_edit</source>
+                <target>Muuda olemasolevat raamatut</target>
+            </trans-unit>
+            <trans-unit id="V2owBho">
+                <source>label.guided_step_book_listen_open</source>
+                <target>Ava kataloog</target>
+            </trans-unit>
+            <trans-unit id="ezskkFE">
+                <source>label.guided_step_book_listen_pages</source>
+                <target>Laadi üles lehed</target>
+            </trans-unit>
+            <trans-unit id="IPn5pmX">
+                <source>label.guided_step_book_listen_save</source>
+                <target>Salvesta</target>
+            </trans-unit>
+            <trans-unit id="q3nYC.p">
+                <source>label.guided_step_book_listen_tab</source>
+                <target>Ava vahekaart „Leht“</target>
+            </trans-unit>
+            <trans-unit id="gyflFGQ">
+                <source>label.guided_step_book_media_move_done</source>
+                <target>Fail on teises loendis</target>
+            </trans-unit>
+            <trans-unit id="q8b9XiV">
+                <source>label.guided_step_book_media_move_edit</source>
+                <target>Muuda olemasolevat raamatut</target>
+            </trans-unit>
+            <trans-unit id="cbJARJb">
+                <source>label.guided_step_book_media_move_handle</source>
+                <target>Haara reast pideme abil</target>
+            </trans-unit>
+            <trans-unit id="YJB04Qd">
+                <source>label.guided_step_book_media_move_open</source>
+                <target>Ava „Raamatud“</target>
+            </trans-unit>
+            <trans-unit id="vwfszAl">
+                <source>label.guided_step_book_media_move_pages</source>
+                <target>Leia lehed</target>
+            </trans-unit>
+            <trans-unit id="tpdpeQW">
+                <source>label.guided_step_book_media_move_tab</source>
+                <target>Ava vahekaart „Leht“</target>
+            </trans-unit>
+            <trans-unit id="kqliaXO">
+                <source>label.guided_step_book_onix_feed_codes</source>
+                <target>Kategooriate koodid</target>
+            </trans-unit>
+            <trans-unit id="NXtCHE5">
+                <source>label.guided_step_book_onix_feed_done</source>
+                <target>Voog on avatud</target>
+            </trans-unit>
+            <trans-unit id="1EEfXJp">
+                <source>label.guided_step_book_onix_feed_edit</source>
+                <target>Muuda seadistust</target>
+            </trans-unit>
+            <trans-unit id="9NwuK0O">
+                <source>label.guided_step_book_onix_feed_open</source>
+                <target>Voo seaded</target>
+            </trans-unit>
+            <trans-unit id="MVORvCk">
+                <source>label.guided_step_book_onix_feed_price</source>
+                <target>Iga väljaande hind</target>
+            </trans-unit>
+            <trans-unit id="g69EUAU">
+                <source>label.guided_step_book_onix_feed_publisher</source>
+                <target>Kirjastuse nimi</target>
+            </trans-unit>
+            <trans-unit id="wGrW78y">
+                <source>label.guided_step_book_onix_feed_route</source>
+                <target>Voo aadress</target>
+            </trans-unit>
+            <trans-unit id="lo66gRg">
+                <source>label.guided_step_book_printables_done</source>
+                <target>Salvesta</target>
+            </trans-unit>
+            <trans-unit id="fsw4ulY">
+                <source>label.guided_step_book_printables_edit</source>
+                <target>Muuda raamatut</target>
+            </trans-unit>
+            <trans-unit id="wWx6YW7">
+                <source>label.guided_step_book_printables_list</source>
+                <target>Lisa oma PDF-failid</target>
+            </trans-unit>
+            <trans-unit id="IJR7QyX">
+                <source>label.guided_step_book_printables_open</source>
+                <target>Ava raamatute loend</target>
+            </trans-unit>
+            <trans-unit id="9s_P1GA">
+                <source>label.guided_step_book_printables_tab</source>
+                <target>Ava vahekaart „Leht“</target>
+            </trans-unit>
+            <trans-unit id="yilasXR">
+                <source>label.guided_step_book_reader_add</source>
+                <target>Lisa plokk</target>
+            </trans-unit>
+            <trans-unit id="sMLYucH">
+                <source>label.guided_step_book_reader_auto_advance</source>
+                <target>Lase häälel lehti keerata</target>
+            </trans-unit>
+            <trans-unit id="Bj0THum">
+                <source>label.guided_step_book_reader_cues</source>
+                <target>Määra lehtede ajad</target>
+            </trans-unit>
+            <trans-unit id="59KYh2N">
+                <source>label.guided_step_book_reader_done</source>
+                <target>Pleier on paigas</target>
+            </trans-unit>
+            <trans-unit id="aDR2EaP">
+                <source>label.guided_step_book_reader_edit</source>
+                <target>Muuda raamatut</target>
+            </trans-unit>
+            <trans-unit id="QnJi367">
+                <source>label.guided_step_book_reader_id</source>
+                <target>Anna pleierile nimi</target>
+            </trans-unit>
+            <trans-unit id="RjacHFG">
+                <source>label.guided_step_book_reader_kind</source>
+                <target>Vali pleier</target>
+            </trans-unit>
+            <trans-unit id="Ca.4d_U">
+                <source>label.guided_step_book_reader_listen</source>
+                <target>Aga kuulamisleht?</target>
+            </trans-unit>
+            <trans-unit id="p84J8SH">
+                <source>label.guided_step_book_reader_medias</source>
+                <target>Lisa lehed ja salvestis</target>
+            </trans-unit>
+            <trans-unit id="95a8yt3">
+                <source>label.guided_step_book_reader_open</source>
+                <target>Ava kataloog</target>
+            </trans-unit>
+            <trans-unit id="i_.kfxi">
+                <source>label.guided_step_book_reader_save</source>
+                <target>Salvesta</target>
+            </trans-unit>
+            <trans-unit id="GF.Nu1N">
+                <source>label.guided_step_book_reader_tab</source>
+                <target>Mine plokkide juurde</target>
+            </trans-unit>
+            <trans-unit id="vxlTXH9">
+                <source>label.guided_step_book_serie_creation_author</source>
+                <target>Märgi autor</target>
+            </trans-unit>
+            <trans-unit id="rA2nQBx">
+                <source>label.guided_step_book_serie_creation_covers</source>
+                <target>Laadi üles kaanepilt</target>
+            </trans-unit>
+            <trans-unit id="wm4.DVG">
+                <source>label.guided_step_book_serie_creation_done</source>
+                <target>Sari on loodud</target>
+            </trans-unit>
+            <trans-unit id="LYxNJbH">
+                <source>label.guided_step_book_serie_creation_flyer</source>
+                <target>Laadi üles flaier</target>
+            </trans-unit>
+            <trans-unit id="cS2j7Cd">
+                <source>label.guided_step_book_serie_creation_kind</source>
+                <target>Vali tüüp</target>
+            </trans-unit>
+            <trans-unit id="X7WOJ_w">
+                <source>label.guided_step_book_serie_creation_new</source>
+                <target>Loo sari</target>
+            </trans-unit>
+            <trans-unit id="uIiGkw2">
+                <source>label.guided_step_book_serie_creation_open</source>
+                <target>Ava sarjad</target>
+            </trans-unit>
+            <trans-unit id="uuhUdEM">
+                <source>label.guided_step_book_serie_creation_save</source>
+                <target>Salvesta sari</target>
+            </trans-unit>
+            <trans-unit id="U9U3glF">
+                <source>label.guided_step_book_serie_creation_summary</source>
+                <target>Kirjuta kokkuvõte</target>
+            </trans-unit>
+            <trans-unit id="2IxEFDa">
+                <source>label.guided_step_book_serie_creation_title</source>
+                <target>Anna pealkiri</target>
+            </trans-unit>
+            <trans-unit id="6oYJgSV">
+                <source>label.guided_step_book_sorting_column</source>
+                <target>Vaata veergu „Asukoht“</target>
+            </trans-unit>
+            <trans-unit id="E6Vuuwp">
+                <source>label.guided_step_book_sorting_done</source>
+                <target>Sait järgib seda järjekorda</target>
+            </trans-unit>
+            <trans-unit id="SMsJMZH">
+                <source>label.guided_step_book_sorting_handle</source>
+                <target>Lohista rida pidemest</target>
+            </trans-unit>
+            <trans-unit id="Yb79XfM">
+                <source>label.guided_step_book_sorting_open</source>
+                <target>Ava „Sarjad“</target>
+            </trans-unit>
+            <trans-unit id="0LQKKD8">
+                <source>label.guided_step_book_strip_creation_characters</source>
+                <target>Märgi, kes räägib</target>
+            </trans-unit>
+            <trans-unit id="KCK8HEk">
+                <source>label.guided_step_book_strip_creation_done</source>
+                <target>Koomiksileht on avaldatud</target>
+            </trans-unit>
+            <trans-unit id="iqbMk5d">
+                <source>label.guided_step_book_strip_creation_media_tab</source>
+                <target>Ava vahekaart „Meedia“</target>
+            </trans-unit>
+            <trans-unit id="Et9Ju5b">
+                <source>label.guided_step_book_strip_creation_medias</source>
+                <target>Laadi üles joonistus</target>
+            </trans-unit>
+            <trans-unit id="KQ_EU6l">
+                <source>label.guided_step_book_strip_creation_new</source>
+                <target>Loo koomiksileht</target>
+            </trans-unit>
+            <trans-unit id="cdYPadH">
+                <source>label.guided_step_book_strip_creation_number</source>
+                <target>Anna koomiksilehele number</target>
+            </trans-unit>
+            <trans-unit id="mUJ6X4C">
+                <source>label.guided_step_book_strip_creation_open</source>
+                <target>Ava koomiksilehed</target>
+            </trans-unit>
+            <trans-unit id="ibSAfpH">
+                <source>label.guided_step_book_strip_creation_published</source>
+                <target>Määra ilmumiskuupäev</target>
+            </trans-unit>
+            <trans-unit id="Lvu9crm">
+                <source>label.guided_step_book_strip_creation_save</source>
+                <target>Salvesta</target>
+            </trans-unit>
+            <trans-unit id="V_B.uPO">
+                <source>label.guided_step_book_strip_creation_serie</source>
+                <target>Seo koomiksileht sarjaga</target>
+            </trans-unit>
+            <trans-unit id="eJnKowv">
+                <source>label.guided_step_book_strip_creation_title</source>
+                <target>Anna koomiksilehele pealkiri</target>
+            </trans-unit>
+            <trans-unit id="BFz211V">
+                <source>label.guided_step_book_translation_action</source>
+                <target>Ava keele vaade</target>
+            </trans-unit>
+            <trans-unit id="f2sd9FI">
+                <source>label.guided_step_book_translation_done</source>
+                <target>Raamatut saab selles keeles lugeda</target>
+            </trans-unit>
+            <trans-unit id="zYWWz4X">
+                <source>label.guided_step_book_translation_locale</source>
+                <target>Vali keel</target>
+            </trans-unit>
+            <trans-unit id="QqkW.Ip">
+                <source>label.guided_step_book_translation_open</source>
+                <target>Ava kataloog</target>
+            </trans-unit>
+            <trans-unit id="7hk52yW">
+                <source>label.guided_step_book_translation_save</source>
+                <target>Salvesta</target>
+            </trans-unit>
+            <trans-unit id="WadSqJk">
+                <source>label.guided_step_book_translation_summary</source>
+                <target>Tõlgi kokkuvõte</target>
+            </trans-unit>
+            <trans-unit id="M.t_Yip">
+                <source>label.guided_step_book_translation_title</source>
+                <target>Tõlgi pealkiri</target>
+            </trans-unit>
+            <trans-unit id="omgz67L">
+                <source>label.guided_step_book_trash_delete</source>
+                <target>Teisalda raamat prügikasti</target>
+            </trans-unit>
+            <trans-unit id="pA9ispE">
+                <source>label.guided_step_book_trash_done</source>
+                <target>Raamat on prügikastis</target>
+            </trans-unit>
+            <trans-unit id="tw899tf">
+                <source>label.guided_step_book_trash_open</source>
+                <target>Ava kataloog</target>
+            </trans-unit>
+            <trans-unit id="zTUSiEd">
+                <source>label.guided_step_book_trash_switch</source>
+                <target>Vaata prügikasti</target>
+            </trans-unit>
+            <trans-unit id="6nOpxha">
+                <source>label.guided_step_book_version_publication_done</source>
+                <target>Uus versioon on ilmunud</target>
+            </trans-unit>
+            <trans-unit id="7ej4vQO">
+                <source>label.guided_step_book_version_publication_editions</source>
+                <target>Lisa uus formaat</target>
+            </trans-unit>
+            <trans-unit id="IXNadIW">
+                <source>label.guided_step_book_version_publication_open</source>
+                <target>Ava kataloog</target>
+            </trans-unit>
+            <trans-unit id="SecFyj3">
+                <source>label.guided_step_book_version_publication_page_tab</source>
+                <target>Ava vahekaart „Leht“</target>
+            </trans-unit>
+            <trans-unit id="DMk5Xgn">
+                <source>label.guided_step_book_version_publication_pages</source>
+                <target>Laadi üles uued lehed</target>
+            </trans-unit>
+            <trans-unit id="IreQ5kh">
+                <source>label.guided_step_book_version_publication_previous</source>
+                <target>Kontrolli kaksikut</target>
+            </trans-unit>
+            <trans-unit id="9CpPQbg">
+                <source>label.guided_step_book_version_publication_publish</source>
+                <target>Tee raamatust uus versioon</target>
+            </trans-unit>
+            <trans-unit id="zsR1kmI">
+                <source>label.guided_step_book_version_publication_save</source>
+                <target>Salvesta</target>
+            </trans-unit>
+            <trans-unit id="2E2NOD8">
+                <source>label.guided_step_book_video_add</source>
+                <target>Lisa video</target>
+            </trans-unit>
+            <trans-unit id="D1IGu3B">
+                <source>label.guided_step_book_video_done</source>
+                <target>Video on avaldatud</target>
+            </trans-unit>
+            <trans-unit id=".0mqGSz">
+                <source>label.guided_step_book_video_edit</source>
+                <target>Muuda raamatut</target>
+            </trans-unit>
+            <trans-unit id="c7.mb6v">
+                <source>label.guided_step_book_video_open</source>
+                <target>Ava „Raamatud“</target>
+            </trans-unit>
+            <trans-unit id="gV6CARg">
+                <source>label.guided_step_book_video_save</source>
+                <target>Salvesta raamat</target>
+            </trans-unit>
+            <trans-unit id="Jhq1dKn">
+                <source>label.guided_step_book_video_tab</source>
+                <target>Ava vahekaart „Leht“</target>
+            </trans-unit>
+            <trans-unit id="c2c4Uz4">
+                <source>label.guided_step_book_video_url</source>
+                <target>Kleebi video aadress</target>
+            </trans-unit>
+            <trans-unit id="T5sqP.N">
+                <source>label.health_check_link_broken</source>
+                <target>Katkine link (HTTP %code%)</target>
+            </trans-unit>
+            <trans-unit id="DOJ7pMz">
+                <source>label.health_check_link_internal</source>
+                <target>Saidi enda aadress: kontrollida pole midagi, kuni saidi aadress on sisestamata.</target>
+            </trans-unit>
+            <trans-unit id="7cT9Emx">
+                <source>label.health_check_link_invalid</source>
+                <target>Vigane aadress: platvormi aadress tuleb sisestada täielikult, koos protokolliga</target>
+            </trans-unit>
+            <trans-unit id="0Mnj4tJ">
+                <source>label.health_check_link_ok</source>
+                <target>Link töötab (HTTP %code%)</target>
+            </trans-unit>
+            <trans-unit id="7QuGHmg">
+                <source>label.health_check_link_refused</source>
+                <target>Platvorm ei luba automaatset kontrolli (HTTP %code%)</target>
+            </trans-unit>
+            <trans-unit id="CXF8rlr">
+                <source>label.health_check_link_unreachable</source>
+                <target>Vastust ei ole: aeg sai läbi, domeeni ei leitud või ühendusest keelduti</target>
+            </trans-unit>
+            <trans-unit id="F3Oy_bs">
+                <source>label.hero</source>
+                <target>Päis</target>
+            </trans-unit>
+            <trans-unit id="w3xdU2K">
+                <source>label.hidden</source>
+                <target>Peidetud</target>
+            </trans-unit>
+            <trans-unit id="lnkpGAh">
+                <source>label.hidden-help</source>
+                <target>Peidetuna jääb see siia koos kogu sisuga, kuid ei ole enam näha saidil ega pärast järgmist genereerimist ka saidikaardil</target>
+            </trans-unit>
+            <trans-unit id="n8eShlM">
+                <source>label.illustrator</source>
+                <target>Illustraator</target>
+            </trans-unit>
+            <trans-unit id="96Owpzg">
+                <source>label.illustrator-help</source>
+                <target>Tühjaks jätmisel on raamatu illustraator sama mis sarjal.</target>
+            </trans-unit>
+            <trans-unit id="ak4Wfta">
+                <source>label.illustrator_website</source>
+                <target>Illustraatori veebisait</target>
+            </trans-unit>
+            <trans-unit id="vdNqq8K">
+                <source>label.info_book</source>
+                <target>Kõigi avaldatud raamatute loend. Looge, muutke või kustutage raamat: andmed, autor, illustraator, müügilingid, turundus, press ja sisuplokid.</target>
+            </trans-unit>
+            <trans-unit id="4A6KvGV">
+                <source>label.info_books_index</source>
+                <target>Raamatute loendileht: mida see ütleb loetletud raamatute kohal, koostatud samade plokkidega nagu raamatu leht.</target>
+            </trans-unit>
+            <trans-unit id="rBI9eRF">
+                <source>label.info_category</source>
+                <target>Kõigi kataloogi kategooriate loend. Looge, muutke või kustutage kategooria; siin hallatakse ka selle lehe sisuplokke. Raamatule saab tema enda vormil määrata nii palju kategooriaid, kui vaja.</target>
+            </trans-unit>
+            <trans-unit id="_GRvq0D">
+                <source>label.info_character</source>
+                <target>Kes teie sarjades elavad: tegelasel on nägu, tutvustus ja slug, mille järgi tema koomiksilehti filtreeritakse.</target>
+            </trans-unit>
+            <trans-unit id="nD1o3ug">
+                <source>label.info_contributor</source>
+                <target>Kataloogi autorid ja illustraatorid. Igaühel on oma leht, kus on loetletud tema tööd. Raamatule või sarjale valitakse nad sellest loendist, selle asemel et nime uuesti sisestada.</target>
+            </trans-unit>
+            <trans-unit id="GnG1EEx">
+                <source>label.info_serie</source>
+                <target>Kõigi sarjade (raamatud või koomiksilehed) loend. Looge, muutke või kustutage sari; siin hallatakse ka kaanepilte, logosid ja sisuplokke.</target>
+            </trans-unit>
+            <trans-unit id="5jiWcnN">
+                <source>label.info_strip</source>
+                <target>Kõigi avaldatud koomiksilehtede loend. Looge, muutke või kustutage sarjaga seotud koomiksileht; siin hallatakse ka meediafaile ja sisuplokke.</target>
+            </trans-unit>
+            <trans-unit id="JiCbNQT">
+                <source>label.info_versions</source>
+                <target>PDF-, EPUB- ja audioversioon on saadaval poes</target>
+            </trans-unit>
+            <trans-unit id="4meBJqw">
+                <source>label.informations</source>
+                <target>Andmed</target>
+            </trans-unit>
+            <trans-unit id="YtqDGiK">
+                <source>label.intro</source>
+                <target>Sissejuhatav lause</target>
+            </trans-unit>
+            <trans-unit id="e9WnV3E">
+                <source>label.intro-help</source>
+                <target>Lause, mille kataloog ütleb kõige muu kohal; tühjaks jätmisel kuvab leht vaikimisi lause</target>
+            </trans-unit>
+            <trans-unit id="epzp_XV">
+                <source>label.isbn</source>
+                <target>ISBN</target>
+            </trans-unit>
+            <trans-unit id="NdoELG0">
+                <source>label.kind</source>
+                <target>Tüüp</target>
+            </trans-unit>
+            <trans-unit id="Ogsv.lD">
+                <source>label.language</source>
+                <target>Keel</target>
+            </trans-unit>
+            <trans-unit id="O2cYnja">
+                <source>label.link_kind</source>
+                <target>Platvorm</target>
+            </trans-unit>
+            <trans-unit id="1o36fiC">
+                <source>label.link_shop</source>
+                <target>Meie pood</target>
+            </trans-unit>
+            <trans-unit id="a_COAJl">
+                <source>label.link_url</source>
+                <target>Aadress</target>
+            </trans-unit>
+            <trans-unit id="QFClv0P">
+                <source>label.link_url-help</source>
+                <target>Raamatu lehe aadress platvormil, kopeeritud täpselt nii, nagu see on</target>
+            </trans-unit>
+            <trans-unit id="7BYqEbj">
+                <source>label.links</source>
+                <target>Lingid</target>
+            </trans-unit>
+            <trans-unit id="cmegPzc">
+                <source>label.listen_book_page</source>
+                <target>Vaata raamatu lehte</target>
+            </trans-unit>
+            <trans-unit id="lEOK178">
+                <source>label.listen_download</source>
+                <target>Laadi alla, et kuulata võrguühenduseta</target>
+            </trans-unit>
+            <trans-unit id="dlHaEys">
+                <source>label.listen_empty</source>
+                <target>Praegu ei ole ühtegi kuulatavat raamatut.</target>
+            </trans-unit>
+            <trans-unit id="m_ePHcV">
+                <source>label.listen_index</source>
+                <target>Kuulamiseks</target>
+            </trans-unit>
+            <trans-unit id="GJrzplD">
+                <source>label.listen_links-help</source>
+                <target>Taskuhäälingurakendused ja audioraamatupoed, kus raamatut kuulata saab.</target>
+            </trans-unit>
+            <trans-unit id="S_Q22.F">
+                <source>label.listen_plays</source>
+                <target>%count% kuulamine|%count% kuulamist</target>
+            </trans-unit>
+            <trans-unit id="3GxSEoz">
+                <source>label.listen_to</source>
+                <target>Kuula: %title%</target>
+            </trans-unit>
+            <trans-unit id="QTcROVI">
+                <source>label.listen_with_pages</source>
+                <target>Kuula ja jälgi lehti</target>
+            </trans-unit>
+            <trans-unit id="knMSD8.">
+                <source>label.load_more</source>
+                <target>Näita rohkem</target>
+            </trans-unit>
+            <trans-unit id="CicLx_A">
+                <source>label.logo</source>
+                <target>Logo</target>
+            </trans-unit>
+            <trans-unit id="pHhCyEQ">
+                <source>label.logo-help</source>
+                <target>Sarja logo (nimi pannakse automaatselt: logo-{slug}.webp)</target>
+            </trans-unit>
+            <trans-unit id="Tvz9Ozb">
+                <source>label.marketing</source>
+                <target>Turundus</target>
+            </trans-unit>
+            <trans-unit id="hC0xs1.">
+                <source>label.media</source>
+                <target>Meedia</target>
+            </trans-unit>
+            <trans-unit id="NjiEgem">
+                <source>label.media_audio_mp3</source>
+                <target>MP3-heli</target>
+            </trans-unit>
+            <trans-unit id="Toeh2vi">
+                <source>label.media_audio_ogg</source>
+                <target>OGG-heli</target>
+            </trans-unit>
+            <trans-unit id="N.4jGcp">
+                <source>label.media_background</source>
+                <target>Lehe taust</target>
+            </trans-unit>
+            <trans-unit id="KVlWaEg">
+                <source>label.media_cover</source>
+                <target>Kaanepilt</target>
+            </trans-unit>
+            <trans-unit id="q.6gwge">
+                <source>label.media_cover_back</source>
+                <target>Tagakaas</target>
+            </trans-unit>
+            <trans-unit id="UlP8A1b">
+                <source>label.media_cues</source>
+                <target>Lehtede ajakoodid (VTT)</target>
+            </trans-unit>
+            <trans-unit id="JkZCnc5">
+                <source>label.media_flipbook</source>
+                <target>Sirvimine</target>
+            </trans-unit>
+            <trans-unit id="RrU6t5I">
+                <source>label.media_kind</source>
+                <target>Faili tüüp</target>
+            </trans-unit>
+            <trans-unit id="gNZs8lY">
+                <source>label.media_page</source>
+                <target>Leht</target>
+            </trans-unit>
+            <trans-unit id="ePhkkFg">
+                <source>label.media_video_cover</source>
+                <target>Video pisipilt</target>
+            </trans-unit>
+            <trans-unit id="baXk6pr">
+                <source>label.modification</source>
+                <target>Muudetud</target>
+            </trans-unit>
+            <trans-unit id="aSiMEIt">
+                <source>label.name</source>
+                <target>Nimi</target>
+            </trans-unit>
+            <trans-unit id="h4VMNLj">
+                <source>label.newer_version</source>
+                <target>Asendaja</target>
+            </trans-unit>
+            <trans-unit id="uNwDDu9">
+                <source>label.newer_version-help</source>
+                <target>Raamat, mis selle asendab – uute illustratsioonidega, üle vaadatud või uuesti küljendatud versioon. Kui väli on täidetud, kaob see raamat kataloogist, kuid alles jäävad selle leht, ISBN ja koht saidikaardil: selleni jõuab asendava raamatu kaudu. Siduge need alles uue versiooni avaldamise hetkel: raamat kaob kataloogist kohe, isegi kui uus versioon on veel peidetud või ilmumas.</target>
+            </trans-unit>
+            <trans-unit id="C62419s">
+                <source>label.next</source>
+                <target>Järgmine</target>
+            </trans-unit>
+            <trans-unit id="hNBabny">
+                <source>label.next_strip</source>
+                <target>Järgmine koomiksileht</target>
+            </trans-unit>
+            <trans-unit id="soosUuE">
+                <source>label.no_result</source>
+                <target>Teie otsingule ei leitud ühtegi vastet.</target>
+            </trans-unit>
+            <trans-unit id="ETm69DF">
+                <source>label.number</source>
+                <target>Number</target>
+            </trans-unit>
+            <trans-unit id="_uPHbFb">
+                <source>label.number-help</source>
+                <target>Köite number sarjas</target>
+            </trans-unit>
+            <trans-unit id="NO1olHI">
+                <source>label.other_links-help</source>
+                <target>Platvormid, mille liiki selle mooduli sõnavaras ei ole: ükski lehe kaart neid ei kuva.</target>
+            </trans-unit>
+            <trans-unit id="NNJfHkT">
+                <source>label.other_shops</source>
+                <target>Teised poed</target>
+            </trans-unit>
+            <trans-unit id="v3vowTX">
+                <source>label.other_versions</source>
+                <target>Teised versioonid</target>
+            </trans-unit>
+            <trans-unit id="OmyXHwr">
+                <source>label.page</source>
+                <target>Leht</target>
+            </trans-unit>
+            <trans-unit id="dfCuHTM">
+                <source>label.pages</source>
+                <target>Lehed</target>
+            </trans-unit>
+            <trans-unit id="_lq_oHy">
+                <source>label.pages-help</source>
+                <target>Lehed, mida raamat näitab: mõned enne ostmist sirvimiseks või kõik. Kui on lisatud ajakoodide fail (VTT), on need lehed, mida salvestis keerab.</target>
+            </trans-unit>
+            <trans-unit id="Nupwtac">
+                <source>label.podcasts</source>
+                <target>Kuula</target>
+            </trans-unit>
+            <trans-unit id="G6x7ccq">
+                <source>label.podcasts-intro</source>
+                <target>Kuulake seda raamatut ettelugemisena, võtke salvestis kaasa või jälgige seda oma taskuhäälingurakenduses.</target>
+            </trans-unit>
+            <trans-unit id="LFTVZ7g">
+                <source>label.portrait</source>
+                <target>Portree</target>
+            </trans-unit>
+            <trans-unit id="ZfZHbC.">
+                <source>label.portrait-help</source>
+                <target>Foto, mis on isiku kaardil ja tema lehe alguses. Ainult üks: uue faili üleslaadimine asendab selle.</target>
+            </trans-unit>
+            <trans-unit id="Rfi.GLm">
+                <source>label.position</source>
+                <target>Asukoht</target>
+            </trans-unit>
+            <trans-unit id="Q1eLOqX">
+                <source>label.presentation</source>
+                <target>Esitus</target>
+            </trans-unit>
+            <trans-unit id="Sf1AIVC">
+                <source>label.presse</source>
+                <target>Press</target>
+            </trans-unit>
+            <trans-unit id="qRwFlMY">
+                <source>label.previous</source>
+                <target>Eelmine</target>
+            </trans-unit>
+            <trans-unit id="NP8UY1s">
+                <source>label.previous_strip</source>
+                <target>Eelmine koomiksileht</target>
+            </trans-unit>
+            <trans-unit id="iRGRYsw">
+                <source>label.previous_version</source>
+                <target>Asendab</target>
+            </trans-unit>
+            <trans-unit id="zqt.DUP">
+                <source>label.previous_version-help</source>
+                <target>Raamat, mille see asendab – versioon enne illustreerimist, ülevaatamist või uuesti küljendamist. See on sama seos mis „Asendaja“, vaadatuna teisest otsast: siin täitmine on sama, mis avada teine raamat ja kirjutada see sinna.</target>
+            </trans-unit>
+            <trans-unit id="._9LubL">
+                <source>label.previous_version_suffix</source>
+                <target> – eelmine versioon</target>
+            </trans-unit>
+            <trans-unit id="RhmJhza">
+                <source>label.printable</source>
+                <target>Prinditav dokument (PDF)</target>
+            </trans-unit>
+            <trans-unit id="ytPF5.m">
+                <source>label.printable_kind</source>
+                <target>Tase</target>
+            </trans-unit>
+            <trans-unit id="DQzNWp0">
+                <source>label.printable_published_on</source>
+                <target>Avaldatud</target>
+            </trans-unit>
+            <trans-unit id="dD69zYv">
+                <source>label.printable_published_on-help</source>
+                <target>Tühi: nähtav kohe pärast salvestamist. Kuupäev: dokument ilmub sel päeval ise.</target>
+            </trans-unit>
+            <trans-unit id="buEZzM2">
+                <source>label.printables</source>
+                <target>Printimiseks</target>
+            </trans-unit>
+            <trans-unit id="oELlJcB">
+                <source>label.printables-intro</source>
+                <target>Selle raamatu põhjal tehtud tasuta dokumendid, mida kodus printida.</target>
+            </trans-unit>
+            <trans-unit id="JNo2Slc">
+                <source>label.published</source>
+                <target>Avaldatud</target>
+            </trans-unit>
+            <trans-unit id="mjjW62t">
+                <source>label.published_date</source>
+                <target>Avaldamise kuupäev</target>
+            </trans-unit>
+            <trans-unit id="beGy9uw">
+                <source>label.published_on</source>
+                <target>Avaldatud</target>
+            </trans-unit>
+            <trans-unit id="MbC7mHW">
+                <source>label.read</source>
+                <target>Loe</target>
+            </trans-unit>
+            <trans-unit id="WJDa7ZT">
+                <source>label.read-intro</source>
+                <target>Sirvige selle raamatu esimesi lehti.</target>
+            </trans-unit>
+            <trans-unit id="pqqOcjv">
+                <source>label.release_alert_confirmation_intro</source>
+                <target>Saate e-kirja kohe, kui %book% ilmub.</target>
+            </trans-unit>
+            <trans-unit id="4YQFjgT">
+                <source>label.release_alert_confirmation_once</source>
+                <target>Saate ainult ühe kirja – ilmumisteate – ega midagi muud.</target>
+            </trans-unit>
+            <trans-unit id="gk.U.BZ">
+                <source>label.release_alert_confirmation_subject</source>
+                <target>Anname teile raamatu ilmumisest teada</target>
+            </trans-unit>
+            <trans-unit id="QM7PYkW">
+                <source>label.release_alert_confirmation_unsubscribe</source>
+                <target>Te ei palunud seda või mõtlesite ümber? Loobuge teatest siin: %url%</target>
+            </trans-unit>
+            <trans-unit id="1MkoJRR">
+                <source>label.release_alert_email</source>
+                <target>Teie e-posti aadress</target>
+            </trans-unit>
+            <trans-unit id="5VP4hMt">
+                <source>label.release_alert_email_help</source>
+                <target>Seda kasutatakse ainult selleks, et teatada teile ilmumisest.</target>
+            </trans-unit>
+            <trans-unit id="8_vS6eM">
+                <source>label.release_alert_intro</source>
+                <target>Jätke oma aadress ja saate teate kohe, kui %book% ilmub.</target>
+            </trans-unit>
+            <trans-unit id="bZs81Nz">
+                <source>label.release_alert_notify_me</source>
+                <target>Teata mulle ilmumisest</target>
+            </trans-unit>
+            <trans-unit id="ru2YlIe">
+                <source>label.release_alert_submit</source>
+                <target>Teavita mind</target>
+            </trans-unit>
+            <trans-unit id="kKub2X9">
+                <source>label.release_alert_title</source>
+                <target>Telli ilmumisteade: %book%</target>
+            </trans-unit>
+            <trans-unit id="0WA254k">
+                <source>label.release_alert_unsubscribe_submit</source>
+                <target>Kinnita loobumine</target>
+            </trans-unit>
+            <trans-unit id="j6qQsJz">
+                <source>label.release_alert_unsubscribe_title</source>
+                <target>Ilmumisteatest loobumine</target>
+            </trans-unit>
+            <trans-unit id="vduZRt9">
+                <source>label.release_alert_unsubscribed_title</source>
+                <target>Teatest loobumine</target>
+            </trans-unit>
+            <trans-unit id="Gj4Ca1d">
+                <source>label.role</source>
+                <target>Roll</target>
+            </trans-unit>
+            <trans-unit id="8Ss6PNi">
+                <source>label.role_narrator</source>
+                <target>Jutustaja</target>
+            </trans-unit>
+            <trans-unit id="z3jpW2W">
+                <source>label.role_translator</source>
+                <target>Tõlkija</target>
+            </trans-unit>
+            <trans-unit id="wuLVBeQ">
+                <source>label.search_placeholder</source>
+                <target>Sisestage otsitavad märgid</target>
+            </trans-unit>
+            <trans-unit id="LqQIe5o">
+                <source>label.section_background</source>
+                <target>Jaotise taust</target>
+            </trans-unit>
+            <trans-unit id="S3aOJc1">
+                <source>label.section_background_dark</source>
+                <target>Tume</target>
+            </trans-unit>
+            <trans-unit id="dG59CiC">
+                <source>label.section_background_help</source>
+                <target>Värvib jaotise täislaiuses ühtlaseks – selles olevad tekstid, eraldusjooned ja nupud pööratakse loetavuse säilitamiseks automaatselt vastupidiseks.</target>
+            </trans-unit>
+            <trans-unit id="gxWXTr3">
+                <source>label.section_background_muted</source>
+                <target>Helehall</target>
+            </trans-unit>
+            <trans-unit id="UcA_IiR">
+                <source>label.section_background_none</source>
+                <target>Puudub (lehe taust)</target>
+            </trans-unit>
+            <trans-unit id="r82HE3G">
+                <source>label.section_background_primary</source>
+                <target>Põhivärv</target>
+            </trans-unit>
+            <trans-unit id="k_6r8.5">
+                <source>label.serie</source>
+                <target>Sari</target>
+            </trans-unit>
+            <trans-unit id="PGie5WM">
+                <source>label.serie_books</source>
+                <target>Sarja raamatud</target>
+            </trans-unit>
+            <trans-unit id="_9bIEnd">
+                <source>label.series</source>
+                <target>Sarjad</target>
+            </trans-unit>
+            <trans-unit id="0_AR.rM">
+                <source>label.series_all</source>
+                <target>Kõik meie sarjad</target>
+            </trans-unit>
+            <trans-unit id="5zU4NCz">
+                <source>label.series_more</source>
+                <target>Tutvu kõigi meie sarjadega</target>
+            </trans-unit>
+            <trans-unit id="0kGqgMZ">
+                <source>label.slug</source>
+                <target>Slug</target>
+            </trans-unit>
+            <trans-unit id="cAzQ79U">
+                <source>label.source_url</source>
+                <target>Allika URL</target>
+            </trans-unit>
+            <trans-unit id="RTbheVs">
+                <source>label.source_url_link</source>
+                <target>Vaata allikat</target>
+            </trans-unit>
+            <trans-unit id="zKIDThO">
+                <source>label.strip</source>
+                <target>Koomiksileht</target>
+            </trans-unit>
+            <trans-unit id="pXlAsPE">
+                <source>label.strip_cases</source>
+                <target>Kaader kaadri haaval</target>
+            </trans-unit>
+            <trans-unit id="JtBKS58">
+                <source>label.strip_media_card</source>
+                <target>Kaart</target>
+            </trans-unit>
+            <trans-unit id=".wVoLZE">
+                <source>label.strip_media_case</source>
+                <target>Kaader</target>
+            </trans-unit>
+            <trans-unit id="axhBYPd">
+                <source>label.strip_media_gallery</source>
+                <target>Rollita (galerii)</target>
+            </trans-unit>
+            <trans-unit id=".weY5CM">
+                <source>label.strip_media_gallery-help</source>
+                <target>Kõik, mis ei kuulu kummassegi ülalolevasse jaotisse: koomiksileht, mille iga pilti loetakse tervikuna, ja pildid, mille lisavad käsud. Ilma rollita kuvatakse need ühe galeriina.</target>
+            </trans-unit>
+            <trans-unit id="oo4oP63">
+                <source>label.strip_media_page</source>
+                <target>Terve koomiksileht</target>
+            </trans-unit>
+            <trans-unit id="VEcCTny">
+                <source>label.strip_media_thumbnail</source>
+                <target>Pisipilt</target>
+            </trans-unit>
+            <trans-unit id="EEBE_JH">
+                <source>label.strip_page</source>
+                <target>Terve koomiksileht</target>
+            </trans-unit>
+            <trans-unit id="Ek58H82">
+                <source>label.strip_read_serie</source>
+                <target>Loe sarja koomiksilehti: %serie%</target>
+            </trans-unit>
+            <trans-unit id="ggs_2Ko">
+                <source>label.strip_released_intro</source>
+                <target>Soovisite teadet, kui %strip% ilmub: koomiksileht on nüüd avaldatud.</target>
+            </trans-unit>
+            <trans-unit id="uiP2FBD">
+                <source>label.strip_released_last</source>
+                <target>See on ainus kiri, mille selle koomiksilehe kohta saate, ja teie aadress on loendist juba kustutatud.</target>
+            </trans-unit>
+            <trans-unit id="MDSgnQp">
+                <source>label.strip_released_read</source>
+                <target>Loe koomiksilehte</target>
+            </trans-unit>
+            <trans-unit id="PKyQJzb">
+                <source>label.strip_released_subject</source>
+                <target>Koomiksileht, mida ootasite, on ilmunud</target>
+            </trans-unit>
+            <trans-unit id="DSj269.">
+                <source>label.strip_search</source>
+                <target>Otsi koomiksilehte</target>
+            </trans-unit>
+            <trans-unit id="iXv7ipA">
+                <source>label.strip_social</source>
+                <target>Sotsiaalvõrgustikud</target>
+            </trans-unit>
+            <trans-unit id="O3AIz2a">
+                <source>label.strip_social_date_format</source>
+                <target>d.m</target>
+            </trans-unit>
+            <trans-unit id="DeDP9.R">
+                <source>label.strip_social_published</source>
+                <target>Avaldatud %date%</target>
+            </trans-unit>
+            <trans-unit id="RyLMKF9">
+                <source>label.strip_social_reserved</source>
+                <target>Broneeritud %date%</target>
+            </trans-unit>
+            <trans-unit id="dMmVK80">
+                <source>label.strip_to_be_published</source>
+                <target>Ilmuv koomiksileht</target>
+            </trans-unit>
+            <trans-unit id="D88P91q">
+                <source>label.strip_transcription</source>
+                <target>Transkriptsioon</target>
+            </trans-unit>
+            <trans-unit id="3ORIptn">
+                <source>label.strips</source>
+                <target>Koomiksilehed</target>
+            </trans-unit>
+            <trans-unit id="rU_RhF3">
+                <source>label.strips_series</source>
+                <target>Koomiksilehtede sarjad</target>
+            </trans-unit>
+            <trans-unit id="vE2_pUg">
+                <source>label.subject_scheme_bisac</source>
+                <target>BISAC</target>
+            </trans-unit>
+            <trans-unit id="yBNXJ5e">
+                <source>label.subject_scheme_bisac-help</source>
+                <target>Ameerika liigitus, mida loevad Apple, Kobo ja Google, nt JUV010000.</target>
+            </trans-unit>
+            <trans-unit id="S0ZcehE">
+                <source>label.subject_scheme_clil</source>
+                <target>CLIL</target>
+            </trans-unit>
+            <trans-unit id="bOqvwUX">
+                <source>label.subject_scheme_clil-help</source>
+                <target>Prantsusmaa raamatukaubanduse liigitus, nt 3730 (pildiraamatud).</target>
+            </trans-unit>
+            <trans-unit id="OcszL82">
+                <source>label.subject_scheme_thema</source>
+                <target>Thema</target>
+            </trans-unit>
+            <trans-unit id="zFoM9WY">
+                <source>label.subject_scheme_thema-help</source>
+                <target>Rahvusvaheline liigitus: teema ja selle täpsustused, tühikuga eraldatud, nt YBCS1 5AC.</target>
+            </trans-unit>
+            <trans-unit id="WuyBhau">
+                <source>label.summary</source>
+                <target>Kokkuvõte</target>
+            </trans-unit>
+            <trans-unit id="ZIbme0L">
+                <source>label.title</source>
+                <target>Pealkiri</target>
+            </trans-unit>
+            <trans-unit id="ILdbCR.">
+                <source>label.to_be_published</source>
+                <target>Ilmumas</target>
+            </trans-unit>
+            <trans-unit id="R_14dQa">
+                <source>label.translations</source>
+                <target>Tõlked</target>
+            </trans-unit>
+            <trans-unit id="m8LmJYp">
+                <source>label.video</source>
+                <target>Video</target>
+            </trans-unit>
+            <trans-unit id="WFlu1B4">
+                <source>label.video_cover-help</source>
+                <target>16:9 pilt, mida rakendused näitavad enne raamatu video esitamist; saidi lehel seda ei kuvata.</target>
+            </trans-unit>
+            <trans-unit id="J3JiqWF">
+                <source>label.video_upload_date</source>
+                <target>Avaldamise kuupäev</target>
+            </trans-unit>
+            <trans-unit id="XLTn4A2">
+                <source>label.video_upload_date-help</source>
+                <target>Päev, mil video platvormil avaldati; selle täidab käsk c975l:book:video-upload-dates. See annab videole Google’i jaoks kuupäeva, muidu kasutatakse raamatu ilmumiskuupäeva</target>
+            </trans-unit>
+            <trans-unit id="eRXVDgZ">
+                <source>label.videos</source>
+                <target>Videod</target>
+            </trans-unit>
+            <trans-unit id="bihMliu">
+                <source>label.videos-help</source>
+                <target>Raamatu videod: üleslaaditud fail, majutatud video aadress või mõlemad, sel juhul näitab leht majutatud videot.</target>
+            </trans-unit>
+            <trans-unit id="m7mVNh_">
+                <source>label.watch</source>
+                <target>Vaata</target>
+            </trans-unit>
+            <trans-unit id="haFwvlg">
+                <source>label.watch-intro</source>
+                <target>Vaadake seda raamatut liikuvates piltides: selle videod.</target>
+            </trans-unit>
+            <trans-unit id="KIMWThR">
+                <source>label.watch_links-help</source>
+                <target>Platvormid, kus raamatut vaadata saab.</target>
+            </trans-unit>
+            <trans-unit id="yNfDnqa">
+                <source>label.watch_on_youtube</source>
+                <target>Vaata YouTube’is</target>
+            </trans-unit>
+            <trans-unit id="rJFIqnF">
+                <source>label.website</source>
+                <target>Veebisait</target>
+            </trans-unit>
+            <trans-unit id="mRRxT4w">
+                <source>text.books_explanation</source>
+                <target>Need raamatud on saadaval mitmel platvormil ja mitmes formaadis. Valige raamat, et näha selle andmeid.</target>
+            </trans-unit>
+            <trans-unit id="fuR_yEp">
+                <source>text.meta_books</source>
+                <target>Kõik raamatud, mille on avaldanud %site%: lugege kokkuvõtteid, sirvige lehti ja tellige raamatud veebist.</target>
+            </trans-unit>
+            <trans-unit id="KBPaYJS">
+                <source>text.meta_categories</source>
+                <target>Raamatukategooriad saidil %site%: sirvige kogu kataloogi žanri ja teema järgi.</target>
+            </trans-unit>
+            <trans-unit id="9zvmHg9">
+                <source>text.meta_contributor</source>
+                <target>%name%, kirjastaja %site%: tutvustus ja raamatute loend.</target>
+            </trans-unit>
+            <trans-unit id="GG.83Id">
+                <source>text.meta_contributors</source>
+                <target>Autorid ja illustraatorid, keda avaldab %site%, koos elulugude ja raamatute loenditega.</target>
+            </trans-unit>
+            <trans-unit id="a8Qr9ym">
+                <source>text.meta_listen</source>
+                <target>Kuulatavad raamatud saidil %site%: ettelugemisena salvestatud lood, mida kuulata otse veebis.</target>
+            </trans-unit>
+            <trans-unit id="Xd9p5cD">
+                <source>text.meta_series</source>
+                <target>Kõik raamatusarjad saidil %site%, igaüks oma köidete, maailma ja kokkuvõttega.</target>
+            </trans-unit>
+            <trans-unit id="mF9uVqb">
+                <source>text.meta_strip</source>
+                <target>%title%, koomiksileht saidil %site%, mida lugeda veebis. %summary%</target>
+            </trans-unit>
+            <trans-unit id="P.DE_dT">
+                <source>text.meta_strips</source>
+                <target>Kõik koomiksisarjad saidil %site%, mida lugeda veebis leht lehe järel.</target>
+            </trans-unit>
+            <trans-unit id="SYzuLh_">
+                <source>text.release_alert_already_published</source>
+                <target>See raamat on juba ilmunud: võite sellega kohe tutvuda.</target>
+            </trans-unit>
+            <trans-unit id="Ga3wjSz">
+                <source>text.release_alert_privacy</source>
+                <target>Teie aadressi säilitatakse ainult selleks, et ilmumisest teatada, ja see kustutatakse kohe pärast teate saatmist. Kinnituskiri koos loobumislingiga jõuab teieni kohe.</target>
+            </trans-unit>
+            <trans-unit id="A3vhiwv">
+                <source>text.release_alert_subscribed</source>
+                <target>Kirjas: saate teate kohe, kui raamat ilmub. Saatsime teile äsja kinnituskirja.</target>
+            </trans-unit>
+            <trans-unit id="qfS4PRc">
+                <source>text.release_alert_unavailable</source>
+                <target>Seda raamatut ei ole enam kataloogis, ilmumisteadet ei saadeta.</target>
+            </trans-unit>
+            <trans-unit id="dxjjuJP">
+                <source>text.release_alert_unsubscribe_confirm</source>
+                <target>Üks klõps ja teie aadress eemaldatakse sellest ooteloendist: ilmumisteadet te ei saa.</target>
+            </trans-unit>
+            <trans-unit id="ofTxT19">
+                <source>text.release_alert_unsubscribed</source>
+                <target>Teie aadress on kustutatud: ilmumisteadet te ei saa.</target>
+            </trans-unit>
+            <trans-unit id="7TID4un">
+                <source>text.series</source>
+                <target>See lugu kuulub meie sarja</target>
+            </trans-unit>
+            <trans-unit id="vHINqha">
+                <source>text.strip_release_alert_already_published</source>
+                <target>See koomiksileht on juba ilmunud: võite seda kohe lugeda.</target>
+            </trans-unit>
+            <trans-unit id="X24pGlU">
+                <source>text.strip_release_alert_unavailable</source>
+                <target>See koomiksileht ei ole enam avaldatud, ilmumisteadet ei saadeta.</target>
+            </trans-unit>
+            <trans-unit id="qkILXsD">
+                <source>text.strip_release_date</source>
+                <target>Ilmub: %date%</target>
+            </trans-unit>
+        </body>
+    </file>
+</xliff>

@@ -1,0 +1,27 @@
+<?xml version="1.0"?>
+<xliff version="1.2" xmlns="urn:oasis:names:tc:xliff:document:1.2">
+    <file source-language="en" target-language="is" datatype="plaintext" original="validators.en.xlf">
+        <body>
+            <trans-unit id="TZixjD4">
+                <source>label.character_slug-unique</source>
+                <target>Persóna í þessum bókaflokki er þegar með þetta slóðarheiti</target>
+            </trans-unit>
+            <trans-unit id="nHuBlaU">
+                <source>label.coloring_not_png</source>
+                <target>Þessi teikning þarf að vera PNG-skrá</target>
+            </trans-unit>
+            <trans-unit id="Ri_Y7jV">
+                <source>label.contributor_role_duplicate</source>
+                <target>Þessi einstaklingur gegnir þegar þessu hlutverki í bókinni, veldu annað hlutverk eða annan einstakling</target>
+            </trans-unit>
+            <trans-unit id="62M6aq9">
+                <source>label.media_without_file</source>
+                <target>Engin skrá fylgir þessari færslu, bættu skrá við eða eyddu línunni</target>
+            </trans-unit>
+            <trans-unit id="PcOHM_7">
+                <source>label.printable_not_pdf</source>
+                <target>Þetta skjal þarf að vera PDF-skrá</target>
+            </trans-unit>
+        </body>
+    </file>
+</xliff>

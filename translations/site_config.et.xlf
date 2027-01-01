@@ -1,0 +1,279 @@
+<?xml version="1.0"?>
+<xliff version="1.2" xmlns="urn:oasis:names:tc:xliff:document:1.2">
+    <file source-language="en" target-language="et" datatype="plaintext" original="site_config.fr.xlf">
+        <body>
+            <trans-unit id="ns87f4F">
+                <source>description.book_apple_password</source>
+                <target>Selle Apple’i konto rakenduse parool (account.apple.com, sisselogimine ja turvalisus), millega pole vaja kaheastmelise autentimise koodi</target>
+            </trans-unit>
+            <trans-unit id="E1Ag1vx">
+                <source>description.book_apple_provider</source>
+                <target>Kirjastuse iTunes Connecti teenusepakkuja lühinimi, nagu selle loetleb „iTMSTransporter -m provider“</target>
+            </trans-unit>
+            <trans-unit id="mpxXzGR">
+                <source>description.book_apple_store</source>
+                <target>Selle riigi kahetäheline kood, mille Apple Booksi poest igal ööl otsitakse ja kuhu raamatutele lisatud lingid viivad, vaikimisi „fr“</target>
+            </trans-unit>
+            <trans-unit id="806Ksia">
+                <source>description.book_apple_transporter</source>
+                <target>iTMSTransporteri absoluutne asukoht serveris (näiteks /home/account/itms/bin/iTMSTransporter, paigaldatud iTunes Connectist); see saadab Apple Booksi väljaanded, millel on märgitud „Apple Books“; tühjaks jätmisel ei saadeta midagi</target>
+            </trans-unit>
+            <trans-unit id="Af2ueAE">
+                <source>description.book_apple_user</source>
+                <target>Raamatuid saatva iTunes Connecti konto Apple’i konto</target>
+            </trans-unit>
+            <trans-unit id="Q6bTgHt">
+                <source>description.book_catalog_title</source>
+                <target>Nimetus, mida kannab raamatuid loetlev leht („Lood“, „Meie pildiraamatud“). Tühjaks jätmisel kehtib mooduli enda sõna.</target>
+            </trans-unit>
+            <trans-unit id="0kXsg9a">
+                <source>description.book_confetti</source>
+                <target>Laseb raamatu lehe avamisel lendu konfetisaju. Külastajal, kes on soovinud vähem animatsioone, ei käivitu midagi.</target>
+            </trans-unit>
+            <trans-unit id="kH1_oBJ">
+                <source>description.book_google_collection</source>
+                <target>Kogu kood, mille Google Play Books on kirjastusele andnud (partnerikeskus, mallide haldamine, täpsemad seaded), nt „337R84F“. See annab nime kaustadele, mida Google alla laadib.</target>
+            </trans-unit>
+            <trans-unit id="UocoDeC">
+                <source>description.book_google_password</source>
+                <target>Parool, mis antakse Google’ile koos kasutajanimega, ainult tähed ja numbrid. Ilma kasutajanime ja paroolita ei väljastata midagi.</target>
+            </trans-unit>
+            <trans-unit id="17JmN_c">
+                <source>description.book_google_user</source>
+                <target>Kasutajanimi, mille kirjastus annab Google’ile oma kaustade allalaadimiseks, ainult tähed ja numbrid.</target>
+            </trans-unit>
+            <trans-unit id="HC5m5kS">
+                <source>description.book_gplay_affiliate</source>
+                <target>Lisatakse raamatute Google Play aadressidele, et saidilt tulnud müük teie arvele kirjutataks. Tühjaks jätmisel avaneb aadress täpselt nii, nagu see on salvestatud</target>
+            </trans-unit>
+            <trans-unit id="4hRTGMu">
+                <source>description.book_isbn_prefixes</source>
+                <target>Kirjastuse ISBN-i algusosad, üks rea kohta ja koos sidekriipsudega, nt „978-2-488750“. Seda, kust ISBN-i poolitada, ei saa numbrist tuletada: see tuleb Rahvusvahelise ISBN-i Agentuuri ametlikest vahemikest. Number, mis ei alga ühegagi sisestatud algusosadest, kuvatakse sidekriipsudeta.</target>
+            </trans-unit>
+            <trans-unit id="sauDePq">
+                <source>description.book_listen_data</source>
+                <target>Saidi enda väljad (komaga eraldatud, näiteks idea), mille kuulamisleht annab JSON-ina mobiilirakendustele. Tühi: mitte ühtegi</target>
+            </trans-unit>
+            <trans-unit id="L6F9Rf2">
+                <source>description.book_onix_publisher</source>
+                <target>Kirjastuse nimi, mis on ONIX-i voos, nt „Éditions Lolant“. Tühjaks jätmisel kasutatakse saidi nime.</target>
+            </trans-unit>
+            <trans-unit id="J.AoxnV">
+                <source>description.book_page_sound</source>
+                <target>Esitab lühikese heli, kui raamatu salvestis kuulamislehel lehte keerab</target>
+            </trans-unit>
+            <trans-unit id="0QyXXPC">
+                <source>description.book_plays_minimum</source>
+                <target>Kuulamiste arv (sait ja rakendused), millest alates näidatakse loo koguarvu selle kuulamislehel ja raamatu lehel</target>
+            </trans-unit>
+            <trans-unit id="DXvp5yF">
+                <source>description.book_rating</source>
+                <target>Kuvab lugejate hinnangu raamatu, sarja ja koomiksilehe lehel ning igal raamatute ja koomiksilehtede loendi pisipildil. Ilmuval raamatul ei näidata hinnangut enne ilmumispäeva. Ikoon ja skaala määratakse UiBundle’i seadetes.</target>
+            </trans-unit>
+            <trans-unit id="FVHF9Tx">
+                <source>description.book_route_book</source>
+                <target>Raamatu URL-i esimene osa, nt "raamat" aadressi /raamat/minu-pealkiri jaoks. Tühjaks jätmisel ei ole leht üldse kättesaadav.</target>
+            </trans-unit>
+            <trans-unit id="JLsjBEA">
+                <source>description.book_route_book_shortcut</source>
+                <target>Täht lühilingis, millega raamatut jagatakse, nt „b“ aadressi /b3 jaoks, kus arv on raamatu number. Mugav sotsiaalmeedias, kus lühikest aadressi loetakse ja trükitakse. Tühjaks jätmisel sellist aadressi ei ole.</target>
+            </trans-unit>
+            <trans-unit id="sKxO26f">
+                <source>description.book_route_books</source>
+                <target>Raamatuid loetleva URL-i esimene osa, nt "raamatud" aadressi /raamatud jaoks. Muudatus kehtib kohe, kuid vanad URL-id annavad vastuseks, et lehte ei leitud: kui need on indekseeritud, lisage ümbersuunamine. Tühjaks jätmisel ei ole leht üldse kättesaadav – nii seadistab selle sait, mille raamatuid loetakse tema enda aadressidel.</target>
+            </trans-unit>
+            <trans-unit id="S.gP_be">
+                <source>description.book_route_categories</source>
+                <target>Kataloogi kategooriaid loetleva URL-i esimene osa, nt "kategooriad", ja selle all iga kategooria leht (/kategooriad/romaanid). Tühjaks jätmisel ei ole lehed kättesaadavad: kategooriad jäävad raamatute lehtedele tavaliste märksõnadena.</target>
+            </trans-unit>
+            <trans-unit id="TzhcPoc">
+                <source>description.book_route_contributor</source>
+                <target>Iga autori või illustraatori lehe URL-i esimene osa, nt "autor" (/autor/tema-nimi). Tühjaks jätmisel ei ole lehed üldse kättesaadavad.</target>
+            </trans-unit>
+            <trans-unit id="jPP.wp2">
+                <source>description.book_route_contributors</source>
+                <target>Autoreid ja illustraatoreid loetleva URL-i esimene osa, nt "autorid". Tühjaks jätmisel ei ole loend üldse kättesaadav.</target>
+            </trans-unit>
+            <trans-unit id="jXRXnlN">
+                <source>description.book_route_google</source>
+                <target>Aadressi osa kaustadele, mille Google Play Books ise alla laadib („automated content fetching“), nt „google-raamatud“ (/google-raamatud/onix/ ja /google-raamatud/ebooks/). Tühjaks jätmisel ei väljastata midagi.</target>
+            </trans-unit>
+            <trans-unit id="qIHKFOC">
+                <source>description.book_route_listen</source>
+                <target>Salvestisega raamatuid loetleva URL-i esimene osa, nt "kuula", ja selle all iga raamatu pleier (/kuula/minu-raamat), mille lehed liiguvad koos heliga, kui raamatul on ajakoodide fail. Tühjaks jätmisel ei ole lehed kättesaadavad.</target>
+            </trans-unit>
+            <trans-unit id="U0yqlO4">
+                <source>description.book_route_onix</source>
+                <target>Kataloogi ONIX 3.0 voo aadress, nt "onix.xml" (/onix.xml), koos ilmuvate raamatutega; seda loevad veebiraamatupoed ja üleslaadimisskriptid. Tühjaks jätmisel ei ole voog kättesaadav.</target>
+            </trans-unit>
+            <trans-unit id=".Lh8WS.">
+                <source>description.book_route_series</source>
+                <target>Raamatusarju loetleva URL-i esimene osa, nt "sarjad", ja selle all iga sarja leht (/sarjad/minu-sari). Tühjaks jätmisel ei ole lehed üldse kättesaadavad.</target>
+            </trans-unit>
+            <trans-unit id="WHOfVA_">
+                <source>description.book_route_strip</source>
+                <target>Koomiksilehe URL-i esimene osa, nt "strip" aadressi /strip/minu-leht jaoks. Tühjaks jätmisel ei ole leht üldse kättesaadav.</target>
+            </trans-unit>
+            <trans-unit id="1VPI5Vc">
+                <source>description.book_route_strip_shortcut</source>
+                <target>Täht lühilingis, millega koomiksilehte jagatakse, nt „s“ aadressi /s3 jaoks, kus arv on koomiksilehe number. Tühjaks jätmisel sellist aadressi ei ole.</target>
+            </trans-unit>
+            <trans-unit id="dSr9fKF">
+                <source>description.book_route_strips</source>
+                <target>Koomiksilehtede sarju loetleva URL-i esimene osa, nt "strips", ja selle all iga sarja leht (/strips/minu-sari). Koomiksilehte loetakse selle sarjas, mitte kunagi siin. Tühjaks jätmisel ei ole lehed üldse kättesaadavad.</target>
+            </trans-unit>
+            <trans-unit id="sM83c.J">
+                <source>description.book_serie_blocks</source>
+                <target>Kus halduskeskkonnas koostatud plokid sarja lehel asuvad: "after" sarja sisu loendi all, "before" selle kohal.</target>
+            </trans-unit>
+            <trans-unit id="50YtJwJ">
+                <source>description.book_strip_card</source>
+                <target>Mida koomiksilehe kaart loendis näitab: "image" joonistust, "text" kokkuvõtet, "both" mõlemat, "thumbnail" koomiksilehte klõpsatava pisipildina koos pealkirjaga, ilma kaardita selle ümber.</target>
+            </trans-unit>
+            <trans-unit id="V3_94QE">
+                <source>description.book_strip_card_icon</source>
+                <target>Koomiksilehe kaardile pandava märgi fail, nt "logo.webp". Tühjaks jätmisel kaardil märki ei ole.</target>
+            </trans-unit>
+            <trans-unit id="97tKwDe">
+                <source>description.book_strip_rating_icon</source>
+                <target>Ikoon, millega koomiksilehte hinnatakse, kui see peab erinema ülejäänud saidi omast. Tühjaks jätmisel kehtib koomiksilehele üldine seadistus.</target>
+            </trans-unit>
+            <trans-unit id="rqRLEqH">
+                <source>label.book_apple_password</source>
+                <target>Apple Books: rakenduse parool</target>
+            </trans-unit>
+            <trans-unit id="YlDH4rN">
+                <source>label.book_apple_provider</source>
+                <target>Apple Books: teenusepakkuja</target>
+            </trans-unit>
+            <trans-unit id="cWsWYsN">
+                <source>label.book_apple_store</source>
+                <target>Apple Books: poe riik</target>
+            </trans-unit>
+            <trans-unit id="ZbWPSYt">
+                <source>label.book_apple_transporter</source>
+                <target>Apple Books: Transporter</target>
+            </trans-unit>
+            <trans-unit id="4ly76J2">
+                <source>label.book_apple_user</source>
+                <target>Apple Books: Apple’i konto</target>
+            </trans-unit>
+            <trans-unit id="71hczgd">
+                <source>label.book_catalog_title</source>
+                <target>Kataloogi pealkiri</target>
+            </trans-unit>
+            <trans-unit id="YqtsJyE">
+                <source>label.book_confetti</source>
+                <target>Konfetid lehe avamisel</target>
+            </trans-unit>
+            <trans-unit id="mnx3AbU">
+                <source>label.book_google_collection</source>
+                <target>Google’i kogu kood</target>
+            </trans-unit>
+            <trans-unit id="C1QsqbV">
+                <source>label.book_google_password</source>
+                <target>Google Play Booksi parool</target>
+            </trans-unit>
+            <trans-unit id="OoLCZk_">
+                <source>label.book_google_user</source>
+                <target>Google Play Booksi kasutajanimi</target>
+            </trans-unit>
+            <trans-unit id="pasNlFf">
+                <source>label.book_gplay_affiliate</source>
+                <target>Google Play partnerlustunnus</target>
+            </trans-unit>
+            <trans-unit id="S6xSPpL">
+                <source>label.book_isbn_prefixes</source>
+                <target>ISBN-i algusosad</target>
+            </trans-unit>
+            <trans-unit id="NPmHruI">
+                <source>label.book_listen_data</source>
+                <target>Rakendustele antavad oma väljad</target>
+            </trans-unit>
+            <trans-unit id="rGKmHO2">
+                <source>label.book_onix_publisher</source>
+                <target>ONIX-i kirjastus</target>
+            </trans-unit>
+            <trans-unit id="4VFjkIr">
+                <source>label.book_page_sound</source>
+                <target>Lehe heli</target>
+            </trans-unit>
+            <trans-unit id="90IkMeu">
+                <source>label.book_plays_minimum</source>
+                <target>Kuulamisi kuvatakse alates</target>
+            </trans-unit>
+            <trans-unit id="ZRe0eUt">
+                <source>label.book_rating</source>
+                <target>Lugejate hinnangud</target>
+            </trans-unit>
+            <trans-unit id="WO0oclL">
+                <source>label.book_route_book</source>
+                <target>Raamatu lehe URL-i eesliide</target>
+            </trans-unit>
+            <trans-unit id="KF3jgYn">
+                <source>label.book_route_book_shortcut</source>
+                <target>Raamatu lühilingi täht</target>
+            </trans-unit>
+            <trans-unit id="MGsjb2q">
+                <source>label.book_route_books</source>
+                <target>Raamatute loendi URL-i eesliide</target>
+            </trans-unit>
+            <trans-unit id="zIWscEd">
+                <source>label.book_route_categories</source>
+                <target>Raamatukategooriate loendi URL-i eesliide</target>
+            </trans-unit>
+            <trans-unit id="77RpenE">
+                <source>label.book_route_contributor</source>
+                <target>Autori lehe URL-i eesliide</target>
+            </trans-unit>
+            <trans-unit id="Q28nR8K">
+                <source>label.book_route_contributors</source>
+                <target>Autorite loendi URL-i eesliide</target>
+            </trans-unit>
+            <trans-unit id="drYsZpv">
+                <source>label.book_route_google</source>
+                <target>Google Play Booksi kaust</target>
+            </trans-unit>
+            <trans-unit id="Cn3xAEJ">
+                <source>label.book_route_listen</source>
+                <target>Kuulatavate raamatute URL-i eesliide</target>
+            </trans-unit>
+            <trans-unit id="fOYZtyV">
+                <source>label.book_route_onix</source>
+                <target>ONIX-i voo aadress</target>
+            </trans-unit>
+            <trans-unit id="2Rx4Gha">
+                <source>label.book_route_series</source>
+                <target>Raamatusarjade loendi URL-i eesliide</target>
+            </trans-unit>
+            <trans-unit id="HBhNDc6">
+                <source>label.book_route_strip</source>
+                <target>Koomiksilehe URL-i eesliide</target>
+            </trans-unit>
+            <trans-unit id="3xRtgFn">
+                <source>label.book_route_strip_shortcut</source>
+                <target>Koomiksilehe lühilingi täht</target>
+            </trans-unit>
+            <trans-unit id="hLojFlN">
+                <source>label.book_route_strips</source>
+                <target>Koomiksilehtede sarjade loendi URL-i eesliide</target>
+            </trans-unit>
+            <trans-unit id="MiScnGM">
+                <source>label.book_serie_blocks</source>
+                <target>Sarja plokid</target>
+            </trans-unit>
+            <trans-unit id="V.QanLq">
+                <source>label.book_strip_card</source>
+                <target>Koomiksilehe kaart</target>
+            </trans-unit>
+            <trans-unit id="eTyg50T">
+                <source>label.book_strip_card_icon</source>
+                <target>Koomiksilehtede kaartide märk</target>
+            </trans-unit>
+            <trans-unit id="QBcKIBY">
+                <source>label.book_strip_rating_icon</source>
+                <target>Koomiksilehtede hinnangute ikoon</target>
+            </trans-unit>
+        </body>
+    </file>
+</xliff>

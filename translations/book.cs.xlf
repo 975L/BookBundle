@@ -1,0 +1,3447 @@
+<?xml version="1.0"?>
+<xliff version="1.2" xmlns="urn:oasis:names:tc:xliff:document:1.2">
+    <file source-language="en" target-language="cs" datatype="plaintext" original="book.en.xlf">
+        <body>
+            <trans-unit id="IzBoXOt">
+                <source>action.duplicate</source>
+                <target>Duplikovat</target>
+            </trans-unit>
+            <trans-unit id="dmZnPi4">
+                <source>action.preview_colorings</source>
+                <target>Zobrazit omalovánky</target>
+            </trans-unit>
+            <trans-unit id="cm16A9p">
+                <source>action.publish_new_version</source>
+                <target>Publikovat novou verzi</target>
+            </trans-unit>
+            <trans-unit id="He.mYrO">
+                <source>action.publish_new_version_disabled</source>
+                <target>Tuto knihu už nahradila novější verze – další verze vzniká z ní</target>
+            </trans-unit>
+            <trans-unit id="KrzhzB_">
+                <source>action.restore</source>
+                <target>Obnovit</target>
+            </trans-unit>
+            <trans-unit id="VOwL1H0">
+                <source>action.translate</source>
+                <target>Přeložit</target>
+            </trans-unit>
+            <trans-unit id="8w7xgsI">
+                <source>action.trash</source>
+                <target>Koš</target>
+            </trans-unit>
+            <trans-unit id="CTyRVpC">
+                <source>action.view_on_site</source>
+                <target>Zobrazit na webu</target>
+            </trans-unit>
+            <trans-unit id="X4j.TeG">
+                <source>confirm.delete_permanently</source>
+                <target>Trvale smazat „%title%“ i všechny její soubory? Její adresa bude už natrvalo vracet kód 410.</target>
+            </trans-unit>
+            <trans-unit id="gtzKxeG">
+                <source>confirm.duplicate</source>
+                <target>Vytvořit kopii „%title%“ s celým obsahem?</target>
+            </trans-unit>
+            <trans-unit id="dm8sVDz">
+                <source>confirm.move_to_trash</source>
+                <target>Přesunout „%title%“ do koše? Stránka se přestane zobrazovat, ale nic se neztratí: vše lze obnovit.</target>
+            </trans-unit>
+            <trans-unit id="2pKncNB">
+                <source>confirm.publish_new_version</source>
+                <target>Odložit stranou to, co tato kniha dosud vydala? Vznikne sesterská kniha, která převezme vydané formáty s jejich soubory a platformami; tato si ponechá adresu, hodnocení i překlady a začne znovu s prázdnými formáty. Sesterská kniha zůstane v prodeji pod svým ISBN, jen zmizí z katalogu.</target>
+            </trans-unit>
+            <trans-unit id="C1W6ukw">
+                <source>description.guided_project_book_apple_delivery</source>
+                <target>Apple Books si nic nestahuje samo: katalog mu každou noc dodává e-knihy se zaškrtnutým „Apple Books“ pomocí programu Transporter nainstalovaného na serveru. Jen pro administrátora: nastavuje se v konfiguraci.</target>
+            </trans-unit>
+            <trans-unit id="Q5BJ8Ui">
+                <source>description.guided_project_book_category_creation</source>
+                <target>Uspořádat katalog podle témat: kategorie, její úvodní věta a knihy, které se do ní pak zařadí ze své vlastní karty. Není potřeba, pokud knihy řadíte jen podle sérií.</target>
+            </trans-unit>
+            <trans-unit id="g4K6Jac">
+                <source>description.guided_project_book_character_creation</source>
+                <target>Kdo na komiksových stránkách mluví: postava, její portrét a věta, která ji představí.</target>
+            </trans-unit>
+            <trans-unit id="V9Li2YL">
+                <source>description.guided_project_book_colorings</source>
+                <target>Přidejte ke knize kresby ve formátu PNG a ke každé její ilustraci: aplikace je nechá vybarvit dotykem, v barvách příběhu.</target>
+            </trans-unit>
+            <trans-unit id="YT.YFdA">
+                <source>description.guided_project_book_composition</source>
+                <target>Kromě vlastních polí se stránka knihy skládá z bloků: banner, text, galerie, výzva k akci.</target>
+            </trans-unit>
+            <trans-unit id="CP6tvUt">
+                <source>description.guided_project_book_contributor_creation</source>
+                <target>Osoba je řádek katalogu s vlastní stránkou, která uvádí vše, na čem se podílela. Vytvořte ji jako první: série i kniha ji pak uvedou výběrem z tohoto seznamu.</target>
+            </trans-unit>
+            <trans-unit id="5r9vpv2">
+                <source>description.guided_project_book_creation</source>
+                <target>Kniha, její série, datum vydání a obálka: vše, co je třeba, aby její stránka existovala.</target>
+            </trans-unit>
+            <trans-unit id="IVy93Pr">
+                <source>description.guided_project_book_duplication</source>
+                <target>Kniha podobná jiné – stejná série, stejná podoba, stejné odkazy – se jedním kliknutím zkopíruje a pak přejmenuje. Stejné tlačítko mají i série, komiksové stránky a osoby.</target>
+            </trans-unit>
+            <trans-unit id="HjeId48">
+                <source>description.guided_project_book_edition_sale</source>
+                <target>Digitální vydání nebo audiovydání se prodává jako soubory – EPUB, PDF, brožura, MP3: když je nahrajete s cenou a zaškrtnete „Obchod“, zapíšou se do obchodu webu při uložení knihy.</target>
+            </trans-unit>
+            <trans-unit id="UE7K7rp">
+                <source>description.guided_project_book_edition_withdrawal</source>
+                <target>Vydání, které se už neprodává, označte jako rozebrané: obchod ho stáhne, kanál ONIX to oznámí knihkupectvím, která si jeho záznam ponechají, ale nebudou ho nabízet ke koupi, a Apple Books ho stáhne z prodeje.</target>
+            </trans-unit>
+            <trans-unit id="jlCH.8q">
+                <source>description.guided_project_book_export</source>
+                <target>Katalog lze z webu vyvézt jako SQL, CSV nebo JSON – záloha, stěhování na jiný web, čtení v tabulkovém editoru. Jen pro administrátora: vyváží se celá tabulka.</target>
+            </trans-unit>
+            <trans-unit id="d0sG8Yc">
+                <source>description.guided_project_book_hidden</source>
+                <target>Skrytá kniha zůstává v katalogu i se svými soubory, ale na veřejných stránkách se už nikde neukáže.</target>
+            </trans-unit>
+            <trans-unit id="kQFItdn">
+                <source>description.guided_project_book_index</source>
+                <target>Stránka, kterou se katalog otevírá: věta, která vítá návštěvníka, a bloky poskládané nad seznamem.</target>
+            </trans-unit>
+            <trans-unit id="eCev1E_">
+                <source>description.guided_project_book_listen</source>
+                <target>Stránka poslechu přehrává nahrávku knihy a zároveň otáčí její stránky, aniž by bylo třeba skládat jakýkoli blok.</target>
+            </trans-unit>
+            <trans-unit id="FJkrFzq">
+                <source>description.guided_project_book_media_move</source>
+                <target>Soubor vložený do nesprávného seznamu stačí přetáhnout do správného a samotný soubor zůstane – není třeba ho mazat a nahrávat znovu.</target>
+            </trans-unit>
+            <trans-unit id="0usgzut">
+                <source>description.guided_project_book_onix_feed</source>
+                <target>Kanál ONIX 3.0 popisuje každé vydání s kódem ISBN-13 – cenu, dostupnost, délku, klasifikaci – internetovým knihkupectvím a distributorům. Jen pro administrátora: nastavuje se v konfiguraci.</target>
+            </trans-unit>
+            <trans-unit id="GaHpoWp">
+                <source>description.guided_project_book_printables</source>
+                <target>Omalovánky, pracovní listy, střihy: přidejte ke knize soubory PDF a její stránka je hned nabídne k vytištění.</target>
+            </trans-unit>
+            <trans-unit id="qKPaJ8x">
+                <source>description.guided_project_book_reader</source>
+                <target>Přehrávač pouští nahrávku obrázkové knihy a otáčí s ní stránky v sekundách, které zadáte.</target>
+            </trans-unit>
+            <trans-unit id="vfRiQY8">
+                <source>description.guided_project_book_serie_creation</source>
+                <target>Série sdružuje knihy nebo komiksové stránky jedné řady. Když ji vytvoříte jako první, nemusíte se pak vracet ke každé knize a přiřazovat ji.</target>
+            </trans-unit>
+            <trans-unit id="MDctu1g">
+                <source>description.guided_project_book_sorting</source>
+                <target>Série, osoby, kategorie a postavy se na webu zobrazují v pořadí, které zde určíte přetažením řádků – na obrazovce to nikde není napsáno a řazení podle sloupce změní jen to, co právě vidíte.</target>
+            </trans-unit>
+            <trans-unit id="0ebzwCX">
+                <source>description.guided_project_book_strip_creation</source>
+                <target>Komiksová stránka, série, do které patří, její pořadí a kresba: vše potřebné k jejímu publikování.</target>
+            </trans-unit>
+            <trans-unit id="Sr_0fZh">
+                <source>description.guided_project_book_translation</source>
+                <target>Tatáž kniha v jiném jazyce: vlastní má název a shrnutí, zatímco číslo, vydání a prodejní odkazy jsou všude stejné.</target>
+            </trans-unit>
+            <trans-unit id="pNsC2xL">
+                <source>description.guided_project_book_trash</source>
+                <target>Jedním kliknutím se nic neztratí: kniha přesunutá do koše si ponechá stránku i soubory a stejná obrazovka ukazuje, co v koši je.</target>
+            </trans-unit>
+            <trans-unit id="5xAALK6">
+                <source>description.guided_project_book_version_publication</source>
+                <target>Co dosud vyšlo, se odloží do sesterské knihy a kniha si ponechá adresu, hodnocení i překlady, aby mohla přijmout nový text.</target>
+            </trans-unit>
+            <trans-unit id="V_kgLDK">
+                <source>description.guided_project_book_video</source>
+                <target>Upoutávka, čtení, rozhovor: video umístěné na YouTube nebo nahrané na web se zobrazí na stránce knihy a oznámí se vyhledávačům.</target>
+            </trans-unit>
+            <trans-unit id="aGA6z6B">
+                <source>description.guided_step_book_apple_delivery_account</source>
+                <target>Poskytovatel tak, jak ho uvádí Transporter, Apple ID a heslo pro konkrétní aplikaci vytvořené na account.apple.com: žádný kód v SMS nebude potřeba.</target>
+            </trans-unit>
+            <trans-unit id="V5yCiMz">
+                <source>description.guided_step_book_apple_delivery_done</source>
+                <target>Každou noc odcházejí do Applu zaškrtnutá vydání, jejichž soubor se změnil; kniha, kterou Apple ještě nemá, se vytvoří: bezplatná je v prodeji od svého data, placená zůstane mimo prodej, dokud v iTunes Connect nezvolíte cenu. Odkaz na Apple Books se pak ke knize přidá sám, jakmile ji Apple začne prodávat.</target>
+            </trans-unit>
+            <trans-unit id="8I_Y7hc">
+                <source>description.guided_step_book_apple_delivery_edit</source>
+                <target>Začněte nastavením Transporter, ostatní přijdou potom.</target>
+            </trans-unit>
+            <trans-unit id="LUbahVj">
+                <source>description.guided_step_book_apple_delivery_editions</source>
+                <target>U každé knihy zaškrtněte v digitálním vydání „Apple Books“ a přidejte soubor EPUB, přední stranu obálky o velikosti nejméně 1400 pixelů a u nahlas čteného EPUB i ukázku.</target>
+            </trans-unit>
+            <trans-unit id="Xon1aHX">
+                <source>description.guided_step_book_apple_delivery_open</source>
+                <target>Čtyři nastavení Apple Books: Transporter, poskytovatel, Apple ID a heslo pro konkrétní aplikaci.</target>
+            </trans-unit>
+            <trans-unit id="UeW8pUN">
+                <source>description.guided_step_book_apple_delivery_transporter</source>
+                <target>Úplná cesta k iTMSTransporter na serveru, například /home/account/itms/bin/iTMSTransporter. Je-li pole prázdné, nic se nedodává. Uložte.</target>
+            </trans-unit>
+            <trans-unit id="5kHBelb">
+                <source>description.guided_step_book_category_creation_code</source>
+                <target>Oborové kódy (CLIL, Thema, BISAC), jedno pole na klasifikaci, které kanál ONIX předává internetovým knihkupectvím. Pokud je nepotřebujete, nechte pole prázdná.</target>
+            </trans-unit>
+            <trans-unit id="R8Rp9q8">
+                <source>description.guided_step_book_category_creation_done</source>
+                <target>Kategorie existuje. Zařaďte do ní knihy z jejich vlastní karty, a pokud má mít i svou stránku, vyplňte v konfiguraci „Předpona URL seznamu kategorií knih“: bez toho se její název na kartách zobrazí, ale nepůjde na něj kliknout.</target>
+            </trans-unit>
+            <trans-unit id="0KowA7R">
+                <source>description.guided_step_book_category_creation_new</source>
+                <target>Tlačítko otevře formulář pro vytvoření.</target>
+            </trans-unit>
+            <trans-unit id="SrfnwAx">
+                <source>description.guided_step_book_category_creation_open</source>
+                <target>Obrazovka uvádí kategorie katalogu. Kategorie říká, o čem kniha je, zatímco série říká, kam patří: kniha může mít tolik kategorií, kolik si zaslouží, nebo žádnou.</target>
+            </trans-unit>
+            <trans-unit id="aBC4DCa">
+                <source>description.guided_step_book_category_creation_summary</source>
+                <target>Věta na začátku stránky kategorie, kterou přebírají i výsledky vyhledávání. Seznam bez vlastního slova je stránka bez vlastního obsahu.</target>
+            </trans-unit>
+            <trans-unit id="e8YAjV3">
+                <source>description.guided_step_book_category_creation_title</source>
+                <target>Slovo, pod kterým čtenáři tyto knihy najdou: „Romány“, „Pro děti a mládež“, „Zápisníky“. Odvozuje se z něj adresa stránky.</target>
+            </trans-unit>
+            <trans-unit id="ZOKSiW4">
+                <source>description.guided_step_book_character_creation_done</source>
+                <target>U komiksových stránek teď lze určit, kdo mluví, výběrem z tohoto seznamu.</target>
+            </trans-unit>
+            <trans-unit id="FcCmxJl">
+                <source>description.guided_step_book_character_creation_group</source>
+                <target>„Hrdinové“, „Padouši“: podle toho se stránka série rozdělí do několika řad. Necháte-li pole prázdné, budou všichni v jedné.</target>
+            </trans-unit>
+            <trans-unit id="MpAo1.W">
+                <source>description.guided_step_book_character_creation_name</source>
+                <target>Jméno tak, jak se na komiksových stránkách používá: právě to nesou odznaky.</target>
+            </trans-unit>
+            <trans-unit id="nkDuwic">
+                <source>description.guided_step_book_character_creation_new</source>
+                <target>Tlačítko otevře prázdnou kartu postavy.</target>
+            </trans-unit>
+            <trans-unit id="YyikeqZ">
+                <source>description.guided_step_book_character_creation_open</source>
+                <target>„Postavy“ uvádějí postavy všech sérií, každou u té její.</target>
+            </trans-unit>
+            <trans-unit id="R4qHwEG">
+                <source>description.guided_step_book_character_creation_portrait</source>
+                <target>Portrét, který ponesou všechny komiksové stránky, kde postava mluví, nahraný jen jednou.</target>
+            </trans-unit>
+            <trans-unit id="xSCoGJX">
+                <source>description.guided_step_book_character_creation_presentation</source>
+                <target>Věta pod portrétem na stránce série.</target>
+            </trans-unit>
+            <trans-unit id="BhLOSNP">
+                <source>description.guided_step_book_character_creation_serie</source>
+                <target>Postava patří k jedné sérii: dvě série mohou mít každá svého „Tátu“.</target>
+            </trans-unit>
+            <trans-unit id="v6XO8dt">
+                <source>description.guided_step_book_character_creation_slug</source>
+                <target>Odvozuje se ze jména a slouží k filtrování seznamu komiksových stránek. Změňte ji před prvním publikováním, ne po něm.</target>
+            </trans-unit>
+            <trans-unit id="Ek0rtWb">
+                <source>description.guided_step_book_colorings_done</source>
+                <target>Jakmile kniha vyjde, aplikace nabídne její publikované kresby, každou s vlastními pastelkami.</target>
+            </trans-unit>
+            <trans-unit id="eDpofr.">
+                <source>description.guided_step_book_colorings_edit</source>
+                <target>Vyberte knihu, ke které kresby přidáte.</target>
+            </trans-unit>
+            <trans-unit id="In7m337">
+                <source>description.guided_step_book_colorings_list</source>
+                <target>Jeden řádek na kresbu: název, soubor PNG s černými obrysy, barevná ilustrace, ze které vychází a která určuje pastelky, a pokud je váš web nabízí, i úroveň. Datum publikování způsobí, že se kresba v daný den objeví sama.</target>
+            </trans-unit>
+            <trans-unit id="8OkeSWe">
+                <source>description.guided_step_book_colorings_open</source>
+                <target>Omalovánky se přidávají ke knize, ze které pocházejí.</target>
+            </trans-unit>
+            <trans-unit id="G_OK2fs">
+                <source>description.guided_step_book_colorings_preview</source>
+                <target>Toto tlačítko ukáže všechny kresby knihy podle úrovní, s názvem, dnem a pastelkami, i ty, které ještě nevyšly.</target>
+            </trans-unit>
+            <trans-unit id="QmMk4WE">
+                <source>description.guided_step_book_composition_add</source>
+                <target>Každý blok má svůj typ a vlastní formulář a bloky se řadí pod sebe v pořadí, v jakém jsou na stránce.</target>
+            </trans-unit>
+            <trans-unit id="X53.ITK">
+                <source>description.guided_step_book_composition_done</source>
+                <target>Bloky se na veřejné stránce knihy zobrazují pod informacemi o knize.</target>
+            </trans-unit>
+            <trans-unit id="wF6oKEe">
+                <source>description.guided_step_book_composition_edit</source>
+                <target>Tužka otevře formulář už vytvořené knihy.</target>
+            </trans-unit>
+            <trans-unit id=".WXSibX">
+                <source>description.guided_step_book_composition_heading</source>
+                <target>Seznam má teď vlastní nadtitulek, nadpis, odstavec i barevné pozadí: blok „Textová sekce“ už nad mřížkou není potřeba.</target>
+            </trans-unit>
+            <trans-unit id="acTCj2X">
+                <source>description.guided_step_book_composition_listing</source>
+                <target>Typy seznamů – knihy, série, kategorie, osoby, připravované tituly, komiksové stránky – si každý berou svou mřížku z katalogu a aktualizují se samy.</target>
+            </trans-unit>
+            <trans-unit id="xM7BPum">
+                <source>description.guided_step_book_composition_open</source>
+                <target>Obrazovka knih ukazuje celý katalog.</target>
+            </trans-unit>
+            <trans-unit id=".GfS8Qj">
+                <source>description.guided_step_book_composition_tab</source>
+                <target>Poslední záložka formuláře obsahuje skladbu stránky.</target>
+            </trans-unit>
+            <trans-unit id="YJAmTzg">
+                <source>description.guided_step_book_contributor_creation_done</source>
+                <target>Stránka osoby je publikovaná, zatím bez jediného titulu. Série nebo kniha ji teď může vybrat v polích „Autor“ a „Ilustrátor“ a sama se na ní objeví.</target>
+            </trans-unit>
+            <trans-unit id="BloTzU.">
+                <source>description.guided_step_book_contributor_creation_links</source>
+                <target>Jeden řádek na platformu s odkazem na stránku, která uvádí všechna díla této osoby – její vlastní stránku, ne stránku jedné knihy. Každý odkaz vyžaduje platformu a úplnou adresu.</target>
+            </trans-unit>
+            <trans-unit id="ZZSrxfd">
+                <source>description.guided_step_book_contributor_creation_name</source>
+                <target>Jméno zobrazené na stránce osoby a pod každou knihou, na které se podílela – odvozuje se z něj adresa této stránky.</target>
+            </trans-unit>
+            <trans-unit id="QWKuofP">
+                <source>description.guided_step_book_contributor_creation_new</source>
+                <target>Tlačítko otevře formulář nové osoby.</target>
+            </trans-unit>
+            <trans-unit id="lHJ5XhH">
+                <source>description.guided_step_book_contributor_creation_open</source>
+                <target>Obrazovka se všemi osobami uvedenými v katalogu.</target>
+            </trans-unit>
+            <trans-unit id="TabWxmg">
+                <source>description.guided_step_book_contributor_creation_portrait</source>
+                <target>Jediný obrázek, zobrazený v záhlaví stránky osoby – jiný soubor vložený na už existující řádek ho nahradí.</target>
+            </trans-unit>
+            <trans-unit id="Tot.bTt">
+                <source>description.guided_step_book_contributor_creation_summary</source>
+                <target>Několik řádků na začátku stránky osoby, nad seznamem jejích děl.</target>
+            </trans-unit>
+            <trans-unit id="3W3CD9A">
+                <source>description.guided_step_book_contributor_creation_website</source>
+                <target>Vlastní webová adresa osoby, na kterou její stránka odkazuje – kniha, která osobu uvádí, už ji neobsahuje.</target>
+            </trans-unit>
+            <trans-unit id="jpNzYRk">
+                <source>description.guided_step_book_creation_author</source>
+                <target>Stejný seznam jako u série. Necháte-li pole prázdné, kniha ze série uvádí téhož autora jako série – vyplňte ho jen u knihy, kterou napsal někdo jiný.</target>
+            </trans-unit>
+            <trans-unit id="OKcYtbC">
+                <source>description.guided_step_book_creation_categories</source>
+                <target>O čem kniha je: tolik kategorií, kolik si zaslouží, nebo žádná. Série výše říká, kam kniha patří, což je jiná otázka.</target>
+            </trans-unit>
+            <trans-unit id="aQ0akEr">
+                <source>description.guided_step_book_creation_contributors</source>
+                <target>Kdo další se podílel – hlas, který knihu načetl, pero, které ji přeložilo – jeden řádek na osobu a roli</target>
+            </trans-unit>
+            <trans-unit id="rlVv156">
+                <source>description.guided_step_book_creation_done</source>
+                <target>Stránka knihy je publikovaná a mapa webu ji uvede při příštím vygenerování, na které je rychlý přístup na řídicím panelu.</target>
+            </trans-unit>
+            <trans-unit id="9uBK1xq">
+                <source>description.guided_step_book_creation_edition_channels</source>
+                <target>Zaškrtněte, kam má vydání jít: obchod webu, kanál ONIX čtený knihkupectvími, Google Play Books</target>
+            </trans-unit>
+            <trans-unit id="QLpGkWa">
+                <source>description.guided_step_book_creation_editions</source>
+                <target>Každá vydaná podoba knihy – papírová, digitální, zvuková – se svým ISBN a datem vydání, rozbalená přímo na místě</target>
+            </trans-unit>
+            <trans-unit id="6qon4AP">
+                <source>description.guided_step_book_creation_editions_add</source>
+                <target>Tlačítko rozbalí další vydání: cena, soubory, ve kterých se prodává, a kanály, kam půjde, se nastavují přímo v panelu</target>
+            </trans-unit>
+            <trans-unit id=".KDAbfg">
+                <source>description.guided_step_book_creation_new</source>
+                <target>Tlačítko pro přidání otevře formulář prázdné knihy.</target>
+            </trans-unit>
+            <trans-unit id="A3d48nx">
+                <source>description.guided_step_book_creation_open</source>
+                <target>Obrazovka knih ukazuje celý katalog.</target>
+            </trans-unit>
+            <trans-unit id="2Y_mLVH">
+                <source>description.guided_step_book_creation_page_tab</source>
+                <target>Druhá záložka formuláře, kde jsou vydání a crowdfunding</target>
+            </trans-unit>
+            <trans-unit id="veI3Jgo">
+                <source>description.guided_step_book_creation_published</source>
+                <target>Kniha bez data nebo s datem v budoucnosti zůstává mimo veřejné seznamy a objeví se mezi připravovanými tituly.</target>
+            </trans-unit>
+            <trans-unit id="qKmbdpy">
+                <source>description.guided_step_book_creation_report</source>
+                <target>Pokud jsou nahlášení zapnutá, mohou návštěvníci pod stránkou knihy nahlásit problém. Ponecháte-li obecné nastavení, kniha se řídí obrazovkou Nastavení nahlášení, která je pro knihy vypnutá, dokud ji nezapnete.</target>
+            </trans-unit>
+            <trans-unit id="Gcj9PEQ">
+                <source>description.guided_step_book_creation_serie</source>
+                <target>Kniha zaujme své místo v sérii, na jejíž stránce se pak zobrazí seznam dílů.</target>
+            </trans-unit>
+            <trans-unit id="x5k_Kqu">
+                <source>description.guided_step_book_creation_title</source>
+                <target>Název vyplní identifikátor URL hned pod ním, který tvoří adresu stránky knihy.</target>
+            </trans-unit>
+            <trans-unit id="MsQoDAS">
+                <source>description.guided_step_book_duplication_done</source>
+                <target>S originálem už ji nic nepojí: úprava jedné knihy se druhé nedotkne.</target>
+            </trans-unit>
+            <trans-unit id="Pu.1HXm">
+                <source>description.guided_step_book_duplication_duplicate</source>
+                <target>Potvrďte a kopie se ihned uloží jako skrytá, se svými soubory, odkazy a bloky, a otevře se na vlastní obrazovce úprav: až ji přepracujete, zrušte zaškrtnutí „Skryto“. Knihy ze série se s ní nikdy nekopírují: duplikování každé z nich je samostatné rozhodnutí.</target>
+            </trans-unit>
+            <trans-unit id="NmG1rVc">
+                <source>description.guided_step_book_duplication_open</source>
+                <target>Katalog, ve kterém vyberete knihu ke zkopírování.</target>
+            </trans-unit>
+            <trans-unit id="5z2N2SP">
+                <source>description.guided_step_book_duplication_title</source>
+                <target>Název a adresa jsou označené jako kopie, aby se nestřetly s originálem – obojí můžete přepsat.</target>
+            </trans-unit>
+            <trans-unit id="ScFOzvw">
+                <source>description.guided_step_book_edition_sale_channels</source>
+                <target>„Obchod“ ji nabídne k prodeji na webu; ONIX a Google o ní dají vědět knihkupectvím a službě Google Play Books.</target>
+            </trans-unit>
+            <trans-unit id="iXIngu.">
+                <source>description.guided_step_book_edition_sale_covers</source>
+                <target>Přední a zadní strana obálky, jak byly navrženy, nikdy se neprodávají: představují knihu v obchodě a u Googlu. Audiovydání má čtvercovou obálku, bez které se do Googlu neodešle.</target>
+            </trans-unit>
+            <trans-unit id="S5uubtb">
+                <source>description.guided_step_book_edition_sale_done</source>
+                <target>Produkt knihy se zapíše do obchodu, jedna položka na soubor; e-knihy a audioknihy si Google stahuje sám.</target>
+            </trans-unit>
+            <trans-unit id="O.G..T1">
+                <source>description.guided_step_book_edition_sale_edit</source>
+                <target>Kniha, jejíž digitální vydání nebo audiovydání je připravené k prodeji.</target>
+            </trans-unit>
+            <trans-unit id="LgOc2qn">
+                <source>description.guided_step_book_edition_sale_files</source>
+                <target>Jedno místo pro každý soubor, který vydání prodává, každý s vlastní cenou včetně DPH: digitální vydání obsahuje EPUB (pokud čte svůj text, zaškrtněte „Čteno nahlas“), PDF a brožuru, audiovydání MP3. Veřejná cena digitálního vydání nad soubory nastavená na 0 znamená, že je kniha zdarma: její stránka pak nabízí „Získat zdarma“.</target>
+            </trans-unit>
+            <trans-unit id="wdXHhRC">
+                <source>description.guided_step_book_edition_sale_open</source>
+                <target>Katalog, ve kterém vyberete knihu k prodeji.</target>
+            </trans-unit>
+            <trans-unit id="4_lptoQ">
+                <source>description.guided_step_book_edition_sale_tab</source>
+                <target>Záložka s vydáními knihy.</target>
+            </trans-unit>
+            <trans-unit id="FRdlJpz">
+                <source>description.guided_step_book_edition_sale_unfold</source>
+                <target>Klikněte na název vydání, které chcete prodávat: otevře se jeho panel.</target>
+            </trans-unit>
+            <trans-unit id="ywSsFKr">
+                <source>description.guided_step_book_edition_withdrawal_done</source>
+                <target>Obchod ho stáhne, kanál ONIX ho od této chvíle oznamuje jako rozebrané a Apple Books ho dnes v noci stáhne z prodeje; knihkupectví si ponechají jeho záznam, ale nebudou ho nabízet ke koupi.</target>
+            </trans-unit>
+            <trans-unit id="xG0xtYi">
+                <source>description.guided_step_book_edition_withdrawal_edit</source>
+                <target>Kniha, jejíž vydání se už neprodává.</target>
+            </trans-unit>
+            <trans-unit id="ChsQGND">
+                <source>description.guided_step_book_edition_withdrawal_open</source>
+                <target>Katalog, ve kterém se vybírá kniha.</target>
+            </trans-unit>
+            <trans-unit id="iEQFDqb">
+                <source>description.guided_step_book_edition_withdrawal_out_of_print</source>
+                <target>Den, od kterého se vydání už neprodává.</target>
+            </trans-unit>
+            <trans-unit id="xkLH2qO">
+                <source>description.guided_step_book_edition_withdrawal_tab</source>
+                <target>Záložka s vydáními knihy.</target>
+            </trans-unit>
+            <trans-unit id="e4QQ7dn">
+                <source>description.guided_step_book_edition_withdrawal_unfold</source>
+                <target>Klikněte na název vydání, které chcete stáhnout: otevře se jeho panel.</target>
+            </trans-unit>
+            <trans-unit id="_tWJalT">
+                <source>description.guided_step_book_export_done</source>
+                <target>JSON lze vložit zpět importem na jiném webu, který čte stejné klíče, jaké tento zapsal.</target>
+            </trans-unit>
+            <trans-unit id="bpp2yWI">
+                <source>description.guided_step_book_export_format</source>
+                <target>CSV se otevře v tabulkovém editoru, JSON načte import, SQL obnoví tabulku přesně tak, jak je. Soubor se hned stáhne.</target>
+            </trans-unit>
+            <trans-unit id="5u7hs_M">
+                <source>description.guided_step_book_export_group</source>
+                <target>Tlačítko sdružuje tři formáty v jednom menu.</target>
+            </trans-unit>
+            <trans-unit id="H48OCeo">
+                <source>description.guided_step_book_export_open</source>
+                <target>Stejná tlačítka mají i série, komiksové stránky a osoby, každé vyváží vlastní tabulku.</target>
+            </trans-unit>
+            <trans-unit id="73hHOCy">
+                <source>description.guided_step_book_export_select</source>
+                <target>Chcete-li vyvézt jen několik knih, a ne celou tabulku, zaškrtněte je – políčko v záhlaví vybere celou stránku najednou.</target>
+            </trans-unit>
+            <trans-unit id="EYOLNre">
+                <source>description.guided_step_book_export_selection</source>
+                <target>Lišta se objeví, jakmile je zaškrtnutý některý řádek, a vyveze jen to, co je zaškrtnuté.</target>
+            </trans-unit>
+            <trans-unit id="xivBkbL">
+                <source>description.guided_step_book_hidden_done</source>
+                <target>Stránka knihy vrací kód 404 a nic se nesmazalo: tohle není koš.</target>
+            </trans-unit>
+            <trans-unit id="CRFYTFB">
+                <source>description.guided_step_book_hidden_edit</source>
+                <target>Stejný přepínač je i na kartě knihy, kde je pod ním napsáno, co mění.</target>
+            </trans-unit>
+            <trans-unit id="vY1T86z">
+                <source>description.guided_step_book_hidden_field</source>
+                <target>První záložka, vedle „Publikováno“: řádek nápovědy říká, kde všude se skrytá kniha přestane zobrazovat.</target>
+            </trans-unit>
+            <trans-unit id="pK3uZII">
+                <source>description.guided_step_book_hidden_open</source>
+                <target>Seznam knih, kde je přepínač u každého řádku.</target>
+            </trans-unit>
+            <trans-unit id="nlryHN4">
+                <source>description.guided_step_book_hidden_switch</source>
+                <target>Jedno kliknutí knihu z webu stáhne, druhé ji vrátí, nic dalšího není třeba ukládat.</target>
+            </trans-unit>
+            <trans-unit id="7lewQY3">
+                <source>description.guided_step_book_index_blocks</source>
+                <target>Novinka, argumenty, uvítací zpráva: stejné typy jako na běžné stránce webu.</target>
+            </trans-unit>
+            <trans-unit id="gLdlRhn">
+                <source>description.guided_step_book_index_intro</source>
+                <target>Vlastní věta katalogu, zobrazená nad vším ostatním; necháte-li ji prázdnou, stránka použije tu, kterou zobrazovala vždy.</target>
+            </trans-unit>
+            <trans-unit id="TbW_RRv">
+                <source>description.guided_step_book_index_open</source>
+                <target>Obrazovka pro jediný řádek, která se otevře rovnou na formuláři: není tu co vypisovat.</target>
+            </trans-unit>
+            <trans-unit id="u4mVPl1">
+                <source>description.guided_step_book_index_save</source>
+                <target>Stránka knih zobrazí větu i bloky, jakmile řádek uložíte.</target>
+            </trans-unit>
+            <trans-unit id="uM1RqSY">
+                <source>description.guided_step_book_listen_audios</source>
+                <target>Hlas, který knihu čte, ve formátu mp3, ogg, m4a nebo wav.</target>
+            </trans-unit>
+            <trans-unit id="Nq1TAE5">
+                <source>description.guided_step_book_listen_cues</source>
+                <target>Soubor WebVTT: sekunda, ve které v nahrávce začíná každá stránka. Díky němu se stránky otáčejí v rytmu hlasu.</target>
+            </trans-unit>
+            <trans-unit id="u7M2BLI">
+                <source>description.guided_step_book_listen_done</source>
+                <target>Stránka poslechu funguje, jen když jí web přidělil adresu: „Předpona URL knih k poslechu“ v konfiguraci. Otevře se až s vydáním knihy: do té doby ukazuje její stránka jen odkazy na podcastové aplikace. Nastavení „Zvuk otočení stránky“ přidá krátký zvuk pokaždé, když hlas otočí stránku. Každý poslech dokončený do konce se započítá; počet se na stránce knihy i na stránce poslechu objeví, jakmile dosáhne hodnoty nastavení „Zobrazovat počet poslechů od“.</target>
+            </trans-unit>
+            <trans-unit id="GBg0WvF">
+                <source>description.guided_step_book_listen_edit</source>
+                <target>Už uložená kniha, ke které máte po ruce stránky i nahrávku.</target>
+            </trans-unit>
+            <trans-unit id="z1BcUAF">
+                <source>description.guided_step_book_listen_open</source>
+                <target>Seznam knih, ze kterého otevřete tu, kterou chcete nabídnout k poslechu.</target>
+            </trans-unit>
+            <trans-unit id="IpcXafE">
+                <source>description.guided_step_book_listen_pages</source>
+                <target>Jeden obrázek na stránku, v pořadí čtení: právě ty se během poslechu otáčejí.</target>
+            </trans-unit>
+            <trans-unit id="GpzK0KT">
+                <source>description.guided_step_book_listen_tab</source>
+                <target>Druhá záložka, která obsahuje soubory knihy.</target>
+            </trans-unit>
+            <trans-unit id="xJJ7KLd">
+                <source>description.guided_step_book_media_move_done</source>
+                <target>Zůstává ve své knize: do seznamu jiné knihy ho přesunout nelze, ať ho přetáhnete kamkoli.</target>
+            </trans-unit>
+            <trans-unit id="gn8tH8A">
+                <source>description.guided_step_book_media_move_edit</source>
+                <target>Přesun se nabízí jen u už uložené knihy: právě vytvářená kniha ještě žádný soubor k přesunutí nemá.</target>
+            </trans-unit>
+            <trans-unit id="MDyaxOd">
+                <source>description.guided_step_book_media_move_handle</source>
+                <target>Přetáhněte položku na druhý seznam a pusťte: stránka se načte znovu, soubor změnil seznam, ale knihu neopustil.</target>
+            </trans-unit>
+            <trans-unit id="Dg0w7Ly">
+                <source>description.guided_step_book_media_move_open</source>
+                <target>Katalog, ve kterém vyberete knihu se souborem.</target>
+            </trans-unit>
+            <trans-unit id="GTYiCCL">
+                <source>description.guided_step_book_media_move_pages</source>
+                <target>Seznam, který soubor opouští nebo do kterého přichází – listování hned nad ním přijímá stejné soubory, a právě proto je výměna možná.</target>
+            </trans-unit>
+            <trans-unit id="WK1Sl_R">
+                <source>description.guided_step_book_media_move_tab</source>
+                <target>Záložka se soubory knihy: listování, stránky, nahrávky a videa.</target>
+            </trans-unit>
+            <trans-unit id="AJb3MDd">
+                <source>description.guided_step_book_onix_feed_codes</source>
+                <target>Každá kategorie nese své kódy CLIL, Thema a BISAC: podle nich se kniha v knihkupectvích řadí do regálů.</target>
+            </trans-unit>
+            <trans-unit id="9DG6nJ7">
+                <source>description.guided_step_book_onix_feed_done</source>
+                <target>Předejte jeho adresu svým knihkupcům a distributorům. Obsahuje jen vydání s kódem ISBN-13.</target>
+            </trans-unit>
+            <trans-unit id="LZhbLfT">
+                <source>description.guided_step_book_onix_feed_edit</source>
+                <target>Nejdřív otevřete adresu kanálu, k nakladatelství se vrátíte potom.</target>
+            </trans-unit>
+            <trans-unit id="bAVzUr_">
+                <source>description.guided_step_book_onix_feed_open</source>
+                <target>Obrazovka konfigurace ukazuje jen dvě nastavení kanálu ONIX: jeho adresu a název nakladatelství.</target>
+            </trans-unit>
+            <trans-unit id="ndiNCCV">
+                <source>description.guided_step_book_onix_feed_price</source>
+                <target>U každého vydání knihy se uvádí cena včetně DPH a měna. Bez ceny ho kanál oznámí jako připravované nebo s cenou na dotaz u nakladatelství.</target>
+            </trans-unit>
+            <trans-unit id="oAm3W89">
+                <source>description.guided_step_book_onix_feed_publisher</source>
+                <target>Totéž udělejte pro nakladatelství ONIX: je to název oznamovaný knihkupectvím. Je-li pole prázdné, použije se název webu.</target>
+            </trans-unit>
+            <trans-unit id="b3IBzk8">
+                <source>description.guided_step_book_onix_feed_route</source>
+                <target>Adresa jako „onix.xml“ zpřístupní kanál na /onix.xml. Je-li pole prázdné, kanál se nezveřejňuje. Uložte.</target>
+            </trans-unit>
+            <trans-unit id="s.UyuGM">
+                <source>description.guided_step_book_printables_done</source>
+                <target>Jakmile kniha vyjde, na její stránce se těsně před informacemi objeví nová sekce a blok může na některé stránce webu vypsat všechny takové knihy.</target>
+            </trans-unit>
+            <trans-unit id="EhuWwah">
+                <source>description.guided_step_book_printables_edit</source>
+                <target>Vyberte knihu, ke které dokumenty přidáte.</target>
+            </trans-unit>
+            <trans-unit id="9ADdrUI">
+                <source>description.guided_step_book_printables_list</source>
+                <target>Jeden řádek na dokument: název, soubor PDF a případně úroveň, pokud je váš web nabízí. Miniatura se vytvoří z první stránky PDF. Datum publikování způsobí, že se dokument v daný den objeví sám: hodí se, když chcete vydávat omalovánky postupně.</target>
+            </trans-unit>
+            <trans-unit id="XhT2pVC">
+                <source>description.guided_step_book_printables_open</source>
+                <target>Dokumenty k vytištění se přidávají ke knize, ze které pocházejí.</target>
+            </trans-unit>
+            <trans-unit id="6aPMgWR">
+                <source>description.guided_step_book_printables_tab</source>
+                <target>Druhá záložka, která obsahuje soubory knihy.</target>
+            </trans-unit>
+            <trans-unit id="rjCPwF3">
+                <source>description.guided_step_book_reader_add</source>
+                <target>Nový řádek sám otevře paletu typů.</target>
+            </trans-unit>
+            <trans-unit id="2XM.fH2">
+                <source>description.guided_step_book_reader_auto_advance</source>
+                <target>Bez zaškrtnutí slouží značky jen k ručnímu listování.</target>
+            </trans-unit>
+            <trans-unit id="__.ujDX">
+                <source>description.guided_step_book_reader_cues</source>
+                <target>Jeden řádek na stránku: její číslo a sekunda nahrávky, ve které se otočí. Necháte-li pole prázdné, otáčí stránky přehrávač sám.</target>
+            </trans-unit>
+            <trans-unit id="qeISV6S">
+                <source>description.guided_step_book_reader_done</source>
+                <target>Otevřete veřejnou stránku: nahrávka se přehrává a kniha se listuje sama.</target>
+            </trans-unit>
+            <trans-unit id="kGIrCrq">
+                <source>description.guided_step_book_reader_edit</source>
+                <target>Otevřete knihu, ke které máte po ruce stránky i nahrávku.</target>
+            </trans-unit>
+            <trans-unit id="MtEL4oD">
+                <source>description.guided_step_book_reader_id</source>
+                <target>Tento identifikátor je kotvou přehrávače na stránce a může ho mít jen jeden přehrávač.</target>
+            </trans-unit>
+            <trans-unit id="1LAfhmB">
+                <source>description.guided_step_book_reader_kind</source>
+                <target>V paletě je to dlaždice s názvem „Ilustrovaný přehrávač“: její obrys ukazuje stránku a lištu přehrávání.</target>
+            </trans-unit>
+            <trans-unit id="jHORAYN">
+                <source>description.guided_step_book_reader_listen</source>
+                <target>Tento blok nečte: otáčí stránky podle souboru s časovými značkami nahraného u knihy v záložce „Stránka“.</target>
+            </trans-unit>
+            <trans-unit id="98v3aXG">
+                <source>description.guided_step_book_reader_medias</source>
+                <target>Vše se nahraje najednou: obrázky jsou stránky ve svém pořadí a zvukový soubor je nahrávka.</target>
+            </trans-unit>
+            <trans-unit id="c3yi.Qb">
+                <source>description.guided_step_book_reader_open</source>
+                <target>Přehrávač je blok na stránce knihy, takže se začíná u knihy, ke které patří.</target>
+            </trans-unit>
+            <trans-unit id="SGm84w6">
+                <source>description.guided_step_book_reader_save</source>
+                <target>Blok se uloží spolu se stránkou a jeho soubory se přesunou na konečné místo.</target>
+            </trans-unit>
+            <trans-unit id="4fD3sJ1">
+                <source>description.guided_step_book_reader_tab</source>
+                <target>Poslední záložka formuláře slouží ke skládání stránky.</target>
+            </trans-unit>
+            <trans-unit id="7HxJV3F">
+                <source>description.guided_step_book_serie_creation_author</source>
+                <target>Napište pár písmen a vyberte jméno z osob v katalogu – každá kniha série ho převezme, pokud neuvádí vlastního autora. Ilustrátor se uvádí hned pod ním stejným způsobem.</target>
+            </trans-unit>
+            <trans-unit id="nhaVq7U">
+                <source>description.guided_step_book_serie_creation_covers</source>
+                <target>Obrázky série slouží jako její miniatura v seznamech a jako obrázek sdílený na sociálních sítích.</target>
+            </trans-unit>
+            <trans-unit id="VHKDJqm">
+                <source>description.guided_step_book_serie_creation_done</source>
+                <target>Teď do ní můžete zařazovat knihy a nastavit ji jako cíl v některém menu webu.</target>
+            </trans-unit>
+            <trans-unit id="DTcVNVp">
+                <source>description.guided_step_book_serie_creation_flyer</source>
+                <target>Nepovinné: PDF představující sérii, které si návštěvníci stáhnou v dolní části její stránky.</target>
+            </trans-unit>
+            <trans-unit id="CxMs4Xs">
+                <source>description.guided_step_book_serie_creation_kind</source>
+                <target>Série sdružuje buď knihy, nebo komiksové stránky, a podle toho se určí, na které stránce se vypisuje.</target>
+            </trans-unit>
+            <trans-unit id="ffxeW1q">
+                <source>description.guided_step_book_serie_creation_new</source>
+                <target>Tlačítko pro přidání otevře formulář prázdné série.</target>
+            </trans-unit>
+            <trans-unit id="G.Rq1Gq">
+                <source>description.guided_step_book_serie_creation_open</source>
+                <target>Obrazovka sérií uvádí řady v katalogu.</target>
+            </trans-unit>
+            <trans-unit id="cNn2kWY">
+                <source>description.guided_step_book_serie_creation_summary</source>
+                <target>Tento text představuje sérii na její veřejné stránce.</target>
+            </trans-unit>
+            <trans-unit id="5iS67WA">
+                <source>description.guided_step_book_serie_creation_title</source>
+                <target>Název se objeví na veřejné stránce série a v menu, která na ni odkazují.</target>
+            </trans-unit>
+            <trans-unit id="2.9gtX9">
+                <source>description.guided_step_book_sorting_column</source>
+                <target>Číslo, které sloupec ukazuje, určuje pořadí na veřejných stránkách – mění se přetažením popsaným níže, nikdy ho sem nepíšete.</target>
+            </trans-unit>
+            <trans-unit id="CbkLAuu">
+                <source>description.guided_step_book_sorting_done</source>
+                <target>Abyste to viděli, načtěte znovu veřejnou stránku se seznamem sérií. Později přidaná série se zařadí na konec a čeká, až ji přetáhnete na místo.</target>
+            </trans-unit>
+            <trans-unit id="4fZEPut">
+                <source>description.guided_step_book_sorting_handle</source>
+                <target>Pusťte ji tam, kde ji chcete mít: nové pořadí se uloží okamžitě, bez potvrzovacího tlačítka.</target>
+            </trans-unit>
+            <trans-unit id="tmNeMsJ">
+                <source>description.guided_step_book_sorting_open</source>
+                <target>Seznam sérií. Seznamy autorů a ilustrátorů, kategorií i postav se řadí úplně stejně, postavy v rámci své série.</target>
+            </trans-unit>
+            <trans-unit id="hualbfA">
+                <source>description.guided_step_book_strip_creation_characters</source>
+                <target>Vyberte je z postav série: při vytváření nabízí seznam všechny, zúžíte ho, když komiksovou stránku znovu otevřete.</target>
+            </trans-unit>
+            <trans-unit id="i_zWQS3">
+                <source>description.guided_step_book_strip_creation_done</source>
+                <target>Čte se ve své sérii, filtruje se podle postav a najdete ji i pod jejím číslem.</target>
+            </trans-unit>
+            <trans-unit id="0L78Tsk">
+                <source>description.guided_step_book_strip_creation_media_tab</source>
+                <target>Druhá záložka formuláře, kam se vkládá kresba.</target>
+            </trans-unit>
+            <trans-unit id="354TFBQ">
+                <source>description.guided_step_book_strip_creation_medias</source>
+                <target>Je to obrázek, který stránka ukazuje ve velkém a její karta v malém.</target>
+            </trans-unit>
+            <trans-unit id="2AOvCAN">
+                <source>description.guided_step_book_strip_creation_new</source>
+                <target>Tlačítko „Vytvořit“ otevře formulář prázdné komiksové stránky.</target>
+            </trans-unit>
+            <trans-unit id="sk.4dMp">
+                <source>description.guided_step_book_strip_creation_number</source>
+                <target>Číslo určuje pořadí v sérii a slouží i jako krátká adresa.</target>
+            </trans-unit>
+            <trans-unit id="1JBYG2.">
+                <source>description.guided_step_book_strip_creation_open</source>
+                <target>Seznam všech komiksových stránek, odkud se vytváří další.</target>
+            </trans-unit>
+            <trans-unit id="DlIbzRk">
+                <source>description.guided_step_book_strip_creation_published</source>
+                <target>S budoucím datem zůstane komiksová stránka mimo seznamy: její stránka ji oznámí i s datem a čtenářům nabídne upozornění, až vyjde.</target>
+            </trans-unit>
+            <trans-unit id="JL9wRS1">
+                <source>description.guided_step_book_strip_creation_serie</source>
+                <target>Díky sérii se čte v návaznosti na ostatní a drobečková navigace vede zpět k ní.</target>
+            </trans-unit>
+            <trans-unit id="FckYTEl">
+                <source>description.guided_step_book_strip_creation_title</source>
+                <target>Název označuje komiksovou stránku všude, kde je uvedena, a odvozuje se z něj její adresa.</target>
+            </trans-unit>
+            <trans-unit id="_wv.XJy">
+                <source>description.guided_step_book_translation_action</source>
+                <target>Tlačítko otevře knihu rovnou v prvním jazyce, do kterého se má přeložit. Zobrazuje se jen tehdy, má-li web nastaveno více jazyků.</target>
+            </trans-unit>
+            <trans-unit id="TUsX0g7">
+                <source>description.guided_step_book_translation_done</source>
+                <target>Otevřete stránku knihy na adrese daného jazyka: přeložený název a shrnutí tam nahrazují ty v původním jazyce.</target>
+            </trans-unit>
+            <trans-unit id="mQxATAo">
+                <source>description.guided_step_book_translation_locale</source>
+                <target>Záložkami přecházíte mezi jazyky, první je ten, ve kterém byla kniha napsána.</target>
+            </trans-unit>
+            <trans-unit id="i2PSx7s">
+                <source>description.guided_step_book_translation_open</source>
+                <target>Překlad začíná v seznamu knih.</target>
+            </trans-unit>
+            <trans-unit id="9mQftLS">
+                <source>description.guided_step_book_translation_summary</source>
+                <target>Shrnutí v původním jazyce se nabízí v hranatých závorkách a Donovan ho může pod polem přeformulovat.</target>
+            </trans-unit>
+            <trans-unit id="sHdWjPg">
+                <source>description.guided_step_book_translation_title</source>
+                <target>Název v hranatých závorkách je v původním jazyce: zobrazuje se, dokud nic nezadáte.</target>
+            </trans-unit>
+            <trans-unit id="Kl4RXD0">
+                <source>description.guided_step_book_trash_delete</source>
+                <target>Ikona si vyžádá potvrzení; kniha zmizí z katalogu, ale o nic jiného nepřijde. Zaškrtněte více knih a přesuňte je společně.</target>
+            </trans-unit>
+            <trans-unit id="jd8UjNW">
+                <source>description.guided_step_book_trash_done</source>
+                <target>Vrátit knihu na místo nebo ji nadobro smazat může administrátor webu, který může také zaškrtnout více knih a vysypat koš najednou.</target>
+            </trans-unit>
+            <trans-unit id="Tgr4TqW">
+                <source>description.guided_step_book_trash_open</source>
+                <target>Seznam knih, kde vše začíná i končí.</target>
+            </trans-unit>
+            <trans-unit id="Qzxgk28">
+                <source>description.guided_step_book_trash_switch</source>
+                <target>Stejná obrazovka se přepne na obsah koše a druhým kliknutím se vrátí zpět.</target>
+            </trans-unit>
+            <trans-unit id="W_pjSq.">
+                <source>description.guided_step_book_version_publication_done</source>
+                <target>Kniha si ponechá adresu i čtenáře a vede z ní cesta k předchozí verzi.</target>
+            </trans-unit>
+            <trans-unit id="A7nY5mN">
+                <source>description.guided_step_book_version_publication_editions</source>
+                <target>Jeho ISBN a datum vydání: právě díky nim nový text vyjde.</target>
+            </trans-unit>
+            <trans-unit id="b3DtjTg">
+                <source>description.guided_step_book_version_publication_open</source>
+                <target>Seznam knih, kde je u každého řádku tlačítko pro správu verzí.</target>
+            </trans-unit>
+            <trans-unit id="sz4ha5a">
+                <source>description.guided_step_book_version_publication_page_tab</source>
+                <target>Druhá záložka formuláře, kde se zadávají formáty.</target>
+            </trans-unit>
+            <trans-unit id="_.gaGuJ">
+                <source>description.guided_step_book_version_publication_pages</source>
+                <target>Stránky, listování i časové značky odešly se sesterskou knihou: ukazovaly předchozí text.</target>
+            </trans-unit>
+            <trans-unit id="BgcIQsS">
+                <source>description.guided_step_book_version_publication_previous</source>
+                <target>Pole „Nahrazuje“ uvádí odloženou verzi: ta si ponechá svou stránku i ISBN a zmizí jen z katalogu.</target>
+            </trans-unit>
+            <trans-unit id="RYYQFGu">
+                <source>description.guided_step_book_version_publication_publish</source>
+                <target>Tlačítko si vyžádá potvrzení a pak otevře knihu, která zůstává – bez formátů, které odešly se sesterskou knihou.</target>
+            </trans-unit>
+            <trans-unit id="pVaCw8n">
+                <source>description.guided_step_book_video_add</source>
+                <target>Nový řádek se otevře pod už přidanými videi.</target>
+            </trans-unit>
+            <trans-unit id="sRWHL8F">
+                <source>description.guided_step_book_video_done</source>
+                <target>Přehrává se na stránce knihy; je-li datum zveřejnění prázdné, zjistí se od platformy.</target>
+            </trans-unit>
+            <trans-unit id="gyncYWQ">
+                <source>description.guided_step_book_video_edit</source>
+                <target>Kniha, o které video je.</target>
+            </trans-unit>
+            <trans-unit id="3pVj_YG">
+                <source>description.guided_step_book_video_open</source>
+                <target>Katalog, ve kterém se vybírá kniha.</target>
+            </trans-unit>
+            <trans-unit id="gICn1kT">
+                <source>description.guided_step_book_video_tab</source>
+                <target>Záložka s videi knihy, v části „Sledovat“.</target>
+            </trans-unit>
+            <trans-unit id="FXS4Ghj">
+                <source>description.guided_step_book_video_url</source>
+                <target>Adresa umístěného videa, nebo nechte pole prázdné a nahrajte soubor níže. Miniatura, kterou ukazují aplikace, se vkládá pod videa.</target>
+            </trans-unit>
+            <trans-unit id="YKVN37A">
+                <source>flash.book_deleted_permanently</source>
+                <target>Kniha byla trvale smazána</target>
+            </trans-unit>
+            <trans-unit id="0Mn0vSP">
+                <source>flash.book_duplicated</source>
+                <target>Kniha byla duplikována, upravujete její kopii</target>
+            </trans-unit>
+            <trans-unit id="eSzpG8h">
+                <source>flash.book_restored</source>
+                <target>Kniha byla obnovena</target>
+            </trans-unit>
+            <trans-unit id="NihCQZ4">
+                <source>flash.category_deleted_permanently</source>
+                <target>Kategorie byla trvale smazána</target>
+            </trans-unit>
+            <trans-unit id="530kFU8">
+                <source>flash.category_duplicated</source>
+                <target>Kategorie byla duplikována, upravujete její kopii</target>
+            </trans-unit>
+            <trans-unit id="GKjtT3u">
+                <source>flash.category_restored</source>
+                <target>Kategorie byla obnovena</target>
+            </trans-unit>
+            <trans-unit id="conGOGB">
+                <source>flash.contributor_deleted_permanently</source>
+                <target>Autor/ilustrátor byl trvale smazán.</target>
+            </trans-unit>
+            <trans-unit id="DSEdkBV">
+                <source>flash.contributor_duplicated</source>
+                <target>Autor/ilustrátor byl duplikován.</target>
+            </trans-unit>
+            <trans-unit id="5bnN6NN">
+                <source>flash.contributor_holds_content</source>
+                <target>Nelze provést: tato osoba je stále uvedena u některých knih nebo sérií.</target>
+            </trans-unit>
+            <trans-unit id="LZHMnfn">
+                <source>flash.contributor_holds_shown_content</source>
+                <target>Osobu nelze skrýt: je stále uvedena u zobrazených knih nebo sérií.</target>
+            </trans-unit>
+            <trans-unit id="zlKuted">
+                <source>flash.contributor_restored</source>
+                <target>Autor/ilustrátor byl obnoven.</target>
+            </trans-unit>
+            <trans-unit id="GaG0Yzc">
+                <source>flash.import_waiting_serie</source>
+                <target>Série byla vytvořena jako skrytá a čeká na vlastní import, spolu s tím, co na ni čeká: %list%</target>
+            </trans-unit>
+            <trans-unit id="eNUVmpk">
+                <source>flash.media_move_failed</source>
+                <target>Soubor se nepodařilo přesunout</target>
+            </trans-unit>
+            <trans-unit id="eqbgrdb">
+                <source>flash.media_moved</source>
+                <target>Soubor byl přesunut</target>
+            </trans-unit>
+            <trans-unit id="NRvx77P">
+                <source>flash.serie_deleted_permanently</source>
+                <target>Série byla trvale smazána</target>
+            </trans-unit>
+            <trans-unit id="QU4rm78">
+                <source>flash.serie_duplicated</source>
+                <target>Série byla duplikována, upravujete její kopii</target>
+            </trans-unit>
+            <trans-unit id="6yEyPcO">
+                <source>flash.serie_holds_content</source>
+                <target>Tato série stále obsahuje knihy nebo komiksové stránky: nejdřív je zařaďte jinam nebo smažte</target>
+            </trans-unit>
+            <trans-unit id="2LQn9_H">
+                <source>flash.serie_holds_shown_content</source>
+                <target>Tato série stále obsahuje viditelné knihy nebo komiksové stránky: nejdřív je skryjte, jinak by odkazovaly na sérii, která neexistuje</target>
+            </trans-unit>
+            <trans-unit id="cBZeBZe">
+                <source>flash.serie_restored</source>
+                <target>Série byla obnovena</target>
+            </trans-unit>
+            <trans-unit id="9FAEA3k">
+                <source>flash.strip_deleted_permanently</source>
+                <target>Komiksová stránka byla trvale smazána</target>
+            </trans-unit>
+            <trans-unit id="5_bZbvB">
+                <source>flash.strip_duplicated</source>
+                <target>Komiksová stránka byla duplikována, upravujete její kopii</target>
+            </trans-unit>
+            <trans-unit id="0cOiVcE">
+                <source>flash.strip_restored</source>
+                <target>Komiksová stránka byla obnovena</target>
+            </trans-unit>
+            <trans-unit id="bVh5q5f">
+                <source>flash.version_already_published</source>
+                <target>Tuto knihu už nahradila novější verze: další verze vzniká z ní</target>
+            </trans-unit>
+            <trans-unit id="HZ5ISPs">
+                <source>flash.version_published</source>
+                <target>Předchozí verze se teď jmenuje „%title%“ – zde vyplňte formáty té nové</target>
+            </trans-unit>
+            <trans-unit id="dnzVgba">
+                <source>label.age</source>
+                <target>Věk</target>
+            </trans-unit>
+            <trans-unit id="mI27.Xt">
+                <source>label.age-help</source>
+                <target>Čtenáři, kterým je kniha určena, zapsaní tak, jak je čtou vyhledávače: „3-6“, „7-10“. Jen číslice, bez slova „let“: jednotku už udává samotný údaj.</target>
+            </trans-unit>
+            <trans-unit id="PmT6SQr">
+                <source>label.anchor</source>
+                <target>Kotva</target>
+            </trans-unit>
+            <trans-unit id="ufovuez">
+                <source>label.anchor_help</source>
+                <target>Krátký identifikátor pro propojení menu s touto sekcí (např. "series"). Prázdné = odvodí se z názvu.</target>
+            </trans-unit>
+            <trans-unit id="cUeKXyD">
+                <source>label.audios-help</source>
+                <target>Nahrávka knihy v každém z formátů, které si čtenář může stáhnout. Patří ke knize: zvukový formát níže uvádí jen ISBN, pod kterým vychází.</target>
+            </trans-unit>
+            <trans-unit id="J2_zmdF">
+                <source>label.author</source>
+                <target>Autor</target>
+            </trans-unit>
+            <trans-unit id="XlAvQVJ">
+                <source>label.author-help</source>
+                <target>Necháte-li pole prázdné, u knihy se uvede autor série.</target>
+            </trans-unit>
+            <trans-unit id="qoFIukP">
+                <source>label.author_website</source>
+                <target>Web autora</target>
+            </trans-unit>
+            <trans-unit id="BOFffHi">
+                <source>label.back_cover</source>
+                <target>Zadní strana obálky</target>
+            </trans-unit>
+            <trans-unit id="8GWFHc0">
+                <source>label.back_cover-help</source>
+                <target>Zadní strana obálky. Když ji sem nahrajete, obálka se po kliknutí otočí a ukáže ji</target>
+            </trans-unit>
+            <trans-unit id="LsBidrc">
+                <source>label.background</source>
+                <target>Pozadí úvodní sekce (hero)</target>
+            </trans-unit>
+            <trans-unit id="N42gEu7">
+                <source>label.background-help</source>
+                <target>Obrázek na pozadí záhlaví stránky knihy. Bez něj má záhlaví stejné pozadí jako web</target>
+            </trans-unit>
+            <trans-unit id="_qvWPOd">
+                <source>label.block_books</source>
+                <target>Vydané knihy</target>
+            </trans-unit>
+            <trans-unit id="UcMKySL">
+                <source>label.block_books_description</source>
+                <target>Zvýrazní výběr knih</target>
+            </trans-unit>
+            <trans-unit id="9OUEqIr">
+                <source>label.block_books_variant</source>
+                <target>Zobrazení na telefonu</target>
+            </trans-unit>
+            <trans-unit id="jq7_iQ.">
+                <source>label.block_books_variant_grid</source>
+                <target>Mřížka</target>
+            </trans-unit>
+            <trans-unit id=".WKGHr8">
+                <source>label.block_books_variant_help</source>
+                <target>Na větších obrazovkách než telefon tvoří obě zobrazení stejnou mřížku.</target>
+            </trans-unit>
+            <trans-unit id="mYRriul">
+                <source>label.block_books_variant_rail</source>
+                <target>Posuvný pás</target>
+            </trans-unit>
+            <trans-unit id="8T9Q76Z">
+                <source>label.block_categories</source>
+                <target>Kategorie</target>
+            </trans-unit>
+            <trans-unit id="g7.CWul">
+                <source>label.block_categories_description</source>
+                <target>Zvýrazní výběr kategorií katalogu</target>
+            </trans-unit>
+            <trans-unit id="8EhvItE">
+                <source>label.block_category_slug</source>
+                <target>Slug kategorie</target>
+            </trans-unit>
+            <trans-unit id="L6HeG8y">
+                <source>label.block_category_slug_help</source>
+                <target>Chcete-li zobrazit celý katalog, nechte prázdné</target>
+            </trans-unit>
+            <trans-unit id="diEBoLH">
+                <source>label.block_content</source>
+                <target>Popis</target>
+            </trans-unit>
+            <trans-unit id="cC4x2kn">
+                <source>label.block_contributors</source>
+                <target>Autoři/ilustrátoři</target>
+            </trans-unit>
+            <trans-unit id="4j9p1.J">
+                <source>label.block_contributors_description</source>
+                <target>Mřížka autorů a ilustrátorů z katalogu, každý vede na svou stránku.</target>
+            </trans-unit>
+            <trans-unit id="8iWTa1A">
+                <source>label.block_display_more_books</source>
+                <target>Zobrazit odkaz „Všechny knihy“</target>
+            </trans-unit>
+            <trans-unit id="Kse8UC4">
+                <source>label.block_display_more_categories</source>
+                <target>Zobrazit odkaz „Všechny kategorie“</target>
+            </trans-unit>
+            <trans-unit id="9S1iovi">
+                <source>label.block_display_more_contributors</source>
+                <target>Zobrazit odkaz „Všichni naši autoři“</target>
+            </trans-unit>
+            <trans-unit id="GqUll0x">
+                <source>label.block_display_more_series</source>
+                <target>Zobrazit odkaz „Všechny série“</target>
+            </trans-unit>
+            <trans-unit id="EOPRqPX">
+                <source>label.block_eyebrow</source>
+                <target>Nadtitulek</target>
+            </trans-unit>
+            <trans-unit id="XvzdMRN">
+                <source>label.block_link_label</source>
+                <target>Text odkazu sekce</target>
+            </trans-unit>
+            <trans-unit id="lUsV6nU">
+                <source>label.block_link_url</source>
+                <target>Adresa odkazu sekce</target>
+            </trans-unit>
+            <trans-unit id="TbQrtiQ">
+                <source>label.block_link_url_help</source>
+                <target>Odkaz se umístí na konec řádku s nadpisem. Jsou potřeba obě pole: samotné jedno nic nezobrazí.</target>
+            </trans-unit>
+            <trans-unit id="yNut8oi">
+                <source>label.block_max_books</source>
+                <target>Počet knih (prázdné = všechny)</target>
+            </trans-unit>
+            <trans-unit id="AvLaFXa">
+                <source>label.block_max_categories</source>
+                <target>Počet kategorií (prázdné = všechny)</target>
+            </trans-unit>
+            <trans-unit id="0Nk6p4_">
+                <source>label.block_max_contributors</source>
+                <target>Počet autorů/ilustrátorů (prázdné = všichni)</target>
+            </trans-unit>
+            <trans-unit id="TL.Ew3D">
+                <source>label.block_max_series</source>
+                <target>Počet sérií (prázdné = všechny)</target>
+            </trans-unit>
+            <trans-unit id="ZN0TBrD">
+                <source>label.block_max_strips</source>
+                <target>Počet komiksových stránek (prázdné = všechny)</target>
+            </trans-unit>
+            <trans-unit id="R1IgHIW">
+                <source>label.block_printables</source>
+                <target>Knihy s dokumenty k vytištění</target>
+            </trans-unit>
+            <trans-unit id="Gd1Ntn7">
+                <source>label.block_printables_description</source>
+                <target>Vypíše publikované knihy, které nabízejí dokumenty k vytištění, každá vede na svou sekci</target>
+            </trans-unit>
+            <trans-unit id="LUKicrM">
+                <source>label.block_random</source>
+                <target>Náhodný výběr</target>
+            </trans-unit>
+            <trans-unit id="uSfEtPG">
+                <source>label.block_random_help</source>
+                <target>Spolu s nejvyšším počtem vybírá náhodně z celého katalogu a při každém zobrazení vybere znovu.</target>
+            </trans-unit>
+            <trans-unit id="w8_6t_3">
+                <source>label.block_reader</source>
+                <target>Ilustrovaný přehrávač</target>
+            </trans-unit>
+            <trans-unit id="Db44GbH">
+                <source>label.block_reader_auto_advance</source>
+                <target>Hlas otáčí stránky</target>
+            </trans-unit>
+            <trans-unit id="Gmwn8yZ">
+                <source>label.block_reader_auto_advance_help</source>
+                <target>Bez zaškrtnutí slouží značky jen k ručnímu listování</target>
+            </trans-unit>
+            <trans-unit id="30VcDCA">
+                <source>label.block_reader_cue_page</source>
+                <target>Stránka</target>
+            </trans-unit>
+            <trans-unit id="sdcC2.A">
+                <source>label.block_reader_cue_start</source>
+                <target>Sekunda zvukové stopy</target>
+            </trans-unit>
+            <trans-unit id="7UDDPMp">
+                <source>label.block_reader_cues</source>
+                <target>Časové značky</target>
+            </trans-unit>
+            <trans-unit id="0sdtoPO">
+                <source>label.block_reader_cues_help</source>
+                <target>Ve které sekundě zvukové stopy se každá stránka otočí</target>
+            </trans-unit>
+            <trans-unit id="bvfK8ka">
+                <source>label.block_reader_description</source>
+                <target>Otáčí stránky knihy podle zvukové stopy</target>
+            </trans-unit>
+            <trans-unit id="Ik.O_zA">
+                <source>label.block_reader_id</source>
+                <target>Identifikátor přehrávače</target>
+            </trans-unit>
+            <trans-unit id="78jgvf1">
+                <source>label.block_reader_id_help</source>
+                <target>Slouží jako kotva na stránce, jeden přehrávač na identifikátor</target>
+            </trans-unit>
+            <trans-unit id="us3SJ0p">
+                <source>label.block_reader_media_help</source>
+                <target>Stránky knihy v pořadí, pak zvuková stopa</target>
+            </trans-unit>
+            <trans-unit id="MwGdaKc">
+                <source>label.block_reader_title</source>
+                <target>Název zvukové stopy</target>
+            </trans-unit>
+            <trans-unit id="XWzsDqO">
+                <source>label.block_serie_slug</source>
+                <target>Slug série</target>
+            </trans-unit>
+            <trans-unit id="LQ52FLt">
+                <source>label.block_serie_slug_help</source>
+                <target>Jedna série, nebo více sérií oddělených čárkami – počet komiksových stránek pak platí pro každou z nich.</target>
+            </trans-unit>
+            <trans-unit id="3B_b.1f">
+                <source>label.block_serie_slugs</source>
+                <target>Série k zobrazení (slugy oddělené čárkami)</target>
+            </trans-unit>
+            <trans-unit id="IyQ939Z">
+                <source>label.block_serie_slugs_help</source>
+                <target>Prázdné = celý katalog. Jinak se uvedené série zobrazí v pořadí, v jakém jsou zapsány.</target>
+            </trans-unit>
+            <trans-unit id="aVV8G4w">
+                <source>label.block_serie_strips</source>
+                <target>Stripy jedné série</target>
+            </trans-unit>
+            <trans-unit id="prMBnWg">
+                <source>label.block_serie_strips_description</source>
+                <target>Zobrazí stripy (komiksové stránky) jedné komiksové série</target>
+            </trans-unit>
+            <trans-unit id="k3lHlz1">
+                <source>label.block_series</source>
+                <target>Série</target>
+            </trans-unit>
+            <trans-unit id="vb..Vuq">
+                <source>label.block_series_description</source>
+                <target>Zvýrazní výběr knižních sérií</target>
+            </trans-unit>
+            <trans-unit id="GxCNpps">
+                <source>label.block_series_variant</source>
+                <target>Zobrazení</target>
+            </trans-unit>
+            <trans-unit id="AAnX1ww">
+                <source>label.block_series_variant_cards</source>
+                <target>Karty (obálka a pod ní název)</target>
+            </trans-unit>
+            <trans-unit id="8ZjOfwb">
+                <source>label.block_series_variant_help</source>
+                <target>Dlaždice a miniatury ukazují i počet vydaných knih a jazyk.</target>
+            </trans-unit>
+            <trans-unit id="1pXr8c_">
+                <source>label.block_series_variant_thumbnails</source>
+                <target>Čtvercové miniatury</target>
+            </trans-unit>
+            <trans-unit id="KfUKmgL">
+                <source>label.block_series_variant_tiles</source>
+                <target>Dlaždice (obálka přes celou plochu)</target>
+            </trans-unit>
+            <trans-unit id="t9d9.Qz">
+                <source>label.block_title</source>
+                <target>Název</target>
+            </trans-unit>
+            <trans-unit id="_LI5GD2">
+                <source>label.block_to_be_published</source>
+                <target>Připravované knihy</target>
+            </trans-unit>
+            <trans-unit id="fDNeD9v">
+                <source>label.block_to_be_published_description</source>
+                <target>Vypíše připravované knihy</target>
+            </trans-unit>
+            <trans-unit id="OncQEBy">
+                <source>label.blocks</source>
+                <target>Bloky</target>
+            </trans-unit>
+            <trans-unit id="I7CDqV3">
+                <source>label.blocks-help</source>
+                <target>Přidat na stránku bloky obsahu</target>
+            </trans-unit>
+            <trans-unit id="5VjVcR3">
+                <source>label.book</source>
+                <target>Kniha</target>
+            </trans-unit>
+            <trans-unit id="8UAq6ua">
+                <source>label.book_contributor</source>
+                <target>Osoba</target>
+            </trans-unit>
+            <trans-unit id="N.7q3_l">
+                <source>label.book_contributors</source>
+                <target>Na knize se podíleli</target>
+            </trans-unit>
+            <trans-unit id="7OjFZVA">
+                <source>label.book_contributors-help</source>
+                <target>Kdo další se na knize podílel – hlas, který ji načetl, pero, které ji převedlo do jiného jazyka. Jeden řádek na osobu a roli. Autor a ilustrátor se zde nezadávají: každý má výše své pole, a pokud je kniha neuvádí, převezmou se ze série</target>
+            </trans-unit>
+            <trans-unit id="Cva7dGG">
+                <source>label.book_cover-help</source>
+                <target>Přední strana obálky, kterou stránka knihy začíná</target>
+            </trans-unit>
+            <trans-unit id="ZJlIbsN">
+                <source>label.book_released_discover</source>
+                <target>Prohlédnout knihu</target>
+            </trans-unit>
+            <trans-unit id="O4guNPz">
+                <source>label.book_released_intro</source>
+                <target>Na vaši žádost oznamujeme vydání: kniha %book% je teď k dispozici.</target>
+            </trans-unit>
+            <trans-unit id="GmpNcwY">
+                <source>label.book_released_last</source>
+                <target>Je to jediná zpráva, kterou k této knize dostanete, a vaše adresa byla právě ze seznamu smazána.</target>
+            </trans-unit>
+            <trans-unit id="QfsBeGk">
+                <source>label.book_released_subject</source>
+                <target>Kniha, na kterou čekáte, právě vyšla</target>
+            </trans-unit>
+            <trans-unit id="o_KHEEL">
+                <source>label.book_sample_book_hours_summary</source>
+                <target>Připravovaný román Camille Ferrand.</target>
+            </trans-unit>
+            <trans-unit id="eARFLwk">
+                <source>label.book_sample_book_hours_title</source>
+                <target>Jasné hodiny</target>
+            </trans-unit>
+            <trans-unit id="lVqHnfz">
+                <source>label.book_sample_book_quay_summary</source>
+                <target>Jedno léto, dům u vody a tři děti, které se rozhodnou dospělým nic neříct.</target>
+            </trans-unit>
+            <trans-unit id="OZJrY2w">
+                <source>label.book_sample_book_quay_title</source>
+                <target>Dům na nábřeží</target>
+            </trans-unit>
+            <trans-unit id="AkT5ebM">
+                <source>label.book_sample_book_thread_one_summary</source>
+                <target>Obchodnice se starožitnostmi zdědí truhlářskou dílnu a polovinu příběhu, který jí nikdy nikdo nevyprávěl.</target>
+            </trans-unit>
+            <trans-unit id="OaSfxTQ">
+                <source>label.book_sample_book_thread_one_title</source>
+                <target>Červená nit, 1. díl</target>
+            </trans-unit>
+            <trans-unit id="UXsWG9O">
+                <source>label.book_sample_book_thread_two_summary</source>
+                <target>Dílna je znovu v provozu, ale zakázky přicházejí od lidí, kteří až příliš dobře vědí, co hledají.</target>
+            </trans-unit>
+            <trans-unit id="FBNwI7B">
+                <source>label.book_sample_book_thread_two_title</source>
+                <target>Červená nit, 2. díl</target>
+            </trans-unit>
+            <trans-unit id="npvrC4Q">
+                <source>label.book_sample_category_notebooks_summary</source>
+                <target>Co vzniká na okraj práce: poznámky, skici, pokusy.</target>
+            </trans-unit>
+            <trans-unit id="mnq9cHw">
+                <source>label.book_sample_category_notebooks_title</source>
+                <target>Zápisníky</target>
+            </trans-unit>
+            <trans-unit id="SaArtop">
+                <source>label.book_sample_category_novels_summary</source>
+                <target>Dlouhá vyprávění pro ty, kdo rádi čtou beze spěchu.</target>
+            </trans-unit>
+            <trans-unit id="HLHXP1Y">
+                <source>label.book_sample_category_novels_title</source>
+                <target>Romány</target>
+            </trans-unit>
+            <trans-unit id="aeOZ3vV">
+                <source>label.book_sample_category_youth_summary</source>
+                <target>Příběhy ke čtení o samotě i ve dvou, od prvních otočených stránek.</target>
+            </trans-unit>
+            <trans-unit id="n.WVegE">
+                <source>label.book_sample_category_youth_title</source>
+                <target>Pro děti a mládež</target>
+            </trans-unit>
+            <trans-unit id="L4zYmvJ">
+                <source>label.book_sample_language</source>
+                <target>cs</target>
+            </trans-unit>
+            <trans-unit id="9TgzrBS">
+                <source>label.book_sample_serie_strips_summary</source>
+                <target>Krátké komiksové stránky, každá s pointou na konci.</target>
+            </trans-unit>
+            <trans-unit id="8TBl25o">
+                <source>label.book_sample_serie_strips_title</source>
+                <target>Malé panely</target>
+            </trans-unit>
+            <trans-unit id="H0it.SZ">
+                <source>label.book_sample_serie_thread_summary</source>
+                <target>Dva díly o jedné dílně, kde se opravuje, co jiní vyhazují.</target>
+            </trans-unit>
+            <trans-unit id="K2gvseK">
+                <source>label.book_sample_serie_thread_title</source>
+                <target>Červená nit</target>
+            </trans-unit>
+            <trans-unit id="daUoDco">
+                <source>label.book_sample_serie_workshop_summary</source>
+                <target>Krátké příběhy z toho, co člověk zaslechne, když pracuje rukama.</target>
+            </trans-unit>
+            <trans-unit id="jGzZzdP">
+                <source>label.book_sample_serie_workshop_title</source>
+                <target>Zápisky z dílny</target>
+            </trans-unit>
+            <trans-unit id="8mwJdHJ">
+                <source>label.book_sample_strip_title</source>
+                <target>Komiksová stránka %number%</target>
+            </trans-unit>
+            <trans-unit id="l.w15Mh">
+                <source>label.book_search</source>
+                <target>Hledat knihu</target>
+            </trans-unit>
+            <trans-unit id="du_dLxG">
+                <source>label.book_social</source>
+                <target>Sociální sítě</target>
+            </trans-unit>
+            <trans-unit id="u9gMY6p">
+                <source>label.book_social_date_format</source>
+                <target>j. n.</target>
+            </trans-unit>
+            <trans-unit id="8.5cP6T">
+                <source>label.book_social_published</source>
+                <target>Publikováno %date%</target>
+            </trans-unit>
+            <trans-unit id="g_ZrDBE">
+                <source>label.book_social_reserved</source>
+                <target>Rezervováno %date%</target>
+            </trans-unit>
+            <trans-unit id="QMoEfWk">
+                <source>label.books</source>
+                <target>Knihy</target>
+            </trans-unit>
+            <trans-unit id="sKLYBAY">
+                <source>label.books_index</source>
+                <target>Stránka knih</target>
+            </trans-unit>
+            <trans-unit id="pSpJ2NZ">
+                <source>label.books_index_blocks-help</source>
+                <target>Co stránka knih říká nad svým seznamem</target>
+            </trans-unit>
+            <trans-unit id="sZVAwlI">
+                <source>label.books_more</source>
+                <target>Prohlédněte si všechny naše knihy</target>
+            </trans-unit>
+            <trans-unit id="eCcX0_G">
+                <source>label.breadcrumb</source>
+                <target>Drobečková navigace</target>
+            </trans-unit>
+            <trans-unit id="MJfK172">
+                <source>label.buy</source>
+                <target>Koupit</target>
+            </trans-unit>
+            <trans-unit id="cr038xh">
+                <source>label.buy-intro</source>
+                <target>Tuto knihu lze koupit na níže uvedených adresách.</target>
+            </trans-unit>
+            <trans-unit id="lJESZdW">
+                <source>label.buy_links-help</source>
+                <target>Knihkupectví, kde lze knihu koupit, a samotný obchod webu, který je na stránce zvýrazněný.</target>
+            </trans-unit>
+            <trans-unit id="hGAxJ_T">
+                <source>label.catalog</source>
+                <target>Katalog</target>
+            </trans-unit>
+            <trans-unit id="7qqvm2o">
+                <source>label.categories</source>
+                <target>Kategorie</target>
+            </trans-unit>
+            <trans-unit id="ptxe5V2">
+                <source>label.categories-help</source>
+                <target>O čem kniha je. Kniha může mít více kategorií, nebo žádnou.</target>
+            </trans-unit>
+            <trans-unit id="s.qKVcQ">
+                <source>label.categories_all</source>
+                <target>Všechny naše kategorie</target>
+            </trans-unit>
+            <trans-unit id="My2i5PY">
+                <source>label.categories_more</source>
+                <target>Prohlédněte si všechny naše kategorie</target>
+            </trans-unit>
+            <trans-unit id="xS4pB3k">
+                <source>label.category</source>
+                <target>Kategorie</target>
+            </trans-unit>
+            <trans-unit id="xhVIWY9">
+                <source>label.category_books</source>
+                <target>Knihy</target>
+            </trans-unit>
+            <trans-unit id="eRCGjDU">
+                <source>label.category_code</source>
+                <target>Klasifikační kódy</target>
+            </trans-unit>
+            <trans-unit id="GmMf4lO">
+                <source>label.category_code-help</source>
+                <target>Kódy kategorie v oborových klasifikacích, které kanál ONIX předává internetovým knihkupectvím. Pokud je nepotřebujete, nechte pole prázdné.</target>
+            </trans-unit>
+            <trans-unit id="6ewv1y0">
+                <source>label.category_summary-help</source>
+                <target>Věta, která představuje kategorii na začátku její stránky a ve výsledcích vyhledávání.</target>
+            </trans-unit>
+            <trans-unit id="DvKtdHA">
+                <source>label.channel_apple</source>
+                <target>Apple Books</target>
+            </trans-unit>
+            <trans-unit id="1pJuIYl">
+                <source>label.channel_google</source>
+                <target>Google Play Books</target>
+            </trans-unit>
+            <trans-unit id="Pjyoz6K">
+                <source>label.channel_onix</source>
+                <target>Veřejný kanál ONIX (knihkupectví)</target>
+            </trans-unit>
+            <trans-unit id="eUavIn2">
+                <source>label.channel_shop</source>
+                <target>Obchod webu</target>
+            </trans-unit>
+            <trans-unit id="OcWTEKZ">
+                <source>label.character</source>
+                <target>Postava</target>
+            </trans-unit>
+            <trans-unit id="T.DlcMr">
+                <source>label.character_group</source>
+                <target>Skupina</target>
+            </trans-unit>
+            <trans-unit id="hufLBdF">
+                <source>label.character_slug-help</source>
+                <target>Používá se na komiksových stránkách a v adresách: přejmenování změní všechny odkazy, které tuto postavu uvádějí.</target>
+            </trans-unit>
+            <trans-unit id="J2ePCOx">
+                <source>label.characters</source>
+                <target>Postavy</target>
+            </trans-unit>
+            <trans-unit id="qkNRraw">
+                <source>label.characters-help</source>
+                <target>Jeden obrázek na postavu, pojmenovaný podle postavy, kterou zobrazuje: odznak ve vyhledávání pak místo pouhého jména ukáže její tvář.</target>
+            </trans-unit>
+            <trans-unit id="Hoz1eZl">
+                <source>label.characters_section</source>
+                <target>Kdo jsou?</target>
+            </trans-unit>
+            <trans-unit id="HRhFPBo">
+                <source>label.coloring</source>
+                <target>Kresba (PNG)</target>
+            </trans-unit>
+            <trans-unit id="LbArub9">
+                <source>label.coloring_crayons</source>
+                <target>Pastelky</target>
+            </trans-unit>
+            <trans-unit id="oIfQzXw">
+                <source>label.coloring_no_kind</source>
+                <target>Bez úrovně</target>
+            </trans-unit>
+            <trans-unit id="G15OnOu">
+                <source>label.coloring_out_now</source>
+                <target>Viditelné</target>
+            </trans-unit>
+            <trans-unit id="IafW00u">
+                <source>label.coloring_out_on</source>
+                <target>Vyjde %date%</target>
+            </trans-unit>
+            <trans-unit id="bTwRHdo">
+                <source>label.coloring_published_on-help</source>
+                <target>Prázdné: viditelné hned po uložení. Datum: kresba se v daný den objeví sama.</target>
+            </trans-unit>
+            <trans-unit id="ZbWw4qC">
+                <source>label.coloring_source</source>
+                <target>Barevná ilustrace</target>
+            </trans-unit>
+            <trans-unit id="ZS5yTJO">
+                <source>label.coloring_source-help</source>
+                <target>Ilustrace, ze které kresba vychází: její barvy určí pastelky, a pak se neuchovává. Když ji nahrajete znovu, pastelky se přepočítají.</target>
+            </trans-unit>
+            <trans-unit id="lB9667S">
+                <source>label.colorings</source>
+                <target>K vybarvení na obrazovce</target>
+            </trans-unit>
+            <trans-unit id="sD3Jww1">
+                <source>label.colorings-help</source>
+                <target>Kresby ve formátu PNG, černé linky na bílém pozadí, které dítě vybarví v aplikaci dotykem.</target>
+            </trans-unit>
+            <trans-unit id="Z5EF8Ps">
+                <source>label.colorings_preview</source>
+                <target>Omalovánky: %title%</target>
+            </trans-unit>
+            <trans-unit id="SPyzAHG">
+                <source>label.colorings_preview-help</source>
+                <target>Tak, jak je ukáže aplikace, včetně těch, které na svůj den teprve čekají.</target>
+            </trans-unit>
+            <trans-unit id="2uyvh3r">
+                <source>label.colorings_preview_none</source>
+                <target>Tato kniha nemá žádnou kresbu k vybarvení na obrazovce.</target>
+            </trans-unit>
+            <trans-unit id="fBgQMYT">
+                <source>label.contributor</source>
+                <target>Autor/ilustrátor</target>
+            </trans-unit>
+            <trans-unit id="sQ8j0Zw">
+                <source>label.contributor_books</source>
+                <target>Knihy</target>
+            </trans-unit>
+            <trans-unit id="iEFxilh">
+                <source>label.contributor_buy</source>
+                <target>Koupit</target>
+            </trans-unit>
+            <trans-unit id="nSTkSch">
+                <source>label.contributor_link_url-help</source>
+                <target>Adresa stránky této osoby na platformě, vložená přesně tak, jak ji dostanete – autorská stránka, ne stránka knihy.</target>
+            </trans-unit>
+            <trans-unit id="CkEdMQp">
+                <source>label.contributor_links-help</source>
+                <target>Platformy, kde lze najít knihy této osoby, a samotný obchod webu, který je na stránce zvýrazněný.</target>
+            </trans-unit>
+            <trans-unit id="NpZVHh8">
+                <source>label.contributor_series</source>
+                <target>Série</target>
+            </trans-unit>
+            <trans-unit id="fHT3Bmp">
+                <source>label.contributor_summary-help</source>
+                <target>Kdo je tato osoba, v několika větách: tento text otevírá její stránku a slouží jako popis pro sociální sítě.</target>
+            </trans-unit>
+            <trans-unit id="C5TwOKs">
+                <source>label.contributors</source>
+                <target>Autoři/ilustrátoři</target>
+            </trans-unit>
+            <trans-unit id="qv.kxFP">
+                <source>label.contributors_all</source>
+                <target>Všichni naši autoři a ilustrátoři</target>
+            </trans-unit>
+            <trans-unit id="s7LRnf0">
+                <source>label.contributors_more</source>
+                <target>Prohlédněte si všechny naše autory</target>
+            </trans-unit>
+            <trans-unit id="eyjXZ2b">
+                <source>label.copy_suffix</source>
+                <target>kopie</target>
+            </trans-unit>
+            <trans-unit id="iFh7z4x">
+                <source>label.cover</source>
+                <target>Titulní obrázek</target>
+            </trans-unit>
+            <trans-unit id="J918vOD">
+                <source>label.cover-help</source>
+                <target>Titulní obrázek série</target>
+            </trans-unit>
+            <trans-unit id="emPIlPf">
+                <source>label.creation</source>
+                <target>Vytvořeno</target>
+            </trans-unit>
+            <trans-unit id="65YupRM">
+                <source>label.crowdfunding</source>
+                <target>Crowdfunding</target>
+            </trans-unit>
+            <trans-unit id="fC9uyAS">
+                <source>label.crowdfunding_end_date</source>
+                <target>Datum ukončení crowdfundingu</target>
+            </trans-unit>
+            <trans-unit id="x5e1r02">
+                <source>label.crowdfunding_ended</source>
+                <target>Kampaň skončila</target>
+            </trans-unit>
+            <trans-unit id="vFl.DpO">
+                <source>label.crowdfunding_support</source>
+                <target>Podpořit knihu</target>
+            </trans-unit>
+            <trans-unit id="QDj0v.K">
+                <source>label.cues-help</source>
+                <target>Soubor WebVTT (.vtt): kdy v nahrávce začíná každá stránka, přičemž identifikátorem každé značky je číslo stránky. Díky němu stránka poslechu otáčí stránky v rytmu hlasu.</target>
+            </trans-unit>
+            <trans-unit id="aIZFxNx">
+                <source>label.data</source>
+                <target>Vlastní údaje webu</target>
+            </trans-unit>
+            <trans-unit id="TdQ3Sze">
+                <source>label.edition</source>
+                <target>Formát</target>
+            </trans-unit>
+            <trans-unit id="gFCcRcr">
+                <source>label.edition_apple_delivered_at</source>
+                <target>Dodáno do Apple Books</target>
+            </trans-unit>
+            <trans-unit id="fkuJAKg">
+                <source>label.edition_apple_vendor_id</source>
+                <target>Identifikátor Apple Books</target>
+            </trans-unit>
+            <trans-unit id="Q0IAhm2">
+                <source>label.edition_apple_vendor_id-help</source>
+                <target>Vyplní se při dodání do Apple Books; zadejte ho jen u knihy vytvořené na webu Applu, pokud chybí její odkaz na Apple Books</target>
+            </trans-unit>
+            <trans-unit id="fC_vJAg">
+                <source>label.edition_audio</source>
+                <target>Zvuk</target>
+            </trans-unit>
+            <trans-unit id="m_M6n_4">
+                <source>label.edition_channels</source>
+                <target>Distribuce</target>
+            </trans-unit>
+            <trans-unit id="vIcKNIZ">
+                <source>label.edition_channels-help</source>
+                <target>Kam se toto vydání posílá. Soubory jsou uloženy mimo veřejný přístup a kopírují se do každého zaškrtnutého kanálu.</target>
+            </trans-unit>
+            <trans-unit id="bCtPwn9">
+                <source>label.edition_currency</source>
+                <target>Měna</target>
+            </trans-unit>
+            <trans-unit id="RSLhjze">
+                <source>label.edition_digital</source>
+                <target>Digitální</target>
+            </trans-unit>
+            <trans-unit id="Kfl8WNl">
+                <source>label.edition_file_audio</source>
+                <target>Zvukový soubor (MP3)</target>
+            </trans-unit>
+            <trans-unit id="Pi3nbdx">
+                <source>label.edition_file_booklet</source>
+                <target>Brožura PDF</target>
+            </trans-unit>
+            <trans-unit id="jECCFRS">
+                <source>label.edition_file_cover_back</source>
+                <target>Zadní strana obálky (JPEG)</target>
+            </trans-unit>
+            <trans-unit id="Ge_gKv4">
+                <source>label.edition_file_cover_front</source>
+                <target>Přední strana obálky (JPEG)</target>
+            </trans-unit>
+            <trans-unit id="1zVyB1K">
+                <source>label.edition_file_cover_front-help</source>
+                <target>Tak, jak byla navržena, s kratší stranou nejméně 1024 pixelů, u EPUB dodávaného do Apple Books 1400: knihkupectví i obchod ji přijmou a samy si upraví velikost</target>
+            </trans-unit>
+            <trans-unit id="5sApxF0">
+                <source>label.edition_file_earlier_version</source>
+                <target>%title%, původní verze</target>
+            </trans-unit>
+            <trans-unit id="xpZYJz1">
+                <source>label.edition_file_epub</source>
+                <target>Soubor EPUB</target>
+            </trans-unit>
+            <trans-unit id="_nDuLPZ">
+                <source>label.edition_file_epub_read_aloud</source>
+                <target>Soubor EPUB čtený nahlas</target>
+            </trans-unit>
+            <trans-unit id="d6syFiI">
+                <source>label.edition_file_epub_sample</source>
+                <target>Ukázka EPUB</target>
+            </trans-unit>
+            <trans-unit id="rYPH10H">
+                <source>label.edition_file_epub_sample-help</source>
+                <target>První stránky nahlas čteného EPUB i s jejich zvukem: bez ukázky Apple Books takovou knihu odmítne. Nikdy se neprodává</target>
+            </trans-unit>
+            <trans-unit id="61LczxL">
+                <source>label.edition_file_pdf</source>
+                <target>Soubor PDF</target>
+            </trans-unit>
+            <trans-unit id="m8NP.UV">
+                <source>label.edition_file_price</source>
+                <target>Cena v obchodě</target>
+            </trans-unit>
+            <trans-unit id="9gyzQZp">
+                <source>label.edition_file_price-help</source>
+                <target>Cena tohoto souboru v obchodě webu včetně DPH, 0 pro soubor zdarma; uplatní se po nahrání souboru. Kanál ONIX oznamuje cenu vydání.</target>
+            </trans-unit>
+            <trans-unit id="jcIPZDZ">
+                <source>label.edition_file_read_aloud</source>
+                <target>Čteno nahlas</target>
+            </trans-unit>
+            <trans-unit id="PYHsetH">
+                <source>label.edition_file_read_aloud-help</source>
+                <target>EPUB čte své stránky nahlas zároveň s textem. Kupující se to dozví v obchodě.</target>
+            </trans-unit>
+            <trans-unit id="8EpoZoD">
+                <source>label.edition_file_read_aloud_description</source>
+                <target>Nahlas čtený EPUB: text se zobrazuje a hlas ho čte, stránku po stránce. Předčítání lze vypnout v nastavení čtečky.</target>
+            </trans-unit>
+            <trans-unit id="JsXZydc">
+                <source>label.edition_format-help</source>
+                <target>V jaké podobě se formát nabízí: 15 x 21 cm, PDF, MP3…</target>
+            </trans-unit>
+            <trans-unit id="l9nCA.O">
+                <source>label.edition_kind</source>
+                <target>Formát</target>
+            </trans-unit>
+            <trans-unit id="N1XBJc6">
+                <source>label.edition_links-help</source>
+                <target>Platformy, které tento formát prodávají nebo šíří – jeden řádek na platformu. U papírové knihy je to adresa obchodu, kde se objednává</target>
+            </trans-unit>
+            <trans-unit id="ouaKwGN">
+                <source>label.edition_medias-help</source>
+                <target>Soubory patřící jen k tomuto formátu – jeho stránky, nahrávka, obálka</target>
+            </trans-unit>
+            <trans-unit id="OWlt0ni">
+                <source>label.edition_out_of_print</source>
+                <target>Rozebráno</target>
+            </trans-unit>
+            <trans-unit id="CgtmpOn">
+                <source>label.edition_out_of_print-help</source>
+                <target>Vydání se už neprodává: obchod ho stáhne, kanál ONIX ho oznámí jako rozebrané, knihkupectví si ponechají jeho záznam, ale nebudou ho nabízet ke koupi, a Apple Books ho stáhne z prodeje.</target>
+            </trans-unit>
+            <trans-unit id="7FRsJeY">
+                <source>label.edition_pages-help</source>
+                <target>Počet stran této verze</target>
+            </trans-unit>
+            <trans-unit id="cC9wtp5">
+                <source>label.edition_paper</source>
+                <target>Papírová kniha</target>
+            </trans-unit>
+            <trans-unit id="F3toTwm">
+                <source>label.edition_price</source>
+                <target>Cena</target>
+            </trans-unit>
+            <trans-unit id="cnPlkIL">
+                <source>label.edition_price-help</source>
+                <target>Veřejná cena včetně DPH, kterou kanál ONIX oznamuje internetovým knihkupectvím. 0 pro knihu zdarma. Je-li pole prázdné, vydání se oznámí bez ceny.</target>
+            </trans-unit>
+            <trans-unit id="NbK0Mua">
+                <source>label.editions</source>
+                <target>Formáty</target>
+            </trans-unit>
+            <trans-unit id="dA4zsHN">
+                <source>label.editions-help</source>
+                <target>Každý formát, ve kterém kniha vychází – zvukový, digitální, papírový – rozbalený přímo zde se svým ISBN, datem, soubory a platformami. Přepsaný, upravený nebo nově ilustrovaný text není formát: je to samostatná kniha, s touto propojená polem „Nahrazeno“. Smazáním formátu se smažou i jeho soubory</target>
+            </trans-unit>
+            <trans-unit id="J2sBc_e">
+                <source>label.export</source>
+                <target>Exportovat</target>
+            </trans-unit>
+            <trans-unit id="qn48T.y">
+                <source>label.export_csv</source>
+                <target>CSV</target>
+            </trans-unit>
+            <trans-unit id="eofHajn">
+                <source>label.export_json</source>
+                <target>JSON</target>
+            </trans-unit>
+            <trans-unit id="D3JAAvE">
+                <source>label.export_selection</source>
+                <target>Exportovat výběr</target>
+            </trans-unit>
+            <trans-unit id="u_a7b8K">
+                <source>label.export_sql</source>
+                <target>SQL</target>
+            </trans-unit>
+            <trans-unit id="FY6ur3b">
+                <source>label.feed_books</source>
+                <target>Nové knihy</target>
+            </trans-unit>
+            <trans-unit id="3fSWto9">
+                <source>label.feed_strips</source>
+                <target>Nejnovější komiksové stránky</target>
+            </trans-unit>
+            <trans-unit id="LHpZe.c">
+                <source>label.fieldset_this_language</source>
+                <target>V tomto jazyce (%language%)</target>
+            </trans-unit>
+            <trans-unit id="p8XUdUk">
+                <source>label.fieldset_this_language_help</source>
+                <target>Tyto texty patří jen k tomuto jazyku. Ostatní pole – číslo, slug, ISBN, data, prodejní odkazy – jsou všude stejná a upravují se na obrazovce původního jazyka.</target>
+            </trans-unit>
+            <trans-unit id="Na2sWb9">
+                <source>label.flipbook</source>
+                <target>Listování</target>
+            </trans-unit>
+            <trans-unit id="tqRCFmw">
+                <source>label.flipbook-help</source>
+                <target>Video, které otáčí stránky knihy. Soubor mp4. Listování obrázkové knihy patří k vydání, které ho publikovalo, a přidává se u něj.</target>
+            </trans-unit>
+            <trans-unit id="3W1V4Dv">
+                <source>label.flyer</source>
+                <target>Leták</target>
+            </trans-unit>
+            <trans-unit id="LGIQaI0">
+                <source>label.flyer-help</source>
+                <target>Leták série ve formátu PDF, nabízený ke stažení v dolní části její stránky (automaticky pojmenovaný flyer-{slug}.pdf)</target>
+            </trans-unit>
+            <trans-unit id="T_NhlJ6">
+                <source>label.flyer_download</source>
+                <target>Stáhnout leták</target>
+            </trans-unit>
+            <trans-unit id="9MH_2LN">
+                <source>label.flyer_intro</source>
+                <target>Celá série na první pohled, k vytištění nebo ke sdílení.</target>
+            </trans-unit>
+            <trans-unit id="gv8hrJY">
+                <source>label.format</source>
+                <target>Vzhled textu</target>
+            </trans-unit>
+            <trans-unit id="bNuzkC8">
+                <source>label.gallery_showcase_book_books</source>
+                <target>Knihy (blok)</target>
+            </trans-unit>
+            <trans-unit id="E2G1hsf">
+                <source>label.gallery_showcase_book_books_description</source>
+                <target>Seznam naposledy vydaných knih</target>
+            </trans-unit>
+            <trans-unit id="ZQmWP93">
+                <source>label.gallery_showcase_book_categories</source>
+                <target>Kategorie (blok)</target>
+            </trans-unit>
+            <trans-unit id="m1A0orl">
+                <source>label.gallery_showcase_book_categories_description</source>
+                <target>Seznam kategorií katalogu</target>
+            </trans-unit>
+            <trans-unit id="6WoIf1t">
+                <source>label.gallery_showcase_book_serie_strips</source>
+                <target>Komiksové stránky jedné série (blok)</target>
+            </trans-unit>
+            <trans-unit id="kTjDJpb">
+                <source>label.gallery_showcase_book_serie_strips_description</source>
+                <target>Seznam publikovaných komiksových stránek jedné série</target>
+            </trans-unit>
+            <trans-unit id="dt0pFIs">
+                <source>label.gallery_showcase_book_series</source>
+                <target>Série (blok)</target>
+            </trans-unit>
+            <trans-unit id="dGn5mKO">
+                <source>label.gallery_showcase_book_series_description</source>
+                <target>Seznam komiksových nebo knižních sérií</target>
+            </trans-unit>
+            <trans-unit id="IwPUWI9">
+                <source>label.gallery_showcase_book_to_be_published</source>
+                <target>Připravované knihy (blok)</target>
+            </trans-unit>
+            <trans-unit id="4VaL1RS">
+                <source>label.gallery_showcase_book_to_be_published_description</source>
+                <target>Seznam knih, které se připravují k vydání</target>
+            </trans-unit>
+            <trans-unit id="jwfpzUj">
+                <source>label.get_free</source>
+                <target>Získat zdarma</target>
+            </trans-unit>
+            <trans-unit id="kX5XMTj">
+                <source>label.get_free-intro</source>
+                <target>Digitální verze této knihy je zdarma na níže uvedených adresách.</target>
+            </trans-unit>
+            <trans-unit id="A0pNxaG">
+                <source>label.guided_project_book_apple_delivery</source>
+                <target>Dodávat e-knihy do Apple Books</target>
+            </trans-unit>
+            <trans-unit id="oPngwpd">
+                <source>label.guided_project_book_category_creation</source>
+                <target>Vytvořit kategorii</target>
+            </trans-unit>
+            <trans-unit id="aTTwAAP">
+                <source>label.guided_project_book_character_creation</source>
+                <target>Přidat postavy do série</target>
+            </trans-unit>
+            <trans-unit id="8CSwMvy">
+                <source>label.guided_project_book_colorings</source>
+                <target>Nabídnout omalovánky na obrazovce</target>
+            </trans-unit>
+            <trans-unit id="xHGOxRr">
+                <source>label.guided_project_book_composition</source>
+                <target>Obohatit stránku knihy</target>
+            </trans-unit>
+            <trans-unit id="ys9Iyq_">
+                <source>label.guided_project_book_contributor_creation</source>
+                <target>Přidat autora nebo ilustrátora</target>
+            </trans-unit>
+            <trans-unit id="MTgV_FZ">
+                <source>label.guided_project_book_creation</source>
+                <target>Publikovat knihu</target>
+            </trans-unit>
+            <trans-unit id="2Cx7Ddy">
+                <source>label.guided_project_book_duplication</source>
+                <target>Zkopírovat knihu místo nového zadávání</target>
+            </trans-unit>
+            <trans-unit id="_2ZkC5e">
+                <source>label.guided_project_book_edition_sale</source>
+                <target>Prodávat vydání jako soubory</target>
+            </trans-unit>
+            <trans-unit id="JPFRtvT">
+                <source>label.guided_project_book_edition_withdrawal</source>
+                <target>Stáhnout vydání z prodeje</target>
+            </trans-unit>
+            <trans-unit id="TUyJ6vi">
+                <source>label.guided_project_book_export</source>
+                <target>Vyvézt katalog do souboru</target>
+            </trans-unit>
+            <trans-unit id="oyXCY_1">
+                <source>label.guided_project_book_hidden</source>
+                <target>Stáhnout knihu z webu</target>
+            </trans-unit>
+            <trans-unit id="pn5Sg_O">
+                <source>label.guided_project_book_index</source>
+                <target>Nastavit stránku knih</target>
+            </trans-unit>
+            <trans-unit id="lwr0zp0">
+                <source>label.guided_project_book_listen</source>
+                <target>Nabídnout knihu k poslechu</target>
+            </trans-unit>
+            <trans-unit id="TJaUAmd">
+                <source>label.guided_project_book_media_move</source>
+                <target>Přesunout soubor z jednoho seznamu do druhého</target>
+            </trans-unit>
+            <trans-unit id="pid02Cs">
+                <source>label.guided_project_book_onix_feed</source>
+                <target>Otevřít katalog knihkupectvím (ONIX)</target>
+            </trans-unit>
+            <trans-unit id="pT1QbYD">
+                <source>label.guided_project_book_printables</source>
+                <target>Nabídnout dokumenty k vytištění</target>
+            </trans-unit>
+            <trans-unit id="j9o3bim">
+                <source>label.guided_project_book_reader</source>
+                <target>Připravit přehrávač stránku po stránce</target>
+            </trans-unit>
+            <trans-unit id="fp0G5g8">
+                <source>label.guided_project_book_serie_creation</source>
+                <target>Vytvořit sérii</target>
+            </trans-unit>
+            <trans-unit id="i17PpOE">
+                <source>label.guided_project_book_sorting</source>
+                <target>Určit pořadí seznamů</target>
+            </trans-unit>
+            <trans-unit id="9Q84XCP">
+                <source>label.guided_project_book_strip_creation</source>
+                <target>Publikovat komiksovou stránku</target>
+            </trans-unit>
+            <trans-unit id="qwcFsNd">
+                <source>label.guided_project_book_translation</source>
+                <target>Přeložit knihu</target>
+            </trans-unit>
+            <trans-unit id="dMs_Dy.">
+                <source>label.guided_project_book_trash</source>
+                <target>Přesunout knihu do koše</target>
+            </trans-unit>
+            <trans-unit id="a0rsniN">
+                <source>label.guided_project_book_version_publication</source>
+                <target>Publikovat novou verzi</target>
+            </trans-unit>
+            <trans-unit id="B1nyFL3">
+                <source>label.guided_project_book_video</source>
+                <target>Přidat ke knize video</target>
+            </trans-unit>
+            <trans-unit id="YYyofAp">
+                <source>label.guided_step_book_apple_delivery_account</source>
+                <target>Poskytovatel a účet</target>
+            </trans-unit>
+            <trans-unit id="OoYAjhu">
+                <source>label.guided_step_book_apple_delivery_done</source>
+                <target>Dodávání je nastaveno</target>
+            </trans-unit>
+            <trans-unit id="2Qk6ksm">
+                <source>label.guided_step_book_apple_delivery_edit</source>
+                <target>Upravte nastavení</target>
+            </trans-unit>
+            <trans-unit id="yrcDu3g">
+                <source>label.guided_step_book_apple_delivery_editions</source>
+                <target>Vydání k dodání</target>
+            </trans-unit>
+            <trans-unit id="EYQUYwz">
+                <source>label.guided_step_book_apple_delivery_open</source>
+                <target>Nastavení Apple Books</target>
+            </trans-unit>
+            <trans-unit id="yQf.53Q">
+                <source>label.guided_step_book_apple_delivery_transporter</source>
+                <target>Cesta k programu Transporter</target>
+            </trans-unit>
+            <trans-unit id="CsL_Bx8">
+                <source>label.guided_step_book_category_creation_code</source>
+                <target>Klasifikační kódy</target>
+            </trans-unit>
+            <trans-unit id="brfTO8G">
+                <source>label.guided_step_book_category_creation_done</source>
+                <target>Hotovo</target>
+            </trans-unit>
+            <trans-unit id="JHMjd6m">
+                <source>label.guided_step_book_category_creation_new</source>
+                <target>Vytvořit</target>
+            </trans-unit>
+            <trans-unit id="magZAfd">
+                <source>label.guided_step_book_category_creation_open</source>
+                <target>Otevřít kategorie</target>
+            </trans-unit>
+            <trans-unit id="0q5di8m">
+                <source>label.guided_step_book_category_creation_save</source>
+                <target>Uložit</target>
+            </trans-unit>
+            <trans-unit id="kNKbB.o">
+                <source>label.guided_step_book_category_creation_summary</source>
+                <target>Úvodní text</target>
+            </trans-unit>
+            <trans-unit id="XfYYiRM">
+                <source>label.guided_step_book_category_creation_title</source>
+                <target>Název</target>
+            </trans-unit>
+            <trans-unit id="98hgU5A">
+                <source>label.guided_step_book_character_creation_done</source>
+                <target>Série má své postavy</target>
+            </trans-unit>
+            <trans-unit id="jRhfcsm">
+                <source>label.guided_step_book_character_creation_group</source>
+                <target>Podle potřeby ji zařaďte do skupiny</target>
+            </trans-unit>
+            <trans-unit id="T3y7829">
+                <source>label.guided_step_book_character_creation_name</source>
+                <target>Pojmenujte ji</target>
+            </trans-unit>
+            <trans-unit id="16jqOCM">
+                <source>label.guided_step_book_character_creation_new</source>
+                <target>Vytvořte postavu</target>
+            </trans-unit>
+            <trans-unit id="FaVl9Mo">
+                <source>label.guided_step_book_character_creation_open</source>
+                <target>Otevřete postavy</target>
+            </trans-unit>
+            <trans-unit id="EHfTCTO">
+                <source>label.guided_step_book_character_creation_portrait</source>
+                <target>Dejte jí tvář</target>
+            </trans-unit>
+            <trans-unit id="Ie2Pt6y">
+                <source>label.guided_step_book_character_creation_presentation</source>
+                <target>Představte ji</target>
+            </trans-unit>
+            <trans-unit id="D7KTHA7">
+                <source>label.guided_step_book_character_creation_save</source>
+                <target>Uložte změny</target>
+            </trans-unit>
+            <trans-unit id="LmEfPv4">
+                <source>label.guided_step_book_character_creation_serie</source>
+                <target>Přiřaďte ji k sérii</target>
+            </trans-unit>
+            <trans-unit id="rJJeM9m">
+                <source>label.guided_step_book_character_creation_slug</source>
+                <target>Zkontrolujte adresu</target>
+            </trans-unit>
+            <trans-unit id="a3gAtCW">
+                <source>label.guided_step_book_colorings_list</source>
+                <target>Přidejte své kresby</target>
+            </trans-unit>
+            <trans-unit id="Yx5Zlct">
+                <source>label.guided_step_book_colorings_preview</source>
+                <target>Zkontrolujte je, než vyjdou</target>
+            </trans-unit>
+            <trans-unit id="8EtrFFM">
+                <source>label.guided_step_book_composition_add</source>
+                <target>Přidejte blok</target>
+            </trans-unit>
+            <trans-unit id="EAWPGoE">
+                <source>label.guided_step_book_composition_done</source>
+                <target>Stránka je složená</target>
+            </trans-unit>
+            <trans-unit id="LCHRmAw">
+                <source>label.guided_step_book_composition_edit</source>
+                <target>Upravte knihu</target>
+            </trans-unit>
+            <trans-unit id="s0X0VjJ">
+                <source>label.guided_step_book_composition_heading</source>
+                <target>Napište úvod přímo v bloku</target>
+            </trans-unit>
+            <trans-unit id="XUDzoXg">
+                <source>label.guided_step_book_composition_listing</source>
+                <target>Vyberte seznam z katalogu</target>
+            </trans-unit>
+            <trans-unit id="hiz8WZC">
+                <source>label.guided_step_book_composition_open</source>
+                <target>Otevřete knihy</target>
+            </trans-unit>
+            <trans-unit id="PDm39I8">
+                <source>label.guided_step_book_composition_save</source>
+                <target>Uložte knihu</target>
+            </trans-unit>
+            <trans-unit id="llAwvx2">
+                <source>label.guided_step_book_composition_tab</source>
+                <target>Otevřete záložku Bloky</target>
+            </trans-unit>
+            <trans-unit id="ezePHfM">
+                <source>label.guided_step_book_contributor_creation_done</source>
+                <target>Osoba je v katalogu</target>
+            </trans-unit>
+            <trans-unit id="T7ttjxD">
+                <source>label.guided_step_book_contributor_creation_links</source>
+                <target>Kde se její díla prodávají</target>
+            </trans-unit>
+            <trans-unit id="W2.gBd2">
+                <source>label.guided_step_book_contributor_creation_name</source>
+                <target>Zadejte jméno</target>
+            </trans-unit>
+            <trans-unit id="dK1LnYl">
+                <source>label.guided_step_book_contributor_creation_new</source>
+                <target>Klikněte na „Přidat“</target>
+            </trans-unit>
+            <trans-unit id="Nj3zdsg">
+                <source>label.guided_step_book_contributor_creation_open</source>
+                <target>Otevřete „Autoři/ilustrátoři“</target>
+            </trans-unit>
+            <trans-unit id="L9u2_8t">
+                <source>label.guided_step_book_contributor_creation_portrait</source>
+                <target>Nahrajte portrét</target>
+            </trans-unit>
+            <trans-unit id="y0guhNO">
+                <source>label.guided_step_book_contributor_creation_save</source>
+                <target>Uložte změny</target>
+            </trans-unit>
+            <trans-unit id="GcLYalj">
+                <source>label.guided_step_book_contributor_creation_summary</source>
+                <target>Napište životopis</target>
+            </trans-unit>
+            <trans-unit id="Fs4JtHA">
+                <source>label.guided_step_book_contributor_creation_website</source>
+                <target>Uveďte web</target>
+            </trans-unit>
+            <trans-unit id="kBrZaFD">
+                <source>label.guided_step_book_creation_author</source>
+                <target>Uveďte autora</target>
+            </trans-unit>
+            <trans-unit id="_VVsFwO">
+                <source>label.guided_step_book_creation_categories</source>
+                <target>Kategorie</target>
+            </trans-unit>
+            <trans-unit id="r3JBrmu">
+                <source>label.guided_step_book_creation_contributors</source>
+                <target>Uveďte ostatní, kdo se podíleli</target>
+            </trans-unit>
+            <trans-unit id="AHQWS0V">
+                <source>label.guided_step_book_creation_done</source>
+                <target>Kniha je publikovaná</target>
+            </trans-unit>
+            <trans-unit id="GgaitM0">
+                <source>label.guided_step_book_creation_edition_channels</source>
+                <target>Vyberte kanály</target>
+            </trans-unit>
+            <trans-unit id="PwRtO8d">
+                <source>label.guided_step_book_creation_editions</source>
+                <target>Přidejte vydání</target>
+            </trans-unit>
+            <trans-unit id="kHcVJom">
+                <source>label.guided_step_book_creation_editions_add</source>
+                <target>Přidejte další vydání</target>
+            </trans-unit>
+            <trans-unit id="bCq2l8L">
+                <source>label.guided_step_book_creation_new</source>
+                <target>Vytvořte knihu</target>
+            </trans-unit>
+            <trans-unit id="Wmxx5wx">
+                <source>label.guided_step_book_creation_open</source>
+                <target>Otevřete knihy</target>
+            </trans-unit>
+            <trans-unit id="HeNzTmi">
+                <source>label.guided_step_book_creation_page_tab</source>
+                <target>Otevřete záložku „Stránka“</target>
+            </trans-unit>
+            <trans-unit id="WRbMRY9">
+                <source>label.guided_step_book_creation_published</source>
+                <target>Zadejte datum vydání</target>
+            </trans-unit>
+            <trans-unit id="St9PERz">
+                <source>label.guided_step_book_creation_report</source>
+                <target>Zapnout nebo vypnout nahlášení</target>
+            </trans-unit>
+            <trans-unit id="X0hP6co">
+                <source>label.guided_step_book_creation_save</source>
+                <target>Uložte knihu</target>
+            </trans-unit>
+            <trans-unit id="Q6u5St9">
+                <source>label.guided_step_book_creation_serie</source>
+                <target>Přiřaďte knihu k sérii</target>
+            </trans-unit>
+            <trans-unit id="r8dIS66">
+                <source>label.guided_step_book_creation_title</source>
+                <target>Zadejte název</target>
+            </trans-unit>
+            <trans-unit id="uaCOur8">
+                <source>label.guided_step_book_duplication_done</source>
+                <target>Kopie je samostatná kniha</target>
+            </trans-unit>
+            <trans-unit id="iEuaVgv">
+                <source>label.guided_step_book_duplication_duplicate</source>
+                <target>Klikněte na „Duplikovat“</target>
+            </trans-unit>
+            <trans-unit id="MZ4szrN">
+                <source>label.guided_step_book_duplication_open</source>
+                <target>Otevřete „Knihy“</target>
+            </trans-unit>
+            <trans-unit id="u2VTaV1">
+                <source>label.guided_step_book_duplication_save</source>
+                <target>Uložte změny</target>
+            </trans-unit>
+            <trans-unit id="t8L9Ndy">
+                <source>label.guided_step_book_duplication_title</source>
+                <target>Přejmenujte kopii</target>
+            </trans-unit>
+            <trans-unit id="8ksUY7n">
+                <source>label.guided_step_book_edition_sale_channels</source>
+                <target>Zaškrtněte kanály</target>
+            </trans-unit>
+            <trans-unit id="nyyUER3">
+                <source>label.guided_step_book_edition_sale_covers</source>
+                <target>Nahrajte obálky</target>
+            </trans-unit>
+            <trans-unit id="WecJhTI">
+                <source>label.guided_step_book_edition_sale_done</source>
+                <target>Vydání je v prodeji</target>
+            </trans-unit>
+            <trans-unit id="1iQb8Z2">
+                <source>label.guided_step_book_edition_sale_edit</source>
+                <target>Upravte knihu</target>
+            </trans-unit>
+            <trans-unit id="XhoSfGm">
+                <source>label.guided_step_book_edition_sale_files</source>
+                <target>Nahrajte soubory a zadejte ceny</target>
+            </trans-unit>
+            <trans-unit id="4Pewzfi">
+                <source>label.guided_step_book_edition_sale_open</source>
+                <target>Otevřete „Knihy“</target>
+            </trans-unit>
+            <trans-unit id="lXoSolY">
+                <source>label.guided_step_book_edition_sale_save</source>
+                <target>Uložte knihu</target>
+            </trans-unit>
+            <trans-unit id="DYcLftq">
+                <source>label.guided_step_book_edition_sale_tab</source>
+                <target>Otevřete záložku „Stránka“</target>
+            </trans-unit>
+            <trans-unit id="tghcDPW">
+                <source>label.guided_step_book_edition_sale_unfold</source>
+                <target>Rozbalte vydání</target>
+            </trans-unit>
+            <trans-unit id="vzfT2bF">
+                <source>label.guided_step_book_edition_withdrawal_done</source>
+                <target>Vydání je rozebrané</target>
+            </trans-unit>
+            <trans-unit id="1tWrgXi">
+                <source>label.guided_step_book_edition_withdrawal_edit</source>
+                <target>Upravte knihu</target>
+            </trans-unit>
+            <trans-unit id="v2XZDc2">
+                <source>label.guided_step_book_edition_withdrawal_open</source>
+                <target>Otevřete „Knihy“</target>
+            </trans-unit>
+            <trans-unit id="40uX7Qf">
+                <source>label.guided_step_book_edition_withdrawal_out_of_print</source>
+                <target>Zaškrtněte „Rozebráno“</target>
+            </trans-unit>
+            <trans-unit id="3hmcziC">
+                <source>label.guided_step_book_edition_withdrawal_save</source>
+                <target>Uložte knihu</target>
+            </trans-unit>
+            <trans-unit id="m4XDwgO">
+                <source>label.guided_step_book_edition_withdrawal_tab</source>
+                <target>Otevřete záložku „Stránka“</target>
+            </trans-unit>
+            <trans-unit id="0uXQKs.">
+                <source>label.guided_step_book_edition_withdrawal_unfold</source>
+                <target>Rozbalte vydání</target>
+            </trans-unit>
+            <trans-unit id="._biBpn">
+                <source>label.guided_step_book_export_done</source>
+                <target>Soubor je ve vašem počítači</target>
+            </trans-unit>
+            <trans-unit id="ULdRQkW">
+                <source>label.guided_step_book_export_format</source>
+                <target>Vyberte formát</target>
+            </trans-unit>
+            <trans-unit id="dUz.hdf">
+                <source>label.guided_step_book_export_group</source>
+                <target>Rozbalte „Exportovat“</target>
+            </trans-unit>
+            <trans-unit id="l8fxUAK">
+                <source>label.guided_step_book_export_open</source>
+                <target>Otevřete „Knihy“</target>
+            </trans-unit>
+            <trans-unit id="iNRwswL">
+                <source>label.guided_step_book_export_select</source>
+                <target>Zaškrtněte řádky</target>
+            </trans-unit>
+            <trans-unit id="Gzulau8">
+                <source>label.guided_step_book_export_selection</source>
+                <target>Exportujte výběr</target>
+            </trans-unit>
+            <trans-unit id="DPrkE93">
+                <source>label.guided_step_book_hidden_done</source>
+                <target>Kniha je stažená z webu</target>
+            </trans-unit>
+            <trans-unit id="oSG6SO3">
+                <source>label.guided_step_book_hidden_edit</source>
+                <target>Otevřete knihu</target>
+            </trans-unit>
+            <trans-unit id="bGUB4rq">
+                <source>label.guided_step_book_hidden_field</source>
+                <target>Najděte přepínač Skryto</target>
+            </trans-unit>
+            <trans-unit id="FcFWNoI">
+                <source>label.guided_step_book_hidden_open</source>
+                <target>Otevřete katalog</target>
+            </trans-unit>
+            <trans-unit id="BWLwocj">
+                <source>label.guided_step_book_hidden_save</source>
+                <target>Uložte knihu</target>
+            </trans-unit>
+            <trans-unit id="gVP4uae">
+                <source>label.guided_step_book_hidden_switch</source>
+                <target>Přepněte řádek na Skryto</target>
+            </trans-unit>
+            <trans-unit id="31MTdyQ">
+                <source>label.guided_step_book_index_blocks</source>
+                <target>Sestavit obsah nad seznamem</target>
+            </trans-unit>
+            <trans-unit id="pn9Tn0T">
+                <source>label.guided_step_book_index_intro</source>
+                <target>Napsat uvítací větu</target>
+            </trans-unit>
+            <trans-unit id="LUl78yT">
+                <source>label.guided_step_book_index_open</source>
+                <target>Otevřete stránku knih</target>
+            </trans-unit>
+            <trans-unit id="wRYLiMx">
+                <source>label.guided_step_book_index_save</source>
+                <target>Uložit</target>
+            </trans-unit>
+            <trans-unit id="k5fy8jR">
+                <source>label.guided_step_book_listen_audios</source>
+                <target>Přidejte nahrávku</target>
+            </trans-unit>
+            <trans-unit id="gqnjuSc">
+                <source>label.guided_step_book_listen_cues</source>
+                <target>Nahrajte časové značky</target>
+            </trans-unit>
+            <trans-unit id="uXd2u7h">
+                <source>label.guided_step_book_listen_done</source>
+                <target>Kniha je k poslechu</target>
+            </trans-unit>
+            <trans-unit id="FWaDppm">
+                <source>label.guided_step_book_listen_edit</source>
+                <target>Upravte existující knihu</target>
+            </trans-unit>
+            <trans-unit id="V2owBho">
+                <source>label.guided_step_book_listen_open</source>
+                <target>Otevřete katalog</target>
+            </trans-unit>
+            <trans-unit id="ezskkFE">
+                <source>label.guided_step_book_listen_pages</source>
+                <target>Nahrajte stránky</target>
+            </trans-unit>
+            <trans-unit id="IPn5pmX">
+                <source>label.guided_step_book_listen_save</source>
+                <target>Uložit</target>
+            </trans-unit>
+            <trans-unit id="q3nYC.p">
+                <source>label.guided_step_book_listen_tab</source>
+                <target>Otevřete záložku „Stránka“</target>
+            </trans-unit>
+            <trans-unit id="gyflFGQ">
+                <source>label.guided_step_book_media_move_done</source>
+                <target>Soubor je v jiném seznamu</target>
+            </trans-unit>
+            <trans-unit id="q8b9XiV">
+                <source>label.guided_step_book_media_move_edit</source>
+                <target>Upravte existující knihu</target>
+            </trans-unit>
+            <trans-unit id="cbJARJb">
+                <source>label.guided_step_book_media_move_handle</source>
+                <target>Uchopte řádek za úchyt</target>
+            </trans-unit>
+            <trans-unit id="YJB04Qd">
+                <source>label.guided_step_book_media_move_open</source>
+                <target>Otevřete „Knihy“</target>
+            </trans-unit>
+            <trans-unit id="vwfszAl">
+                <source>label.guided_step_book_media_move_pages</source>
+                <target>Najděte stránky</target>
+            </trans-unit>
+            <trans-unit id="tpdpeQW">
+                <source>label.guided_step_book_media_move_tab</source>
+                <target>Otevřete záložku „Stránka“</target>
+            </trans-unit>
+            <trans-unit id="kqliaXO">
+                <source>label.guided_step_book_onix_feed_codes</source>
+                <target>Kódy kategorií</target>
+            </trans-unit>
+            <trans-unit id="NXtCHE5">
+                <source>label.guided_step_book_onix_feed_done</source>
+                <target>Kanál je otevřený</target>
+            </trans-unit>
+            <trans-unit id="1EEfXJp">
+                <source>label.guided_step_book_onix_feed_edit</source>
+                <target>Upravte nastavení</target>
+            </trans-unit>
+            <trans-unit id="9NwuK0O">
+                <source>label.guided_step_book_onix_feed_open</source>
+                <target>Nastavení kanálu</target>
+            </trans-unit>
+            <trans-unit id="MVORvCk">
+                <source>label.guided_step_book_onix_feed_price</source>
+                <target>Cena každého vydání</target>
+            </trans-unit>
+            <trans-unit id="g69EUAU">
+                <source>label.guided_step_book_onix_feed_publisher</source>
+                <target>Název nakladatelství</target>
+            </trans-unit>
+            <trans-unit id="wGrW78y">
+                <source>label.guided_step_book_onix_feed_route</source>
+                <target>Adresa kanálu</target>
+            </trans-unit>
+            <trans-unit id="lo66gRg">
+                <source>label.guided_step_book_printables_done</source>
+                <target>Uložte změny</target>
+            </trans-unit>
+            <trans-unit id="fsw4ulY">
+                <source>label.guided_step_book_printables_edit</source>
+                <target>Upravte knihu</target>
+            </trans-unit>
+            <trans-unit id="wWx6YW7">
+                <source>label.guided_step_book_printables_list</source>
+                <target>Přidejte svá PDF</target>
+            </trans-unit>
+            <trans-unit id="IJR7QyX">
+                <source>label.guided_step_book_printables_open</source>
+                <target>Otevřete seznam knih</target>
+            </trans-unit>
+            <trans-unit id="9s_P1GA">
+                <source>label.guided_step_book_printables_tab</source>
+                <target>Otevřete záložku „Stránka“</target>
+            </trans-unit>
+            <trans-unit id="yilasXR">
+                <source>label.guided_step_book_reader_add</source>
+                <target>Přidejte blok</target>
+            </trans-unit>
+            <trans-unit id="sMLYucH">
+                <source>label.guided_step_book_reader_auto_advance</source>
+                <target>Nechte hlas otáčet stránky</target>
+            </trans-unit>
+            <trans-unit id="Bj0THum">
+                <source>label.guided_step_book_reader_cues</source>
+                <target>Načasujte stránky</target>
+            </trans-unit>
+            <trans-unit id="59KYh2N">
+                <source>label.guided_step_book_reader_done</source>
+                <target>Přehrávač je na místě</target>
+            </trans-unit>
+            <trans-unit id="aDR2EaP">
+                <source>label.guided_step_book_reader_edit</source>
+                <target>Upravte knihu</target>
+            </trans-unit>
+            <trans-unit id="QnJi367">
+                <source>label.guided_step_book_reader_id</source>
+                <target>Pojmenujte přehrávač</target>
+            </trans-unit>
+            <trans-unit id="RjacHFG">
+                <source>label.guided_step_book_reader_kind</source>
+                <target>Vyberte přehrávač</target>
+            </trans-unit>
+            <trans-unit id="Ca.4d_U">
+                <source>label.guided_step_book_reader_listen</source>
+                <target>A co stránka poslechu?</target>
+            </trans-unit>
+            <trans-unit id="p84J8SH">
+                <source>label.guided_step_book_reader_medias</source>
+                <target>Připojte stránky a nahrávku</target>
+            </trans-unit>
+            <trans-unit id="95a8yt3">
+                <source>label.guided_step_book_reader_open</source>
+                <target>Otevřete katalog</target>
+            </trans-unit>
+            <trans-unit id="i_.kfxi">
+                <source>label.guided_step_book_reader_save</source>
+                <target>Uložit</target>
+            </trans-unit>
+            <trans-unit id="GF.Nu1N">
+                <source>label.guided_step_book_reader_tab</source>
+                <target>Přejděte k blokům</target>
+            </trans-unit>
+            <trans-unit id="vxlTXH9">
+                <source>label.guided_step_book_serie_creation_author</source>
+                <target>Uveďte autora</target>
+            </trans-unit>
+            <trans-unit id="rA2nQBx">
+                <source>label.guided_step_book_serie_creation_covers</source>
+                <target>Nahrajte titulní obrázek</target>
+            </trans-unit>
+            <trans-unit id="wm4.DVG">
+                <source>label.guided_step_book_serie_creation_done</source>
+                <target>Série je vytvořená</target>
+            </trans-unit>
+            <trans-unit id="LYxNJbH">
+                <source>label.guided_step_book_serie_creation_flyer</source>
+                <target>Nahrajte leták</target>
+            </trans-unit>
+            <trans-unit id="cS2j7Cd">
+                <source>label.guided_step_book_serie_creation_kind</source>
+                <target>Vyberte typ</target>
+            </trans-unit>
+            <trans-unit id="X7WOJ_w">
+                <source>label.guided_step_book_serie_creation_new</source>
+                <target>Vytvořit sérii</target>
+            </trans-unit>
+            <trans-unit id="uIiGkw2">
+                <source>label.guided_step_book_serie_creation_open</source>
+                <target>Otevřete série</target>
+            </trans-unit>
+            <trans-unit id="uuhUdEM">
+                <source>label.guided_step_book_serie_creation_save</source>
+                <target>Uložte sérii</target>
+            </trans-unit>
+            <trans-unit id="U9U3glF">
+                <source>label.guided_step_book_serie_creation_summary</source>
+                <target>Napsat shrnutí</target>
+            </trans-unit>
+            <trans-unit id="2IxEFDa">
+                <source>label.guided_step_book_serie_creation_title</source>
+                <target>Zadejte název</target>
+            </trans-unit>
+            <trans-unit id="6oYJgSV">
+                <source>label.guided_step_book_sorting_column</source>
+                <target>Podívejte se na sloupec „Pozice“</target>
+            </trans-unit>
+            <trans-unit id="E6Vuuwp">
+                <source>label.guided_step_book_sorting_done</source>
+                <target>Web dodržuje toto pořadí</target>
+            </trans-unit>
+            <trans-unit id="SMsJMZH">
+                <source>label.guided_step_book_sorting_handle</source>
+                <target>Přetáhněte řádek za úchyt</target>
+            </trans-unit>
+            <trans-unit id="Yb79XfM">
+                <source>label.guided_step_book_sorting_open</source>
+                <target>Otevřete „Série“</target>
+            </trans-unit>
+            <trans-unit id="0LQKKD8">
+                <source>label.guided_step_book_strip_creation_characters</source>
+                <target>Uveďte, kdo mluví</target>
+            </trans-unit>
+            <trans-unit id="KCK8HEk">
+                <source>label.guided_step_book_strip_creation_done</source>
+                <target>Komiksová stránka je online</target>
+            </trans-unit>
+            <trans-unit id="iqbMk5d">
+                <source>label.guided_step_book_strip_creation_media_tab</source>
+                <target>Otevřete záložku „Média“</target>
+            </trans-unit>
+            <trans-unit id="Et9Ju5b">
+                <source>label.guided_step_book_strip_creation_medias</source>
+                <target>Nahrajte kresbu</target>
+            </trans-unit>
+            <trans-unit id="KQ_EU6l">
+                <source>label.guided_step_book_strip_creation_new</source>
+                <target>Vytvořte komiksovou stránku</target>
+            </trans-unit>
+            <trans-unit id="cdYPadH">
+                <source>label.guided_step_book_strip_creation_number</source>
+                <target>Očíslujte ji</target>
+            </trans-unit>
+            <trans-unit id="mUJ6X4C">
+                <source>label.guided_step_book_strip_creation_open</source>
+                <target>Otevřete komiksové stránky</target>
+            </trans-unit>
+            <trans-unit id="ibSAfpH">
+                <source>label.guided_step_book_strip_creation_published</source>
+                <target>Zadejte datum vydání</target>
+            </trans-unit>
+            <trans-unit id="Lvu9crm">
+                <source>label.guided_step_book_strip_creation_save</source>
+                <target>Uložte změny</target>
+            </trans-unit>
+            <trans-unit id="V_B.uPO">
+                <source>label.guided_step_book_strip_creation_serie</source>
+                <target>Přiřaďte ji k sérii</target>
+            </trans-unit>
+            <trans-unit id="eJnKowv">
+                <source>label.guided_step_book_strip_creation_title</source>
+                <target>Dejte jí název</target>
+            </trans-unit>
+            <trans-unit id="BFz211V">
+                <source>label.guided_step_book_translation_action</source>
+                <target>Otevřít obrazovku jazyka</target>
+            </trans-unit>
+            <trans-unit id="f2sd9FI">
+                <source>label.guided_step_book_translation_done</source>
+                <target>Knihu lze číst v tomto jazyce</target>
+            </trans-unit>
+            <trans-unit id="zYWWz4X">
+                <source>label.guided_step_book_translation_locale</source>
+                <target>Vybrat jazyk</target>
+            </trans-unit>
+            <trans-unit id="QqkW.Ip">
+                <source>label.guided_step_book_translation_open</source>
+                <target>Otevřete katalog</target>
+            </trans-unit>
+            <trans-unit id="7hk52yW">
+                <source>label.guided_step_book_translation_save</source>
+                <target>Uložte změny</target>
+            </trans-unit>
+            <trans-unit id="WadSqJk">
+                <source>label.guided_step_book_translation_summary</source>
+                <target>Přeložte shrnutí</target>
+            </trans-unit>
+            <trans-unit id="M.t_Yip">
+                <source>label.guided_step_book_translation_title</source>
+                <target>Přeložit název</target>
+            </trans-unit>
+            <trans-unit id="omgz67L">
+                <source>label.guided_step_book_trash_delete</source>
+                <target>Přesuňte knihu do koše</target>
+            </trans-unit>
+            <trans-unit id="pA9ispE">
+                <source>label.guided_step_book_trash_done</source>
+                <target>Kniha je v koši</target>
+            </trans-unit>
+            <trans-unit id="tw899tf">
+                <source>label.guided_step_book_trash_open</source>
+                <target>Otevřete katalog</target>
+            </trans-unit>
+            <trans-unit id="zTUSiEd">
+                <source>label.guided_step_book_trash_switch</source>
+                <target>Podívejte se do koše</target>
+            </trans-unit>
+            <trans-unit id="6nOpxha">
+                <source>label.guided_step_book_version_publication_done</source>
+                <target>Nová verze vyšla</target>
+            </trans-unit>
+            <trans-unit id="7ej4vQO">
+                <source>label.guided_step_book_version_publication_editions</source>
+                <target>Zadejte nový formát</target>
+            </trans-unit>
+            <trans-unit id="IXNadIW">
+                <source>label.guided_step_book_version_publication_open</source>
+                <target>Otevřete katalog</target>
+            </trans-unit>
+            <trans-unit id="SecFyj3">
+                <source>label.guided_step_book_version_publication_page_tab</source>
+                <target>Otevřete záložku „Stránka“</target>
+            </trans-unit>
+            <trans-unit id="DMk5Xgn">
+                <source>label.guided_step_book_version_publication_pages</source>
+                <target>Nahrajte nové stránky</target>
+            </trans-unit>
+            <trans-unit id="IreQ5kh">
+                <source>label.guided_step_book_version_publication_previous</source>
+                <target>Zkontrolujte sesterskou knihu</target>
+            </trans-unit>
+            <trans-unit id="9CpPQbg">
+                <source>label.guided_step_book_version_publication_publish</source>
+                <target>Vytvořte novou verzi knihy</target>
+            </trans-unit>
+            <trans-unit id="zsR1kmI">
+                <source>label.guided_step_book_version_publication_save</source>
+                <target>Uložte změny</target>
+            </trans-unit>
+            <trans-unit id="2E2NOD8">
+                <source>label.guided_step_book_video_add</source>
+                <target>Přidejte video</target>
+            </trans-unit>
+            <trans-unit id="D1IGu3B">
+                <source>label.guided_step_book_video_done</source>
+                <target>Video je online</target>
+            </trans-unit>
+            <trans-unit id=".0mqGSz">
+                <source>label.guided_step_book_video_edit</source>
+                <target>Upravte knihu</target>
+            </trans-unit>
+            <trans-unit id="c7.mb6v">
+                <source>label.guided_step_book_video_open</source>
+                <target>Otevřete „Knihy“</target>
+            </trans-unit>
+            <trans-unit id="gV6CARg">
+                <source>label.guided_step_book_video_save</source>
+                <target>Uložte knihu</target>
+            </trans-unit>
+            <trans-unit id="Jhq1dKn">
+                <source>label.guided_step_book_video_tab</source>
+                <target>Otevřete záložku „Stránka“</target>
+            </trans-unit>
+            <trans-unit id="c2c4Uz4">
+                <source>label.guided_step_book_video_url</source>
+                <target>Vložte jeho adresu</target>
+            </trans-unit>
+            <trans-unit id="T5sqP.N">
+                <source>label.health_check_link_broken</source>
+                <target>Nefunkční odkaz (HTTP %code%)</target>
+            </trans-unit>
+            <trans-unit id="DOJ7pMz">
+                <source>label.health_check_link_internal</source>
+                <target>Adresa samotného webu: dokud není vyplněna adresa webu, není co ověřovat.</target>
+            </trans-unit>
+            <trans-unit id="7cT9Emx">
+                <source>label.health_check_link_invalid</source>
+                <target>Neplatná adresa: platforma se zadává celou adresou včetně protokolu</target>
+            </trans-unit>
+            <trans-unit id="0Mnj4tJ">
+                <source>label.health_check_link_ok</source>
+                <target>Odkaz je dostupný (HTTP %code%)</target>
+            </trans-unit>
+            <trans-unit id="7QuGHmg">
+                <source>label.health_check_link_refused</source>
+                <target>Platforma odmítá automatické kontroly (HTTP %code%)</target>
+            </trans-unit>
+            <trans-unit id="CXF8rlr">
+                <source>label.health_check_link_unreachable</source>
+                <target>Žádná odpověď: vypršel časový limit, doména nebyla nalezena nebo bylo připojení odmítnuto</target>
+            </trans-unit>
+            <trans-unit id="F3Oy_bs">
+                <source>label.hero</source>
+                <target>Záhlaví</target>
+            </trans-unit>
+            <trans-unit id="w3xdU2K">
+                <source>label.hidden</source>
+                <target>Skryto</target>
+            </trans-unit>
+            <trans-unit id="lnkpGAh">
+                <source>label.hidden-help</source>
+                <target>Skrytý záznam tu zůstává se vším, co obsahuje, ale na webu se už nezobrazuje a při příštím vygenerování zmizí i z mapy webu</target>
+            </trans-unit>
+            <trans-unit id="n8eShlM">
+                <source>label.illustrator</source>
+                <target>Ilustrátor</target>
+            </trans-unit>
+            <trans-unit id="96Owpzg">
+                <source>label.illustrator-help</source>
+                <target>Necháte-li pole prázdné, u knihy se uvede ilustrátor série.</target>
+            </trans-unit>
+            <trans-unit id="ak4Wfta">
+                <source>label.illustrator_website</source>
+                <target>Web ilustrátora</target>
+            </trans-unit>
+            <trans-unit id="vdNqq8K">
+                <source>label.info_book</source>
+                <target>Seznam všech publikovaných knih. Knihu zde vytvoříte, upravíte nebo smažete: informace, autor, ilustrátor, prodejní odkazy, marketing, ohlasy v tisku a bloky obsahu.</target>
+            </trans-unit>
+            <trans-unit id="4A6KvGV">
+                <source>label.info_books_index</source>
+                <target>Hlavní stránka knih: co říká nad seznamem knih, složená ze stejných bloků jako stránka knihy.</target>
+            </trans-unit>
+            <trans-unit id="rBI9eRF">
+                <source>label.info_category</source>
+                <target>Seznam všech kategorií katalogu. Kategorii zde vytvoříte, upravíte nebo smažete; spravují se tu i bloky obsahu její stránky. Kniha jich může mít libovolný počet a přiřazují se na její vlastní kartě.</target>
+            </trans-unit>
+            <trans-unit id="_GRvq0D">
+                <source>label.info_character</source>
+                <target>Kdo žije ve vašich sériích: každá postava má svou tvář, své představení a slug, podle kterého se filtrují její komiksové stránky.</target>
+            </trans-unit>
+            <trans-unit id="nD1o3ug">
+                <source>label.info_contributor</source>
+                <target>Autoři a ilustrátoři katalogu. Každý má svou stránku se seznamem svých děl. U knihy nebo série se vybírají z tohoto seznamu, místo aby se jejich jméno psalo znovu.</target>
+            </trans-unit>
+            <trans-unit id="GnG1EEx">
+                <source>label.info_serie</source>
+                <target>Seznam všech dostupných sérií (knih nebo komiksových stránek). Sérii zde vytvoříte, upravíte nebo smažete; spravují se tu i titulní obrázky, loga a bloky obsahu.</target>
+            </trans-unit>
+            <trans-unit id="5jiWcnN">
+                <source>label.info_strip</source>
+                <target>Seznam všech publikovaných komiksových stránek. Komiksovou stránku přiřazenou k sérii zde vytvoříte, upravíte nebo smažete; spravují se tu i média a bloky obsahu.</target>
+            </trans-unit>
+            <trans-unit id="JiCbNQT">
+                <source>label.info_versions</source>
+                <target>Verze PDF, EPUB a audio k dostání v obchodě</target>
+            </trans-unit>
+            <trans-unit id="4meBJqw">
+                <source>label.informations</source>
+                <target>Informace</target>
+            </trans-unit>
+            <trans-unit id="YtqDGiK">
+                <source>label.intro</source>
+                <target>Úvodní věta</target>
+            </trans-unit>
+            <trans-unit id="e9WnV3E">
+                <source>label.intro-help</source>
+                <target>Věta, kterou katalog říká nade vším ostatním; je-li pole prázdné, stránka zobrazí výchozí</target>
+            </trans-unit>
+            <trans-unit id="epzp_XV">
+                <source>label.isbn</source>
+                <target>ISBN</target>
+            </trans-unit>
+            <trans-unit id="NdoELG0">
+                <source>label.kind</source>
+                <target>Typ</target>
+            </trans-unit>
+            <trans-unit id="Ogsv.lD">
+                <source>label.language</source>
+                <target>Jazyk</target>
+            </trans-unit>
+            <trans-unit id="O2cYnja">
+                <source>label.link_kind</source>
+                <target>Platforma</target>
+            </trans-unit>
+            <trans-unit id="1o36fiC">
+                <source>label.link_shop</source>
+                <target>Náš obchod</target>
+            </trans-unit>
+            <trans-unit id="a_COAJl">
+                <source>label.link_url</source>
+                <target>Adresa</target>
+            </trans-unit>
+            <trans-unit id="QFClv0P">
+                <source>label.link_url-help</source>
+                <target>Adresa stránky knihy na platformě, zkopírovaná beze změny</target>
+            </trans-unit>
+            <trans-unit id="7BYqEbj">
+                <source>label.links</source>
+                <target>Odkazy</target>
+            </trans-unit>
+            <trans-unit id="cmegPzc">
+                <source>label.listen_book_page</source>
+                <target>Zobrazit stránku knihy</target>
+            </trans-unit>
+            <trans-unit id="lEOK178">
+                <source>label.listen_download</source>
+                <target>Stáhnout pro poslech offline</target>
+            </trans-unit>
+            <trans-unit id="dlHaEys">
+                <source>label.listen_empty</source>
+                <target>Zatím tu není žádná kniha k poslechu.</target>
+            </trans-unit>
+            <trans-unit id="m_ePHcV">
+                <source>label.listen_index</source>
+                <target>K poslechu</target>
+            </trans-unit>
+            <trans-unit id="GJrzplD">
+                <source>label.listen_links-help</source>
+                <target>Podcastové aplikace a obchody s audioknihami, kde lze knihu poslouchat.</target>
+            </trans-unit>
+            <trans-unit id="S_Q22.F">
+                <source>label.listen_plays</source>
+                <target>%count% poslech|%count% poslechy|%count% poslechů</target>
+            </trans-unit>
+            <trans-unit id="3GxSEoz">
+                <source>label.listen_to</source>
+                <target>Poslechnout si: %title%</target>
+            </trans-unit>
+            <trans-unit id="QTcROVI">
+                <source>label.listen_with_pages</source>
+                <target>Poslouchat a sledovat stránky</target>
+            </trans-unit>
+            <trans-unit id="knMSD8.">
+                <source>label.load_more</source>
+                <target>Zobrazit další</target>
+            </trans-unit>
+            <trans-unit id="CicLx_A">
+                <source>label.logo</source>
+                <target>Logo</target>
+            </trans-unit>
+            <trans-unit id="pHhCyEQ">
+                <source>label.logo-help</source>
+                <target>Logo série (automaticky pojmenované logo-{slug}.webp)</target>
+            </trans-unit>
+            <trans-unit id="Tvz9Ozb">
+                <source>label.marketing</source>
+                <target>Marketing</target>
+            </trans-unit>
+            <trans-unit id="hC0xs1.">
+                <source>label.media</source>
+                <target>Média</target>
+            </trans-unit>
+            <trans-unit id="NjiEgem">
+                <source>label.media_audio_mp3</source>
+                <target>Zvuk MP3</target>
+            </trans-unit>
+            <trans-unit id="Toeh2vi">
+                <source>label.media_audio_ogg</source>
+                <target>Zvuk OGG</target>
+            </trans-unit>
+            <trans-unit id="N.4jGcp">
+                <source>label.media_background</source>
+                <target>Pozadí stránky</target>
+            </trans-unit>
+            <trans-unit id="KVlWaEg">
+                <source>label.media_cover</source>
+                <target>Titulní obrázek</target>
+            </trans-unit>
+            <trans-unit id="q.6gwge">
+                <source>label.media_cover_back</source>
+                <target>Zadní strana obálky</target>
+            </trans-unit>
+            <trans-unit id="UlP8A1b">
+                <source>label.media_cues</source>
+                <target>Časové značky stránek (VTT)</target>
+            </trans-unit>
+            <trans-unit id="JkZCnc5">
+                <source>label.media_flipbook</source>
+                <target>Listování</target>
+            </trans-unit>
+            <trans-unit id="RrU6t5I">
+                <source>label.media_kind</source>
+                <target>Typ souboru</target>
+            </trans-unit>
+            <trans-unit id="gNZs8lY">
+                <source>label.media_page</source>
+                <target>Stránka</target>
+            </trans-unit>
+            <trans-unit id="ePhkkFg">
+                <source>label.media_video_cover</source>
+                <target>Miniatura videa</target>
+            </trans-unit>
+            <trans-unit id="baXk6pr">
+                <source>label.modification</source>
+                <target>Upraveno</target>
+            </trans-unit>
+            <trans-unit id="aSiMEIt">
+                <source>label.name</source>
+                <target>Název</target>
+            </trans-unit>
+            <trans-unit id="h4VMNLj">
+                <source>label.newer_version</source>
+                <target>Nahrazeno</target>
+            </trans-unit>
+            <trans-unit id="uNwDDu9">
+                <source>label.newer_version-help</source>
+                <target>Kniha, která tuto nahrazuje – nově ilustrovaná, přepracovaná nebo nově vysázená verze. Po vyplnění tato kniha opustí katalog, ale ponechá si svou stránku, ISBN i místo v mapě webu: vede na ni odkaz z knihy, která ji nahrazuje. Propojte je až ve chvíli, kdy novou verzi publikujete: kniha opustí katalog okamžitě, i když je nová verze ještě skrytá nebo teprve vyjde.</target>
+            </trans-unit>
+            <trans-unit id="C62419s">
+                <source>label.next</source>
+                <target>Další</target>
+            </trans-unit>
+            <trans-unit id="hNBabny">
+                <source>label.next_strip</source>
+                <target>Další komiksová stránka</target>
+            </trans-unit>
+            <trans-unit id="soosUuE">
+                <source>label.no_result</source>
+                <target>Vašemu hledání neodpovídá žádný výsledek.</target>
+            </trans-unit>
+            <trans-unit id="ETm69DF">
+                <source>label.number</source>
+                <target>Číslo</target>
+            </trans-unit>
+            <trans-unit id="_uPHbFb">
+                <source>label.number-help</source>
+                <target>Číslo dílu v sérii</target>
+            </trans-unit>
+            <trans-unit id="NO1olHI">
+                <source>label.other_links-help</source>
+                <target>Platformy, jejichž druh tento bundle nezná: žádná karta na stránce je neukazuje.</target>
+            </trans-unit>
+            <trans-unit id="NNJfHkT">
+                <source>label.other_shops</source>
+                <target>Další obchody</target>
+            </trans-unit>
+            <trans-unit id="v3vowTX">
+                <source>label.other_versions</source>
+                <target>Další verze</target>
+            </trans-unit>
+            <trans-unit id="OmyXHwr">
+                <source>label.page</source>
+                <target>Stránka</target>
+            </trans-unit>
+            <trans-unit id="dfCuHTM">
+                <source>label.pages</source>
+                <target>Stránky</target>
+            </trans-unit>
+            <trans-unit id="_lq_oHy">
+                <source>label.pages-help</source>
+                <target>Stránky, které kniha ukazuje: několik k prolistování před nákupem, nebo všechny. Se souborem časových značek (VTT) jsou to ty, které otáčí nahrávka.</target>
+            </trans-unit>
+            <trans-unit id="Nupwtac">
+                <source>label.podcasts</source>
+                <target>Poslouchat</target>
+            </trans-unit>
+            <trans-unit id="G6x7ccq">
+                <source>label.podcasts-intro</source>
+                <target>Poslechněte si tuto knihu čtenou nahlas, vezměte si nahrávku s sebou nebo ji sledujte ve své podcastové aplikaci.</target>
+            </trans-unit>
+            <trans-unit id="LFTVZ7g">
+                <source>label.portrait</source>
+                <target>Portrét</target>
+            </trans-unit>
+            <trans-unit id="ZfZHbC.">
+                <source>label.portrait-help</source>
+                <target>Fotografie, která doprovází kartu této osoby a otevírá její stránku. Jen jedna: nahráním jiného souboru se tato nahradí.</target>
+            </trans-unit>
+            <trans-unit id="Rfi.GLm">
+                <source>label.position</source>
+                <target>Pozice</target>
+            </trans-unit>
+            <trans-unit id="Q1eLOqX">
+                <source>label.presentation</source>
+                <target>Vzhled textu</target>
+            </trans-unit>
+            <trans-unit id="Sf1AIVC">
+                <source>label.presse</source>
+                <target>Ohlasy v tisku</target>
+            </trans-unit>
+            <trans-unit id="qRwFlMY">
+                <source>label.previous</source>
+                <target>Předchozí</target>
+            </trans-unit>
+            <trans-unit id="NP8UY1s">
+                <source>label.previous_strip</source>
+                <target>Předchozí komiksová stránka</target>
+            </trans-unit>
+            <trans-unit id="iRGRYsw">
+                <source>label.previous_version</source>
+                <target>Nahrazuje</target>
+            </trans-unit>
+            <trans-unit id="zqt.DUP">
+                <source>label.previous_version-help</source>
+                <target>Kniha, kterou tato nahrazuje – verze před ilustrováním, přepracováním nebo novou sazbou. Je to stejné propojení jako „Nahrazeno“, jen z druhého konce: vyplnit ho zde je totéž jako otevřít druhou knihu a zapsat ho tam.</target>
+            </trans-unit>
+            <trans-unit id="._9LubL">
+                <source>label.previous_version_suffix</source>
+                <target> – předchozí verze</target>
+            </trans-unit>
+            <trans-unit id="RhmJhza">
+                <source>label.printable</source>
+                <target>Dokument k vytištění (PDF)</target>
+            </trans-unit>
+            <trans-unit id="ytPF5.m">
+                <source>label.printable_kind</source>
+                <target>Úroveň</target>
+            </trans-unit>
+            <trans-unit id="DQzNWp0">
+                <source>label.printable_published_on</source>
+                <target>Publikováno dne</target>
+            </trans-unit>
+            <trans-unit id="dD69zYv">
+                <source>label.printable_published_on-help</source>
+                <target>Prázdné: viditelný hned po uložení. Datum: dokument se v daný den objeví sám.</target>
+            </trans-unit>
+            <trans-unit id="buEZzM2">
+                <source>label.printables</source>
+                <target>K vytištění</target>
+            </trans-unit>
+            <trans-unit id="oELlJcB">
+                <source>label.printables-intro</source>
+                <target>Dokumenty z této knihy, které si můžete zdarma vytisknout doma.</target>
+            </trans-unit>
+            <trans-unit id="JNo2Slc">
+                <source>label.published</source>
+                <target>Publikováno</target>
+            </trans-unit>
+            <trans-unit id="mjjW62t">
+                <source>label.published_date</source>
+                <target>Datum publikování</target>
+            </trans-unit>
+            <trans-unit id="beGy9uw">
+                <source>label.published_on</source>
+                <target>Publikováno dne</target>
+            </trans-unit>
+            <trans-unit id="MbC7mHW">
+                <source>label.read</source>
+                <target>Číst</target>
+            </trans-unit>
+            <trans-unit id="WJDa7ZT">
+                <source>label.read-intro</source>
+                <target>Prolistujte si první stránky této knihy.</target>
+            </trans-unit>
+            <trans-unit id="pqqOcjv">
+                <source>label.release_alert_confirmation_intro</source>
+                <target>Jakmile kniha %book% vyjde, dáme vám vědět e-mailem.</target>
+            </trans-unit>
+            <trans-unit id="4YQFjgT">
+                <source>label.release_alert_confirmation_once</source>
+                <target>Dostanete jedinou zprávu, tu o vydání, a nic dalšího.</target>
+            </trans-unit>
+            <trans-unit id="gk.U.BZ">
+                <source>label.release_alert_confirmation_subject</source>
+                <target>Dáme vám vědět, až kniha vyjde</target>
+            </trans-unit>
+            <trans-unit id="QM7PYkW">
+                <source>label.release_alert_confirmation_unsubscribe</source>
+                <target>Žádost nepochází od vás, nebo už o upozornění nemáte zájem? Odhlásit se můžete zde: %url%</target>
+            </trans-unit>
+            <trans-unit id="1MkoJRR">
+                <source>label.release_alert_email</source>
+                <target>Vaše e-mailová adresa</target>
+            </trans-unit>
+            <trans-unit id="5VP4hMt">
+                <source>label.release_alert_email_help</source>
+                <target>Slouží jen k tomu, abychom vám o tomto vydání dali vědět.</target>
+            </trans-unit>
+            <trans-unit id="8_vS6eM">
+                <source>label.release_alert_intro</source>
+                <target>Zadejte svou adresu a dáme vám vědět, jakmile kniha %book% vyjde.</target>
+            </trans-unit>
+            <trans-unit id="bZs81Nz">
+                <source>label.release_alert_notify_me</source>
+                <target>Upozornit mě na vydání</target>
+            </trans-unit>
+            <trans-unit id="ru2YlIe">
+                <source>label.release_alert_submit</source>
+                <target>Upozornit mě</target>
+            </trans-unit>
+            <trans-unit id="kKub2X9">
+                <source>label.release_alert_title</source>
+                <target>Upozornění na vydání knihy %book%</target>
+            </trans-unit>
+            <trans-unit id="0WA254k">
+                <source>label.release_alert_unsubscribe_submit</source>
+                <target>Potvrdit odhlášení</target>
+            </trans-unit>
+            <trans-unit id="j6qQsJz">
+                <source>label.release_alert_unsubscribe_title</source>
+                <target>Odhlášení z upozornění na vydání</target>
+            </trans-unit>
+            <trans-unit id="vduZRt9">
+                <source>label.release_alert_unsubscribed_title</source>
+                <target>Odhlášení</target>
+            </trans-unit>
+            <trans-unit id="Gj4Ca1d">
+                <source>label.role</source>
+                <target>Role</target>
+            </trans-unit>
+            <trans-unit id="8Ss6PNi">
+                <source>label.role_narrator</source>
+                <target>Vypravěč</target>
+            </trans-unit>
+            <trans-unit id="z3jpW2W">
+                <source>label.role_translator</source>
+                <target>Překladatel</target>
+            </trans-unit>
+            <trans-unit id="wuLVBeQ">
+                <source>label.search_placeholder</source>
+                <target>Zadejte hledané znaky</target>
+            </trans-unit>
+            <trans-unit id="LqQIe5o">
+                <source>label.section_background</source>
+                <target>Pozadí sekce</target>
+            </trans-unit>
+            <trans-unit id="S3aOJc1">
+                <source>label.section_background_dark</source>
+                <target>Tmavé</target>
+            </trans-unit>
+            <trans-unit id="dG59CiC">
+                <source>label.section_background_help</source>
+                <target>Vybarví sekci jednolitou plochou přes celou šířku – texty, linky a tlačítka v ní se automaticky přebarví, aby zůstaly čitelné.</target>
+            </trans-unit>
+            <trans-unit id="gxWXTr3">
+                <source>label.section_background_muted</source>
+                <target>Světle šedé</target>
+            </trans-unit>
+            <trans-unit id="UcA_IiR">
+                <source>label.section_background_none</source>
+                <target>Žádné (pozadí stránky)</target>
+            </trans-unit>
+            <trans-unit id="r82HE3G">
+                <source>label.section_background_primary</source>
+                <target>Hlavní barva</target>
+            </trans-unit>
+            <trans-unit id="k_6r8.5">
+                <source>label.serie</source>
+                <target>Série</target>
+            </trans-unit>
+            <trans-unit id="PGie5WM">
+                <source>label.serie_books</source>
+                <target>Knihy série</target>
+            </trans-unit>
+            <trans-unit id="_9bIEnd">
+                <source>label.series</source>
+                <target>Série</target>
+            </trans-unit>
+            <trans-unit id="0_AR.rM">
+                <source>label.series_all</source>
+                <target>Všechny naše série</target>
+            </trans-unit>
+            <trans-unit id="5zU4NCz">
+                <source>label.series_more</source>
+                <target>Prohlédněte si všechny naše série</target>
+            </trans-unit>
+            <trans-unit id="0kGqgMZ">
+                <source>label.slug</source>
+                <target>Slug</target>
+            </trans-unit>
+            <trans-unit id="cAzQ79U">
+                <source>label.source_url</source>
+                <target>Zdrojová URL</target>
+            </trans-unit>
+            <trans-unit id="RTbheVs">
+                <source>label.source_url_link</source>
+                <target>Zobrazit zdroj</target>
+            </trans-unit>
+            <trans-unit id="zKIDThO">
+                <source>label.strip</source>
+                <target>Komiksová stránka</target>
+            </trans-unit>
+            <trans-unit id="pXlAsPE">
+                <source>label.strip_cases</source>
+                <target>Panel po panelu</target>
+            </trans-unit>
+            <trans-unit id="JtBKS58">
+                <source>label.strip_media_card</source>
+                <target>Karta</target>
+            </trans-unit>
+            <trans-unit id=".wVoLZE">
+                <source>label.strip_media_case</source>
+                <target>Panel</target>
+            </trans-unit>
+            <trans-unit id="axhBYPd">
+                <source>label.strip_media_gallery</source>
+                <target>Bez role (galerie)</target>
+            </trans-unit>
+            <trans-unit id=".weY5CM">
+                <source>label.strip_media_gallery-help</source>
+                <target>Co nepatří do žádné z obou předchozích částí: komiksová stránka, jejíž obrázky se čtou jako celek, a obrázky vložené příkazy. Bez role se zobrazí jako jedna galerie.</target>
+            </trans-unit>
+            <trans-unit id="oo4oP63">
+                <source>label.strip_media_page</source>
+                <target>Celá komiksová stránka</target>
+            </trans-unit>
+            <trans-unit id="VEcCTny">
+                <source>label.strip_media_thumbnail</source>
+                <target>Miniatura</target>
+            </trans-unit>
+            <trans-unit id="EEBE_JH">
+                <source>label.strip_page</source>
+                <target>Celá komiksová stránka</target>
+            </trans-unit>
+            <trans-unit id="Ek58H82">
+                <source>label.strip_read_serie</source>
+                <target>Číst komiksové stránky série %serie%</target>
+            </trans-unit>
+            <trans-unit id="ggs_2Ko">
+                <source>label.strip_released_intro</source>
+                <target>Na vaši žádost oznamujeme vydání: komiksová stránka %strip% je teď online.</target>
+            </trans-unit>
+            <trans-unit id="uiP2FBD">
+                <source>label.strip_released_last</source>
+                <target>Je to jediná zpráva, kterou k této komiksové stránce dostanete, a vaše adresa byla právě ze seznamu smazána.</target>
+            </trans-unit>
+            <trans-unit id="MDSgnQp">
+                <source>label.strip_released_read</source>
+                <target>Přečíst komiksovou stránku</target>
+            </trans-unit>
+            <trans-unit id="PKyQJzb">
+                <source>label.strip_released_subject</source>
+                <target>Komiksová stránka, na kterou čekáte, právě vyšla</target>
+            </trans-unit>
+            <trans-unit id="DSj269.">
+                <source>label.strip_search</source>
+                <target>Hledat komiksovou stránku</target>
+            </trans-unit>
+            <trans-unit id="iXv7ipA">
+                <source>label.strip_social</source>
+                <target>Sociální sítě</target>
+            </trans-unit>
+            <trans-unit id="O3AIz2a">
+                <source>label.strip_social_date_format</source>
+                <target>j. n.</target>
+            </trans-unit>
+            <trans-unit id="DeDP9.R">
+                <source>label.strip_social_published</source>
+                <target>Publikováno %date%</target>
+            </trans-unit>
+            <trans-unit id="RyLMKF9">
+                <source>label.strip_social_reserved</source>
+                <target>Rezervováno na %date%</target>
+            </trans-unit>
+            <trans-unit id="dMmVK80">
+                <source>label.strip_to_be_published</source>
+                <target>Připravovaná komiksová stránka</target>
+            </trans-unit>
+            <trans-unit id="D88P91q">
+                <source>label.strip_transcription</source>
+                <target>Přepis textu</target>
+            </trans-unit>
+            <trans-unit id="3ORIptn">
+                <source>label.strips</source>
+                <target>Komiksové stránky</target>
+            </trans-unit>
+            <trans-unit id="rU_RhF3">
+                <source>label.strips_series</source>
+                <target>Komiksové série</target>
+            </trans-unit>
+            <trans-unit id="vE2_pUg">
+                <source>label.subject_scheme_bisac</source>
+                <target>BISAC</target>
+            </trans-unit>
+            <trans-unit id="yBNXJ5e">
+                <source>label.subject_scheme_bisac-help</source>
+                <target>Americká klasifikace, kterou čtou Apple, Kobo a Google, např. JUV010000.</target>
+            </trans-unit>
+            <trans-unit id="S0ZcehE">
+                <source>label.subject_scheme_clil</source>
+                <target>CLIL</target>
+            </trans-unit>
+            <trans-unit id="bOqvwUX">
+                <source>label.subject_scheme_clil-help</source>
+                <target>Klasifikace knih používaná ve Francii, např. 3730 (obrázkové knihy).</target>
+            </trans-unit>
+            <trans-unit id="OcszL82">
+                <source>label.subject_scheme_thema</source>
+                <target>Thema</target>
+            </trans-unit>
+            <trans-unit id="zFoM9WY">
+                <source>label.subject_scheme_thema-help</source>
+                <target>Mezinárodní klasifikace: téma a za ním jeho kvalifikátory oddělené mezerou, např. YBCS1 5AC.</target>
+            </trans-unit>
+            <trans-unit id="WuyBhau">
+                <source>label.summary</source>
+                <target>Shrnutí</target>
+            </trans-unit>
+            <trans-unit id="ZIbme0L">
+                <source>label.title</source>
+                <target>Název</target>
+            </trans-unit>
+            <trans-unit id="ILdbCR.">
+                <source>label.to_be_published</source>
+                <target>Připravujeme</target>
+            </trans-unit>
+            <trans-unit id="R_14dQa">
+                <source>label.translations</source>
+                <target>Překlady</target>
+            </trans-unit>
+            <trans-unit id="m8LmJYp">
+                <source>label.video</source>
+                <target>Video</target>
+            </trans-unit>
+            <trans-unit id="WFlu1B4">
+                <source>label.video_cover-help</source>
+                <target>Obrázek ve formátu 16:9, který aplikace ukazují před přehráním videa knihy; na stránce webu se nezobrazuje.</target>
+            </trans-unit>
+            <trans-unit id="J3JiqWF">
+                <source>label.video_upload_date</source>
+                <target>Datum zveřejnění</target>
+            </trans-unit>
+            <trans-unit id="XLTn4A2">
+                <source>label.video_upload_date-help</source>
+                <target>Den, kdy bylo video zveřejněno na své platformě, vyplněný příkazem c975l:book:video-upload-dates; určuje datum videa pro Google, jinak ho zastupuje datum vydání knihy</target>
+            </trans-unit>
+            <trans-unit id="eRXVDgZ">
+                <source>label.videos</source>
+                <target>Videa</target>
+            </trans-unit>
+            <trans-unit id="bihMliu">
+                <source>label.videos-help</source>
+                <target>Videa knihy: nahraný soubor, adresa umístěného videa, nebo obojí – stránka pak ukáže umístěné video.</target>
+            </trans-unit>
+            <trans-unit id="m7mVNh_">
+                <source>label.watch</source>
+                <target>Sledovat</target>
+            </trans-unit>
+            <trans-unit id="haFwvlg">
+                <source>label.watch-intro</source>
+                <target>Podívejte se na tuto knihu v obrazech: její videa.</target>
+            </trans-unit>
+            <trans-unit id="KIMWThR">
+                <source>label.watch_links-help</source>
+                <target>Platformy, kde lze knihu sledovat.</target>
+            </trans-unit>
+            <trans-unit id="yNfDnqa">
+                <source>label.watch_on_youtube</source>
+                <target>Sledovat na YouTube</target>
+            </trans-unit>
+            <trans-unit id="rJFIqnF">
+                <source>label.website</source>
+                <target>Web</target>
+            </trans-unit>
+            <trans-unit id="mRRxT4w">
+                <source>text.books_explanation</source>
+                <target>Tyto knihy jsou k dispozici na různých platformách a v různých formátech. Informace o každé knize zobrazíte jejím výběrem.</target>
+            </trans-unit>
+            <trans-unit id="fuR_yEp">
+                <source>text.meta_books</source>
+                <target>Všechny knihy, které vydává %site%: přečtěte si jejich shrnutí, prolistujte stránky a objednejte je online.</target>
+            </trans-unit>
+            <trans-unit id="KBPaYJS">
+                <source>text.meta_categories</source>
+                <target>Kategorie knih na webu %site%: celý katalog podle žánrů a témat.</target>
+            </trans-unit>
+            <trans-unit id="9zvmHg9">
+                <source>text.meta_contributor</source>
+                <target>%name% a nakladatelství %site%: představení a seznam knih.</target>
+            </trans-unit>
+            <trans-unit id="GG.83Id">
+                <source>text.meta_contributors</source>
+                <target>Autoři a ilustrátoři, které vydává %site%, s životopisem a seznamem jejich knih.</target>
+            </trans-unit>
+            <trans-unit id="a8Qr9ym">
+                <source>text.meta_listen</source>
+                <target>Knihy k poslechu na webu %site%: příběhy čtené nahlas, které si poslechnete přímo online.</target>
+            </trans-unit>
+            <trans-unit id="Xd9p5cD">
+                <source>text.meta_series</source>
+                <target>Všechny knižní série na webu %site%, každá se svými díly, světem a shrnutím.</target>
+            </trans-unit>
+            <trans-unit id="mF9uVqb">
+                <source>text.meta_strip</source>
+                <target>%title%, komiksová stránka z webu %site% ke čtení online. %summary%</target>
+            </trans-unit>
+            <trans-unit id="P.DE_dT">
+                <source>text.meta_strips</source>
+                <target>Všechny komiksové série na webu %site%, ke čtení online stránku po stránce.</target>
+            </trans-unit>
+            <trans-unit id="SYzuLh_">
+                <source>text.release_alert_already_published</source>
+                <target>Tato kniha už vyšla: můžete si ji prohlédnout hned teď.</target>
+            </trans-unit>
+            <trans-unit id="Ga3wjSz">
+                <source>text.release_alert_privacy</source>
+                <target>Vaši adresu uchováváme jen proto, abychom vám o tomto vydání dali vědět, a hned po odeslání zprávy ji smažeme. Obratem dostanete potvrzovací e-mail s odkazem na odhlášení.</target>
+            </trans-unit>
+            <trans-unit id="A3vhiwv">
+                <source>text.release_alert_subscribed</source>
+                <target>Zaznamenáno: jakmile kniha vyjde, dáme vám vědět. Právě jsme vám poslali potvrzovací e-mail.</target>
+            </trans-unit>
+            <trans-unit id="qfS4PRc">
+                <source>text.release_alert_unavailable</source>
+                <target>Tato kniha už není v katalogu, žádný e-mail o vydání nepřijde.</target>
+            </trans-unit>
+            <trans-unit id="dxjjuJP">
+                <source>text.release_alert_unsubscribe_confirm</source>
+                <target>Stačí jedno kliknutí a vaše adresa z tohoto čekacího seznamu zmizí: o vydání vám nedáme vědět.</target>
+            </trans-unit>
+            <trans-unit id="ofTxT19">
+                <source>text.release_alert_unsubscribed</source>
+                <target>Vaše adresa byla smazána: oznámení o vydání nedostanete.</target>
+            </trans-unit>
+            <trans-unit id="7TID4un">
+                <source>text.series</source>
+                <target>Tento příběh patří do naší série</target>
+            </trans-unit>
+            <trans-unit id="vHINqha">
+                <source>text.strip_release_alert_already_published</source>
+                <target>Tato komiksová stránka už vyšla: můžete si ji přečíst hned teď.</target>
+            </trans-unit>
+            <trans-unit id="X24pGlU">
+                <source>text.strip_release_alert_unavailable</source>
+                <target>Tato komiksová stránka už není online, žádný e-mail o vydání nepřijde.</target>
+            </trans-unit>
+            <trans-unit id="qkILXsD">
+                <source>text.strip_release_date</source>
+                <target>Datum vydání: %date%</target>
+            </trans-unit>
+        </body>
+    </file>
+</xliff>

@@ -1,0 +1,3447 @@
+<?xml version="1.0"?>
+<xliff version="1.2" xmlns="urn:oasis:names:tc:xliff:document:1.2">
+    <file source-language="en" target-language="bg" datatype="plaintext" original="book.en.xlf">
+        <body>
+            <trans-unit id="IzBoXOt">
+                <source>action.duplicate</source>
+                <target>Дублиране</target>
+            </trans-unit>
+            <trans-unit id="dmZnPi4">
+                <source>action.preview_colorings</source>
+                <target>Преглед на рисунките за оцветяване</target>
+            </trans-unit>
+            <trans-unit id="cm16A9p">
+                <source>action.publish_new_version</source>
+                <target>Публикуване на нова версия</target>
+            </trans-unit>
+            <trans-unit id="He.mYrO">
+                <source>action.publish_new_version_disabled</source>
+                <target>Тази книга вече е заменена от по-нова версия – новата версия се създава от нея</target>
+            </trans-unit>
+            <trans-unit id="KrzhzB_">
+                <source>action.restore</source>
+                <target>Възстановяване</target>
+            </trans-unit>
+            <trans-unit id="VOwL1H0">
+                <source>action.translate</source>
+                <target>Превеждане</target>
+            </trans-unit>
+            <trans-unit id="8w7xgsI">
+                <source>action.trash</source>
+                <target>Кошче</target>
+            </trans-unit>
+            <trans-unit id="CTyRVpC">
+                <source>action.view_on_site</source>
+                <target>Преглед на сайта</target>
+            </trans-unit>
+            <trans-unit id="X4j.TeG">
+                <source>confirm.delete_permanently</source>
+                <target>Да се изтрие ли окончателно „%title%“ с всичките ѝ файлове? Адресът ѝ ще отговаря с код 410 завинаги.</target>
+            </trans-unit>
+            <trans-unit id="gtzKxeG">
+                <source>confirm.duplicate</source>
+                <target>Да се създаде ли копие на „%title%“ с цялото ѝ съдържание?</target>
+            </trans-unit>
+            <trans-unit id="dm8sVDz">
+                <source>confirm.move_to_trash</source>
+                <target>Да се премести ли „%title%“ в кошчето? Страницата няма да е достъпна, но нищо не се губи: всичко може да се възстанови.</target>
+            </trans-unit>
+            <trans-unit id="2pKncNB">
+                <source>confirm.publish_new_version</source>
+                <target>Да се отдели ли всичко, което тази книга е публикувала досега? Създава се книга близнак, която получава излезлите формати с файловете и платформите им; тази запазва адреса, оценките и преводите си и започва отначало с формати за попълване. Близнакът остава в продажба под своя ISBN и само напуска каталога.</target>
+            </trans-unit>
+            <trans-unit id="C1W6ukw">
+                <source>description.guided_project_book_apple_delivery</source>
+                <target>Apple Books не изтегля нищо само: всяка нощ каталогът изпраща там електронните книги с отметка „Apple Books“ чрез инсталирания на сървъра Transporter. Само за администратора: задава се в конфигурацията.</target>
+            </trans-unit>
+            <trans-unit id="Q5BJ8Ui">
+                <source>description.guided_project_book_category_creation</source>
+                <target>Подреждане на каталога по теми: категория, изречение, което я представя, и книгите, които после се причисляват към нея от собствения им екран. Не е нужно, ако книгите ви се подреждат само по поредици.</target>
+            </trans-unit>
+            <trans-unit id="g4K6Jac">
+                <source>description.guided_project_book_character_creation</source>
+                <target>Кой говори в комиксовите страници: персонаж, портретът му и изречението, което го представя.</target>
+            </trans-unit>
+            <trans-unit id="V9Li2YL">
+                <source>description.guided_project_book_colorings</source>
+                <target>Добавете към книга рисунки в PNG и илюстрацията към всяка: приложението позволява да се оцветяват с едно докосване, с цветовете на историята.</target>
+            </trans-unit>
+            <trans-unit id="YT.YFdA">
+                <source>description.guided_project_book_composition</source>
+                <target>Освен собствените си полета, страницата на книгата се съставя от блокове: лента, текст, галерия, призив за действие.</target>
+            </trans-unit>
+            <trans-unit id="CP6tvUt">
+                <source>description.guided_project_book_contributor_creation</source>
+                <target>Всеки човек е ред в каталога и има собствена страница със списък на творбите си. Създайте го първо: после поредицата и книгата го посочват, като го избират от този списък.</target>
+            </trans-unit>
+            <trans-unit id="5r9vpv2">
+                <source>description.guided_project_book_creation</source>
+                <target>Книга, поредицата ѝ, датата на излизане и корицата ѝ: каквото е нужно, за да съществува страницата ѝ.</target>
+            </trans-unit>
+            <trans-unit id="IVy93Pr">
+                <source>description.guided_project_book_duplication</source>
+                <target>Книга, близка до друга – същата поредица, същата форма, същите линкове – се копира с едно щракване и после се преименува. Същият бутон има и при поредиците, комиксовите страници и хората.</target>
+            </trans-unit>
+            <trans-unit id="HjeId48">
+                <source>description.guided_project_book_edition_sale</source>
+                <target>Електронно издание или аудиоиздание се продава като файлове – EPUB, PDF, брошура, MP3: качени с цената си и с отметка „Магазин“, те се въвеждат в магазина на сайта при запазването на книгата.</target>
+            </trans-unit>
+            <trans-unit id="UE7K7rp">
+                <source>description.guided_project_book_edition_withdrawal</source>
+                <target>Издание, което вече не се продава, се отбелязва като изчерпано: магазинът го сваля, ONIX емисията уведомява книжарниците, които пазят записа му, без да го предлагат за покупка, а Apple Books го спира от продажба.</target>
+            </trans-unit>
+            <trans-unit id="jlCH.8q">
+                <source>description.guided_project_book_export</source>
+                <target>Каталогът се изнася от сайта като SQL, CSV или JSON – за резервно копие, за преместване в друг сайт, за преглед в електронна таблица. Само за администратора: изнася се цялата таблица.</target>
+            </trans-unit>
+            <trans-unit id="d0sG8Yc">
+                <source>description.guided_project_book_hidden</source>
+                <target>Скритата книга остава в каталога с файловете си, но вече не се показва никъде на публичния сайт.</target>
+            </trans-unit>
+            <trans-unit id="kQFItdn">
+                <source>description.guided_project_book_index</source>
+                <target>Страницата, с която се отваря каталогът: изречението, което посреща посетителя, и блоковете, подредени над списъка.</target>
+            </trans-unit>
+            <trans-unit id="eCev1E_">
+                <source>description.guided_project_book_listen</source>
+                <target>Страницата за слушане възпроизвежда записа на книгата и прелиства страниците ѝ заедно с него, без да се налага да съставяте нито един блок.</target>
+            </trans-unit>
+            <trans-unit id="FJkrFzq">
+                <source>description.guided_project_book_media_move</source>
+                <target>Файл, качен в грешния списък, се плъзга в правилния и си остава същият файл – няма нужда да го изтривате и да го качвате отново.</target>
+            </trans-unit>
+            <trans-unit id="0usgzut">
+                <source>description.guided_project_book_onix_feed</source>
+                <target>ONIX 3.0 емисията описва всяко издание с ISBN-13 – цена, наличност, времетраене, класификация – за онлайн книжарниците и дистрибуторите. Само за администратора: задава се в конфигурацията.</target>
+            </trans-unit>
+            <trans-unit id="GaHpoWp">
+                <source>description.guided_project_book_printables</source>
+                <target>Рисунки за оцветяване, работни листове, шаблони за изрязване: качете PDF файлове към книга и страницата ѝ веднага ги предлага за печат.</target>
+            </trans-unit>
+            <trans-unit id="qKPaJ8x">
+                <source>description.guided_project_book_reader</source>
+                <target>Плейърът възпроизвежда записа на илюстрована книга и прелиства страниците ѝ заедно с него, в секундите, които му зададете.</target>
+            </trans-unit>
+            <trans-unit id="vfRiQY8">
+                <source>description.guided_project_book_serie_creation</source>
+                <target>Поредицата събира книгите или комиксовите страници от една колекция. Ако я създадете първо, няма да се връщате към всяка книга, за да я причислите към нея.</target>
+            </trans-unit>
+            <trans-unit id="MDctu1g">
+                <source>description.guided_project_book_sorting</source>
+                <target>Поредиците, хората, категориите и героите се показват на сайта в реда, който се определя тук с плъзгане на редовете – нищо на екрана не го подсказва, а сортирането по колона подрежда само това, което гледате.</target>
+            </trans-unit>
+            <trans-unit id="0ebzwCX">
+                <source>description.guided_project_book_strip_creation</source>
+                <target>Комиксова страница, поредицата, към която принадлежи, номерът ѝ и рисунката ѝ: каквото е нужно, за да излезе онлайн.</target>
+            </trans-unit>
+            <trans-unit id="Sr_0fZh">
+                <source>description.guided_project_book_translation</source>
+                <target>Същата книга на друг език: заглавието и резюмето са си нейни, а номерът, изданията и линковете за продажба са едни и същи навсякъде.</target>
+            </trans-unit>
+            <trans-unit id="pNsC2xL">
+                <source>description.guided_project_book_trash</source>
+                <target>Нищо не се губи с едно щракване: книга, преместена в кошчето, запазва страницата и файловете си, а същият екран показва какво има в него.</target>
+            </trans-unit>
+            <trans-unit id="5xAALK6">
+                <source>description.guided_project_book_version_publication</source>
+                <target>Публикуваното досега се отделя в книга близнак, а тази запазва адреса, оценките и преводите си, за да получи новия текст.</target>
+            </trans-unit>
+            <trans-unit id="V_kgLDK">
+                <source>description.guided_project_book_video</source>
+                <target>Трейлър, четене, интервю: видео, което се хоства в YouTube или е качено на сайта, се показва на страницата на книгата и се съобщава на търсачките.</target>
+            </trans-unit>
+            <trans-unit id="aGA6z6B">
+                <source>description.guided_step_book_apple_delivery_account</source>
+                <target>Доставчикът, както го изписва Transporter, Apple ID и парола за приложение, създадена на account.apple.com: няма да се иска код по SMS.</target>
+            </trans-unit>
+            <trans-unit id="V5yCiMz">
+                <source>description.guided_step_book_apple_delivery_done</source>
+                <target>Всяка нощ отметнатите издания с променен файл се изпращат на Apple; книга, която Apple още няма, се създава: безплатната е в продажба от своята дата, а платената остава извън продажба, докато изберете цената ѝ в iTunes Connect. После линкът към Apple Books се добавя към книгата сам, щом Apple започне да я продава.</target>
+            </trans-unit>
+            <trans-unit id="8I_Y7hc">
+                <source>description.guided_step_book_apple_delivery_edit</source>
+                <target>Започнете с Transporter, после другите.</target>
+            </trans-unit>
+            <trans-unit id="LUbahVj">
+                <source>description.guided_step_book_apple_delivery_editions</source>
+                <target>При всяка книга отметнете „Apple Books“ в електронното издание с неговия EPUB, предна корица от поне 1400 пиксела и, за EPUB с четене на глас, откъс.</target>
+            </trans-unit>
+            <trans-unit id="Xon1aHX">
+                <source>description.guided_step_book_apple_delivery_open</source>
+                <target>Четирите настройки за Apple Books: Transporter, доставчик, Apple ID и парола за приложение.</target>
+            </trans-unit>
+            <trans-unit id="UeW8pUN">
+                <source>description.guided_step_book_apple_delivery_transporter</source>
+                <target>Пълният път до iTMSTransporter на сървъра, например /home/account/itms/bin/iTMSTransporter. Ако е празно, нищо не се изпраща. Запазете.</target>
+            </trans-unit>
+            <trans-unit id="5kHBelb">
+                <source>description.guided_step_book_category_creation_code</source>
+                <target>Професионалните кодове (CLIL, Thema, BISAC), по едно поле за всяка класификация, които ONIX емисията предава на онлайн книжарниците. Оставете полетата празни, ако не ви трябват.</target>
+            </trans-unit>
+            <trans-unit id="R8Rp9q8">
+                <source>description.guided_step_book_category_creation_done</source>
+                <target>Категорията е създадена. Причислете към нея книги от собствения им екран, а ако искате тя да има своя страница, попълнете „Префикс на URL адреса на списъка с категории книги“ в конфигурацията: без него името ѝ се показва в страниците на книгите, но върху него не може да се щракне.</target>
+            </trans-unit>
+            <trans-unit id="0KowA7R">
+                <source>description.guided_step_book_category_creation_new</source>
+                <target>Бутонът отваря формуляра за създаване.</target>
+            </trans-unit>
+            <trans-unit id="SrfnwAx">
+                <source>description.guided_step_book_category_creation_open</source>
+                <target>Екранът изброява категориите в каталога. Категорията казва за какво е книгата, а поредицата – към какво принадлежи: една книга има толкова категории, колкото заслужава, или нито една.</target>
+            </trans-unit>
+            <trans-unit id="aBC4DCa">
+                <source>description.guided_step_book_category_creation_summary</source>
+                <target>Изречението в началото на страницата ѝ, което се показва и в резултатите от търсене. Списък без нито една своя дума е страница без собствено съдържание.</target>
+            </trans-unit>
+            <trans-unit id="e8YAjV3">
+                <source>description.guided_step_book_category_creation_title</source>
+                <target>Думата, под която читателите ще намират тези книги: „Романи“, „Детски книги“, „Бележници“. От нея се извежда адресът на страницата ѝ.</target>
+            </trans-unit>
+            <trans-unit id="ZOKSiW4">
+                <source>description.guided_step_book_character_creation_done</source>
+                <target>Вече може да се посочи кой говори в комиксовите страници, като се избере от този списък.</target>
+            </trans-unit>
+            <trans-unit id="FcCmxJl">
+                <source>description.guided_step_book_character_creation_group</source>
+                <target>„Герои“, „Злодеи“: това, което разделя страницата на поредицата на няколко реда. Ако е празно, всички са на един ред.</target>
+            </trans-unit>
+            <trans-unit id="MpAo1.W">
+                <source>description.guided_step_book_character_creation_name</source>
+                <target>Името, както се споменава в комиксовите страници: то се изписва на значките.</target>
+            </trans-unit>
+            <trans-unit id="nkDuwic">
+                <source>description.guided_step_book_character_creation_new</source>
+                <target>Бутонът отваря празния формуляр за герой.</target>
+            </trans-unit>
+            <trans-unit id="YyikeqZ">
+                <source>description.guided_step_book_character_creation_open</source>
+                <target>„Герои“ изброява героите от всички поредици, всеки причислен към своята.</target>
+            </trans-unit>
+            <trans-unit id="R4qHwEG">
+                <source>description.guided_step_book_character_creation_portrait</source>
+                <target>Портретът, който ще се показва във всички комиксови страници, където героят говори, качен само веднъж.</target>
+            </trans-unit>
+            <trans-unit id="xSCoGJX">
+                <source>description.guided_step_book_character_creation_presentation</source>
+                <target>Изречението, което се чете под портрета му на страницата на поредицата.</target>
+            </trans-unit>
+            <trans-unit id="BhLOSNP">
+                <source>description.guided_step_book_character_creation_serie</source>
+                <target>Героят принадлежи на една поредица: две поредици могат да имат всяка своя „Татко“.</target>
+            </trans-unit>
+            <trans-unit id="v6XO8dt">
+                <source>description.guided_step_book_character_creation_slug</source>
+                <target>Извежда се от името и по него се филтрира списъкът с комиксови страници. Променете го преди първото публикуване, не след това.</target>
+            </trans-unit>
+            <trans-unit id="Ek0rtWb">
+                <source>description.guided_step_book_colorings_done</source>
+                <target>След излизането на книгата приложението предлага публикуваните ѝ рисунки, всяка със своите моливи.</target>
+            </trans-unit>
+            <trans-unit id="eDpofr.">
+                <source>description.guided_step_book_colorings_edit</source>
+                <target>Изберете книгата, която ще получи рисунките.</target>
+            </trans-unit>
+            <trans-unit id="In7m337">
+                <source>description.guided_step_book_colorings_list</source>
+                <target>По един ред за рисунка: заглавие, PNG с черни контури и цветната илюстрация, от която е взета рисунката и която определя моливите ѝ, а ако сайтът ви предлага нива – и ниво. Ако има дата на публикуване, рисунката се появява на този ден сама.</target>
+            </trans-unit>
+            <trans-unit id="8OkeSWe">
+                <source>description.guided_step_book_colorings_open</source>
+                <target>Рисунките за оцветяване се качват към книгата, от която са взети.</target>
+            </trans-unit>
+            <trans-unit id="G_OK2fs">
+                <source>description.guided_step_book_colorings_preview</source>
+                <target>Този бутон показва всички рисунки от книгата по нива, с тяхното заглавие, ден и моливи, дори тези, които още не са излезли.</target>
+            </trans-unit>
+            <trans-unit id="QmMk4WE">
+                <source>description.guided_step_book_composition_add</source>
+                <target>Всеки блок има свой вид и собствен формуляр, а блоковете се нареждат в реда на страницата.</target>
+            </trans-unit>
+            <trans-unit id="X53.ITK">
+                <source>description.guided_step_book_composition_done</source>
+                <target>Блоковете се показват под информацията за книгата на публичната ѝ страница.</target>
+            </trans-unit>
+            <trans-unit id="wF6oKEe">
+                <source>description.guided_step_book_composition_edit</source>
+                <target>Моливът отваря формуляра на вече създадена книга.</target>
+            </trans-unit>
+            <trans-unit id=".WXSibX">
+                <source>description.guided_step_book_composition_heading</source>
+                <target>Списъкът вече има свое надзаглавие, заглавие, абзац и цветен фон: не е нужно да поставяте „Текстова секция“ над решетката.</target>
+            </trans-unit>
+            <trans-unit id="acTCj2X">
+                <source>description.guided_step_book_composition_listing</source>
+                <target>Блоковете от вид списък – книги, поредици, категории, хора, предстоящи издания, комиксови страници – взимат всеки своята решетка от каталога и се обновяват сами.</target>
+            </trans-unit>
+            <trans-unit id="xM7BPum">
+                <source>description.guided_step_book_composition_open</source>
+                <target>Екранът с книгите изброява целия каталог.</target>
+            </trans-unit>
+            <trans-unit id=".GfS8Qj">
+                <source>description.guided_step_book_composition_tab</source>
+                <target>В последния раздел на формуляра се съставя страницата.</target>
+            </trans-unit>
+            <trans-unit id="YJAmTzg">
+                <source>description.guided_step_book_contributor_creation_done</source>
+                <target>Страницата на този човек е онлайн, засега без творби. Вече можете да го изберете в поредица или книга от полетата „Автор“ и „Илюстратор“ и тя се появява там сама.</target>
+            </trans-unit>
+            <trans-unit id="BloTzU.">
+                <source>description.guided_step_book_contributor_creation_links</source>
+                <target>По един ред за платформа, който води до страницата с всичко, подписано от този човек – неговата собствена страница, а не страницата на една книга. Всеки линк изисква платформата си и пълния си адрес.</target>
+            </trans-unit>
+            <trans-unit id="ZZSrxfd">
+                <source>description.guided_step_book_contributor_creation_name</source>
+                <target>Името, което се показва на страницата на човека и под всяка негова книга – от него се образува адресът на тази страница.</target>
+            </trans-unit>
+            <trans-unit id="QWKuofP">
+                <source>description.guided_step_book_contributor_creation_new</source>
+                <target>Бутонът отваря формуляра за нов човек.</target>
+            </trans-unit>
+            <trans-unit id="lHJ5XhH">
+                <source>description.guided_step_book_contributor_creation_open</source>
+                <target>Екранът, който изброява всички хора, посочени в каталога.</target>
+            </trans-unit>
+            <trans-unit id="TabWxmg">
+                <source>description.guided_step_book_contributor_creation_portrait</source>
+                <target>Само едно изображение, което се показва в началото на страницата на човека – ако качите друг файл на вече добавения ред, той го заменя.</target>
+            </trans-unit>
+            <trans-unit id="Tot.bTt">
+                <source>description.guided_step_book_contributor_creation_summary</source>
+                <target>Няколкото реда, с които започва страницата на човека, над творбите му.</target>
+            </trans-unit>
+            <trans-unit id="3W3CD9A">
+                <source>description.guided_step_book_contributor_creation_website</source>
+                <target>Собственият адрес на човека, към който води страницата му – книгите, които го посочват, вече не го съдържат.</target>
+            </trans-unit>
+            <trans-unit id="jpNzYRk">
+                <source>description.guided_step_book_creation_author</source>
+                <target>Същият списък като при поредицата. Ако е празно, книга от поредица посочва същите хора като поредицата – попълнете го само за книга, подписана от друг.</target>
+            </trans-unit>
+            <trans-unit id="OKcYtbC">
+                <source>description.guided_step_book_creation_categories</source>
+                <target>За какво е книгата: толкова категории, колкото заслужава, или нито една. Поредицата по-горе казва към какво принадлежи, а това е друг въпрос.</target>
+            </trans-unit>
+            <trans-unit id="aQ0akEr">
+                <source>description.guided_step_book_creation_contributors</source>
+                <target>Кой още е участвал – гласът, който я е прочел, перото, което я е превело – по един ред за човек и за роля</target>
+            </trans-unit>
+            <trans-unit id="rlVv156">
+                <source>description.guided_step_book_creation_done</source>
+                <target>Страницата ѝ е онлайн, а картата на сайта я включва при следващото генериране, за което има бързо действие в таблото.</target>
+            </trans-unit>
+            <trans-unit id="9uBK1xq">
+                <source>description.guided_step_book_creation_edition_channels</source>
+                <target>Отметнете къде отива изданието: магазинът на сайта, ONIX емисията, която книжарниците четат, Google Play Книги</target>
+            </trans-unit>
+            <trans-unit id="QLpGkWa">
+                <source>description.guided_step_book_creation_editions</source>
+                <target>Всяка публикувана форма на книгата – хартиена, електронна, аудио – със своя ISBN и дата на излизане, разгъната на място</target>
+            </trans-unit>
+            <trans-unit id="6qon4AP">
+                <source>description.guided_step_book_creation_editions_add</source>
+                <target>Бутонът отваря още едно издание: цената му, файловете, под които се продава, и каналите, в които отива, се задават в самия панел</target>
+            </trans-unit>
+            <trans-unit id=".KDAbfg">
+                <source>description.guided_step_book_creation_new</source>
+                <target>Бутонът за добавяне отваря формуляра на празна книга.</target>
+            </trans-unit>
+            <trans-unit id="A3d48nx">
+                <source>description.guided_step_book_creation_open</source>
+                <target>Екранът с книгите изброява целия каталог.</target>
+            </trans-unit>
+            <trans-unit id="2Y_mLVH">
+                <source>description.guided_step_book_creation_page_tab</source>
+                <target>Вторият раздел на формуляра, в който са изданията и груповото финансиране</target>
+            </trans-unit>
+            <trans-unit id="veI3Jgo">
+                <source>description.guided_step_book_creation_published</source>
+                <target>Книга без дата или с бъдеща дата остава извън публичните списъци и се показва сред предстоящите издания.</target>
+            </trans-unit>
+            <trans-unit id="qKmbdpy">
+                <source>description.guided_step_book_creation_report</source>
+                <target>Посетителите могат да съобщават за проблем под страницата на книгата, ако сигналите са отворени. Ако остане на общата настройка, книгата следва „Настройки на сигналите“, които са затворени за книгите, докато не ги отворите.</target>
+            </trans-unit>
+            <trans-unit id="Gcj9PEQ">
+                <source>description.guided_step_book_creation_serie</source>
+                <target>Книгата заема мястото си в поредицата, чиято страница вече изброява томовете ѝ.</target>
+            </trans-unit>
+            <trans-unit id="x5k_Kqu">
+                <source>description.guided_step_book_creation_title</source>
+                <target>Заглавието попълва слъга точно отдолу, който е адресът на страницата на книгата.</target>
+            </trans-unit>
+            <trans-unit id="MsQoDAS">
+                <source>description.guided_step_book_duplication_done</source>
+                <target>Нищо вече не я свързва с оригинала: промените в едната не засягат другия.</target>
+            </trans-unit>
+            <trans-unit id="Pu.1HXm">
+                <source>description.guided_step_book_duplication_duplicate</source>
+                <target>Потвърдете и копието се запазва веднага, скрито, с файловете, линковете и блоковете си, а после се отваря в собствения си екран за редактиране: махнете отметката „Скрито“, след като го преработите. Книгите от една поредица никога не се копират заедно с нея: дублирането на книга е отделно решение.</target>
+            </trans-unit>
+            <trans-unit id="NmG1rVc">
+                <source>description.guided_step_book_duplication_open</source>
+                <target>Каталогът, от който се избира книгата за копиране.</target>
+            </trans-unit>
+            <trans-unit id="5z2N2SP">
+                <source>description.guided_step_book_duplication_title</source>
+                <target>Заглавието и адресът са отбелязани като копие, за да не влизат в конфликт с оригинала – и двете трябва да напишете наново.</target>
+            </trans-unit>
+            <trans-unit id="ScFOzvw">
+                <source>description.guided_step_book_edition_sale_channels</source>
+                <target>„Магазин“ пуска изданието в продажба на сайта; ONIX и Google го представят на книжарниците и в Google Play Книги.</target>
+            </trans-unit>
+            <trans-unit id="iXIngu.">
+                <source>description.guided_step_book_edition_sale_covers</source>
+                <target>Предната и задната корица така, както са нарисувани; никога не се продават: те представят книгата в магазина и в Google. Аудиоизданието изисква квадратна корица, без която не се изпраща до Google.</target>
+            </trans-unit>
+            <trans-unit id="S5uubtb">
+                <source>description.guided_step_book_edition_sale_done</source>
+                <target>Продуктът за книгата е записан в магазина, по един артикул за файл; Google сам взима електронните книги и аудиокнигите.</target>
+            </trans-unit>
+            <trans-unit id="O.G..T1">
+                <source>description.guided_step_book_edition_sale_edit</source>
+                <target>Книгата, чието електронно издание или аудиоиздание е готово за продажба.</target>
+            </trans-unit>
+            <trans-unit id="LgOc2qn">
+                <source>description.guided_step_book_edition_sale_files</source>
+                <target>По едно място за всеки файл, който изданието продава, всяко със своята цена с ДДС: електронното издание приема EPUB (отметнете „С четене на глас“, ако файлът чете текста си), PDF и брошура, а аудиоизданието – MP3. Ако цената на дребно на електронното издание, над файловете, е 0, книгата се подарява: тогава на страницата ѝ пише „Безплатно получаване“.</target>
+            </trans-unit>
+            <trans-unit id="wdXHhRC">
+                <source>description.guided_step_book_edition_sale_open</source>
+                <target>Каталогът, от който се избира книгата за продажба.</target>
+            </trans-unit>
+            <trans-unit id="4_lptoQ">
+                <source>description.guided_step_book_edition_sale_tab</source>
+                <target>Разделът, в който са изданията на книгата.</target>
+            </trans-unit>
+            <trans-unit id="FRdlJpz">
+                <source>description.guided_step_book_edition_sale_unfold</source>
+                <target>Щракнете върху заглавието на изданието за продажба: панелът му се отваря.</target>
+            </trans-unit>
+            <trans-unit id="ywSsFKr">
+                <source>description.guided_step_book_edition_withdrawal_done</source>
+                <target>Магазинът го сваля, ONIX емисията вече го обявява за изчерпано, а Apple Books го спира от продажба тази нощ; книжарниците пазят записа му, без да го предлагат за покупка.</target>
+            </trans-unit>
+            <trans-unit id="xG0xtYi">
+                <source>description.guided_step_book_edition_withdrawal_edit</source>
+                <target>Книгата, чието издание вече не се продава.</target>
+            </trans-unit>
+            <trans-unit id="ChsQGND">
+                <source>description.guided_step_book_edition_withdrawal_open</source>
+                <target>Каталогът, от който се избира книгата.</target>
+            </trans-unit>
+            <trans-unit id="iEQFDqb">
+                <source>description.guided_step_book_edition_withdrawal_out_of_print</source>
+                <target>Денят, от който изданието вече не се продава.</target>
+            </trans-unit>
+            <trans-unit id="xkLH2qO">
+                <source>description.guided_step_book_edition_withdrawal_tab</source>
+                <target>Разделът, в който са изданията на книгата.</target>
+            </trans-unit>
+            <trans-unit id="e4QQ7dn">
+                <source>description.guided_step_book_edition_withdrawal_unfold</source>
+                <target>Щракнете върху заглавието на изданието, което спирате от продажба: панелът му се отваря.</target>
+            </trans-unit>
+            <trans-unit id="_tWJalT">
+                <source>description.guided_step_book_export_done</source>
+                <target>Файлът JSON се въвежда отново чрез импортирането на друг сайт, което чете същите ключове, записани от този.</target>
+            </trans-unit>
+            <trans-unit id="bpp2yWI">
+                <source>description.guided_step_book_export_format</source>
+                <target>CSV се отваря в електронна таблица, JSON се чете обратно при импортиране, а SQL възпроизвежда таблицата такава, каквато е. Файлът се изтегля веднага.</target>
+            </trans-unit>
+            <trans-unit id="5u7hs_M">
+                <source>description.guided_step_book_export_group</source>
+                <target>Бутонът събира трите формата в едно меню.</target>
+            </trans-unit>
+            <trans-unit id="H48OCeo">
+                <source>description.guided_step_book_export_open</source>
+                <target>Същите бутони има при поредиците, комиксовите страници и хората, като всеки експортира своята таблица.</target>
+            </trans-unit>
+            <trans-unit id="73hHOCy">
+                <source>description.guided_step_book_export_select</source>
+                <target>За да вземете само няколко книги, а не цялата таблица, отметнете ги – отметката в заглавния ред избира цялата страница наведнъж.</target>
+            </trans-unit>
+            <trans-unit id="EYOLNre">
+                <source>description.guided_step_book_export_selection</source>
+                <target>Лентата се появява, щом отметнете ред, и взима само отметнатото.</target>
+            </trans-unit>
+            <trans-unit id="xivBkbL">
+                <source>description.guided_step_book_hidden_done</source>
+                <target>Страницата ѝ отговаря с код 404, но нищо не е премахнато: това не е кошчето.</target>
+            </trans-unit>
+            <trans-unit id="CRFYTFB">
+                <source>description.guided_step_book_hidden_edit</source>
+                <target>Същият превключвател има и във формуляра, където под него пише какво променя.</target>
+            </trans-unit>
+            <trans-unit id="vY1T86z">
+                <source>description.guided_step_book_hidden_field</source>
+                <target>Първият раздел, до „Публикувано“: помощният ред казва къде скритата книга вече не се показва.</target>
+            </trans-unit>
+            <trans-unit id="pK3uZII">
+                <source>description.guided_step_book_hidden_open</source>
+                <target>Списъкът с книги, в който превключвателят е на всеки ред.</target>
+            </trans-unit>
+            <trans-unit id="nlryHN4">
+                <source>description.guided_step_book_hidden_switch</source>
+                <target>Едно щракване сваля книгата от сайта, второ я връща, без да се запазва нищо друго.</target>
+            </trans-unit>
+            <trans-unit id="7lewQY3">
+                <source>description.guided_step_book_index_blocks</source>
+                <target>Нова книга, предимства, приветствие: същите видове блокове като на страница от сайта.</target>
+            </trans-unit>
+            <trans-unit id="gLdlRhn">
+                <source>description.guided_step_book_index_intro</source>
+                <target>Собственото изречение на каталога, което се показва над всичко останало; ако е празно, страницата използва изречението, което винаги е показвала.</target>
+            </trans-unit>
+            <trans-unit id="TbW_RRv">
+                <source>description.guided_step_book_index_open</source>
+                <target>Екран за един-единствен запис, отворен направо на формуляра му: тук няма какво да се изрежда.</target>
+            </trans-unit>
+            <trans-unit id="u4mVPl1">
+                <source>description.guided_step_book_index_save</source>
+                <target>Страницата с книгите показва изречението и блоковете веднага след запазването на реда.</target>
+            </trans-unit>
+            <trans-unit id="uM1RqSY">
+                <source>description.guided_step_book_listen_audios</source>
+                <target>Гласът, който чете книгата, във формат mp3, ogg, m4a или wav.</target>
+            </trans-unit>
+            <trans-unit id="Nq1TAE5">
+                <source>description.guided_step_book_listen_cues</source>
+                <target>Файл WebVTT: секундата, в която всяка страница започва в записа. С него страниците се прелистват в ритъма на гласа.</target>
+            </trans-unit>
+            <trans-unit id="u7M2BLI">
+                <source>description.guided_step_book_listen_done</source>
+                <target>Страницата за слушане се отваря само ако сайтът ѝ е дал адрес: „Префикс на URL адресите на книгите за слушане“ в конфигурацията. Тя се отваря едва с излизането на книгата: дотогава страницата на книгата показва само линковете към приложенията за подкасти. Настройката „Звук при прелистване“ добавя кратък звук при всяка страница, която гласът прелиства. Всяко слушане докрай се брои; броят се показва на страницата на книгата и на страницата за слушане, щом достигне настройката „Най-малко слушания за показване“.</target>
+            </trans-unit>
+            <trans-unit id="GBg0WvF">
+                <source>description.guided_step_book_listen_edit</source>
+                <target>Вече запазена книга, чиито страници и запис са ви подръка.</target>
+            </trans-unit>
+            <trans-unit id="z1BcUAF">
+                <source>description.guided_step_book_listen_open</source>
+                <target>Списъкът с книги, от който се отваря книгата за слушане.</target>
+            </trans-unit>
+            <trans-unit id="IpcXafE">
+                <source>description.guided_step_book_listen_pages</source>
+                <target>По едно изображение за страница, в реда на четене: те се прелистват по време на слушането.</target>
+            </trans-unit>
+            <trans-unit id="GpzK0KT">
+                <source>description.guided_step_book_listen_tab</source>
+                <target>Вторият раздел, в който са файловете на книгата.</target>
+            </trans-unit>
+            <trans-unit id="xJJ7KLd">
+                <source>description.guided_step_book_media_move_done</source>
+                <target>Файлът остава в своята книга: списък от друга книга не може да го приеме, каквото и да показва плъзгането.</target>
+            </trans-unit>
+            <trans-unit id="gn8tH8A">
+                <source>description.guided_step_book_media_move_edit</source>
+                <target>Действието се предлага само за вече запазена книга: докато се създава, книгата още няма файл за преместване.</target>
+            </trans-unit>
+            <trans-unit id="MDyaxOd">
+                <source>description.guided_step_book_media_move_handle</source>
+                <target>Плъзнете я върху другия списък и пуснете: страницата се презарежда, а файлът е сменил списъка, без да напуска книгата.</target>
+            </trans-unit>
+            <trans-unit id="Dg0w7Ly">
+                <source>description.guided_step_book_media_move_open</source>
+                <target>Каталогът, от който се избира книгата с файла.</target>
+            </trans-unit>
+            <trans-unit id="GTYiCCL">
+                <source>description.guided_step_book_media_move_pages</source>
+                <target>Списъкът, който файлът напуска или в който отива – прелистването точно над него приема същите файлове и това прави размяната възможна.</target>
+            </trans-unit>
+            <trans-unit id="WK1Sl_R">
+                <source>description.guided_step_book_media_move_tab</source>
+                <target>Разделът с файловете на книгата: прелистването, страниците, аудиозаписите и видеоклиповете.</target>
+            </trans-unit>
+            <trans-unit id="AJb3MDd">
+                <source>description.guided_step_book_onix_feed_codes</source>
+                <target>Всяка категория има свои кодове CLIL, Thema и BISAC: по тях книжарниците подреждат книгата по рафтовете.</target>
+            </trans-unit>
+            <trans-unit id="9DG6nJ7">
+                <source>description.guided_step_book_onix_feed_done</source>
+                <target>Дайте адреса ѝ на вашите книжари и дистрибутори. В нея са само изданията с ISBN-13.</target>
+            </trans-unit>
+            <trans-unit id="LZhbLfT">
+                <source>description.guided_step_book_onix_feed_edit</source>
+                <target>Отворете първо адреса на емисията, после ще се върнете за издателството.</target>
+            </trans-unit>
+            <trans-unit id="bAVzUr_">
+                <source>description.guided_step_book_onix_feed_open</source>
+                <target>Екранът за конфигурация показва само двете настройки на ONIX емисията: адреса ѝ и името на издателството.</target>
+            </trans-unit>
+            <trans-unit id="ndiNCCV">
+                <source>description.guided_step_book_onix_feed_price</source>
+                <target>При изданията на книгата всяко получава своята цена с ДДС и валутата си. Без цена емисията го обявява като предстоящо или с цена по запитване до издателството.</target>
+            </trans-unit>
+            <trans-unit id="oAm3W89">
+                <source>description.guided_step_book_onix_feed_publisher</source>
+                <target>Направете същото за издателството в ONIX: името, което се съобщава на книжарниците. Ако е празно, това е името на сайта.</target>
+            </trans-unit>
+            <trans-unit id="b3IBzk8">
+                <source>description.guided_step_book_onix_feed_route</source>
+                <target>При адрес като „onix.xml“ емисията е достъпна на /onix.xml. Ако е празно, тя не е достъпна. Запазете.</target>
+            </trans-unit>
+            <trans-unit id="s.UyuGM">
+                <source>description.guided_step_book_printables_done</source>
+                <target>След излизането на книгата на страницата ѝ се появява секция точно преди информацията, а един блок може да изброи всички такива книги на страница от сайта.</target>
+            </trans-unit>
+            <trans-unit id="EhuWwah">
+                <source>description.guided_step_book_printables_edit</source>
+                <target>Изберете книгата, която ще получи документите.</target>
+            </trans-unit>
+            <trans-unit id="9ADdrUI">
+                <source>description.guided_step_book_printables_list</source>
+                <target>По един ред за документ: заглавие, PDF файл и ниво, ако сайтът ви предлага нива. Миниатюрата се взема от първата страница на PDF файла. Ако има дата на публикуване, документът се появява на този ден сам: удобно, за да пускате рисунките за оцветяване една по една.</target>
+            </trans-unit>
+            <trans-unit id="XhT2pVC">
+                <source>description.guided_step_book_printables_open</source>
+                <target>Документите за печат се качват към книгата, от която са взети.</target>
+            </trans-unit>
+            <trans-unit id="6aPMgWR">
+                <source>description.guided_step_book_printables_tab</source>
+                <target>Вторият раздел, в който са файловете на книгата.</target>
+            </trans-unit>
+            <trans-unit id="rjCPwF3">
+                <source>description.guided_step_book_reader_add</source>
+                <target>Новият ред сам отваря палитрата с видовете.</target>
+            </trans-unit>
+            <trans-unit id="2XM.fH2">
+                <source>description.guided_step_book_reader_auto_advance</source>
+                <target>Без отметка времевите маркери служат само за ръчно прелистване.</target>
+            </trans-unit>
+            <trans-unit id="__.ujDX">
+                <source>description.guided_step_book_reader_cues</source>
+                <target>По един ред за страница: номерът ѝ и секундата от записа, в която се прелиства. Ако е празно, страниците се прелистват само от читателя.</target>
+            </trans-unit>
+            <trans-unit id="qeISV6S">
+                <source>description.guided_step_book_reader_done</source>
+                <target>Отворете публичната страница: записът звучи, а книгата се прелиства сама.</target>
+            </trans-unit>
+            <trans-unit id="kGIrCrq">
+                <source>description.guided_step_book_reader_edit</source>
+                <target>Отворете книгата, чиито страници и запис са ви подръка.</target>
+            </trans-unit>
+            <trans-unit id="MtEL4oD">
+                <source>description.guided_step_book_reader_id</source>
+                <target>Този идентификатор е котвата на плейъра в страницата и само един плейър може да го носи.</target>
+            </trans-unit>
+            <trans-unit id="1LAfhmB">
+                <source>description.guided_step_book_reader_kind</source>
+                <target>В палитрата това е плочката с име „Илюстриран плейър“: силуетът ѝ показва страница и лента за възпроизвеждане.</target>
+            </trans-unit>
+            <trans-unit id="jHORAYN">
+                <source>description.guided_step_book_reader_listen</source>
+                <target>Страницата за слушане не чете този блок: тя прелиства страниците по файла с времеви кодове, качен към книгата в раздел „Страница“.</target>
+            </trans-unit>
+            <trans-unit id="98v3aXG">
+                <source>description.guided_step_book_reader_medias</source>
+                <target>Всичко се качва наведнъж: изображенията са страниците в техния ред, а аудиофайлът е записът.</target>
+            </trans-unit>
+            <trans-unit id="c3yi.Qb">
+                <source>description.guided_step_book_reader_open</source>
+                <target>Плейърът е блок от страницата на книга, затова се започва от книгата с илюстрациите.</target>
+            </trans-unit>
+            <trans-unit id="SGm84w6">
+                <source>description.guided_step_book_reader_save</source>
+                <target>Блокът се записва заедно със страницата, а файловете му отиват на окончателното си място.</target>
+            </trans-unit>
+            <trans-unit id="4fD3sJ1">
+                <source>description.guided_step_book_reader_tab</source>
+                <target>В последния раздел на формуляра се съставя страницата.</target>
+            </trans-unit>
+            <trans-unit id="7HxJV3F">
+                <source>description.guided_step_book_serie_creation_author</source>
+                <target>Въведете няколко букви и изберете автора сред хората в каталога – всяка книга от поредицата го наследява, освен ако не посочва свой. Илюстраторът се посочва точно отдолу по същия начин.</target>
+            </trans-unit>
+            <trans-unit id="nhaVq7U">
+                <source>description.guided_step_book_serie_creation_covers</source>
+                <target>Изображенията на поредицата служат за миниатюра в списъците и за изображение при споделяне в социалните мрежи.</target>
+            </trans-unit>
+            <trans-unit id="VHKDJqm">
+                <source>description.guided_step_book_serie_creation_done</source>
+                <target>Вече може да получава книги и да бъде цел на меню в сайта.</target>
+            </trans-unit>
+            <trans-unit id="DTcVNVp">
+                <source>description.guided_step_book_serie_creation_flyer</source>
+                <target>По желание: PDF, който представя поредицата и който посетителите изтеглят в долната част на страницата ѝ.</target>
+            </trans-unit>
+            <trans-unit id="CxMs4Xs">
+                <source>description.guided_step_book_serie_creation_kind</source>
+                <target>Поредицата събира или книги, или комиксови страници, и това определя на коя страница се изброява.</target>
+            </trans-unit>
+            <trans-unit id="ffxeW1q">
+                <source>description.guided_step_book_serie_creation_new</source>
+                <target>Бутонът за добавяне отваря формуляра на празна поредица.</target>
+            </trans-unit>
+            <trans-unit id="G.Rq1Gq">
+                <source>description.guided_step_book_serie_creation_open</source>
+                <target>Екранът с поредиците изброява колекциите в каталога.</target>
+            </trans-unit>
+            <trans-unit id="cNn2kWY">
+                <source>description.guided_step_book_serie_creation_summary</source>
+                <target>Този текст представя поредицата на публичната ѝ страница.</target>
+            </trans-unit>
+            <trans-unit id="5iS67WA">
+                <source>description.guided_step_book_serie_creation_title</source>
+                <target>Заглавието се показва на публичната страница на поредицата и в менютата, които водят към нея.</target>
+            </trans-unit>
+            <trans-unit id="2.9gtX9">
+                <source>description.guided_step_book_sorting_column</source>
+                <target>Номерът в нея е този, който публичните страници следват – той се записва с плъзгането по-долу, никога с въвеждане тук.</target>
+            </trans-unit>
+            <trans-unit id="CbkLAuu">
+                <source>description.guided_step_book_sorting_done</source>
+                <target>За да го видите, презаредете публична страница, която изброява поредиците. Поредица, добавена по-късно, застава в края, докато не я плъзнете на мястото ѝ.</target>
+            </trans-unit>
+            <trans-unit id="4fZEPut">
+                <source>description.guided_step_book_sorting_handle</source>
+                <target>Пуснете я там, където желаете: новият ред се запазва веднага, без бутон за потвърждаване.</target>
+            </trans-unit>
+            <trans-unit id="tmNeMsJ">
+                <source>description.guided_step_book_sorting_open</source>
+                <target>Списъкът с поредици. Авторите и илюстраторите, категориите и героите се подреждат по съвсем същия начин, а героите – в рамките на поредицата си.</target>
+            </trans-unit>
+            <trans-unit id="hualbfA">
+                <source>description.guided_step_book_strip_creation_characters</source>
+                <target>Изберете ги сред героите на поредицата: при създаването списъкът предлага героите от всички поредици, а след повторно отваряне на комиксовата страница – само нейните.</target>
+            </trans-unit>
+            <trans-unit id="i_zWQS3">
+                <source>description.guided_step_book_strip_creation_done</source>
+                <target>Чете се в поредицата си, филтрира се по героите си и се отваря и по номера си.</target>
+            </trans-unit>
+            <trans-unit id="0L78Tsk">
+                <source>description.guided_step_book_strip_creation_media_tab</source>
+                <target>Вторият раздел на формуляра, в който се качва рисунката.</target>
+            </trans-unit>
+            <trans-unit id="354TFBQ">
+                <source>description.guided_step_book_strip_creation_medias</source>
+                <target>Това е изображението, което страницата показва в голям размер, а картата ѝ – в малък.</target>
+            </trans-unit>
+            <trans-unit id="2AOvCAN">
+                <source>description.guided_step_book_strip_creation_new</source>
+                <target>Бутонът „Създаване“ отваря формуляра на празна комиксова страница.</target>
+            </trans-unit>
+            <trans-unit id="sk.4dMp">
+                <source>description.guided_step_book_strip_creation_number</source>
+                <target>Номерът определя мястото ѝ в поредицата и служи и като кратък адрес.</target>
+            </trans-unit>
+            <trans-unit id="1JBYG2.">
+                <source>description.guided_step_book_strip_creation_open</source>
+                <target>Списъкът с всички комиксови страници, от който се създава следващата.</target>
+            </trans-unit>
+            <trans-unit id="DlIbzRk">
+                <source>description.guided_step_book_strip_creation_published</source>
+                <target>Бъдеща дата държи комиксовата страница извън списъците: собствената ѝ страница я обявява с датата ѝ и предлага на читателите известие за излизането ѝ.</target>
+            </trans-unit>
+            <trans-unit id="JL9wRS1">
+                <source>description.guided_step_book_strip_creation_serie</source>
+                <target>Благодарение на поредицата тя се чете след останалите, а навигационната пътека води обратно към нея.</target>
+            </trans-unit>
+            <trans-unit id="FckYTEl">
+                <source>description.guided_step_book_strip_creation_title</source>
+                <target>Със заглавието комиксовата страница се показва във всички списъци, а адресът ѝ се извежда от него.</target>
+            </trans-unit>
+            <trans-unit id="_wv.XJy">
+                <source>description.guided_step_book_translation_action</source>
+                <target>Бутонът отваря книгата направо на първия език за превод. Той се показва само ако сайтът има повече от един език.</target>
+            </trans-unit>
+            <trans-unit id="TUsX0g7">
+                <source>description.guided_step_book_translation_done</source>
+                <target>Отворете страницата ѝ на адреса за този език: преведените заглавие и резюме заменят там тези на изходния език.</target>
+            </trans-unit>
+            <trans-unit id="mQxATAo">
+                <source>description.guided_step_book_translation_locale</source>
+                <target>Разделите превключват между езиците, като първият е този, на който е написана книгата.</target>
+            </trans-unit>
+            <trans-unit id="i2PSx7s">
+                <source>description.guided_step_book_translation_open</source>
+                <target>Преводът започва от списъка с книги.</target>
+            </trans-unit>
+            <trans-unit id="9mQftLS">
+                <source>description.guided_step_book_translation_summary</source>
+                <target>Резюмето на изходния език се предлага в скоби, а Donovan може да го преформулира под полето.</target>
+            </trans-unit>
+            <trans-unit id="sHdWjPg">
+                <source>description.guided_step_book_translation_title</source>
+                <target>Заглавието в квадратни скоби е това на езика, на който е писано: то остава, докато не въведете нищо.</target>
+            </trans-unit>
+            <trans-unit id="Kl4RXD0">
+                <source>description.guided_step_book_trash_delete</source>
+                <target>Иконата иска потвърждение; книгата напуска каталога, без да губи нищо друго. Отметнете няколко книги, за да ги преместите там заедно.</target>
+            </trans-unit>
+            <trans-unit id="jd8UjNW">
+                <source>description.guided_step_book_trash_done</source>
+                <target>Възстановяването или окончателното изтриване на книгата е работа на администратора на сайта, който може и да отметне няколко книги, за да изпразни кошчето наведнъж.</target>
+            </trans-unit>
+            <trans-unit id="Tgr4TqW">
+                <source>description.guided_step_book_trash_open</source>
+                <target>Списъкът с книги, от който действието започва и в който се връща.</target>
+            </trans-unit>
+            <trans-unit id="Qzxgk28">
+                <source>description.guided_step_book_trash_switch</source>
+                <target>Същият екран превключва към съдържанието на кошчето и се връща с второ щракване.</target>
+            </trans-unit>
+            <trans-unit id="W_pjSq.">
+                <source>description.guided_step_book_version_publication_done</source>
+                <target>Книгата запазва адреса и читателите си, а до предишната версия се стига от нея.</target>
+            </trans-unit>
+            <trans-unit id="A7nY5mN">
+                <source>description.guided_step_book_version_publication_editions</source>
+                <target>Нейният ISBN и датата ѝ на излизане: те правят новия текст публичен.</target>
+            </trans-unit>
+            <trans-unit id="b3DtjTg">
+                <source>description.guided_step_book_version_publication_open</source>
+                <target>Списъкът с книги, в който на всеки ред има действие за версиите.</target>
+            </trans-unit>
+            <trans-unit id="sz4ha5a">
+                <source>description.guided_step_book_version_publication_page_tab</source>
+                <target>Вторият раздел на формуляра, в който се посочват форматите.</target>
+            </trans-unit>
+            <trans-unit id="_.gaGuJ">
+                <source>description.guided_step_book_version_publication_pages</source>
+                <target>Страниците, прелистването и времевите кодове са отишли при близнака: те показваха предишния текст.</target>
+            </trans-unit>
+            <trans-unit id="BgcIQsS">
+                <source>description.guided_step_book_version_publication_previous</source>
+                <target>Полето „Заменя“ посочва отделената версия: тя запазва страницата и своя ISBN и напуска само каталога.</target>
+            </trans-unit>
+            <trans-unit id="RYYQFGu">
+                <source>description.guided_step_book_version_publication_publish</source>
+                <target>Бутонът иска потвърждение, после отваря оставащата книга – без форматите ѝ, които са отишли при близнака.</target>
+            </trans-unit>
+            <trans-unit id="pVaCw8n">
+                <source>description.guided_step_book_video_add</source>
+                <target>Под вече добавените видеоклипове се отваря нов ред.</target>
+            </trans-unit>
+            <trans-unit id="sRWHL8F">
+                <source>description.guided_step_book_video_done</source>
+                <target>Видеото се гледа на страницата на книгата; ако датата му на качване е празна, тя се взема от платформата му.</target>
+            </trans-unit>
+            <trans-unit id="gyncYWQ">
+                <source>description.guided_step_book_video_edit</source>
+                <target>Книгата, за която е видеото.</target>
+            </trans-unit>
+            <trans-unit id="3pVj_YG">
+                <source>description.guided_step_book_video_open</source>
+                <target>Каталогът, от който се избира книгата.</target>
+            </trans-unit>
+            <trans-unit id="gICn1kT">
+                <source>description.guided_step_book_video_tab</source>
+                <target>Разделът с видеоклиповете на книгата, под „Гледане“.</target>
+            </trans-unit>
+            <trans-unit id="FXS4Ghj">
+                <source>description.guided_step_book_video_url</source>
+                <target>Адресът на хостваното видео; или го оставете празен и качете файла отдолу. Миниатюрата, която приложенията показват, се качва под видеоклиповете.</target>
+            </trans-unit>
+            <trans-unit id="YKVN37A">
+                <source>flash.book_deleted_permanently</source>
+                <target>Книгата е изтрита окончателно</target>
+            </trans-unit>
+            <trans-unit id="0Mn0vSP">
+                <source>flash.book_duplicated</source>
+                <target>Книгата е дублирана, редактирате копието</target>
+            </trans-unit>
+            <trans-unit id="eSzpG8h">
+                <source>flash.book_restored</source>
+                <target>Книгата е възстановена</target>
+            </trans-unit>
+            <trans-unit id="NihCQZ4">
+                <source>flash.category_deleted_permanently</source>
+                <target>Категорията е изтрита окончателно</target>
+            </trans-unit>
+            <trans-unit id="530kFU8">
+                <source>flash.category_duplicated</source>
+                <target>Категорията е дублирана, редактирате копието</target>
+            </trans-unit>
+            <trans-unit id="GKjtT3u">
+                <source>flash.category_restored</source>
+                <target>Категорията е възстановена</target>
+            </trans-unit>
+            <trans-unit id="conGOGB">
+                <source>flash.contributor_deleted_permanently</source>
+                <target>Авторът/илюстраторът е изтрит окончателно.</target>
+            </trans-unit>
+            <trans-unit id="DSEdkBV">
+                <source>flash.contributor_duplicated</source>
+                <target>Авторът/илюстраторът е дублиран.</target>
+            </trans-unit>
+            <trans-unit id="5bnN6NN">
+                <source>flash.contributor_holds_content</source>
+                <target>Не е възможно: има книги или поредици, които все още го посочват.</target>
+            </trans-unit>
+            <trans-unit id="LZHMnfn">
+                <source>flash.contributor_holds_shown_content</source>
+                <target>Не може да се скрие: има показани книги или поредици, които все още го посочват.</target>
+            </trans-unit>
+            <trans-unit id="zlKuted">
+                <source>flash.contributor_restored</source>
+                <target>Авторът/илюстраторът е възстановен.</target>
+            </trans-unit>
+            <trans-unit id="GaG0Yzc">
+                <source>flash.import_waiting_serie</source>
+                <target>Поредицата е създадена като скрита, докато се импортира и самата тя, заедно с това, което я очаква: %list%</target>
+            </trans-unit>
+            <trans-unit id="eNUVmpk">
+                <source>flash.media_move_failed</source>
+                <target>Файлът не можа да се премести</target>
+            </trans-unit>
+            <trans-unit id="eqbgrdb">
+                <source>flash.media_moved</source>
+                <target>Файлът е преместен</target>
+            </trans-unit>
+            <trans-unit id="NRvx77P">
+                <source>flash.serie_deleted_permanently</source>
+                <target>Поредицата е изтрита окончателно</target>
+            </trans-unit>
+            <trans-unit id="QU4rm78">
+                <source>flash.serie_duplicated</source>
+                <target>Поредицата е дублирана, редактирате копието</target>
+            </trans-unit>
+            <trans-unit id="6yEyPcO">
+                <source>flash.serie_holds_content</source>
+                <target>В тази поредица все още има книги или комиксови страници: първо ги причислете другаде или ги изтрийте</target>
+            </trans-unit>
+            <trans-unit id="2LQn9_H">
+                <source>flash.serie_holds_shown_content</source>
+                <target>В тази поредица все още има видими книги или комиксови страници: първо ги скрийте, иначе страниците им ще водят към ненамерена поредица</target>
+            </trans-unit>
+            <trans-unit id="cBZeBZe">
+                <source>flash.serie_restored</source>
+                <target>Поредицата е възстановена</target>
+            </trans-unit>
+            <trans-unit id="9FAEA3k">
+                <source>flash.strip_deleted_permanently</source>
+                <target>Комиксовата страница е изтрита окончателно</target>
+            </trans-unit>
+            <trans-unit id="5_bZbvB">
+                <source>flash.strip_duplicated</source>
+                <target>Комиксовата страница е дублирана, редактирате копието</target>
+            </trans-unit>
+            <trans-unit id="0cOiVcE">
+                <source>flash.strip_restored</source>
+                <target>Комиксовата страница е възстановена</target>
+            </trans-unit>
+            <trans-unit id="bVh5q5f">
+                <source>flash.version_already_published</source>
+                <target>Тази книга вече е заменена от по-нова версия: следващата версия се създава от нея</target>
+            </trans-unit>
+            <trans-unit id="HZ5ISPs">
+                <source>flash.version_published</source>
+                <target>Предишната версия вече е „%title%“ – попълнете тук форматите на новата</target>
+            </trans-unit>
+            <trans-unit id="dnzVgba">
+                <source>label.age</source>
+                <target>Възраст</target>
+            </trans-unit>
+            <trans-unit id="mI27.Xt">
+                <source>label.age-help</source>
+                <target>Читателите, за които е предназначена книгата, изписани така, както ги четат търсачките: „3-6“, „7-10“. Само числата, без думата „години“: единицата вече се съдържа в данните.</target>
+            </trans-unit>
+            <trans-unit id="PmT6SQr">
+                <source>label.anchor</source>
+                <target>Котва</target>
+            </trans-unit>
+            <trans-unit id="ufovuez">
+                <source>label.anchor_help</source>
+                <target>Кратък идентификатор, с който менюто да води до тази секция (напр. "series"). Празно = извежда се от заглавието.</target>
+            </trans-unit>
+            <trans-unit id="cUeKXyD">
+                <source>label.audios-help</source>
+                <target>Записът на книгата във всеки от форматите, които читателят може да вземе със себе си. Той принадлежи на книгата: аудиоформатът по-долу посочва само ISBN, под който излиза.</target>
+            </trans-unit>
+            <trans-unit id="J2_zmdF">
+                <source>label.author</source>
+                <target>Автор</target>
+            </trans-unit>
+            <trans-unit id="XlAvQVJ">
+                <source>label.author-help</source>
+                <target>Ако е празно, книгата посочва автора на поредицата си.</target>
+            </trans-unit>
+            <trans-unit id="qoFIukP">
+                <source>label.author_website</source>
+                <target>Уебсайт на автора</target>
+            </trans-unit>
+            <trans-unit id="BOFffHi">
+                <source>label.back_cover</source>
+                <target>Задна корица</target>
+            </trans-unit>
+            <trans-unit id="8GWFHc0">
+                <source>label.back_cover-help</source>
+                <target>Задна корица. Ако е качена тук, корицата се обръща при щракване, за да я покаже</target>
+            </trans-unit>
+            <trans-unit id="LsBidrc">
+                <source>label.background</source>
+                <target>Фон на заглавната секция</target>
+            </trans-unit>
+            <trans-unit id="N42gEu7">
+                <source>label.background-help</source>
+                <target>Фоново изображение за началото на страницата на книгата. Без него там остава фонът на сайта</target>
+            </trans-unit>
+            <trans-unit id="_qvWPOd">
+                <source>label.block_books</source>
+                <target>Публикувани книги</target>
+            </trans-unit>
+            <trans-unit id="UcMKySL">
+                <source>label.block_books_description</source>
+                <target>Откроява избрани книги</target>
+            </trans-unit>
+            <trans-unit id="9OUEqIr">
+                <source>label.block_books_variant</source>
+                <target>Оформление на телефон</target>
+            </trans-unit>
+            <trans-unit id="jq7_iQ.">
+                <source>label.block_books_variant_grid</source>
+                <target>Решетка</target>
+            </trans-unit>
+            <trans-unit id=".WKGHr8">
+                <source>label.block_books_variant_help</source>
+                <target>На екрани, по-големи от телефон, двете оформления са една и съща решетка.</target>
+            </trans-unit>
+            <trans-unit id="mYRriul">
+                <source>label.block_books_variant_rail</source>
+                <target>Лента за превъртане</target>
+            </trans-unit>
+            <trans-unit id="8T9Q76Z">
+                <source>label.block_categories</source>
+                <target>Категории</target>
+            </trans-unit>
+            <trans-unit id="g7.CWul">
+                <source>label.block_categories_description</source>
+                <target>Откроява избрани категории от каталога</target>
+            </trans-unit>
+            <trans-unit id="8EhvItE">
+                <source>label.block_category_slug</source>
+                <target>Слъг на категорията</target>
+            </trans-unit>
+            <trans-unit id="L6HeG8y">
+                <source>label.block_category_slug_help</source>
+                <target>Оставете празно, за да се покаже целият каталог</target>
+            </trans-unit>
+            <trans-unit id="diEBoLH">
+                <source>label.block_content</source>
+                <target>Описание</target>
+            </trans-unit>
+            <trans-unit id="cC4x2kn">
+                <source>label.block_contributors</source>
+                <target>Автори/илюстратори</target>
+            </trans-unit>
+            <trans-unit id="4j9p1.J">
+                <source>label.block_contributors_description</source>
+                <target>Решетката с авторите и илюстраторите от каталога, като всеки води към своята страница.</target>
+            </trans-unit>
+            <trans-unit id="8iWTa1A">
+                <source>label.block_display_more_books</source>
+                <target>Показване на линка „Всички книги“</target>
+            </trans-unit>
+            <trans-unit id="Kse8UC4">
+                <source>label.block_display_more_categories</source>
+                <target>Показване на линка „Всички категории“</target>
+            </trans-unit>
+            <trans-unit id="9S1iovi">
+                <source>label.block_display_more_contributors</source>
+                <target>Показване на линка „Всички наши автори“</target>
+            </trans-unit>
+            <trans-unit id="GqUll0x">
+                <source>label.block_display_more_series</source>
+                <target>Показване на линка „Всички поредици“</target>
+            </trans-unit>
+            <trans-unit id="EOPRqPX">
+                <source>label.block_eyebrow</source>
+                <target>Надзаглавие</target>
+            </trans-unit>
+            <trans-unit id="XvzdMRN">
+                <source>label.block_link_label</source>
+                <target>Текст на линка на секцията</target>
+            </trans-unit>
+            <trans-unit id="lUsV6nU">
+                <source>label.block_link_url</source>
+                <target>Адрес на линка на секцията</target>
+            </trans-unit>
+            <trans-unit id="TbQrtiQ">
+                <source>label.block_link_url_help</source>
+                <target>Линкът се поставя в края на реда със заглавието. Нужни са и двете полета: само едното не показва нищо.</target>
+            </trans-unit>
+            <trans-unit id="yNut8oi">
+                <source>label.block_max_books</source>
+                <target>Брой книги (празно = всички)</target>
+            </trans-unit>
+            <trans-unit id="AvLaFXa">
+                <source>label.block_max_categories</source>
+                <target>Брой категории (празно = всички)</target>
+            </trans-unit>
+            <trans-unit id="0Nk6p4_">
+                <source>label.block_max_contributors</source>
+                <target>Брой автори/илюстратори (празно = всички)</target>
+            </trans-unit>
+            <trans-unit id="TL.Ew3D">
+                <source>label.block_max_series</source>
+                <target>Брой поредици (празно = всички)</target>
+            </trans-unit>
+            <trans-unit id="ZN0TBrD">
+                <source>label.block_max_strips</source>
+                <target>Брой комиксови страници (празно = всички)</target>
+            </trans-unit>
+            <trans-unit id="R1IgHIW">
+                <source>label.block_printables</source>
+                <target>Книги с документи за печат</target>
+            </trans-unit>
+            <trans-unit id="Gd1Ntn7">
+                <source>label.block_printables_description</source>
+                <target>Изброява публикуваните книги с документи за печат, като всяка води към своята секция</target>
+            </trans-unit>
+            <trans-unit id="LUKicrM">
+                <source>label.block_random</source>
+                <target>Произволен избор</target>
+            </trans-unit>
+            <trans-unit id="uSfEtPG">
+                <source>label.block_random_help</source>
+                <target>При зададен най-голям брой избира произволно от целия каталог и сменя избора при всяко показване.</target>
+            </trans-unit>
+            <trans-unit id="w8_6t_3">
+                <source>label.block_reader</source>
+                <target>Илюстриран плейър</target>
+            </trans-unit>
+            <trans-unit id="Db44GbH">
+                <source>label.block_reader_auto_advance</source>
+                <target>Гласът прелиства страниците</target>
+            </trans-unit>
+            <trans-unit id="Gmwn8yZ">
+                <source>label.block_reader_auto_advance_help</source>
+                <target>Без отметка времевите маркери служат само за ръчно прелистване</target>
+            </trans-unit>
+            <trans-unit id="30VcDCA">
+                <source>label.block_reader_cue_page</source>
+                <target>Страница</target>
+            </trans-unit>
+            <trans-unit id="sdcC2.A">
+                <source>label.block_reader_cue_start</source>
+                <target>Секунда от звукозаписа</target>
+            </trans-unit>
+            <trans-unit id="7UDDPMp">
+                <source>label.block_reader_cues</source>
+                <target>Времеви маркери</target>
+            </trans-unit>
+            <trans-unit id="0sdtoPO">
+                <source>label.block_reader_cues_help</source>
+                <target>В коя секунда от звукозаписа се прелиства всяка страница</target>
+            </trans-unit>
+            <trans-unit id="bvfK8ka">
+                <source>label.block_reader_description</source>
+                <target>Прелиства страниците на илюстрована книга в такт със звукозаписа</target>
+            </trans-unit>
+            <trans-unit id="Ik.O_zA">
+                <source>label.block_reader_id</source>
+                <target>Идентификатор на плейъра</target>
+            </trans-unit>
+            <trans-unit id="78jgvf1">
+                <source>label.block_reader_id_help</source>
+                <target>Служи за котва в страницата, само един плейър за идентификатор</target>
+            </trans-unit>
+            <trans-unit id="us3SJ0p">
+                <source>label.block_reader_media_help</source>
+                <target>Страниците на илюстрованата книга в техния ред, после звукозаписът</target>
+            </trans-unit>
+            <trans-unit id="MwGdaKc">
+                <source>label.block_reader_title</source>
+                <target>Заглавие на звукозаписа</target>
+            </trans-unit>
+            <trans-unit id="XWzsDqO">
+                <source>label.block_serie_slug</source>
+                <target>Слъг на поредицата</target>
+            </trans-unit>
+            <trans-unit id="LQ52FLt">
+                <source>label.block_serie_slug_help</source>
+                <target>Една поредица или няколко, разделени със запетаи – тогава броят комиксови страници се отнася за всяка от тях.</target>
+            </trans-unit>
+            <trans-unit id="3B_b.1f">
+                <source>label.block_serie_slugs</source>
+                <target>Поредици за показване (слъгове, разделени със запетаи)</target>
+            </trans-unit>
+            <trans-unit id="IyQ939Z">
+                <source>label.block_serie_slugs_help</source>
+                <target>Празно = целият каталог. Иначе посочените поредици се показват в реда, в който са написани.</target>
+            </trans-unit>
+            <trans-unit id="aVV8G4w">
+                <source>label.block_serie_strips</source>
+                <target>Комикс ленти от поредица</target>
+            </trans-unit>
+            <trans-unit id="prMBnWg">
+                <source>label.block_serie_strips_description</source>
+                <target>Показва комикс лентите (комиксовите страници) от поредица комикси</target>
+            </trans-unit>
+            <trans-unit id="k3lHlz1">
+                <source>label.block_series</source>
+                <target>Поредици</target>
+            </trans-unit>
+            <trans-unit id="vb..Vuq">
+                <source>label.block_series_description</source>
+                <target>Откроява избрани поредици от книги</target>
+            </trans-unit>
+            <trans-unit id="GxCNpps">
+                <source>label.block_series_variant</source>
+                <target>Оформление</target>
+            </trans-unit>
+            <trans-unit id="AAnX1ww">
+                <source>label.block_series_variant_cards</source>
+                <target>Карти (корица и заглавие под нея)</target>
+            </trans-unit>
+            <trans-unit id="8ZjOfwb">
+                <source>label.block_series_variant_help</source>
+                <target>Плочките и миниатюрите показват и броя на излезлите книги, и езика.</target>
+            </trans-unit>
+            <trans-unit id="1pXr8c_">
+                <source>label.block_series_variant_thumbnails</source>
+                <target>Квадратни миниатюри</target>
+            </trans-unit>
+            <trans-unit id="KfUKmgL">
+                <source>label.block_series_variant_tiles</source>
+                <target>Плочки (корица в цялата рамка)</target>
+            </trans-unit>
+            <trans-unit id="t9d9.Qz">
+                <source>label.block_title</source>
+                <target>Заглавие</target>
+            </trans-unit>
+            <trans-unit id="_LI5GD2">
+                <source>label.block_to_be_published</source>
+                <target>Предстоящи книги</target>
+            </trans-unit>
+            <trans-unit id="fDNeD9v">
+                <source>label.block_to_be_published_description</source>
+                <target>Изброява предстоящите книги</target>
+            </trans-unit>
+            <trans-unit id="OncQEBy">
+                <source>label.blocks</source>
+                <target>Блокове</target>
+            </trans-unit>
+            <trans-unit id="I7CDqV3">
+                <source>label.blocks-help</source>
+                <target>Добавяне на блокове със съдържание към страницата</target>
+            </trans-unit>
+            <trans-unit id="5VjVcR3">
+                <source>label.book</source>
+                <target>Книга</target>
+            </trans-unit>
+            <trans-unit id="8UAq6ua">
+                <source>label.book_contributor</source>
+                <target>Човек</target>
+            </trans-unit>
+            <trans-unit id="N.7q3_l">
+                <source>label.book_contributors</source>
+                <target>Участници</target>
+            </trans-unit>
+            <trans-unit id="7OjFZVA">
+                <source>label.book_contributors-help</source>
+                <target>Кой още е участвал в книгата – гласът, който я е прочел, перото, което я е пренесло на друг език. По един ред за човек и за роля. Авторът и илюстраторът не се въвеждат тук: всеки има свое поле по-горе и се взема от поредицата, когато книгата не посочва такъв</target>
+            </trans-unit>
+            <trans-unit id="Cva7dGG">
+                <source>label.book_cover-help</source>
+                <target>Предната корица на книгата, с която започва страницата ѝ</target>
+            </trans-unit>
+            <trans-unit id="ZJlIbsN">
+                <source>label.book_released_discover</source>
+                <target>Разглеждане на книгата</target>
+            </trans-unit>
+            <trans-unit id="O4guNPz">
+                <source>label.book_released_intro</source>
+                <target>Пожелахте да ви известим за излизането на %book%: книгата вече е налична.</target>
+            </trans-unit>
+            <trans-unit id="GmpNcwY">
+                <source>label.book_released_last</source>
+                <target>Това е единственото съобщение, което получавате за тази книга, а адресът ви току-що беше изтрит от списъка.</target>
+            </trans-unit>
+            <trans-unit id="QfsBeGk">
+                <source>label.book_released_subject</source>
+                <target>Книгата, която очаквахте, излезе</target>
+            </trans-unit>
+            <trans-unit id="o_KHEEL">
+                <source>label.book_sample_book_hours_summary</source>
+                <target>Следващият роман на Камий Феран, в подготовка.</target>
+            </trans-unit>
+            <trans-unit id="eARFLwk">
+                <source>label.book_sample_book_hours_title</source>
+                <target>Светлите часове</target>
+            </trans-unit>
+            <trans-unit id="lVqHnfz">
+                <source>label.book_sample_book_quay_summary</source>
+                <target>Едно лято, къща край водата и три деца, които решават да не казват нищо на възрастните.</target>
+            </trans-unit>
+            <trans-unit id="OZJrY2w">
+                <source>label.book_sample_book_quay_title</source>
+                <target>Къщата на кея</target>
+            </trans-unit>
+            <trans-unit id="AkT5ebM">
+                <source>label.book_sample_book_thread_one_summary</source>
+                <target>Търговка на стари вещи наследява дърводелска работилница и половината от една история, която никога не са ѝ разказвали.</target>
+            </trans-unit>
+            <trans-unit id="OaSfxTQ">
+                <source>label.book_sample_book_thread_one_title</source>
+                <target>Червената нишка, том 1</target>
+            </trans-unit>
+            <trans-unit id="UXsWG9O">
+                <source>label.book_sample_book_thread_two_summary</source>
+                <target>Работилницата отново работи, но поръчките идват от хора, които твърде добре знаят какво търсят.</target>
+            </trans-unit>
+            <trans-unit id="FBNwI7B">
+                <source>label.book_sample_book_thread_two_title</source>
+                <target>Червената нишка, том 2</target>
+            </trans-unit>
+            <trans-unit id="npvrC4Q">
+                <source>label.book_sample_category_notebooks_summary</source>
+                <target>Това, което се пише покрай работата: бележки, скици, есета.</target>
+            </trans-unit>
+            <trans-unit id="mnq9cHw">
+                <source>label.book_sample_category_notebooks_title</source>
+                <target>Бележници</target>
+            </trans-unit>
+            <trans-unit id="SaArtop">
+                <source>label.book_sample_category_novels_summary</source>
+                <target>Дълги истории за онези, които обичат да не бързат.</target>
+            </trans-unit>
+            <trans-unit id="HLHXP1Y">
+                <source>label.book_sample_category_novels_title</source>
+                <target>Романи</target>
+            </trans-unit>
+            <trans-unit id="aeOZ3vV">
+                <source>label.book_sample_category_youth_summary</source>
+                <target>Истории за самостоятелно четене или по двама, още от първите страници.</target>
+            </trans-unit>
+            <trans-unit id="n.WVegE">
+                <source>label.book_sample_category_youth_title</source>
+                <target>Детски книги</target>
+            </trans-unit>
+            <trans-unit id="L4zYmvJ">
+                <source>label.book_sample_language</source>
+                <target>bg</target>
+            </trans-unit>
+            <trans-unit id="9TgzrBS">
+                <source>label.book_sample_serie_strips_summary</source>
+                <target>Кратки комиксови страници, всяка с неочакван завършек накрая.</target>
+            </trans-unit>
+            <trans-unit id="8TBl25o">
+                <source>label.book_sample_serie_strips_title</source>
+                <target>Малки кадри</target>
+            </trans-unit>
+            <trans-unit id="H0it.SZ">
+                <source>label.book_sample_serie_thread_summary</source>
+                <target>Два тома за една и съща работилница, в която се поправя онова, което другите изхвърлят.</target>
+            </trans-unit>
+            <trans-unit id="K2gvseK">
+                <source>label.book_sample_serie_thread_title</source>
+                <target>Червената нишка</target>
+            </trans-unit>
+            <trans-unit id="daUoDco">
+                <source>label.book_sample_serie_workshop_summary</source>
+                <target>Кратки разкази, взети от онова, което се чува, докато ръцете работят.</target>
+            </trans-unit>
+            <trans-unit id="jGzZzdP">
+                <source>label.book_sample_serie_workshop_title</source>
+                <target>Записки от работилницата</target>
+            </trans-unit>
+            <trans-unit id="8mwJdHJ">
+                <source>label.book_sample_strip_title</source>
+                <target>Комиксова страница %number%</target>
+            </trans-unit>
+            <trans-unit id="l.w15Mh">
+                <source>label.book_search</source>
+                <target>Търсене на книга</target>
+            </trans-unit>
+            <trans-unit id="du_dLxG">
+                <source>label.book_social</source>
+                <target>Социални мрежи</target>
+            </trans-unit>
+            <trans-unit id="u9gMY6p">
+                <source>label.book_social_date_format</source>
+                <target>d.m</target>
+            </trans-unit>
+            <trans-unit id="8.5cP6T">
+                <source>label.book_social_published</source>
+                <target>Публикувано на %date%</target>
+            </trans-unit>
+            <trans-unit id="g_ZrDBE">
+                <source>label.book_social_reserved</source>
+                <target>Запазено за %date%</target>
+            </trans-unit>
+            <trans-unit id="QMoEfWk">
+                <source>label.books</source>
+                <target>Книги</target>
+            </trans-unit>
+            <trans-unit id="sKLYBAY">
+                <source>label.books_index</source>
+                <target>Страница с книгите</target>
+            </trans-unit>
+            <trans-unit id="pSpJ2NZ">
+                <source>label.books_index_blocks-help</source>
+                <target>Какво казва страницата с книгите над своя списък</target>
+            </trans-unit>
+            <trans-unit id="sZVAwlI">
+                <source>label.books_more</source>
+                <target>Разгледайте всички наши книги</target>
+            </trans-unit>
+            <trans-unit id="eCcX0_G">
+                <source>label.breadcrumb</source>
+                <target>Навигационна пътека</target>
+            </trans-unit>
+            <trans-unit id="MJfK172">
+                <source>label.buy</source>
+                <target>Купуване</target>
+            </trans-unit>
+            <trans-unit id="cr038xh">
+                <source>label.buy-intro</source>
+                <target>Тази книга се продава на адресите по-долу.</target>
+            </trans-unit>
+            <trans-unit id="lJESZdW">
+                <source>label.buy_links-help</source>
+                <target>Книжарниците, от които се купува книгата, и самият магазин на сайта, откроен на страницата.</target>
+            </trans-unit>
+            <trans-unit id="hGAxJ_T">
+                <source>label.catalog</source>
+                <target>Каталог</target>
+            </trans-unit>
+            <trans-unit id="7qqvm2o">
+                <source>label.categories</source>
+                <target>Категории</target>
+            </trans-unit>
+            <trans-unit id="ptxe5V2">
+                <source>label.categories-help</source>
+                <target>За какво е книгата. Една книга може да има няколко категории или нито една.</target>
+            </trans-unit>
+            <trans-unit id="s.qKVcQ">
+                <source>label.categories_all</source>
+                <target>Всички наши категории</target>
+            </trans-unit>
+            <trans-unit id="My2i5PY">
+                <source>label.categories_more</source>
+                <target>Разгледайте всички наши категории</target>
+            </trans-unit>
+            <trans-unit id="xS4pB3k">
+                <source>label.category</source>
+                <target>Категория</target>
+            </trans-unit>
+            <trans-unit id="xhVIWY9">
+                <source>label.category_books</source>
+                <target>Книги</target>
+            </trans-unit>
+            <trans-unit id="eRCGjDU">
+                <source>label.category_code</source>
+                <target>Класификационни кодове</target>
+            </trans-unit>
+            <trans-unit id="GmMf4lO">
+                <source>label.category_code-help</source>
+                <target>Кодовете на категорията в професионалните класификации, които ONIX емисията предава на онлайн книжарниците. Оставете празно, ако не ви трябват.</target>
+            </trans-unit>
+            <trans-unit id="6ewv1y0">
+                <source>label.category_summary-help</source>
+                <target>Изречението, което представя категорията в началото на страницата ѝ и в резултатите от търсене.</target>
+            </trans-unit>
+            <trans-unit id="DvKtdHA">
+                <source>label.channel_apple</source>
+                <target>Apple Books</target>
+            </trans-unit>
+            <trans-unit id="1pJuIYl">
+                <source>label.channel_google</source>
+                <target>Google Play Книги</target>
+            </trans-unit>
+            <trans-unit id="Pjyoz6K">
+                <source>label.channel_onix</source>
+                <target>Публична ONIX емисия (книжарници)</target>
+            </trans-unit>
+            <trans-unit id="eUavIn2">
+                <source>label.channel_shop</source>
+                <target>Магазин на сайта</target>
+            </trans-unit>
+            <trans-unit id="OcWTEKZ">
+                <source>label.character</source>
+                <target>Герой</target>
+            </trans-unit>
+            <trans-unit id="T.DlcMr">
+                <source>label.character_group</source>
+                <target>Група</target>
+            </trans-unit>
+            <trans-unit id="hufLBdF">
+                <source>label.character_slug-help</source>
+                <target>Това, което комиксовите страници и адресите съдържат: ако го преименувате, се променят всички линкове с този герой.</target>
+            </trans-unit>
+            <trans-unit id="J2ePCOx">
+                <source>label.characters</source>
+                <target>Герои</target>
+            </trans-unit>
+            <trans-unit id="qkNRraw">
+                <source>label.characters-help</source>
+                <target>По едно изображение за герой, наречено с името на героя, когото представя: тогава значката за търсене показва това лице, а не само името.</target>
+            </trans-unit>
+            <trans-unit id="Hoz1eZl">
+                <source>label.characters_section</source>
+                <target>Кои са те?</target>
+            </trans-unit>
+            <trans-unit id="HRhFPBo">
+                <source>label.coloring</source>
+                <target>Рисунка (PNG)</target>
+            </trans-unit>
+            <trans-unit id="LbArub9">
+                <source>label.coloring_crayons</source>
+                <target>Моливи</target>
+            </trans-unit>
+            <trans-unit id="oIfQzXw">
+                <source>label.coloring_no_kind</source>
+                <target>Без ниво</target>
+            </trans-unit>
+            <trans-unit id="G15OnOu">
+                <source>label.coloring_out_now</source>
+                <target>Видима</target>
+            </trans-unit>
+            <trans-unit id="IafW00u">
+                <source>label.coloring_out_on</source>
+                <target>Излиза на %date%</target>
+            </trans-unit>
+            <trans-unit id="bTwRHdo">
+                <source>label.coloring_published_on-help</source>
+                <target>Празно: видима е веднага след запазването. Дата: рисунката се появява на този ден сама.</target>
+            </trans-unit>
+            <trans-unit id="ZbWw4qC">
+                <source>label.coloring_source</source>
+                <target>Цветна илюстрация</target>
+            </trans-unit>
+            <trans-unit id="ZS5yTJO">
+                <source>label.coloring_source-help</source>
+                <target>Илюстрацията, от която е взета рисунката: цветовете ѝ определят моливите, а после тя не се пази. Ако я изпратите отново, моливите се изчисляват наново.</target>
+            </trans-unit>
+            <trans-unit id="lB9667S">
+                <source>label.colorings</source>
+                <target>За оцветяване на екрана</target>
+            </trans-unit>
+            <trans-unit id="sD3Jww1">
+                <source>label.colorings-help</source>
+                <target>Рисунки в PNG с черни контури върху бял фон, които детето оцветява с едно докосване в приложението.</target>
+            </trans-unit>
+            <trans-unit id="Z5EF8Ps">
+                <source>label.colorings_preview</source>
+                <target>Рисунки за оцветяване: %title%</target>
+            </trans-unit>
+            <trans-unit id="SPyzAHG">
+                <source>label.colorings_preview-help</source>
+                <target>Така, както приложението ще ги покаже, включително тези, които чакат своя ден.</target>
+            </trans-unit>
+            <trans-unit id="2uyvh3r">
+                <source>label.colorings_preview_none</source>
+                <target>Тази книга няма рисунки за оцветяване на екрана.</target>
+            </trans-unit>
+            <trans-unit id="fBgQMYT">
+                <source>label.contributor</source>
+                <target>Автор/илюстратор</target>
+            </trans-unit>
+            <trans-unit id="sQ8j0Zw">
+                <source>label.contributor_books</source>
+                <target>Книги от този автор</target>
+            </trans-unit>
+            <trans-unit id="iEFxilh">
+                <source>label.contributor_buy</source>
+                <target>Купуване</target>
+            </trans-unit>
+            <trans-unit id="nSTkSch">
+                <source>label.contributor_link_url-help</source>
+                <target>Адресът на страницата на този човек в платформата, поставен така, както е даден – авторската му страница, а не страницата на една книга.</target>
+            </trans-unit>
+            <trans-unit id="CkEdMQp">
+                <source>label.contributor_links-help</source>
+                <target>Платформите, на които се намират книгите му, и самият магазин на сайта, откроен на страницата.</target>
+            </trans-unit>
+            <trans-unit id="NpZVHh8">
+                <source>label.contributor_series</source>
+                <target>Поредици от този автор</target>
+            </trans-unit>
+            <trans-unit id="fHT3Bmp">
+                <source>label.contributor_summary-help</source>
+                <target>Кой е този човек, в няколко изречения: с този текст започва страницата му и той служи за описание в социалните мрежи.</target>
+            </trans-unit>
+            <trans-unit id="C5TwOKs">
+                <source>label.contributors</source>
+                <target>Автори/илюстратори</target>
+            </trans-unit>
+            <trans-unit id="qv.kxFP">
+                <source>label.contributors_all</source>
+                <target>Всички наши автори и илюстратори</target>
+            </trans-unit>
+            <trans-unit id="s7LRnf0">
+                <source>label.contributors_more</source>
+                <target>Разгледайте всички наши автори</target>
+            </trans-unit>
+            <trans-unit id="eyjXZ2b">
+                <source>label.copy_suffix</source>
+                <target>копие</target>
+            </trans-unit>
+            <trans-unit id="iFh7z4x">
+                <source>label.cover</source>
+                <target>Корица</target>
+            </trans-unit>
+            <trans-unit id="J918vOD">
+                <source>label.cover-help</source>
+                <target>Изображение за корица на поредицата</target>
+            </trans-unit>
+            <trans-unit id="emPIlPf">
+                <source>label.creation</source>
+                <target>Създадено на</target>
+            </trans-unit>
+            <trans-unit id="65YupRM">
+                <source>label.crowdfunding</source>
+                <target>Групово финансиране</target>
+            </trans-unit>
+            <trans-unit id="fC9uyAS">
+                <source>label.crowdfunding_end_date</source>
+                <target>Крайна дата на груповото финансиране</target>
+            </trans-unit>
+            <trans-unit id="x5e1r02">
+                <source>label.crowdfunding_ended</source>
+                <target>Кампанията приключи</target>
+            </trans-unit>
+            <trans-unit id="vFl.DpO">
+                <source>label.crowdfunding_support</source>
+                <target>Подкрепа за книгата</target>
+            </trans-unit>
+            <trans-unit id="QDj0v.K">
+                <source>label.cues-help</source>
+                <target>Файл WebVTT (.vtt): кога всяка страница започва в записа, като идентификаторът на всеки маркер е номерът на страницата. С него страницата за слушане прелиства страниците в ритъма на гласа.</target>
+            </trans-unit>
+            <trans-unit id="aIZFxNx">
+                <source>label.data</source>
+                <target>Информация, специфична за сайта</target>
+            </trans-unit>
+            <trans-unit id="TdQ3Sze">
+                <source>label.edition</source>
+                <target>Формат</target>
+            </trans-unit>
+            <trans-unit id="gFCcRcr">
+                <source>label.edition_apple_delivered_at</source>
+                <target>Изпратено до Apple Books на</target>
+            </trans-unit>
+            <trans-unit id="fkuJAKg">
+                <source>label.edition_apple_vendor_id</source>
+                <target>Идентификатор в Apple Books</target>
+            </trans-unit>
+            <trans-unit id="Q0IAhm2">
+                <source>label.edition_apple_vendor_id-help</source>
+                <target>Попълва се при изпращането до Apple Books; въвежда се само за книга, създадена на сайта на Apple, ако линкът ѝ към Apple Books липсва</target>
+            </trans-unit>
+            <trans-unit id="fC_vJAg">
+                <source>label.edition_audio</source>
+                <target>Аудио</target>
+            </trans-unit>
+            <trans-unit id="m_M6n_4">
+                <source>label.edition_channels</source>
+                <target>Разпространение</target>
+            </trans-unit>
+            <trans-unit id="vIcKNIZ">
+                <source>label.edition_channels-help</source>
+                <target>Къде се изпраща това издание. Файловете се пазят извън публичния достъп и се копират във всеки отметнат канал.</target>
+            </trans-unit>
+            <trans-unit id="bCtPwn9">
+                <source>label.edition_currency</source>
+                <target>Валута</target>
+            </trans-unit>
+            <trans-unit id="RSLhjze">
+                <source>label.edition_digital</source>
+                <target>Дигитален</target>
+            </trans-unit>
+            <trans-unit id="Kfl8WNl">
+                <source>label.edition_file_audio</source>
+                <target>Аудиофайл (MP3)</target>
+            </trans-unit>
+            <trans-unit id="Pi3nbdx">
+                <source>label.edition_file_booklet</source>
+                <target>PDF брошура</target>
+            </trans-unit>
+            <trans-unit id="jECCFRS">
+                <source>label.edition_file_cover_back</source>
+                <target>Задна корица (JPEG)</target>
+            </trans-unit>
+            <trans-unit id="Ge_gKv4">
+                <source>label.edition_file_cover_front</source>
+                <target>Предна корица (JPEG)</target>
+            </trans-unit>
+            <trans-unit id="1zVyB1K">
+                <source>label.edition_file_cover_front-help</source>
+                <target>Така, както е нарисувана, поне 1024 пиксела по късата страна и 1400 за EPUB, изпращан до Apple Books: книжарниците и магазинът я получават и сами я преоразмеряват</target>
+            </trans-unit>
+            <trans-unit id="5sApxF0">
+                <source>label.edition_file_earlier_version</source>
+                <target>%title% оригинална версия</target>
+            </trans-unit>
+            <trans-unit id="xpZYJz1">
+                <source>label.edition_file_epub</source>
+                <target>EPUB файл</target>
+            </trans-unit>
+            <trans-unit id="_nDuLPZ">
+                <source>label.edition_file_epub_read_aloud</source>
+                <target>EPUB файл с четене на глас</target>
+            </trans-unit>
+            <trans-unit id="d6syFiI">
+                <source>label.edition_file_epub_sample</source>
+                <target>Откъс в EPUB</target>
+            </trans-unit>
+            <trans-unit id="rYPH10H">
+                <source>label.edition_file_epub_sample-help</source>
+                <target>Първите страници от EPUB файла с четене на глас, заедно с аудиото им: Apple Books отказва такава книга без откъс. Никога не се продава</target>
+            </trans-unit>
+            <trans-unit id="61LczxL">
+                <source>label.edition_file_pdf</source>
+                <target>PDF файл</target>
+            </trans-unit>
+            <trans-unit id="m8NP.UV">
+                <source>label.edition_file_price</source>
+                <target>Цена в магазина</target>
+            </trans-unit>
+            <trans-unit id="9gyzQZp">
+                <source>label.edition_file_price-help</source>
+                <target>Цена с ДДС на този файл в магазина на сайта, 0 за безплатен файл; отчита се след качването на файла. ONIX емисията обявява цената на изданието.</target>
+            </trans-unit>
+            <trans-unit id="jcIPZDZ">
+                <source>label.edition_file_read_aloud</source>
+                <target>С четене на глас</target>
+            </trans-unit>
+            <trans-unit id="PYHsetH">
+                <source>label.edition_file_read_aloud-help</source>
+                <target>EPUB файлът чете страниците си на глас едновременно с текста. Съобщава се на купувача в магазина.</target>
+            </trans-unit>
+            <trans-unit id="8EpoZoD">
+                <source>label.edition_file_read_aloud_description</source>
+                <target>EPUB с четене на глас: текстът се показва и глас го чете, страница по страница. Четенето може да се изключи от настройките на четеца.</target>
+            </trans-unit>
+            <trans-unit id="JsXZydc">
+                <source>label.edition_format-help</source>
+                <target>В каква форма е този формат: 15 x 21 cm, PDF, MP3…</target>
+            </trans-unit>
+            <trans-unit id="l9nCA.O">
+                <source>label.edition_kind</source>
+                <target>Формат</target>
+            </trans-unit>
+            <trans-unit id="N1XBJc6">
+                <source>label.edition_links-help</source>
+                <target>Платформите, които продават или разпространяват този формат – по един ред за платформа. За хартиената книга това е адресът на магазина, от който се поръчва</target>
+            </trans-unit>
+            <trans-unit id="ouaKwGN">
+                <source>label.edition_medias-help</source>
+                <target>Файловете само на този формат – страниците му, записът му, корицата му</target>
+            </trans-unit>
+            <trans-unit id="OWlt0ni">
+                <source>label.edition_out_of_print</source>
+                <target>Изчерпано</target>
+            </trans-unit>
+            <trans-unit id="CgtmpOn">
+                <source>label.edition_out_of_print-help</source>
+                <target>Изданието вече не се продава: магазинът го сваля, ONIX емисията го обявява за изчерпано, книжарниците пазят записа му, без да го предлагат за покупка, а Apple Books го спира от продажба.</target>
+            </trans-unit>
+            <trans-unit id="7FRsJeY">
+                <source>label.edition_pages-help</source>
+                <target>Броят страници на тази версия</target>
+            </trans-unit>
+            <trans-unit id="cC9wtp5">
+                <source>label.edition_paper</source>
+                <target>Хартиена</target>
+            </trans-unit>
+            <trans-unit id="F3toTwm">
+                <source>label.edition_price</source>
+                <target>Цена</target>
+            </trans-unit>
+            <trans-unit id="cnPlkIL">
+                <source>label.edition_price-help</source>
+                <target>Цена на дребно с ДДС, която ONIX емисията съобщава на онлайн книжарниците. 0 за безплатна книга. Ако е празно, изданието се обявява без цена.</target>
+            </trans-unit>
+            <trans-unit id="NbK0Mua">
+                <source>label.editions</source>
+                <target>Формати</target>
+            </trans-unit>
+            <trans-unit id="dA4zsHN">
+                <source>label.editions-help</source>
+                <target>Всеки формат, в който излиза книгата – аудио, електронен, хартиен – разгънат тук със своя ISBN, дата, файлове и платформи. Пренаписан, преработен или наново илюстриран текст не е формат: той е отделна книга, свързана с тази чрез „Заменено от“. Изтриването на формат изтрива и файловете му</target>
+            </trans-unit>
+            <trans-unit id="J2sBc_e">
+                <source>label.export</source>
+                <target>Експортиране</target>
+            </trans-unit>
+            <trans-unit id="qn48T.y">
+                <source>label.export_csv</source>
+                <target>CSV</target>
+            </trans-unit>
+            <trans-unit id="eofHajn">
+                <source>label.export_json</source>
+                <target>JSON</target>
+            </trans-unit>
+            <trans-unit id="D3JAAvE">
+                <source>label.export_selection</source>
+                <target>Експортиране на избраното</target>
+            </trans-unit>
+            <trans-unit id="u_a7b8K">
+                <source>label.export_sql</source>
+                <target>SQL</target>
+            </trans-unit>
+            <trans-unit id="FY6ur3b">
+                <source>label.feed_books</source>
+                <target>Нови книги</target>
+            </trans-unit>
+            <trans-unit id="3fSWto9">
+                <source>label.feed_strips</source>
+                <target>Последни комиксови страници</target>
+            </trans-unit>
+            <trans-unit id="LHpZe.c">
+                <source>label.fieldset_this_language</source>
+                <target>На този език (%language%)</target>
+            </trans-unit>
+            <trans-unit id="p8XUdUk">
+                <source>label.fieldset_this_language_help</source>
+                <target>Тези текстове са само за този език. Другите полета – номер, слъг, ISBN, дати, линкове за продажба – са едни и същи навсякъде и се променят на екрана на изходния език.</target>
+            </trans-unit>
+            <trans-unit id="Na2sWb9">
+                <source>label.flipbook</source>
+                <target>Прелистване</target>
+            </trans-unit>
+            <trans-unit id="tqRCFmw">
+                <source>label.flipbook-help</source>
+                <target>Видеото, което прелиства страниците на книгата. Формат mp4. Прелистването на илюстрована книга принадлежи на изданието, с което е публикувано, и се добавя към него.</target>
+            </trans-unit>
+            <trans-unit id="3W1V4Dv">
+                <source>label.flyer</source>
+                <target>Флаер</target>
+            </trans-unit>
+            <trans-unit id="LGIQaI0">
+                <source>label.flyer-help</source>
+                <target>Флаерът на поредицата в PDF, предлаган за изтегляне в долната част на страницата ѝ (автоматично получава името flyer-{slug}.pdf)</target>
+            </trans-unit>
+            <trans-unit id="T_NhlJ6">
+                <source>label.flyer_download</source>
+                <target>Изтегляне на флаера</target>
+            </trans-unit>
+            <trans-unit id="9MH_2LN">
+                <source>label.flyer_intro</source>
+                <target>Цялата поредица с един поглед, за печат или за споделяне.</target>
+            </trans-unit>
+            <trans-unit id="gv8hrJY">
+                <source>label.format</source>
+                <target>Представяне</target>
+            </trans-unit>
+            <trans-unit id="bNuzkC8">
+                <source>label.gallery_showcase_book_books</source>
+                <target>Книги (блок)</target>
+            </trans-unit>
+            <trans-unit id="E2G1hsf">
+                <source>label.gallery_showcase_book_books_description</source>
+                <target>Списък с последно публикуваните книги</target>
+            </trans-unit>
+            <trans-unit id="ZQmWP93">
+                <source>label.gallery_showcase_book_categories</source>
+                <target>Категории (блок)</target>
+            </trans-unit>
+            <trans-unit id="m1A0orl">
+                <source>label.gallery_showcase_book_categories_description</source>
+                <target>Списък с категориите в каталога</target>
+            </trans-unit>
+            <trans-unit id="6WoIf1t">
+                <source>label.gallery_showcase_book_serie_strips</source>
+                <target>Комиксови страници от поредица (блок)</target>
+            </trans-unit>
+            <trans-unit id="kTjDJpb">
+                <source>label.gallery_showcase_book_serie_strips_description</source>
+                <target>Списък с публикуваните комиксови страници от поредица</target>
+            </trans-unit>
+            <trans-unit id="dt0pFIs">
+                <source>label.gallery_showcase_book_series</source>
+                <target>Поредици (блок)</target>
+            </trans-unit>
+            <trans-unit id="dGn5mKO">
+                <source>label.gallery_showcase_book_series_description</source>
+                <target>Списък с поредиците от комикси или книги</target>
+            </trans-unit>
+            <trans-unit id="IwPUWI9">
+                <source>label.gallery_showcase_book_to_be_published</source>
+                <target>Предстоящи книги (блок)</target>
+            </trans-unit>
+            <trans-unit id="4VaL1RS">
+                <source>label.gallery_showcase_book_to_be_published_description</source>
+                <target>Списък с книгите, които предстои да излязат</target>
+            </trans-unit>
+            <trans-unit id="jwfpzUj">
+                <source>label.get_free</source>
+                <target>Безплатно получаване</target>
+            </trans-unit>
+            <trans-unit id="kX5XMTj">
+                <source>label.get_free-intro</source>
+                <target>Електронната версия на тази книга е безплатна на адресите по-долу.</target>
+            </trans-unit>
+            <trans-unit id="A0pNxaG">
+                <source>label.guided_project_book_apple_delivery</source>
+                <target>Изпращане на електронните книги до Apple Books</target>
+            </trans-unit>
+            <trans-unit id="oPngwpd">
+                <source>label.guided_project_book_category_creation</source>
+                <target>Създаване на категория</target>
+            </trans-unit>
+            <trans-unit id="aTTwAAP">
+                <source>label.guided_project_book_character_creation</source>
+                <target>Добавяне на герои към поредица</target>
+            </trans-unit>
+            <trans-unit id="8CSwMvy">
+                <source>label.guided_project_book_colorings</source>
+                <target>Предлагане на рисунки за оцветяване на екрана</target>
+            </trans-unit>
+            <trans-unit id="xHGOxRr">
+                <source>label.guided_project_book_composition</source>
+                <target>Обогатяване на страницата на книга</target>
+            </trans-unit>
+            <trans-unit id="ys9Iyq_">
+                <source>label.guided_project_book_contributor_creation</source>
+                <target>Добавяне на автор или илюстратор</target>
+            </trans-unit>
+            <trans-unit id="MTgV_FZ">
+                <source>label.guided_project_book_creation</source>
+                <target>Публикуване на книга</target>
+            </trans-unit>
+            <trans-unit id="2Cx7Ddy">
+                <source>label.guided_project_book_duplication</source>
+                <target>Копиране на книга вместо повторно въвеждане</target>
+            </trans-unit>
+            <trans-unit id="_2ZkC5e">
+                <source>label.guided_project_book_edition_sale</source>
+                <target>Продажба на издание като файлове</target>
+            </trans-unit>
+            <trans-unit id="JPFRtvT">
+                <source>label.guided_project_book_edition_withdrawal</source>
+                <target>Спиране на издание от продажба</target>
+            </trans-unit>
+            <trans-unit id="TUyJ6vi">
+                <source>label.guided_project_book_export</source>
+                <target>Изнасяне на каталога във файл</target>
+            </trans-unit>
+            <trans-unit id="oyXCY_1">
+                <source>label.guided_project_book_hidden</source>
+                <target>Сваляне на книга от сайта</target>
+            </trans-unit>
+            <trans-unit id="pn5Sg_O">
+                <source>label.guided_project_book_index</source>
+                <target>Настройване на страницата с книгите</target>
+            </trans-unit>
+            <trans-unit id="lwr0zp0">
+                <source>label.guided_project_book_listen</source>
+                <target>Предлагане на книга за слушане</target>
+            </trans-unit>
+            <trans-unit id="TJaUAmd">
+                <source>label.guided_project_book_media_move</source>
+                <target>Преместване на файл от един списък в друг</target>
+            </trans-unit>
+            <trans-unit id="pid02Cs">
+                <source>label.guided_project_book_onix_feed</source>
+                <target>Отваряне на каталога за книжарниците (ONIX)</target>
+            </trans-unit>
+            <trans-unit id="pT1QbYD">
+                <source>label.guided_project_book_printables</source>
+                <target>Предлагане на документи за печат</target>
+            </trans-unit>
+            <trans-unit id="j9o3bim">
+                <source>label.guided_project_book_reader</source>
+                <target>Поставяне на плейъра с прелистване страница по страница</target>
+            </trans-unit>
+            <trans-unit id="fp0G5g8">
+                <source>label.guided_project_book_serie_creation</source>
+                <target>Създаване на поредица</target>
+            </trans-unit>
+            <trans-unit id="i17PpOE">
+                <source>label.guided_project_book_sorting</source>
+                <target>Определяне на реда в списъците</target>
+            </trans-unit>
+            <trans-unit id="9Q84XCP">
+                <source>label.guided_project_book_strip_creation</source>
+                <target>Публикуване на комиксова страница</target>
+            </trans-unit>
+            <trans-unit id="qwcFsNd">
+                <source>label.guided_project_book_translation</source>
+                <target>Превеждане на книга</target>
+            </trans-unit>
+            <trans-unit id="dMs_Dy.">
+                <source>label.guided_project_book_trash</source>
+                <target>Преместване на книга в кошчето</target>
+            </trans-unit>
+            <trans-unit id="a0rsniN">
+                <source>label.guided_project_book_version_publication</source>
+                <target>Публикуване на нова версия</target>
+            </trans-unit>
+            <trans-unit id="B1nyFL3">
+                <source>label.guided_project_book_video</source>
+                <target>Добавяне на видео към книга</target>
+            </trans-unit>
+            <trans-unit id="YYyofAp">
+                <source>label.guided_step_book_apple_delivery_account</source>
+                <target>Доставчикът и акаунтът</target>
+            </trans-unit>
+            <trans-unit id="OoYAjhu">
+                <source>label.guided_step_book_apple_delivery_done</source>
+                <target>Изпращането е настроено</target>
+            </trans-unit>
+            <trans-unit id="2Qk6ksm">
+                <source>label.guided_step_book_apple_delivery_edit</source>
+                <target>Редактиране на настройка</target>
+            </trans-unit>
+            <trans-unit id="yrcDu3g">
+                <source>label.guided_step_book_apple_delivery_editions</source>
+                <target>Изданията за изпращане</target>
+            </trans-unit>
+            <trans-unit id="EYQUYwz">
+                <source>label.guided_step_book_apple_delivery_open</source>
+                <target>Настройките за Apple Books</target>
+            </trans-unit>
+            <trans-unit id="yQf.53Q">
+                <source>label.guided_step_book_apple_delivery_transporter</source>
+                <target>Пътят до Transporter</target>
+            </trans-unit>
+            <trans-unit id="CsL_Bx8">
+                <source>label.guided_step_book_category_creation_code</source>
+                <target>Класификационните кодове</target>
+            </trans-unit>
+            <trans-unit id="brfTO8G">
+                <source>label.guided_step_book_category_creation_done</source>
+                <target>Готово</target>
+            </trans-unit>
+            <trans-unit id="JHMjd6m">
+                <source>label.guided_step_book_category_creation_new</source>
+                <target>Създаване</target>
+            </trans-unit>
+            <trans-unit id="magZAfd">
+                <source>label.guided_step_book_category_creation_open</source>
+                <target>Отваряне на категориите</target>
+            </trans-unit>
+            <trans-unit id="0q5di8m">
+                <source>label.guided_step_book_category_creation_save</source>
+                <target>Запазване</target>
+            </trans-unit>
+            <trans-unit id="kNKbB.o">
+                <source>label.guided_step_book_category_creation_summary</source>
+                <target>Представянето</target>
+            </trans-unit>
+            <trans-unit id="XfYYiRM">
+                <source>label.guided_step_book_category_creation_title</source>
+                <target>Името</target>
+            </trans-unit>
+            <trans-unit id="98hgU5A">
+                <source>label.guided_step_book_character_creation_done</source>
+                <target>Поредицата има своите герои</target>
+            </trans-unit>
+            <trans-unit id="jRhfcsm">
+                <source>label.guided_step_book_character_creation_group</source>
+                <target>Причисляване към група, ако е нужно</target>
+            </trans-unit>
+            <trans-unit id="T3y7829">
+                <source>label.guided_step_book_character_creation_name</source>
+                <target>Именуване на героя</target>
+            </trans-unit>
+            <trans-unit id="16jqOCM">
+                <source>label.guided_step_book_character_creation_new</source>
+                <target>Създаване на герой</target>
+            </trans-unit>
+            <trans-unit id="FaVl9Mo">
+                <source>label.guided_step_book_character_creation_open</source>
+                <target>Отваряне на героите</target>
+            </trans-unit>
+            <trans-unit id="EHfTCTO">
+                <source>label.guided_step_book_character_creation_portrait</source>
+                <target>Добавяне на лице</target>
+            </trans-unit>
+            <trans-unit id="Ie2Pt6y">
+                <source>label.guided_step_book_character_creation_presentation</source>
+                <target>Представяне на героя</target>
+            </trans-unit>
+            <trans-unit id="D7KTHA7">
+                <source>label.guided_step_book_character_creation_save</source>
+                <target>Запазване</target>
+            </trans-unit>
+            <trans-unit id="LmEfPv4">
+                <source>label.guided_step_book_character_creation_serie</source>
+                <target>Причисляване към поредицата му</target>
+            </trans-unit>
+            <trans-unit id="rJJeM9m">
+                <source>label.guided_step_book_character_creation_slug</source>
+                <target>Проверка на адреса му</target>
+            </trans-unit>
+            <trans-unit id="a3gAtCW">
+                <source>label.guided_step_book_colorings_list</source>
+                <target>Добавяне на рисунките</target>
+            </trans-unit>
+            <trans-unit id="Yx5Zlct">
+                <source>label.guided_step_book_colorings_preview</source>
+                <target>Проверка преди излизането им</target>
+            </trans-unit>
+            <trans-unit id="8EtrFFM">
+                <source>label.guided_step_book_composition_add</source>
+                <target>Добавяне на блок</target>
+            </trans-unit>
+            <trans-unit id="EAWPGoE">
+                <source>label.guided_step_book_composition_done</source>
+                <target>Страницата е съставена</target>
+            </trans-unit>
+            <trans-unit id="LCHRmAw">
+                <source>label.guided_step_book_composition_edit</source>
+                <target>Редактиране на книга</target>
+            </trans-unit>
+            <trans-unit id="s0X0VjJ">
+                <source>label.guided_step_book_composition_heading</source>
+                <target>Писане на увода в самия блок</target>
+            </trans-unit>
+            <trans-unit id="XUDzoXg">
+                <source>label.guided_step_book_composition_listing</source>
+                <target>Избор на списък от каталога</target>
+            </trans-unit>
+            <trans-unit id="hiz8WZC">
+                <source>label.guided_step_book_composition_open</source>
+                <target>Отваряне на книгите</target>
+            </trans-unit>
+            <trans-unit id="PDm39I8">
+                <source>label.guided_step_book_composition_save</source>
+                <target>Запазване на книгата</target>
+            </trans-unit>
+            <trans-unit id="llAwvx2">
+                <source>label.guided_step_book_composition_tab</source>
+                <target>Отваряне на раздел „Блокове“</target>
+            </trans-unit>
+            <trans-unit id="ezePHfM">
+                <source>label.guided_step_book_contributor_creation_done</source>
+                <target>Човекът е в каталога</target>
+            </trans-unit>
+            <trans-unit id="T7ttjxD">
+                <source>label.guided_step_book_contributor_creation_links</source>
+                <target>Къде се продават книгите му</target>
+            </trans-unit>
+            <trans-unit id="W2.gBd2">
+                <source>label.guided_step_book_contributor_creation_name</source>
+                <target>Въвеждане на името</target>
+            </trans-unit>
+            <trans-unit id="dK1LnYl">
+                <source>label.guided_step_book_contributor_creation_new</source>
+                <target>Щракване върху „Добавяне“</target>
+            </trans-unit>
+            <trans-unit id="Nj3zdsg">
+                <source>label.guided_step_book_contributor_creation_open</source>
+                <target>Отваряне на „Автори/илюстратори“</target>
+            </trans-unit>
+            <trans-unit id="L9u2_8t">
+                <source>label.guided_step_book_contributor_creation_portrait</source>
+                <target>Качване на портрета</target>
+            </trans-unit>
+            <trans-unit id="y0guhNO">
+                <source>label.guided_step_book_contributor_creation_save</source>
+                <target>Запазване</target>
+            </trans-unit>
+            <trans-unit id="GcLYalj">
+                <source>label.guided_step_book_contributor_creation_summary</source>
+                <target>Писане на биографията</target>
+            </trans-unit>
+            <trans-unit id="Fs4JtHA">
+                <source>label.guided_step_book_contributor_creation_website</source>
+                <target>Посочване на уебсайта</target>
+            </trans-unit>
+            <trans-unit id="kBrZaFD">
+                <source>label.guided_step_book_creation_author</source>
+                <target>Посочване на автора</target>
+            </trans-unit>
+            <trans-unit id="_VVsFwO">
+                <source>label.guided_step_book_creation_categories</source>
+                <target>Категориите</target>
+            </trans-unit>
+            <trans-unit id="r3JBrmu">
+                <source>label.guided_step_book_creation_contributors</source>
+                <target>Посочване на другите участници</target>
+            </trans-unit>
+            <trans-unit id="AHQWS0V">
+                <source>label.guided_step_book_creation_done</source>
+                <target>Книгата е публикувана</target>
+            </trans-unit>
+            <trans-unit id="GgaitM0">
+                <source>label.guided_step_book_creation_edition_channels</source>
+                <target>Избор на каналите</target>
+            </trans-unit>
+            <trans-unit id="PwRtO8d">
+                <source>label.guided_step_book_creation_editions</source>
+                <target>Добавяне на изданията</target>
+            </trans-unit>
+            <trans-unit id="kHcVJom">
+                <source>label.guided_step_book_creation_editions_add</source>
+                <target>Добавяне на издание</target>
+            </trans-unit>
+            <trans-unit id="bCq2l8L">
+                <source>label.guided_step_book_creation_new</source>
+                <target>Създаване на книга</target>
+            </trans-unit>
+            <trans-unit id="Wmxx5wx">
+                <source>label.guided_step_book_creation_open</source>
+                <target>Отваряне на книгите</target>
+            </trans-unit>
+            <trans-unit id="HeNzTmi">
+                <source>label.guided_step_book_creation_page_tab</source>
+                <target>Отваряне на раздел „Страница“</target>
+            </trans-unit>
+            <trans-unit id="WRbMRY9">
+                <source>label.guided_step_book_creation_published</source>
+                <target>Задаване на датата на излизане</target>
+            </trans-unit>
+            <trans-unit id="St9PERz">
+                <source>label.guided_step_book_creation_report</source>
+                <target>Включване или изключване на сигналите</target>
+            </trans-unit>
+            <trans-unit id="X0hP6co">
+                <source>label.guided_step_book_creation_save</source>
+                <target>Запазване на книгата</target>
+            </trans-unit>
+            <trans-unit id="Q6u5St9">
+                <source>label.guided_step_book_creation_serie</source>
+                <target>Причисляване към поредица</target>
+            </trans-unit>
+            <trans-unit id="r8dIS66">
+                <source>label.guided_step_book_creation_title</source>
+                <target>Задаване на заглавие</target>
+            </trans-unit>
+            <trans-unit id="uaCOur8">
+                <source>label.guided_step_book_duplication_done</source>
+                <target>Копието е самостоятелна книга</target>
+            </trans-unit>
+            <trans-unit id="iEuaVgv">
+                <source>label.guided_step_book_duplication_duplicate</source>
+                <target>Щракване върху „Дублиране“</target>
+            </trans-unit>
+            <trans-unit id="MZ4szrN">
+                <source>label.guided_step_book_duplication_open</source>
+                <target>Отваряне на „Книги“</target>
+            </trans-unit>
+            <trans-unit id="u2VTaV1">
+                <source>label.guided_step_book_duplication_save</source>
+                <target>Запазване</target>
+            </trans-unit>
+            <trans-unit id="t8L9Ndy">
+                <source>label.guided_step_book_duplication_title</source>
+                <target>Преименуване на копието</target>
+            </trans-unit>
+            <trans-unit id="8ksUY7n">
+                <source>label.guided_step_book_edition_sale_channels</source>
+                <target>Отмятане на каналите</target>
+            </trans-unit>
+            <trans-unit id="nyyUER3">
+                <source>label.guided_step_book_edition_sale_covers</source>
+                <target>Качване на кориците</target>
+            </trans-unit>
+            <trans-unit id="WecJhTI">
+                <source>label.guided_step_book_edition_sale_done</source>
+                <target>Изданието е в продажба</target>
+            </trans-unit>
+            <trans-unit id="1iQb8Z2">
+                <source>label.guided_step_book_edition_sale_edit</source>
+                <target>Редактиране на книгата</target>
+            </trans-unit>
+            <trans-unit id="XhoSfGm">
+                <source>label.guided_step_book_edition_sale_files</source>
+                <target>Качване на файловете и цените им</target>
+            </trans-unit>
+            <trans-unit id="4Pewzfi">
+                <source>label.guided_step_book_edition_sale_open</source>
+                <target>Отваряне на „Книги“</target>
+            </trans-unit>
+            <trans-unit id="lXoSolY">
+                <source>label.guided_step_book_edition_sale_save</source>
+                <target>Запазване на книгата</target>
+            </trans-unit>
+            <trans-unit id="DYcLftq">
+                <source>label.guided_step_book_edition_sale_tab</source>
+                <target>Отваряне на раздел „Страница“</target>
+            </trans-unit>
+            <trans-unit id="tghcDPW">
+                <source>label.guided_step_book_edition_sale_unfold</source>
+                <target>Разгъване на изданието</target>
+            </trans-unit>
+            <trans-unit id="vzfT2bF">
+                <source>label.guided_step_book_edition_withdrawal_done</source>
+                <target>Изданието е изчерпано</target>
+            </trans-unit>
+            <trans-unit id="1tWrgXi">
+                <source>label.guided_step_book_edition_withdrawal_edit</source>
+                <target>Редактиране на книгата</target>
+            </trans-unit>
+            <trans-unit id="v2XZDc2">
+                <source>label.guided_step_book_edition_withdrawal_open</source>
+                <target>Отваряне на „Книги“</target>
+            </trans-unit>
+            <trans-unit id="40uX7Qf">
+                <source>label.guided_step_book_edition_withdrawal_out_of_print</source>
+                <target>Отмятане на „Изчерпано“</target>
+            </trans-unit>
+            <trans-unit id="3hmcziC">
+                <source>label.guided_step_book_edition_withdrawal_save</source>
+                <target>Запазване на книгата</target>
+            </trans-unit>
+            <trans-unit id="m4XDwgO">
+                <source>label.guided_step_book_edition_withdrawal_tab</source>
+                <target>Отваряне на раздел „Страница“</target>
+            </trans-unit>
+            <trans-unit id="0uXQKs.">
+                <source>label.guided_step_book_edition_withdrawal_unfold</source>
+                <target>Разгъване на изданието</target>
+            </trans-unit>
+            <trans-unit id="._biBpn">
+                <source>label.guided_step_book_export_done</source>
+                <target>Файлът е на компютъра ви</target>
+            </trans-unit>
+            <trans-unit id="ULdRQkW">
+                <source>label.guided_step_book_export_format</source>
+                <target>Избор на формат</target>
+            </trans-unit>
+            <trans-unit id="dUz.hdf">
+                <source>label.guided_step_book_export_group</source>
+                <target>Разгъване на „Експортиране“</target>
+            </trans-unit>
+            <trans-unit id="l8fxUAK">
+                <source>label.guided_step_book_export_open</source>
+                <target>Отваряне на „Книги“</target>
+            </trans-unit>
+            <trans-unit id="iNRwswL">
+                <source>label.guided_step_book_export_select</source>
+                <target>Отмятане на редове</target>
+            </trans-unit>
+            <trans-unit id="Gzulau8">
+                <source>label.guided_step_book_export_selection</source>
+                <target>Експортиране на избраното</target>
+            </trans-unit>
+            <trans-unit id="DPrkE93">
+                <source>label.guided_step_book_hidden_done</source>
+                <target>Книгата е свалена от сайта</target>
+            </trans-unit>
+            <trans-unit id="oSG6SO3">
+                <source>label.guided_step_book_hidden_edit</source>
+                <target>Отваряне на книгата</target>
+            </trans-unit>
+            <trans-unit id="bGUB4rq">
+                <source>label.guided_step_book_hidden_field</source>
+                <target>Намиране на превключвателя „Скрито“</target>
+            </trans-unit>
+            <trans-unit id="FcFWNoI">
+                <source>label.guided_step_book_hidden_open</source>
+                <target>Отваряне на каталога</target>
+            </trans-unit>
+            <trans-unit id="BWLwocj">
+                <source>label.guided_step_book_hidden_save</source>
+                <target>Запазване на книгата</target>
+            </trans-unit>
+            <trans-unit id="gVP4uae">
+                <source>label.guided_step_book_hidden_switch</source>
+                <target>Превключване на реда на „Скрито“</target>
+            </trans-unit>
+            <trans-unit id="31MTdyQ">
+                <source>label.guided_step_book_index_blocks</source>
+                <target>Съставяне на частта над списъка</target>
+            </trans-unit>
+            <trans-unit id="pn9Tn0T">
+                <source>label.guided_step_book_index_intro</source>
+                <target>Писане на приветственото изречение</target>
+            </trans-unit>
+            <trans-unit id="LUl78yT">
+                <source>label.guided_step_book_index_open</source>
+                <target>Отваряне на страницата с книгите</target>
+            </trans-unit>
+            <trans-unit id="wRYLiMx">
+                <source>label.guided_step_book_index_save</source>
+                <target>Запазване</target>
+            </trans-unit>
+            <trans-unit id="k5fy8jR">
+                <source>label.guided_step_book_listen_audios</source>
+                <target>Качване на записа</target>
+            </trans-unit>
+            <trans-unit id="gqnjuSc">
+                <source>label.guided_step_book_listen_cues</source>
+                <target>Качване на времевите кодове</target>
+            </trans-unit>
+            <trans-unit id="uXd2u7h">
+                <source>label.guided_step_book_listen_done</source>
+                <target>Книгата може да се слуша</target>
+            </trans-unit>
+            <trans-unit id="FWaDppm">
+                <source>label.guided_step_book_listen_edit</source>
+                <target>Редактиране на съществуваща книга</target>
+            </trans-unit>
+            <trans-unit id="V2owBho">
+                <source>label.guided_step_book_listen_open</source>
+                <target>Отваряне на каталога</target>
+            </trans-unit>
+            <trans-unit id="ezskkFE">
+                <source>label.guided_step_book_listen_pages</source>
+                <target>Качване на страниците</target>
+            </trans-unit>
+            <trans-unit id="IPn5pmX">
+                <source>label.guided_step_book_listen_save</source>
+                <target>Запазване</target>
+            </trans-unit>
+            <trans-unit id="q3nYC.p">
+                <source>label.guided_step_book_listen_tab</source>
+                <target>Отваряне на раздел „Страница“</target>
+            </trans-unit>
+            <trans-unit id="gyflFGQ">
+                <source>label.guided_step_book_media_move_done</source>
+                <target>Файлът смени списъка</target>
+            </trans-unit>
+            <trans-unit id="q8b9XiV">
+                <source>label.guided_step_book_media_move_edit</source>
+                <target>Редактиране на съществуваща книга</target>
+            </trans-unit>
+            <trans-unit id="cbJARJb">
+                <source>label.guided_step_book_media_move_handle</source>
+                <target>Хващане на ред за дръжката му</target>
+            </trans-unit>
+            <trans-unit id="YJB04Qd">
+                <source>label.guided_step_book_media_move_open</source>
+                <target>Отваряне на „Книги“</target>
+            </trans-unit>
+            <trans-unit id="vwfszAl">
+                <source>label.guided_step_book_media_move_pages</source>
+                <target>Намиране на страниците</target>
+            </trans-unit>
+            <trans-unit id="tpdpeQW">
+                <source>label.guided_step_book_media_move_tab</source>
+                <target>Отваряне на раздел „Страница“</target>
+            </trans-unit>
+            <trans-unit id="kqliaXO">
+                <source>label.guided_step_book_onix_feed_codes</source>
+                <target>Кодовете на категориите</target>
+            </trans-unit>
+            <trans-unit id="NXtCHE5">
+                <source>label.guided_step_book_onix_feed_done</source>
+                <target>Емисията е отворена</target>
+            </trans-unit>
+            <trans-unit id="1EEfXJp">
+                <source>label.guided_step_book_onix_feed_edit</source>
+                <target>Редактиране на настройка</target>
+            </trans-unit>
+            <trans-unit id="9NwuK0O">
+                <source>label.guided_step_book_onix_feed_open</source>
+                <target>Настройките на емисията</target>
+            </trans-unit>
+            <trans-unit id="MVORvCk">
+                <source>label.guided_step_book_onix_feed_price</source>
+                <target>Цената на всяко издание</target>
+            </trans-unit>
+            <trans-unit id="g69EUAU">
+                <source>label.guided_step_book_onix_feed_publisher</source>
+                <target>Името на издателството</target>
+            </trans-unit>
+            <trans-unit id="wGrW78y">
+                <source>label.guided_step_book_onix_feed_route</source>
+                <target>Адресът на емисията</target>
+            </trans-unit>
+            <trans-unit id="lo66gRg">
+                <source>label.guided_step_book_printables_done</source>
+                <target>Запазване</target>
+            </trans-unit>
+            <trans-unit id="fsw4ulY">
+                <source>label.guided_step_book_printables_edit</source>
+                <target>Редактиране на книга</target>
+            </trans-unit>
+            <trans-unit id="wWx6YW7">
+                <source>label.guided_step_book_printables_list</source>
+                <target>Добавяне на PDF файловете</target>
+            </trans-unit>
+            <trans-unit id="IJR7QyX">
+                <source>label.guided_step_book_printables_open</source>
+                <target>Отваряне на списъка с книги</target>
+            </trans-unit>
+            <trans-unit id="9s_P1GA">
+                <source>label.guided_step_book_printables_tab</source>
+                <target>Отваряне на раздел „Страница“</target>
+            </trans-unit>
+            <trans-unit id="yilasXR">
+                <source>label.guided_step_book_reader_add</source>
+                <target>Добавяне на блок</target>
+            </trans-unit>
+            <trans-unit id="sMLYucH">
+                <source>label.guided_step_book_reader_auto_advance</source>
+                <target>Прелистване на страниците от гласа</target>
+            </trans-unit>
+            <trans-unit id="Bj0THum">
+                <source>label.guided_step_book_reader_cues</source>
+                <target>Задаване на времето за страниците</target>
+            </trans-unit>
+            <trans-unit id="59KYh2N">
+                <source>label.guided_step_book_reader_done</source>
+                <target>Плейърът е поставен</target>
+            </trans-unit>
+            <trans-unit id="aDR2EaP">
+                <source>label.guided_step_book_reader_edit</source>
+                <target>Редактиране на книгата</target>
+            </trans-unit>
+            <trans-unit id="QnJi367">
+                <source>label.guided_step_book_reader_id</source>
+                <target>Именуване на плейъра</target>
+            </trans-unit>
+            <trans-unit id="RjacHFG">
+                <source>label.guided_step_book_reader_kind</source>
+                <target>Избор на плейъра</target>
+            </trans-unit>
+            <trans-unit id="Ca.4d_U">
+                <source>label.guided_step_book_reader_listen</source>
+                <target>А страницата за слушане?</target>
+            </trans-unit>
+            <trans-unit id="p84J8SH">
+                <source>label.guided_step_book_reader_medias</source>
+                <target>Прикачване на страниците и записа</target>
+            </trans-unit>
+            <trans-unit id="95a8yt3">
+                <source>label.guided_step_book_reader_open</source>
+                <target>Отваряне на каталога</target>
+            </trans-unit>
+            <trans-unit id="i_.kfxi">
+                <source>label.guided_step_book_reader_save</source>
+                <target>Запазване</target>
+            </trans-unit>
+            <trans-unit id="GF.Nu1N">
+                <source>label.guided_step_book_reader_tab</source>
+                <target>Към блоковете</target>
+            </trans-unit>
+            <trans-unit id="vxlTXH9">
+                <source>label.guided_step_book_serie_creation_author</source>
+                <target>Посочване на автора</target>
+            </trans-unit>
+            <trans-unit id="rA2nQBx">
+                <source>label.guided_step_book_serie_creation_covers</source>
+                <target>Качване на корицата</target>
+            </trans-unit>
+            <trans-unit id="wm4.DVG">
+                <source>label.guided_step_book_serie_creation_done</source>
+                <target>Поредицата е създадена</target>
+            </trans-unit>
+            <trans-unit id="LYxNJbH">
+                <source>label.guided_step_book_serie_creation_flyer</source>
+                <target>Качване на флаера</target>
+            </trans-unit>
+            <trans-unit id="cS2j7Cd">
+                <source>label.guided_step_book_serie_creation_kind</source>
+                <target>Избор на вида</target>
+            </trans-unit>
+            <trans-unit id="X7WOJ_w">
+                <source>label.guided_step_book_serie_creation_new</source>
+                <target>Създаване на поредица</target>
+            </trans-unit>
+            <trans-unit id="uIiGkw2">
+                <source>label.guided_step_book_serie_creation_open</source>
+                <target>Отваряне на поредиците</target>
+            </trans-unit>
+            <trans-unit id="uuhUdEM">
+                <source>label.guided_step_book_serie_creation_save</source>
+                <target>Запазване на поредицата</target>
+            </trans-unit>
+            <trans-unit id="U9U3glF">
+                <source>label.guided_step_book_serie_creation_summary</source>
+                <target>Написване на резюмето</target>
+            </trans-unit>
+            <trans-unit id="2IxEFDa">
+                <source>label.guided_step_book_serie_creation_title</source>
+                <target>Задаване на заглавие</target>
+            </trans-unit>
+            <trans-unit id="6oYJgSV">
+                <source>label.guided_step_book_sorting_column</source>
+                <target>Преглед на колоната „Позиция“</target>
+            </trans-unit>
+            <trans-unit id="E6Vuuwp">
+                <source>label.guided_step_book_sorting_done</source>
+                <target>Сайтът следва този ред</target>
+            </trans-unit>
+            <trans-unit id="SMsJMZH">
+                <source>label.guided_step_book_sorting_handle</source>
+                <target>Плъзгане на ред за дръжката му</target>
+            </trans-unit>
+            <trans-unit id="Yb79XfM">
+                <source>label.guided_step_book_sorting_open</source>
+                <target>Отваряне на „Поредици“</target>
+            </trans-unit>
+            <trans-unit id="0LQKKD8">
+                <source>label.guided_step_book_strip_creation_characters</source>
+                <target>Посочване на това кой говори</target>
+            </trans-unit>
+            <trans-unit id="KCK8HEk">
+                <source>label.guided_step_book_strip_creation_done</source>
+                <target>Комиксовата страница е онлайн</target>
+            </trans-unit>
+            <trans-unit id="iqbMk5d">
+                <source>label.guided_step_book_strip_creation_media_tab</source>
+                <target>Отваряне на раздел „Медия“</target>
+            </trans-unit>
+            <trans-unit id="Et9Ju5b">
+                <source>label.guided_step_book_strip_creation_medias</source>
+                <target>Качване на рисунката</target>
+            </trans-unit>
+            <trans-unit id="KQ_EU6l">
+                <source>label.guided_step_book_strip_creation_new</source>
+                <target>Създаване на комиксова страница</target>
+            </trans-unit>
+            <trans-unit id="cdYPadH">
+                <source>label.guided_step_book_strip_creation_number</source>
+                <target>Задаване на номера</target>
+            </trans-unit>
+            <trans-unit id="mUJ6X4C">
+                <source>label.guided_step_book_strip_creation_open</source>
+                <target>Отваряне на комиксовите страници</target>
+            </trans-unit>
+            <trans-unit id="ibSAfpH">
+                <source>label.guided_step_book_strip_creation_published</source>
+                <target>Задаване на датата на излизане</target>
+            </trans-unit>
+            <trans-unit id="Lvu9crm">
+                <source>label.guided_step_book_strip_creation_save</source>
+                <target>Запазване</target>
+            </trans-unit>
+            <trans-unit id="V_B.uPO">
+                <source>label.guided_step_book_strip_creation_serie</source>
+                <target>Причисляване към поредицата ѝ</target>
+            </trans-unit>
+            <trans-unit id="eJnKowv">
+                <source>label.guided_step_book_strip_creation_title</source>
+                <target>Въвеждане на заглавие</target>
+            </trans-unit>
+            <trans-unit id="BFz211V">
+                <source>label.guided_step_book_translation_action</source>
+                <target>Отваряне на езиковия екран</target>
+            </trans-unit>
+            <trans-unit id="f2sd9FI">
+                <source>label.guided_step_book_translation_done</source>
+                <target>Книгата се чете на този език</target>
+            </trans-unit>
+            <trans-unit id="zYWWz4X">
+                <source>label.guided_step_book_translation_locale</source>
+                <target>Избор на езика</target>
+            </trans-unit>
+            <trans-unit id="QqkW.Ip">
+                <source>label.guided_step_book_translation_open</source>
+                <target>Отваряне на каталога</target>
+            </trans-unit>
+            <trans-unit id="7hk52yW">
+                <source>label.guided_step_book_translation_save</source>
+                <target>Запазване</target>
+            </trans-unit>
+            <trans-unit id="WadSqJk">
+                <source>label.guided_step_book_translation_summary</source>
+                <target>Превеждане на резюмето</target>
+            </trans-unit>
+            <trans-unit id="M.t_Yip">
+                <source>label.guided_step_book_translation_title</source>
+                <target>Превод на заглавието</target>
+            </trans-unit>
+            <trans-unit id="omgz67L">
+                <source>label.guided_step_book_trash_delete</source>
+                <target>Преместване на книгата в кошчето</target>
+            </trans-unit>
+            <trans-unit id="pA9ispE">
+                <source>label.guided_step_book_trash_done</source>
+                <target>Книгата е в кошчето</target>
+            </trans-unit>
+            <trans-unit id="tw899tf">
+                <source>label.guided_step_book_trash_open</source>
+                <target>Отваряне на каталога</target>
+            </trans-unit>
+            <trans-unit id="zTUSiEd">
+                <source>label.guided_step_book_trash_switch</source>
+                <target>Преглед на кошчето</target>
+            </trans-unit>
+            <trans-unit id="6nOpxha">
+                <source>label.guided_step_book_version_publication_done</source>
+                <target>Новата версия излезе</target>
+            </trans-unit>
+            <trans-unit id="7ej4vQO">
+                <source>label.guided_step_book_version_publication_editions</source>
+                <target>Посочване на новия формат</target>
+            </trans-unit>
+            <trans-unit id="IXNadIW">
+                <source>label.guided_step_book_version_publication_open</source>
+                <target>Отваряне на каталога</target>
+            </trans-unit>
+            <trans-unit id="SecFyj3">
+                <source>label.guided_step_book_version_publication_page_tab</source>
+                <target>Отваряне на раздел „Страница“</target>
+            </trans-unit>
+            <trans-unit id="DMk5Xgn">
+                <source>label.guided_step_book_version_publication_pages</source>
+                <target>Качване на новите страници</target>
+            </trans-unit>
+            <trans-unit id="IreQ5kh">
+                <source>label.guided_step_book_version_publication_previous</source>
+                <target>Проверка на близнака</target>
+            </trans-unit>
+            <trans-unit id="9CpPQbg">
+                <source>label.guided_step_book_version_publication_publish</source>
+                <target>Отделяне на новата версия</target>
+            </trans-unit>
+            <trans-unit id="zsR1kmI">
+                <source>label.guided_step_book_version_publication_save</source>
+                <target>Запазване</target>
+            </trans-unit>
+            <trans-unit id="2E2NOD8">
+                <source>label.guided_step_book_video_add</source>
+                <target>Добавяне на видео</target>
+            </trans-unit>
+            <trans-unit id="D1IGu3B">
+                <source>label.guided_step_book_video_done</source>
+                <target>Видеото е онлайн</target>
+            </trans-unit>
+            <trans-unit id=".0mqGSz">
+                <source>label.guided_step_book_video_edit</source>
+                <target>Редактиране на книгата</target>
+            </trans-unit>
+            <trans-unit id="c7.mb6v">
+                <source>label.guided_step_book_video_open</source>
+                <target>Отваряне на „Книги“</target>
+            </trans-unit>
+            <trans-unit id="gV6CARg">
+                <source>label.guided_step_book_video_save</source>
+                <target>Запазване на книгата</target>
+            </trans-unit>
+            <trans-unit id="Jhq1dKn">
+                <source>label.guided_step_book_video_tab</source>
+                <target>Отваряне на раздел „Страница“</target>
+            </trans-unit>
+            <trans-unit id="c2c4Uz4">
+                <source>label.guided_step_book_video_url</source>
+                <target>Поставяне на адреса му</target>
+            </trans-unit>
+            <trans-unit id="T5sqP.N">
+                <source>label.health_check_link_broken</source>
+                <target>Неработещ линк (HTTP %code%)</target>
+            </trans-unit>
+            <trans-unit id="DOJ7pMz">
+                <source>label.health_check_link_internal</source>
+                <target>Адрес на самия сайт: няма какво да се проверява, докато адресът на сайта не е попълнен.</target>
+            </trans-unit>
+            <trans-unit id="7cT9Emx">
+                <source>label.health_check_link_invalid</source>
+                <target>Невалиден адрес: платформата се посочва с пълния си адрес, включително протокола</target>
+            </trans-unit>
+            <trans-unit id="0Mnj4tJ">
+                <source>label.health_check_link_ok</source>
+                <target>Достъпен линк (HTTP %code%)</target>
+            </trans-unit>
+            <trans-unit id="7QuGHmg">
+                <source>label.health_check_link_refused</source>
+                <target>Платформата отказва автоматичните проверки (HTTP %code%)</target>
+            </trans-unit>
+            <trans-unit id="CXF8rlr">
+                <source>label.health_check_link_unreachable</source>
+                <target>Няма отговор: изтекло време за изчакване, ненамерен домейн или отказана връзка</target>
+            </trans-unit>
+            <trans-unit id="F3Oy_bs">
+                <source>label.hero</source>
+                <target>Заглавна секция</target>
+            </trans-unit>
+            <trans-unit id="w3xdU2K">
+                <source>label.hidden</source>
+                <target>Скрит</target>
+            </trans-unit>
+            <trans-unit id="lnkpGAh">
+                <source>label.hidden-help</source>
+                <target>Ако е скрито, остава тук с цялото си съдържание, но вече не се показва на сайта, а от следващото генериране – и в картата на сайта</target>
+            </trans-unit>
+            <trans-unit id="n8eShlM">
+                <source>label.illustrator</source>
+                <target>Илюстратор</target>
+            </trans-unit>
+            <trans-unit id="96Owpzg">
+                <source>label.illustrator-help</source>
+                <target>Ако е празно, книгата посочва илюстратора на поредицата си.</target>
+            </trans-unit>
+            <trans-unit id="ak4Wfta">
+                <source>label.illustrator_website</source>
+                <target>Уебсайт на илюстратора</target>
+            </trans-unit>
+            <trans-unit id="vdNqq8K">
+                <source>label.info_book</source>
+                <target>Списък с всички публикувани книги. Създайте, редактирайте или изтрийте книга: информация, автор, илюстратор, линкове за продажба, маркетинг, преса и блокове със съдържание.</target>
+            </trans-unit>
+            <trans-unit id="4A6KvGV">
+                <source>label.info_books_index</source>
+                <target>Началната страница на книгите: какво казва тя над книгите, които изброява, съставена със същите блокове като страницата на книга.</target>
+            </trans-unit>
+            <trans-unit id="rBI9eRF">
+                <source>label.info_category</source>
+                <target>Списък с всички категории в каталога. Създайте, редактирайте или изтрийте категория; блоковете със съдържание на страницата ѝ също се управляват тук. Една книга получава толкова категории, колкото е нужно, от собствения си екран.</target>
+            </trans-unit>
+            <trans-unit id="_GRvq0D">
+                <source>label.info_character</source>
+                <target>Кой населява поредиците ви: героят има лице, представяне и слъг, по който се филтрират комиксовите му страници.</target>
+            </trans-unit>
+            <trans-unit id="nD1o3ug">
+                <source>label.info_contributor</source>
+                <target>Авторите и илюстраторите в каталога. Всеки има своя страница със списък на творбите си. В книга или поредица те се избират от този списък, вместо името им да се въвежда отново.</target>
+            </trans-unit>
+            <trans-unit id="GnG1EEx">
+                <source>label.info_serie</source>
+                <target>Списък с всички налични поредици (книги или комиксови страници). Създайте, редактирайте или изтрийте поредица; кориците, логата и блоковете със съдържание също се управляват тук.</target>
+            </trans-unit>
+            <trans-unit id="5jiWcnN">
+                <source>label.info_strip</source>
+                <target>Списък с всички публикувани комиксови страници. Създайте, редактирайте или изтрийте комиксова страница, причислена към поредицата си; медийните файлове и блоковете със съдържание също се управляват тук.</target>
+            </trans-unit>
+            <trans-unit id="JiCbNQT">
+                <source>label.info_versions</source>
+                <target>Версии в pdf, epub и аудио, налични в магазина</target>
+            </trans-unit>
+            <trans-unit id="4meBJqw">
+                <source>label.informations</source>
+                <target>Информация</target>
+            </trans-unit>
+            <trans-unit id="YtqDGiK">
+                <source>label.intro</source>
+                <target>Уводно изречение</target>
+            </trans-unit>
+            <trans-unit id="e9WnV3E">
+                <source>label.intro-help</source>
+                <target>Изречението, което каталогът показва над всичко останало; ако е празно, страницата показва изречението по подразбиране</target>
+            </trans-unit>
+            <trans-unit id="epzp_XV">
+                <source>label.isbn</source>
+                <target>ISBN</target>
+            </trans-unit>
+            <trans-unit id="NdoELG0">
+                <source>label.kind</source>
+                <target>Тип</target>
+            </trans-unit>
+            <trans-unit id="Ogsv.lD">
+                <source>label.language</source>
+                <target>Език</target>
+            </trans-unit>
+            <trans-unit id="O2cYnja">
+                <source>label.link_kind</source>
+                <target>Платформа</target>
+            </trans-unit>
+            <trans-unit id="1o36fiC">
+                <source>label.link_shop</source>
+                <target>Нашият магазин</target>
+            </trans-unit>
+            <trans-unit id="a_COAJl">
+                <source>label.link_url</source>
+                <target>Адрес</target>
+            </trans-unit>
+            <trans-unit id="QFClv0P">
+                <source>label.link_url-help</source>
+                <target>Адресът на страницата на книгата в платформата, копиран без промяна</target>
+            </trans-unit>
+            <trans-unit id="7BYqEbj">
+                <source>label.links</source>
+                <target>Линкове</target>
+            </trans-unit>
+            <trans-unit id="cmegPzc">
+                <source>label.listen_book_page</source>
+                <target>Преглед на страницата на книгата</target>
+            </trans-unit>
+            <trans-unit id="lEOK178">
+                <source>label.listen_download</source>
+                <target>Изтегляне за слушане офлайн</target>
+            </trans-unit>
+            <trans-unit id="dlHaEys">
+                <source>label.listen_empty</source>
+                <target>Засега няма книги за слушане.</target>
+            </trans-unit>
+            <trans-unit id="m_ePHcV">
+                <source>label.listen_index</source>
+                <target>За слушане</target>
+            </trans-unit>
+            <trans-unit id="GJrzplD">
+                <source>label.listen_links-help</source>
+                <target>Приложенията за подкасти и аудиокнижарниците, в които се слуша книгата.</target>
+            </trans-unit>
+            <trans-unit id="S_Q22.F">
+                <source>label.listen_plays</source>
+                <target>%count% слушане|%count% слушания</target>
+            </trans-unit>
+            <trans-unit id="3GxSEoz">
+                <source>label.listen_to</source>
+                <target>Слушане на %title%</target>
+            </trans-unit>
+            <trans-unit id="QTcROVI">
+                <source>label.listen_with_pages</source>
+                <target>Слушане с прелистване на страниците</target>
+            </trans-unit>
+            <trans-unit id="knMSD8.">
+                <source>label.load_more</source>
+                <target>Показване на още</target>
+            </trans-unit>
+            <trans-unit id="CicLx_A">
+                <source>label.logo</source>
+                <target>Лого</target>
+            </trans-unit>
+            <trans-unit id="pHhCyEQ">
+                <source>label.logo-help</source>
+                <target>Лого на поредицата (автоматично получава името logo-{slug}.webp)</target>
+            </trans-unit>
+            <trans-unit id="Tvz9Ozb">
+                <source>label.marketing</source>
+                <target>Маркетинг</target>
+            </trans-unit>
+            <trans-unit id="hC0xs1.">
+                <source>label.media</source>
+                <target>Медия</target>
+            </trans-unit>
+            <trans-unit id="NjiEgem">
+                <source>label.media_audio_mp3</source>
+                <target>Аудио MP3</target>
+            </trans-unit>
+            <trans-unit id="Toeh2vi">
+                <source>label.media_audio_ogg</source>
+                <target>Аудио OGG</target>
+            </trans-unit>
+            <trans-unit id="N.4jGcp">
+                <source>label.media_background</source>
+                <target>Фон на страницата</target>
+            </trans-unit>
+            <trans-unit id="KVlWaEg">
+                <source>label.media_cover</source>
+                <target>Корица</target>
+            </trans-unit>
+            <trans-unit id="q.6gwge">
+                <source>label.media_cover_back</source>
+                <target>Задна корица</target>
+            </trans-unit>
+            <trans-unit id="UlP8A1b">
+                <source>label.media_cues</source>
+                <target>Времеви кодове на страниците (VTT)</target>
+            </trans-unit>
+            <trans-unit id="JkZCnc5">
+                <source>label.media_flipbook</source>
+                <target>Прелистване</target>
+            </trans-unit>
+            <trans-unit id="RrU6t5I">
+                <source>label.media_kind</source>
+                <target>Тип на файла</target>
+            </trans-unit>
+            <trans-unit id="gNZs8lY">
+                <source>label.media_page</source>
+                <target>Страница</target>
+            </trans-unit>
+            <trans-unit id="ePhkkFg">
+                <source>label.media_video_cover</source>
+                <target>Миниатюра на видеото</target>
+            </trans-unit>
+            <trans-unit id="baXk6pr">
+                <source>label.modification</source>
+                <target>Променено на</target>
+            </trans-unit>
+            <trans-unit id="aSiMEIt">
+                <source>label.name</source>
+                <target>Име</target>
+            </trans-unit>
+            <trans-unit id="h4VMNLj">
+                <source>label.newer_version</source>
+                <target>Заменено от</target>
+            </trans-unit>
+            <trans-unit id="uNwDDu9">
+                <source>label.newer_version-help</source>
+                <target>Книгата, която заменя тази – наново илюстрирана, преработена или наново оформена версия. Ако е попълнено, тази книга напуска каталога, но запазва страницата си, своя ISBN и мястото си в картата на сайта: до нея се стига от книгата, която я заменя. Свържете ги едва когато публикувате новата версия: тази книга напуска каталога веднага, дори ако новата все още е скрита или предстояща.</target>
+            </trans-unit>
+            <trans-unit id="C62419s">
+                <source>label.next</source>
+                <target>Следваща</target>
+            </trans-unit>
+            <trans-unit id="hNBabny">
+                <source>label.next_strip</source>
+                <target>Следваща комиксова страница</target>
+            </trans-unit>
+            <trans-unit id="soosUuE">
+                <source>label.no_result</source>
+                <target>Няма намерени резултати за вашето търсене.</target>
+            </trans-unit>
+            <trans-unit id="ETm69DF">
+                <source>label.number</source>
+                <target>Номер</target>
+            </trans-unit>
+            <trans-unit id="_uPHbFb">
+                <source>label.number-help</source>
+                <target>Номерът на тома в поредицата</target>
+            </trans-unit>
+            <trans-unit id="NO1olHI">
+                <source>label.other_links-help</source>
+                <target>Платформи, чийто вид не е сред познатите на този бъндъл: никоя карта на страницата не ги показва.</target>
+            </trans-unit>
+            <trans-unit id="NNJfHkT">
+                <source>label.other_shops</source>
+                <target>Други магазини</target>
+            </trans-unit>
+            <trans-unit id="v3vowTX">
+                <source>label.other_versions</source>
+                <target>Други версии</target>
+            </trans-unit>
+            <trans-unit id="OmyXHwr">
+                <source>label.page</source>
+                <target>Страница</target>
+            </trans-unit>
+            <trans-unit id="dfCuHTM">
+                <source>label.pages</source>
+                <target>Страници</target>
+            </trans-unit>
+            <trans-unit id="_lq_oHy">
+                <source>label.pages-help</source>
+                <target>Страниците, които книгата показва: няколко за прелистване преди покупка или всички. С файл с времеви кодове (VTT) те се прелистват от записа.</target>
+            </trans-unit>
+            <trans-unit id="Nupwtac">
+                <source>label.podcasts</source>
+                <target>Слушане</target>
+            </trans-unit>
+            <trans-unit id="G6x7ccq">
+                <source>label.podcasts-intro</source>
+                <target>Чуйте тази книга, прочетена на глас, вземете записа със себе си или го следвайте в приложението си за подкасти.</target>
+            </trans-unit>
+            <trans-unit id="LFTVZ7g">
+                <source>label.portrait</source>
+                <target>Портрет</target>
+            </trans-unit>
+            <trans-unit id="ZfZHbC.">
+                <source>label.portrait-help</source>
+                <target>Снимката, която илюстрира картата на човека и с която започва страницата му. Само една: ако качите друг файл, той заменя този.</target>
+            </trans-unit>
+            <trans-unit id="Rfi.GLm">
+                <source>label.position</source>
+                <target>Позиция</target>
+            </trans-unit>
+            <trans-unit id="Q1eLOqX">
+                <source>label.presentation</source>
+                <target>Представяне</target>
+            </trans-unit>
+            <trans-unit id="Sf1AIVC">
+                <source>label.presse</source>
+                <target>Преса</target>
+            </trans-unit>
+            <trans-unit id="qRwFlMY">
+                <source>label.previous</source>
+                <target>Предишна</target>
+            </trans-unit>
+            <trans-unit id="NP8UY1s">
+                <source>label.previous_strip</source>
+                <target>Предишна комиксова страница</target>
+            </trans-unit>
+            <trans-unit id="iRGRYsw">
+                <source>label.previous_version</source>
+                <target>Заменя</target>
+            </trans-unit>
+            <trans-unit id="zqt.DUP">
+                <source>label.previous_version-help</source>
+                <target>Книгата, която тази заменя – версията, преди да бъде илюстрирана, преработена или наново оформена. Това е същата връзка като „Заменено от“, гледана от другия край: да я попълните тук е същото като да отворите другата книга и да я впишете там.</target>
+            </trans-unit>
+            <trans-unit id="._9LubL">
+                <source>label.previous_version_suffix</source>
+                <target> – предишна версия</target>
+            </trans-unit>
+            <trans-unit id="RhmJhza">
+                <source>label.printable</source>
+                <target>Документ за печат (PDF)</target>
+            </trans-unit>
+            <trans-unit id="ytPF5.m">
+                <source>label.printable_kind</source>
+                <target>Ниво</target>
+            </trans-unit>
+            <trans-unit id="DQzNWp0">
+                <source>label.printable_published_on</source>
+                <target>Публикуван на</target>
+            </trans-unit>
+            <trans-unit id="dD69zYv">
+                <source>label.printable_published_on-help</source>
+                <target>Празно: видим е веднага след запазването. Дата: документът се появява на този ден сам.</target>
+            </trans-unit>
+            <trans-unit id="buEZzM2">
+                <source>label.printables</source>
+                <target>За печат</target>
+            </trans-unit>
+            <trans-unit id="oELlJcB">
+                <source>label.printables-intro</source>
+                <target>Безплатни документи от тази книга, които да отпечатате у дома.</target>
+            </trans-unit>
+            <trans-unit id="JNo2Slc">
+                <source>label.published</source>
+                <target>Публикувано</target>
+            </trans-unit>
+            <trans-unit id="mjjW62t">
+                <source>label.published_date</source>
+                <target>Дата на публикуване</target>
+            </trans-unit>
+            <trans-unit id="beGy9uw">
+                <source>label.published_on</source>
+                <target>Публикуван на</target>
+            </trans-unit>
+            <trans-unit id="MbC7mHW">
+                <source>label.read</source>
+                <target>Четене</target>
+            </trans-unit>
+            <trans-unit id="WJDa7ZT">
+                <source>label.read-intro</source>
+                <target>Прелистете първите страници на тази книга.</target>
+            </trans-unit>
+            <trans-unit id="pqqOcjv">
+                <source>label.release_alert_confirmation_intro</source>
+                <target>Ще получите имейл веднага след излизането на %book%.</target>
+            </trans-unit>
+            <trans-unit id="4YQFjgT">
+                <source>label.release_alert_confirmation_once</source>
+                <target>Ще получите само едно съобщение – това за излизането – и нищо друго.</target>
+            </trans-unit>
+            <trans-unit id="gk.U.BZ">
+                <source>label.release_alert_confirmation_subject</source>
+                <target>Ще ви известим за излизането</target>
+            </trans-unit>
+            <trans-unit id="QM7PYkW">
+                <source>label.release_alert_confirmation_unsubscribe</source>
+                <target>Не сте поискали нищо или сте размислили? Отпишете се тук: %url%</target>
+            </trans-unit>
+            <trans-unit id="1MkoJRR">
+                <source>label.release_alert_email</source>
+                <target>Вашият имейл адрес</target>
+            </trans-unit>
+            <trans-unit id="5VP4hMt">
+                <source>label.release_alert_email_help</source>
+                <target>Служи само за да ви известим за това излизане.</target>
+            </trans-unit>
+            <trans-unit id="8_vS6eM">
+                <source>label.release_alert_intro</source>
+                <target>Посочете адреса си, за да получите известие веднага след излизането на %book%.</target>
+            </trans-unit>
+            <trans-unit id="bZs81Nz">
+                <source>label.release_alert_notify_me</source>
+                <target>Известие за излизането</target>
+            </trans-unit>
+            <trans-unit id="ru2YlIe">
+                <source>label.release_alert_submit</source>
+                <target>Искам известие</target>
+            </trans-unit>
+            <trans-unit id="kKub2X9">
+                <source>label.release_alert_title</source>
+                <target>Известие за излизането на %book%</target>
+            </trans-unit>
+            <trans-unit id="0WA254k">
+                <source>label.release_alert_unsubscribe_submit</source>
+                <target>Потвърждаване на отписването ми</target>
+            </trans-unit>
+            <trans-unit id="j6qQsJz">
+                <source>label.release_alert_unsubscribe_title</source>
+                <target>Отписване от известието за излизане</target>
+            </trans-unit>
+            <trans-unit id="vduZRt9">
+                <source>label.release_alert_unsubscribed_title</source>
+                <target>Отписване</target>
+            </trans-unit>
+            <trans-unit id="Gj4Ca1d">
+                <source>label.role</source>
+                <target>Роля</target>
+            </trans-unit>
+            <trans-unit id="8Ss6PNi">
+                <source>label.role_narrator</source>
+                <target>Разказвач</target>
+            </trans-unit>
+            <trans-unit id="z3jpW2W">
+                <source>label.role_translator</source>
+                <target>Преводач</target>
+            </trans-unit>
+            <trans-unit id="wuLVBeQ">
+                <source>label.search_placeholder</source>
+                <target>Въведете търсените знаци</target>
+            </trans-unit>
+            <trans-unit id="LqQIe5o">
+                <source>label.section_background</source>
+                <target>Фон на секцията</target>
+            </trans-unit>
+            <trans-unit id="S3aOJc1">
+                <source>label.section_background_dark</source>
+                <target>Тъмен</target>
+            </trans-unit>
+            <trans-unit id="dG59CiC">
+                <source>label.section_background_help</source>
+                <target>Запълва секцията с плътен цвят по цялата ширина – текстовете, разделителните линии и бутоните в нея автоматично сменят цвета си, за да останат четливи.</target>
+            </trans-unit>
+            <trans-unit id="gxWXTr3">
+                <source>label.section_background_muted</source>
+                <target>Светлосив</target>
+            </trans-unit>
+            <trans-unit id="UcA_IiR">
+                <source>label.section_background_none</source>
+                <target>Без (фон на страницата)</target>
+            </trans-unit>
+            <trans-unit id="r82HE3G">
+                <source>label.section_background_primary</source>
+                <target>Основен цвят</target>
+            </trans-unit>
+            <trans-unit id="k_6r8.5">
+                <source>label.serie</source>
+                <target>Поредица</target>
+            </trans-unit>
+            <trans-unit id="PGie5WM">
+                <source>label.serie_books</source>
+                <target>Книги от поредицата</target>
+            </trans-unit>
+            <trans-unit id="_9bIEnd">
+                <source>label.series</source>
+                <target>Поредици</target>
+            </trans-unit>
+            <trans-unit id="0_AR.rM">
+                <source>label.series_all</source>
+                <target>Всички наши поредици</target>
+            </trans-unit>
+            <trans-unit id="5zU4NCz">
+                <source>label.series_more</source>
+                <target>Разгледайте всички наши поредици</target>
+            </trans-unit>
+            <trans-unit id="0kGqgMZ">
+                <source>label.slug</source>
+                <target>Slug</target>
+            </trans-unit>
+            <trans-unit id="cAzQ79U">
+                <source>label.source_url</source>
+                <target>URL адрес на източника</target>
+            </trans-unit>
+            <trans-unit id="RTbheVs">
+                <source>label.source_url_link</source>
+                <target>Преглед на източника</target>
+            </trans-unit>
+            <trans-unit id="zKIDThO">
+                <source>label.strip</source>
+                <target>Комиксова страница</target>
+            </trans-unit>
+            <trans-unit id="pXlAsPE">
+                <source>label.strip_cases</source>
+                <target>Кадър по кадър</target>
+            </trans-unit>
+            <trans-unit id="JtBKS58">
+                <source>label.strip_media_card</source>
+                <target>Карта</target>
+            </trans-unit>
+            <trans-unit id=".wVoLZE">
+                <source>label.strip_media_case</source>
+                <target>Кадър</target>
+            </trans-unit>
+            <trans-unit id="axhBYPd">
+                <source>label.strip_media_gallery</source>
+                <target>Без роля (галерия)</target>
+            </trans-unit>
+            <trans-unit id=".weY5CM">
+                <source>label.strip_media_gallery-help</source>
+                <target>Това, което не влиза в двете рубрики по-горе: комиксова страница, чиито изображения се четат като едно цяло, и изображенията, добавени от командите. Без роля те се показват като една галерия.</target>
+            </trans-unit>
+            <trans-unit id="oo4oP63">
+                <source>label.strip_media_page</source>
+                <target>Цяла комиксова страница</target>
+            </trans-unit>
+            <trans-unit id="VEcCTny">
+                <source>label.strip_media_thumbnail</source>
+                <target>Миниатюра</target>
+            </trans-unit>
+            <trans-unit id="EEBE_JH">
+                <source>label.strip_page</source>
+                <target>Цяла комиксова страница</target>
+            </trans-unit>
+            <trans-unit id="Ek58H82">
+                <source>label.strip_read_serie</source>
+                <target>Четене на комиксовите страници от %serie%</target>
+            </trans-unit>
+            <trans-unit id="ggs_2Ko">
+                <source>label.strip_released_intro</source>
+                <target>Пожелахте да ви известим за излизането на %strip%: комиксовата страница вече е онлайн.</target>
+            </trans-unit>
+            <trans-unit id="uiP2FBD">
+                <source>label.strip_released_last</source>
+                <target>Това е единственото съобщение, което получавате за тази комиксова страница, а адресът ви току-що беше изтрит от списъка.</target>
+            </trans-unit>
+            <trans-unit id="MDSgnQp">
+                <source>label.strip_released_read</source>
+                <target>Четене на комиксовата страница</target>
+            </trans-unit>
+            <trans-unit id="PKyQJzb">
+                <source>label.strip_released_subject</source>
+                <target>Комиксовата страница, която очаквахте, излезе</target>
+            </trans-unit>
+            <trans-unit id="DSj269.">
+                <source>label.strip_search</source>
+                <target>Търсене на комиксова страница</target>
+            </trans-unit>
+            <trans-unit id="iXv7ipA">
+                <source>label.strip_social</source>
+                <target>Социални мрежи</target>
+            </trans-unit>
+            <trans-unit id="O3AIz2a">
+                <source>label.strip_social_date_format</source>
+                <target>d.m</target>
+            </trans-unit>
+            <trans-unit id="DeDP9.R">
+                <source>label.strip_social_published</source>
+                <target>Публикувана на %date%</target>
+            </trans-unit>
+            <trans-unit id="RyLMKF9">
+                <source>label.strip_social_reserved</source>
+                <target>Запазена за %date%</target>
+            </trans-unit>
+            <trans-unit id="dMmVK80">
+                <source>label.strip_to_be_published</source>
+                <target>Предстояща комиксова страница</target>
+            </trans-unit>
+            <trans-unit id="D88P91q">
+                <source>label.strip_transcription</source>
+                <target>Препис</target>
+            </trans-unit>
+            <trans-unit id="3ORIptn">
+                <source>label.strips</source>
+                <target>Комиксови страници</target>
+            </trans-unit>
+            <trans-unit id="rU_RhF3">
+                <source>label.strips_series</source>
+                <target>Поредици от комиксови страници</target>
+            </trans-unit>
+            <trans-unit id="vE2_pUg">
+                <source>label.subject_scheme_bisac</source>
+                <target>BISAC</target>
+            </trans-unit>
+            <trans-unit id="yBNXJ5e">
+                <source>label.subject_scheme_bisac-help</source>
+                <target>Американска класификация, която Apple, Kobo и Google четат, напр. JUV010000.</target>
+            </trans-unit>
+            <trans-unit id="S0ZcehE">
+                <source>label.subject_scheme_clil</source>
+                <target>CLIL</target>
+            </trans-unit>
+            <trans-unit id="bOqvwUX">
+                <source>label.subject_scheme_clil-help</source>
+                <target>Класификация на книгите във Франция, напр. 3730 (Albums).</target>
+            </trans-unit>
+            <trans-unit id="OcszL82">
+                <source>label.subject_scheme_thema</source>
+                <target>Thema</target>
+            </trans-unit>
+            <trans-unit id="zFoM9WY">
+                <source>label.subject_scheme_thema-help</source>
+                <target>Международна класификация: темата, после уточненията ѝ, разделени с интервал, напр. YBCS1 5AC.</target>
+            </trans-unit>
+            <trans-unit id="WuyBhau">
+                <source>label.summary</source>
+                <target>Резюме</target>
+            </trans-unit>
+            <trans-unit id="ZIbme0L">
+                <source>label.title</source>
+                <target>Заглавие</target>
+            </trans-unit>
+            <trans-unit id="ILdbCR.">
+                <source>label.to_be_published</source>
+                <target>Предстоящо издание</target>
+            </trans-unit>
+            <trans-unit id="R_14dQa">
+                <source>label.translations</source>
+                <target>Преводи</target>
+            </trans-unit>
+            <trans-unit id="m8LmJYp">
+                <source>label.video</source>
+                <target>Видео</target>
+            </trans-unit>
+            <trans-unit id="WFlu1B4">
+                <source>label.video_cover-help</source>
+                <target>Изображение 16:9, което приложенията показват преди възпроизвеждането на видеото за книгата; страницата на сайта не го показва.</target>
+            </trans-unit>
+            <trans-unit id="J3JiqWF">
+                <source>label.video_upload_date</source>
+                <target>Дата на качване</target>
+            </trans-unit>
+            <trans-unit id="XLTn4A2">
+                <source>label.video_upload_date-help</source>
+                <target>Ден, в който видеото е публикувано в платформата си, попълван от командата c975l:book:video-upload-dates; той датира видеото за Google, а ако липсва, се използва датата на излизане на книгата</target>
+            </trans-unit>
+            <trans-unit id="eRXVDgZ">
+                <source>label.videos</source>
+                <target>Видеоклипове</target>
+            </trans-unit>
+            <trans-unit id="bihMliu">
+                <source>label.videos-help</source>
+                <target>Видеоклиповете за книгата: качен файл, адрес на хоствано видео или и двете, като тогава страницата показва хостваното видео.</target>
+            </trans-unit>
+            <trans-unit id="m7mVNh_">
+                <source>label.watch</source>
+                <target>Гледане</target>
+            </trans-unit>
+            <trans-unit id="haFwvlg">
+                <source>label.watch-intro</source>
+                <target>Вижте тази книга в картини: нейните видеоклипове.</target>
+            </trans-unit>
+            <trans-unit id="KIMWThR">
+                <source>label.watch_links-help</source>
+                <target>Платформите, на които може да се гледа книгата.</target>
+            </trans-unit>
+            <trans-unit id="yNfDnqa">
+                <source>label.watch_on_youtube</source>
+                <target>Гледане в YouTube</target>
+            </trans-unit>
+            <trans-unit id="rJFIqnF">
+                <source>label.website</source>
+                <target>Уебсайт</target>
+            </trans-unit>
+            <trans-unit id="mRRxT4w">
+                <source>text.books_explanation</source>
+                <target>Тези книги са налични в различни платформи и формати. Изберете книга, за да видите информацията за нея.</target>
+            </trans-unit>
+            <trans-unit id="fuR_yEp">
+                <source>text.meta_books</source>
+                <target>Всички книги, публикувани от %site%: прочетете резюметата им, прелистете страниците им и ги поръчайте онлайн.</target>
+            </trans-unit>
+            <trans-unit id="KBPaYJS">
+                <source>text.meta_categories</source>
+                <target>Категориите книги на %site%, за да разгледате целия каталог по жанр и по тема.</target>
+            </trans-unit>
+            <trans-unit id="9zvmHg9">
+                <source>text.meta_contributor</source>
+                <target>%name%, с публикации на %site%: представяне и списък на книгите.</target>
+            </trans-unit>
+            <trans-unit id="GG.83Id">
+                <source>text.meta_contributors</source>
+                <target>Авторите и илюстраторите, публикувани от %site%, с биографиите им и списъка на книгите им.</target>
+            </trans-unit>
+            <trans-unit id="a8Qr9ym">
+                <source>text.meta_listen</source>
+                <target>Книгите за слушане на %site%: истории, прочетени на глас, които да чуете направо онлайн.</target>
+            </trans-unit>
+            <trans-unit id="Xd9p5cD">
+                <source>text.meta_series</source>
+                <target>Всички поредици от книги на %site%, всяка със своите томове, свят и резюме.</target>
+            </trans-unit>
+            <trans-unit id="mF9uVqb">
+                <source>text.meta_strip</source>
+                <target>%title%, комиксова страница на %site% за четене онлайн. %summary%</target>
+            </trans-unit>
+            <trans-unit id="P.DE_dT">
+                <source>text.meta_strips</source>
+                <target>Всички поредици от комиксови страници на %site% за четене онлайн, страница след страница.</target>
+            </trans-unit>
+            <trans-unit id="SYzuLh_">
+                <source>text.release_alert_already_published</source>
+                <target>Тази книга вече излезе: можете да я разгледате още сега.</target>
+            </trans-unit>
+            <trans-unit id="Ga3wjSz">
+                <source>text.release_alert_privacy</source>
+                <target>Адресът ви се пази само за да ви съобщим за това излизане и се изтрива веднага след изпращането. Незабавно ще получите имейл за потвърждение с линк за отписване.</target>
+            </trans-unit>
+            <trans-unit id="A3vhiwv">
+                <source>text.release_alert_subscribed</source>
+                <target>Готово: ще ви известим веднага след излизането. Току-що ви изпратихме имейл за потвърждение.</target>
+            </trans-unit>
+            <trans-unit id="qfS4PRc">
+                <source>text.release_alert_unavailable</source>
+                <target>Тази книга вече не е в каталога и няма да бъде изпратен имейл за излизането ѝ.</target>
+            </trans-unit>
+            <trans-unit id="dxjjuJP">
+                <source>text.release_alert_unsubscribe_confirm</source>
+                <target>Едно щракване и адресът ви напуска този списък на чакащите: няма да получите известие за това излизане.</target>
+            </trans-unit>
+            <trans-unit id="ofTxT19">
+                <source>text.release_alert_unsubscribed</source>
+                <target>Адресът ви е изтрит: няма да получите съобщение за излизането.</target>
+            </trans-unit>
+            <trans-unit id="7TID4un">
+                <source>text.series</source>
+                <target>Тази история е част от нашата поредица</target>
+            </trans-unit>
+            <trans-unit id="vHINqha">
+                <source>text.strip_release_alert_already_published</source>
+                <target>Тази комиксова страница вече излезе: можете да я прочетете още сега.</target>
+            </trans-unit>
+            <trans-unit id="X24pGlU">
+                <source>text.strip_release_alert_unavailable</source>
+                <target>Тази комиксова страница вече не е онлайн и няма да бъде изпратен имейл за излизането ѝ.</target>
+            </trans-unit>
+            <trans-unit id="qkILXsD">
+                <source>text.strip_release_date</source>
+                <target>Дата на излизане: %date%</target>
+            </trans-unit>
+        </body>
+    </file>
+</xliff>

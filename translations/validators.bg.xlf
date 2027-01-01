@@ -1,0 +1,27 @@
+<?xml version="1.0"?>
+<xliff version="1.2" xmlns="urn:oasis:names:tc:xliff:document:1.2">
+    <file source-language="en" target-language="bg" datatype="plaintext" original="validators.en.xlf">
+        <body>
+            <trans-unit id="TZixjD4">
+                <source>label.character_slug-unique</source>
+                <target>Герой от тази поредица вече има този адрес</target>
+            </trans-unit>
+            <trans-unit id="nHuBlaU">
+                <source>label.coloring_not_png</source>
+                <target>Тази рисунка трябва да е PNG файл</target>
+            </trans-unit>
+            <trans-unit id="Ri_Y7jV">
+                <source>label.contributor_role_duplicate</source>
+                <target>Този човек вече има тази роля в книгата, изберете друга роля или друг човек</target>
+            </trans-unit>
+            <trans-unit id="62M6aq9">
+                <source>label.media_without_file</source>
+                <target>Този запис няма файл, добавете файл или изтрийте реда</target>
+            </trans-unit>
+            <trans-unit id="PcOHM_7">
+                <source>label.printable_not_pdf</source>
+                <target>Този документ трябва да е PDF файл</target>
+            </trans-unit>
+        </body>
+    </file>
+</xliff>

@@ -1,0 +1,3447 @@
+<?xml version="1.0"?>
+<xliff version="1.2" xmlns="urn:oasis:names:tc:xliff:document:1.2">
+    <file source-language="en" target-language="el" datatype="plaintext" original="book.en.xlf">
+        <body>
+            <trans-unit id="IzBoXOt">
+                <source>action.duplicate</source>
+                <target>Δημιουργία αντιγράφου</target>
+            </trans-unit>
+            <trans-unit id="dmZnPi4">
+                <source>action.preview_colorings</source>
+                <target>Προβολή των ζωγραφιών για χρωμάτισμα</target>
+            </trans-unit>
+            <trans-unit id="cm16A9p">
+                <source>action.publish_new_version</source>
+                <target>Δημοσίευση νέας έκδοσης</target>
+            </trans-unit>
+            <trans-unit id="He.mYrO">
+                <source>action.publish_new_version_disabled</source>
+                <target>Αυτό το βιβλίο έχει ήδη αντικατασταθεί από νεότερη έκδοση: η επόμενη έκδοση δημιουργείται από εκείνη</target>
+            </trans-unit>
+            <trans-unit id="KrzhzB_">
+                <source>action.restore</source>
+                <target>Επαναφορά</target>
+            </trans-unit>
+            <trans-unit id="VOwL1H0">
+                <source>action.translate</source>
+                <target>Μετάφραση</target>
+            </trans-unit>
+            <trans-unit id="8w7xgsI">
+                <source>action.trash</source>
+                <target>Κάδος</target>
+            </trans-unit>
+            <trans-unit id="CTyRVpC">
+                <source>action.view_on_site</source>
+                <target>Προβολή στον ιστότοπο</target>
+            </trans-unit>
+            <trans-unit id="X4j.TeG">
+                <source>confirm.delete_permanently</source>
+                <target>Να διαγραφεί οριστικά το «%title%» με όλα τα αρχεία του; Η διεύθυνσή του θα απαντά 410 μόνιμα.</target>
+            </trans-unit>
+            <trans-unit id="gtzKxeG">
+                <source>confirm.duplicate</source>
+                <target>Να δημιουργηθεί αντίγραφο του «%title%» με όλο το περιεχόμενό του;</target>
+            </trans-unit>
+            <trans-unit id="dm8sVDz">
+                <source>confirm.move_to_trash</source>
+                <target>Να μετακινηθεί στον κάδο το «%title%»; Η σελίδα του δεν θα εμφανίζεται πια, αλλά τίποτα δεν χάνεται: όλα μπορούν να επανέλθουν.</target>
+            </trans-unit>
+            <trans-unit id="2pKncNB">
+                <source>confirm.publish_new_version</source>
+                <target>Να μπουν στην άκρη όσα έχει δημοσιεύσει αυτό το βιβλίο έως τώρα; Δημιουργείται ένα δίδυμο βιβλίο, που παίρνει τις εκδόσεις που έχουν κυκλοφορήσει με τα αρχεία και τις πλατφόρμες τους. Αυτό εδώ κρατά τη διεύθυνση, τις βαθμολογίες και τις μεταφράσεις του, και ξεκινά πάλι με εκδόσεις προς συμπλήρωση. Το δίδυμο συνεχίζει να πωλείται με το ISBN του, φεύγει μόνο από τον κατάλογο.</target>
+            </trans-unit>
+            <trans-unit id="C1W6ukw">
+                <source>description.guided_project_book_apple_delivery</source>
+                <target>Η Apple Books δεν έρχεται να πάρει τίποτα: ο κατάλογος της παραδίδει κάθε νύχτα τα ψηφιακά βιβλία με επιλεγμένο το «Apple Books», μέσω του Transporter που είναι εγκατεστημένο στον διακομιστή. Μόνο για τον διαχειριστή: ρυθμίζεται στη διαμόρφωση.</target>
+            </trans-unit>
+            <trans-unit id="Q5BJ8Ui">
+                <source>description.guided_project_book_category_creation</source>
+                <target>Οργάνωση του καταλόγου ανά θέμα: μια κατηγορία, η πρόταση που την παρουσιάζει, και τα βιβλία που της αποδίδετε έπειτα από τη δική τους φόρμα. Δεν χρειάζεται αν τα βιβλία σας οργανώνονται μόνο ανά σειρά.</target>
+            </trans-unit>
+            <trans-unit id="g4K6Jac">
+                <source>description.guided_project_book_character_creation</source>
+                <target>Ποιος μιλά στις σελίδες κόμικ: ένας χαρακτήρας, το πορτρέτο του και η πρόταση που τον παρουσιάζει.</target>
+            </trans-unit>
+            <trans-unit id="V9Li2YL">
+                <source>description.guided_project_book_colorings</source>
+                <target>Ανεβάστε σε ένα βιβλίο ζωγραφιές σε PNG, με την εικονογράφηση της καθεμίας: η εφαρμογή τις χρωματίζει με ένα άγγιγμα, με τα χρώματα της ιστορίας.</target>
+            </trans-unit>
+            <trans-unit id="YT.YFdA">
+                <source>description.guided_project_book_composition</source>
+                <target>Πέρα από τα δικά της πεδία, η σελίδα ενός βιβλίου συντίθεται με μπλοκ: μπάνερ, κείμενο, γκαλερί, παρότρυνση για δράση.</target>
+            </trans-unit>
+            <trans-unit id="CP6tvUt">
+                <source>description.guided_project_book_contributor_creation</source>
+                <target>Ένα άτομο είναι μια γραμμή του καταλόγου, με δική του σελίδα που δείχνει όσα έχει υπογράψει. Δημιουργήστε το πρώτα: μια σειρά ή ένα βιβλίο το αναφέρει έπειτα, με επιλογή από αυτή τη λίστα.</target>
+            </trans-unit>
+            <trans-unit id="5r9vpv2">
+                <source>description.guided_project_book_creation</source>
+                <target>Ένα βιβλίο, η σειρά του, η ημερομηνία κυκλοφορίας και το εξώφυλλό του: όσα χρειάζονται για να υπάρχει η σελίδα του.</target>
+            </trans-unit>
+            <trans-unit id="IVy93Pr">
+                <source>description.guided_project_book_duplication</source>
+                <target>Ένα βιβλίο που μοιάζει με άλλο (ίδια σειρά, ίδια μορφή, ίδιοι σύνδεσμοι) αντιγράφεται με ένα κλικ και μετά μετονομάζεται. Το ίδιο κουμπί υπάρχει στις σειρές, στις σελίδες κόμικ και στα άτομα.</target>
+            </trans-unit>
+            <trans-unit id="HjeId48">
+                <source>description.guided_project_book_edition_sale</source>
+                <target>Μια ψηφιακή ή ηχητική έκδοση πωλείται ως αρχεία: EPUB, PDF, φυλλάδιο, MP3. Ανεβασμένα με την τιμή τους και με επιλεγμένο το «Κατάστημα», καταχωρίζονται στο κατάστημα του ιστότοπου όταν αποθηκεύεται το βιβλίο.</target>
+            </trans-unit>
+            <trans-unit id="UE7K7rp">
+                <source>description.guided_project_book_edition_withdrawal</source>
+                <target>Μια έκδοση που δεν πωλείται πια επιλέγεται ως εξαντλημένη: το κατάστημα την αποσύρει, η ροή ONIX το ανακοινώνει στα βιβλιοπωλεία, που κρατούν την εγγραφή της χωρίς να τη διαθέτουν προς αγορά, και η Apple Books την αποσύρει από την πώληση.</target>
+            </trans-unit>
+            <trans-unit id="jlCH.8q">
+                <source>description.guided_project_book_export</source>
+                <target>Ο κατάλογος εξάγεται από τον ιστότοπο σε SQL, CSV ή JSON: για αντίγραφο ασφαλείας, για μεταφορά σε άλλον ιστότοπο, για ανάγνωση σε υπολογιστικό φύλλο. Μόνο για τον διαχειριστή: εξάγεται ολόκληρος ο πίνακας.</target>
+            </trans-unit>
+            <trans-unit id="d0sG8Yc">
+                <source>description.guided_project_book_hidden</source>
+                <target>Ένα κρυφό βιβλίο μένει στον κατάλογο με τα αρχεία του, αλλά δεν εμφανίζεται πια σε καμία δημόσια σελίδα.</target>
+            </trans-unit>
+            <trans-unit id="kQFItdn">
+                <source>description.guided_project_book_index</source>
+                <target>Η σελίδα με την οποία ανοίγει ο κατάλογος: η πρόταση που υποδέχεται τον επισκέπτη και τα μπλοκ πάνω από τη λίστα.</target>
+            </trans-unit>
+            <trans-unit id="eCev1E_">
+                <source>description.guided_project_book_listen</source>
+                <target>Η σελίδα ακρόασης παίζει την ηχογράφηση του βιβλίου και γυρίζει τις σελίδες μαζί της, χωρίς να χρειάζεται κανένα μπλοκ.</target>
+            </trans-unit>
+            <trans-unit id="FJkrFzq">
+                <source>description.guided_project_book_media_move</source>
+                <target>Ένα αρχείο που μπήκε σε λάθος λίστα σύρεται στη σωστή, χωρίς να αλλάξει το ίδιο το αρχείο: δεν χρειάζεται να το διαγράψετε και να το ανεβάσετε ξανά.</target>
+            </trans-unit>
+            <trans-unit id="0usgzut">
+                <source>description.guided_project_book_onix_feed</source>
+                <target>Η ροή ONIX 3.0 περιγράφει κάθε έκδοση με ISBN-13 (τιμή, διαθεσιμότητα, διάρκεια, ταξινόμηση) στα online βιβλιοπωλεία και στους διανομείς. Μόνο για τον διαχειριστή: ρυθμίζεται στη διαμόρφωση.</target>
+            </trans-unit>
+            <trans-unit id="GaHpoWp">
+                <source>description.guided_project_book_printables</source>
+                <target>Σελίδες χρωματισμού, φύλλα δραστηριοτήτων, πατρόν: ανεβάστε αρχεία PDF σε ένα βιβλίο και η σελίδα του τα προσφέρει αμέσως για εκτύπωση.</target>
+            </trans-unit>
+            <trans-unit id="qKPaJ8x">
+                <source>description.guided_project_book_reader</source>
+                <target>Το εργαλείο ανάγνωσης παίζει την ηχογράφηση ενός άλμπουμ και γυρίζει τις σελίδες μαζί της, στα δευτερόλεπτα που του δίνετε.</target>
+            </trans-unit>
+            <trans-unit id="vfRiQY8">
+                <source>description.guided_project_book_serie_creation</source>
+                <target>Μια σειρά συγκεντρώνει τα βιβλία ή τις σελίδες κόμικ μιας συλλογής. Αν τη δημιουργήσετε πρώτα, δεν θα χρειαστεί να επιστρέψετε σε κάθε βιβλίο για να το συνδέσετε.</target>
+            </trans-unit>
+            <trans-unit id="MDctu1g">
+                <source>description.guided_project_book_sorting</source>
+                <target>Οι σειρές, τα άτομα, οι κατηγορίες και οι χαρακτήρες εμφανίζονται στον ιστότοπο με τη σειρά που ορίζετε εδώ, σύροντας τις γραμμές τους. Τίποτα στην οθόνη δεν το λέει, και η ταξινόμηση μιας στήλης αλλάζει μόνο αυτό που βλέπετε.</target>
+            </trans-unit>
+            <trans-unit id="0ebzwCX">
+                <source>description.guided_project_book_strip_creation</source>
+                <target>Μια σελίδα κόμικ, η σειρά που την αφηγείται, η θέση της και το σχέδιό της: όσα χρειάζονται για να δημοσιευτεί.</target>
+            </trans-unit>
+            <trans-unit id="Sr_0fZh">
+                <source>description.guided_project_book_translation</source>
+                <target>Το ίδιο βιβλίο σε άλλη γλώσσα: ο τίτλος και η περίληψη είναι δικά της, ενώ ο αριθμός, οι εκδόσεις και οι σύνδεσμοι πώλησης είναι ίδιοι παντού.</target>
+            </trans-unit>
+            <trans-unit id="pNsC2xL">
+                <source>description.guided_project_book_trash</source>
+                <target>Τίποτα δεν χάνεται με ένα κλικ: ένα βιβλίο στον κάδο κρατά τη σελίδα και τα αρχεία του, και η ίδια οθόνη δείχνει τι υπάρχει εκεί.</target>
+            </trans-unit>
+            <trans-unit id="5xAALK6">
+                <source>description.guided_project_book_version_publication</source>
+                <target>Ό,τι έχει κυκλοφορήσει έως τώρα μπαίνει σε ένα δίδυμο βιβλίο, ενώ το βιβλίο κρατά τη διεύθυνση, τις βαθμολογίες και τις μεταφράσεις του για να δεχτεί το νέο κείμενο.</target>
+            </trans-unit>
+            <trans-unit id="V_kgLDK">
+                <source>description.guided_project_book_video</source>
+                <target>Ένα τρέιλερ, μια ανάγνωση, μια συνέντευξη: ένα βίντεο στο YouTube ή ανεβασμένο στον ιστότοπο εμφανίζεται στη σελίδα του βιβλίου και δηλώνεται στις μηχανές αναζήτησης.</target>
+            </trans-unit>
+            <trans-unit id="aGA6z6B">
+                <source>description.guided_step_book_apple_delivery_account</source>
+                <target>Ο πάροχος όπως τον εμφανίζει το Transporter, το αναγνωριστικό Apple, και ένας κωδικός πρόσβασης για εφαρμογή που δημιουργείται στο account.apple.com: δεν θα ζητηθεί κωδικός με SMS.</target>
+            </trans-unit>
+            <trans-unit id="V5yCiMz">
+                <source>description.guided_step_book_apple_delivery_done</source>
+                <target>Κάθε νύχτα, οι επιλεγμένες εκδόσεις με αλλαγμένο αρχείο φεύγουν για την Apple. Ένα βιβλίο που η Apple δεν έχει ακόμη δημιουργείται εκεί: αν είναι δωρεάν, διατίθεται στην ημερομηνία του, αν έχει τιμή, μένει εκτός πώλησης ώσπου να την επιλέξετε στο iTunes Connect. Ο σύνδεσμος Apple Books προστίθεται έπειτα μόνος του στο βιβλίο, μόλις η Apple αρχίσει να το πουλά.</target>
+            </trans-unit>
+            <trans-unit id="8I_Y7hc">
+                <source>description.guided_step_book_apple_delivery_edit</source>
+                <target>Ξεκινήστε από το Transporter και συνεχίστε με τις υπόλοιπες.</target>
+            </trans-unit>
+            <trans-unit id="LUbahVj">
+                <source>description.guided_step_book_apple_delivery_editions</source>
+                <target>Σε κάθε βιβλίο, επιλέξτε «Apple Books» στην ψηφιακή έκδοση, με το EPUB της, το μπροστινό εξώφυλλο με τουλάχιστον 1400 pixel και, για EPUB που διαβάζεται φωναχτά, το απόσπασμά του.</target>
+            </trans-unit>
+            <trans-unit id="Xon1aHX">
+                <source>description.guided_step_book_apple_delivery_open</source>
+                <target>Οι τέσσερις ρυθμίσεις της Apple Books: Transporter, πάροχος, αναγνωριστικό Apple και κωδικός πρόσβασης για εφαρμογή.</target>
+            </trans-unit>
+            <trans-unit id="UeW8pUN">
+                <source>description.guided_step_book_apple_delivery_transporter</source>
+                <target>Η πλήρης διαδρομή του iTMSTransporter στον διακομιστή, για παράδειγμα /home/account/itms/bin/iTMSTransporter. Αν είναι κενή, δεν παραδίδεται τίποτα. Κάντε αποθήκευση.</target>
+            </trans-unit>
+            <trans-unit id="5kHBelb">
+                <source>description.guided_step_book_category_creation_code</source>
+                <target>Οι κωδικοί του κλάδου (CLIL, Thema, BISAC), ένα πεδίο ανά ταξινόμηση, που η ροή ONIX διαβιβάζει στα online βιβλιοπωλεία. Αφήστε τα κενά αν δεν τα χρειάζεστε.</target>
+            </trans-unit>
+            <trans-unit id="R8Rp9q8">
+                <source>description.guided_step_book_category_creation_done</source>
+                <target>Η κατηγορία υπάρχει. Αποδώστε της βιβλία από τη δική τους φόρμα και, αν θέλετε να έχει δική της σελίδα, συμπληρώστε το «Πρόθεμα URL της λίστας κατηγοριών βιβλίων» στη διαμόρφωση: χωρίς αυτό, το όνομά της εμφανίζεται στις σελίδες των βιβλίων χωρίς σύνδεσμο.</target>
+            </trans-unit>
+            <trans-unit id="0KowA7R">
+                <source>description.guided_step_book_category_creation_new</source>
+                <target>Το κουμπί ανοίγει τη φόρμα δημιουργίας.</target>
+            </trans-unit>
+            <trans-unit id="SrfnwAx">
+                <source>description.guided_step_book_category_creation_open</source>
+                <target>Η οθόνη δείχνει τις κατηγορίες του καταλόγου. Μια κατηγορία λέει για τι μιλά ένα βιβλίο, ενώ η σειρά λέει πού ανήκει: ένα βιβλίο έχει όσες κατηγορίες του ταιριάζουν, ή καμία.</target>
+            </trans-unit>
+            <trans-unit id="aBC4DCa">
+                <source>description.guided_step_book_category_creation_summary</source>
+                <target>Η πρόταση στην αρχή της σελίδας της, που εμφανίζεται και στα αποτελέσματα αναζήτησης. Μια λίστα χωρίς ούτε μία δική της λέξη είναι μια σελίδα χωρίς δικό της περιεχόμενο.</target>
+            </trans-unit>
+            <trans-unit id="e8YAjV3">
+                <source>description.guided_step_book_category_creation_title</source>
+                <target>Η λέξη με την οποία οι αναγνώστες θα βρουν αυτά τα βιβλία: «Μυθιστορήματα», «Παιδικά», «Σημειωματάρια». Από αυτήν προκύπτει η διεύθυνση της σελίδας της.</target>
+            </trans-unit>
+            <trans-unit id="ZOKSiW4">
+                <source>description.guided_step_book_character_creation_done</source>
+                <target>Οι σελίδες κόμικ μπορούν πλέον να δείχνουν ποιος μιλά, με επιλογή από αυτή τη λίστα.</target>
+            </trans-unit>
+            <trans-unit id="FcCmxJl">
+                <source>description.guided_step_book_character_creation_group</source>
+                <target>«Ήρωες», «Κακοί»: αυτό που χωρίζει τη σελίδα της σειράς σε περισσότερες γραμμές. Αν μείνει κενό, όλοι μπαίνουν σε μία.</target>
+            </trans-unit>
+            <trans-unit id="MpAo1.W">
+                <source>description.guided_step_book_character_creation_name</source>
+                <target>Το όνομα όπως το λένε οι σελίδες κόμικ: αυτό γράφουν τα σήματα.</target>
+            </trans-unit>
+            <trans-unit id="nkDuwic">
+                <source>description.guided_step_book_character_creation_new</source>
+                <target>Το κουμπί ανοίγει την κενή φόρμα ενός χαρακτήρα.</target>
+            </trans-unit>
+            <trans-unit id="YyikeqZ">
+                <source>description.guided_step_book_character_creation_open</source>
+                <target>Οι «Χαρακτήρες» δείχνουν όσους υπάρχουν σε όλες τις σειρές, τον καθένα στη δική του.</target>
+            </trans-unit>
+            <trans-unit id="R4qHwEG">
+                <source>description.guided_step_book_character_creation_portrait</source>
+                <target>Το πορτρέτο που θα έχουν όλες οι σελίδες κόμικ όπου μιλά, ανεβασμένο μία μόνο φορά.</target>
+            </trans-unit>
+            <trans-unit id="xSCoGJX">
+                <source>description.guided_step_book_character_creation_presentation</source>
+                <target>Η πρόταση που διαβάζεται κάτω από το πορτρέτο του, στη σελίδα της σειράς.</target>
+            </trans-unit>
+            <trans-unit id="BhLOSNP">
+                <source>description.guided_step_book_character_creation_serie</source>
+                <target>Ένας χαρακτήρας ανήκει σε μία σειρά: δύο σειρές μπορούν να έχουν η καθεμία τον δικό της «Μπαμπά».</target>
+            </trans-unit>
+            <trans-unit id="v6XO8dt">
+                <source>description.guided_step_book_character_creation_slug</source>
+                <target>Προκύπτει από το όνομα και φιλτράρει τη λίστα των σελίδων κόμικ. Αλλάξτε τη διεύθυνση πριν από την πρώτη δημοσίευση, όχι μετά.</target>
+            </trans-unit>
+            <trans-unit id="Ek0rtWb">
+                <source>description.guided_step_book_colorings_done</source>
+                <target>Μόλις κυκλοφορήσει το βιβλίο, η εφαρμογή προσφέρει τις δημοσιευμένες ζωγραφιές του, την καθεμία με τις ξυλομπογιές της.</target>
+            </trans-unit>
+            <trans-unit id="eDpofr.">
+                <source>description.guided_step_book_colorings_edit</source>
+                <target>Επιλέξτε το βιβλίο που θα δεχτεί τις ζωγραφιές.</target>
+            </trans-unit>
+            <trans-unit id="In7m337">
+                <source>description.guided_step_book_colorings_list</source>
+                <target>Μία γραμμή ανά ζωγραφιά: ένας τίτλος, το PNG με μαύρες γραμμές και η έγχρωμη εικονογράφηση από την οποία προέρχεται, που δίνει τις ξυλομπογιές της, και, αν το προσφέρει ο ιστότοπός σας, ένα επίπεδο. Με ημερομηνία δημοσίευσης, η ζωγραφιά εμφανίζεται εκείνη την ημέρα, από μόνη της.</target>
+            </trans-unit>
+            <trans-unit id="8OkeSWe">
+                <source>description.guided_step_book_colorings_open</source>
+                <target>Οι ζωγραφιές για χρωμάτισμα ανεβαίνουν στο βιβλίο από το οποίο προέρχονται.</target>
+            </trans-unit>
+            <trans-unit id="G_OK2fs">
+                <source>description.guided_step_book_colorings_preview</source>
+                <target>Αυτό το κουμπί δείχνει όλες τις ζωγραφιές του βιβλίου, ανά επίπεδο, με τον τίτλο, την ημέρα και τις ξυλομπογιές τους, ακόμη και όσες δεν έχουν βγει ακόμη.</target>
+            </trans-unit>
+            <trans-unit id="QmMk4WE">
+                <source>description.guided_step_book_composition_add</source>
+                <target>Κάθε μπλοκ έχει τον τύπο του και τη δική του φόρμα, και μπαίνουν το ένα κάτω από το άλλο με τη σειρά της σελίδας.</target>
+            </trans-unit>
+            <trans-unit id="X53.ITK">
+                <source>description.guided_step_book_composition_done</source>
+                <target>Τα μπλοκ εμφανίζονται κάτω από τις πληροφορίες του βιβλίου, στη δημόσια σελίδα του.</target>
+            </trans-unit>
+            <trans-unit id="wF6oKEe">
+                <source>description.guided_step_book_composition_edit</source>
+                <target>Το μολύβι ανοίγει τη φόρμα ενός βιβλίου που υπάρχει ήδη.</target>
+            </trans-unit>
+            <trans-unit id=".WXSibX">
+                <source>description.guided_step_book_composition_heading</source>
+                <target>Μια λίστα έχει πλέον τον δικό της υπέρτιτλο, τίτλο, παράγραφο και χρώμα φόντου: δεν χρειάζεται πια μια «Ενότητα κειμένου» πάνω από το πλέγμα.</target>
+            </trans-unit>
+            <trans-unit id="acTCj2X">
+                <source>description.guided_step_book_composition_listing</source>
+                <target>Οι τύποι λίστας (βιβλία, σειρές, κατηγορίες, άτομα, προσεχή, σελίδες κόμικ) αντλούν το πλέγμα τους από τον κατάλογο και ενημερώνονται μόνοι τους.</target>
+            </trans-unit>
+            <trans-unit id="xM7BPum">
+                <source>description.guided_step_book_composition_open</source>
+                <target>Η οθόνη των βιβλίων δείχνει ολόκληρο τον κατάλογο.</target>
+            </trans-unit>
+            <trans-unit id=".GfS8Qj">
+                <source>description.guided_step_book_composition_tab</source>
+                <target>Η τελευταία καρτέλα της φόρμας περιέχει τη σύνθεση της σελίδας.</target>
+            </trans-unit>
+            <trans-unit id="YJAmTzg">
+                <source>description.guided_step_book_contributor_creation_done</source>
+                <target>Η σελίδα του δημοσιεύτηκε, ακόμη χωρίς έργα. Μια σειρά ή ένα βιβλίο το επιλέγει πλέον στα πεδία «Συγγραφέας» και «Εικονογράφος», και εμφανίζεται εκεί από μόνο του.</target>
+            </trans-unit>
+            <trans-unit id="BloTzU.">
+                <source>description.guided_step_book_contributor_creation_links</source>
+                <target>Μία γραμμή ανά πλατφόρμα, προς τη σελίδα που δείχνει όλα όσα έχει υπογράψει αυτό το άτομο: τη δική του σελίδα, όχι τη σελίδα ενός βιβλίου. Κάθε σύνδεσμος χρειάζεται την πλατφόρμα και την πλήρη διεύθυνσή του.</target>
+            </trans-unit>
+            <trans-unit id="ZZSrxfd">
+                <source>description.guided_step_book_contributor_creation_name</source>
+                <target>Το όνομα που εμφανίζεται στη σελίδα του και κάτω από κάθε βιβλίο που έχει υπογράψει. Από αυτό προκύπτει η διεύθυνση της σελίδας.</target>
+            </trans-unit>
+            <trans-unit id="QWKuofP">
+                <source>description.guided_step_book_contributor_creation_new</source>
+                <target>Το κουμπί ανοίγει τη φόρμα ενός νέου ατόμου.</target>
+            </trans-unit>
+            <trans-unit id="lHJ5XhH">
+                <source>description.guided_step_book_contributor_creation_open</source>
+                <target>Η οθόνη με όλα τα άτομα που αναφέρονται στον κατάλογο.</target>
+            </trans-unit>
+            <trans-unit id="TabWxmg">
+                <source>description.guided_step_book_contributor_creation_portrait</source>
+                <target>Μία μόνο εικόνα, στην αρχή της σελίδας του: αν αφήσετε άλλο αρχείο στην υπάρχουσα γραμμή, την αντικαθιστά.</target>
+            </trans-unit>
+            <trans-unit id="Tot.bTt">
+                <source>description.guided_step_book_contributor_creation_summary</source>
+                <target>Οι λίγες γραμμές που ανοίγουν τη σελίδα του, πάνω από όσα έχει υπογράψει.</target>
+            </trans-unit>
+            <trans-unit id="3W3CD9A">
+                <source>description.guided_step_book_contributor_creation_website</source>
+                <target>Η δική του διεύθυνση, στην οποία οδηγεί η σελίδα του. Ένα βιβλίο που το αναφέρει δεν χρειάζεται πια να τη γράφει.</target>
+            </trans-unit>
+            <trans-unit id="jpNzYRk">
+                <source>description.guided_step_book_creation_author</source>
+                <target>Η ίδια λίστα με της σειράς. Αν μείνει κενό, ένα βιβλίο μιας σειράς αναφέρει όποιον αναφέρει και η σειρά. Συμπληρώστε το μόνο για βιβλίο που υπογράφει κάποιος άλλος.</target>
+            </trans-unit>
+            <trans-unit id="OKcYtbC">
+                <source>description.guided_step_book_creation_categories</source>
+                <target>Για τι μιλά το βιβλίο: όσες κατηγορίες τού ταιριάζουν, ή καμία. Η σειρά από πάνω λέει πού ανήκει, και αυτό είναι άλλο ερώτημα.</target>
+            </trans-unit>
+            <trans-unit id="aQ0akEr">
+                <source>description.guided_step_book_creation_contributors</source>
+                <target>Ποιος άλλος συμμετείχε, όπως η φωνή που το διάβασε ή η πένα που το μετέφρασε: μία γραμμή ανά άτομο και ρόλο</target>
+            </trans-unit>
+            <trans-unit id="rlVv156">
+                <source>description.guided_step_book_creation_done</source>
+                <target>Η σελίδα του δημοσιεύτηκε, και ο χάρτης ιστότοπου τη δηλώνει στην επόμενη αναδημιουργία του, που έχει συντόμευση στον πίνακα ελέγχου.</target>
+            </trans-unit>
+            <trans-unit id="9uBK1xq">
+                <source>description.guided_step_book_creation_edition_channels</source>
+                <target>Επιλέξτε πού πηγαίνει η έκδοση: στο κατάστημα του ιστότοπου, στη ροή ONIX που διαβάζουν τα βιβλιοπωλεία, στο Google Play Books</target>
+            </trans-unit>
+            <trans-unit id="QLpGkWa">
+                <source>description.guided_step_book_creation_editions</source>
+                <target>Κάθε μορφή στην οποία κυκλοφορεί το βιβλίο (έντυπη, ψηφιακή, ηχητική), με το ISBN και την ημερομηνία κυκλοφορίας της, που ανοίγει επιτόπου</target>
+            </trans-unit>
+            <trans-unit id="6qon4AP">
+                <source>description.guided_step_book_creation_editions_add</source>
+                <target>Το κουμπί ανοίγει μία ακόμη έκδοση: η τιμή της, τα αρχεία με τα οποία πωλείται και τα κανάλια όπου πηγαίνει ορίζονται μέσα στο ίδιο πλαίσιο</target>
+            </trans-unit>
+            <trans-unit id=".KDAbfg">
+                <source>description.guided_step_book_creation_new</source>
+                <target>Το κουμπί προσθήκης ανοίγει τη φόρμα ενός κενού βιβλίου.</target>
+            </trans-unit>
+            <trans-unit id="A3d48nx">
+                <source>description.guided_step_book_creation_open</source>
+                <target>Η οθόνη των βιβλίων δείχνει ολόκληρο τον κατάλογο.</target>
+            </trans-unit>
+            <trans-unit id="2Y_mLVH">
+                <source>description.guided_step_book_creation_page_tab</source>
+                <target>Η δεύτερη καρτέλα της φόρμας, με τις εκδόσεις και τη συμμετοχική χρηματοδότηση</target>
+            </trans-unit>
+            <trans-unit id="veI3Jgo">
+                <source>description.guided_step_book_creation_published</source>
+                <target>Ένα βιβλίο χωρίς ημερομηνία, ή με μελλοντική ημερομηνία, μένει εκτός των δημόσιων λιστών και εμφανίζεται στα προσεχή.</target>
+            </trans-unit>
+            <trans-unit id="qKmbdpy">
+                <source>description.guided_step_book_creation_report</source>
+                <target>Οι επισκέπτες μπορούν να αναφέρουν ένα πρόβλημα κάτω από τη σελίδα του βιβλίου, αν οι αναφορές είναι ανοιχτές. Με τη γενική ρύθμιση, το βιβλίο ακολουθεί τις Ρυθμίσεις αναφορών, που είναι κλειστές για τα βιβλία όσο δεν τις ανοίγετε.</target>
+            </trans-unit>
+            <trans-unit id="Gcj9PEQ">
+                <source>description.guided_step_book_creation_serie</source>
+                <target>Το βιβλίο παίρνει τη θέση του στη σειρά, και η σελίδα της δείχνει τους τόμους της.</target>
+            </trans-unit>
+            <trans-unit id="x5k_Kqu">
+                <source>description.guided_step_book_creation_title</source>
+                <target>Ο τίτλος συμπληρώνει το αναγνωριστικό URL ακριβώς από κάτω, που είναι η διεύθυνση της σελίδας του βιβλίου.</target>
+            </trans-unit>
+            <trans-unit id="MsQoDAS">
+                <source>description.guided_step_book_duplication_done</source>
+                <target>Τίποτα δεν το συνδέει πια με το πρωτότυπο: όταν αλλάζετε το ένα, το άλλο μένει ανέπαφο.</target>
+            </trans-unit>
+            <trans-unit id="Pu.1HXm">
+                <source>description.guided_step_book_duplication_duplicate</source>
+                <target>Επιβεβαιώστε, και το αντίγραφο αποθηκεύεται αμέσως, κρυφό, με τα αρχεία, τους συνδέσμους και τα μπλοκ του, και ανοίγει στη δική του οθόνη επεξεργασίας: αποεπιλέξτε «Κρυφό» όταν το ξαναδουλέψετε. Τα βιβλία μιας σειράς δεν αντιγράφονται ποτέ μαζί της: η αντιγραφή ενός βιβλίου είναι χωριστή απόφαση.</target>
+            </trans-unit>
+            <trans-unit id="NmG1rVc">
+                <source>description.guided_step_book_duplication_open</source>
+                <target>Ο κατάλογος, όπου επιλέγετε το βιβλίο προς αντιγραφή.</target>
+            </trans-unit>
+            <trans-unit id="5z2N2SP">
+                <source>description.guided_step_book_duplication_title</source>
+                <target>Ο τίτλος και η διεύθυνση έρχονται με ένδειξη αντιγράφου, για να μη συγκρούονται με το πρωτότυπο: αλλάξτε και τα δύο όπως θέλετε.</target>
+            </trans-unit>
+            <trans-unit id="ScFOzvw">
+                <source>description.guided_step_book_edition_sale_channels</source>
+                <target>Το «Κατάστημα» τη βάζει σε πώληση στον ιστότοπο. Το ONIX και η Google τη γνωστοποιούν στα βιβλιοπωλεία και στο Google Play Books.</target>
+            </trans-unit>
+            <trans-unit id="iXIngu.">
+                <source>description.guided_step_book_edition_sale_covers</source>
+                <target>Το εξώφυλλο και το οπισθόφυλλο όπως σχεδιάστηκαν, που δεν πωλούνται ποτέ: παρουσιάζουν το βιβλίο στο κατάστημα και στην Google. Μια ηχητική έκδοση χρειάζεται τετράγωνο εξώφυλλο, αλλιώς δεν στέλνεται στην Google.</target>
+            </trans-unit>
+            <trans-unit id="S5uubtb">
+                <source>description.guided_step_book_edition_sale_done</source>
+                <target>Το προϊόν του βιβλίου καταχωρίζεται στο κατάστημα, με ένα είδος ανά αρχείο. Η Google έρχεται μόνη της να πάρει τα ψηφιακά και τα ηχητικά βιβλία.</target>
+            </trans-unit>
+            <trans-unit id="O.G..T1">
+                <source>description.guided_step_book_edition_sale_edit</source>
+                <target>Εκείνο που έχει ψηφιακή ή ηχητική έκδοση έτοιμη προς πώληση.</target>
+            </trans-unit>
+            <trans-unit id="LgOc2qn">
+                <source>description.guided_step_book_edition_sale_files</source>
+                <target>Μία θέση για κάθε αρχείο που πουλά η έκδοση, με την τιμή του με ΦΠΑ: μια ψηφιακή έκδοση παίρνει το EPUB (με επιλεγμένο το «Διαβάζεται φωναχτά» αν διαβάζει το κείμενό του), το PDF και το φυλλάδιο, μια ηχητική έκδοση το MP3. Αν η τιμή καταλόγου της ψηφιακής έκδοσης, πάνω από τα αρχεία, είναι 0, το βιβλίο προσφέρεται δωρεάν: η σελίδα του γράφει τότε «Δωρεάν απόκτηση».</target>
+            </trans-unit>
+            <trans-unit id="wdXHhRC">
+                <source>description.guided_step_book_edition_sale_open</source>
+                <target>Ο κατάλογος, όπου επιλέγετε το βιβλίο προς πώληση.</target>
+            </trans-unit>
+            <trans-unit id="4_lptoQ">
+                <source>description.guided_step_book_edition_sale_tab</source>
+                <target>Η καρτέλα με τις εκδόσεις του βιβλίου.</target>
+            </trans-unit>
+            <trans-unit id="FRdlJpz">
+                <source>description.guided_step_book_edition_sale_unfold</source>
+                <target>Κάντε κλικ στον τίτλο της έκδοσης που θα πουλήσετε: ανοίγει το πλαίσιό της.</target>
+            </trans-unit>
+            <trans-unit id="ywSsFKr">
+                <source>description.guided_step_book_edition_withdrawal_done</source>
+                <target>Το κατάστημα την αποσύρει, η ροή ONIX την ανακοινώνει πλέον ως εξαντλημένη και η Apple Books την αποσύρει από την πώληση απόψε. Τα βιβλιοπωλεία κρατούν την εγγραφή της χωρίς να τη διαθέτουν προς αγορά.</target>
+            </trans-unit>
+            <trans-unit id="xG0xtYi">
+                <source>description.guided_step_book_edition_withdrawal_edit</source>
+                <target>Εκείνο που η έκδοσή του δεν πωλείται πια.</target>
+            </trans-unit>
+            <trans-unit id="ChsQGND">
+                <source>description.guided_step_book_edition_withdrawal_open</source>
+                <target>Ο κατάλογος, όπου επιλέγετε το βιβλίο.</target>
+            </trans-unit>
+            <trans-unit id="iEQFDqb">
+                <source>description.guided_step_book_edition_withdrawal_out_of_print</source>
+                <target>Την ημέρα που η έκδοση παύει να πωλείται.</target>
+            </trans-unit>
+            <trans-unit id="xkLH2qO">
+                <source>description.guided_step_book_edition_withdrawal_tab</source>
+                <target>Η καρτέλα με τις εκδόσεις του βιβλίου.</target>
+            </trans-unit>
+            <trans-unit id="e4QQ7dn">
+                <source>description.guided_step_book_edition_withdrawal_unfold</source>
+                <target>Κάντε κλικ στον τίτλο της έκδοσης που θα αποσύρετε: ανοίγει το πλαίσιό της.</target>
+            </trans-unit>
+            <trans-unit id="_tWJalT">
+                <source>description.guided_step_book_export_done</source>
+                <target>Ένα JSON περνά ξανά από την εισαγωγή ενός άλλου ιστότοπου, που διαβάζει τα ίδια κλειδιά με όσα έγραψε αυτός.</target>
+            </trans-unit>
+            <trans-unit id="bpp2yWI">
+                <source>description.guided_step_book_export_format</source>
+                <target>Το CSV ανοίγει σε υπολογιστικό φύλλο, το JSON διαβάζεται από μια εισαγωγή, το SQL αναπαράγει τον πίνακα ως έχει. Η λήψη του αρχείου γίνεται αμέσως.</target>
+            </trans-unit>
+            <trans-unit id="5u7hs_M">
+                <source>description.guided_step_book_export_group</source>
+                <target>Το κουμπί συγκεντρώνει τις τρεις μορφές σε ένα μενού.</target>
+            </trans-unit>
+            <trans-unit id="H48OCeo">
+                <source>description.guided_step_book_export_open</source>
+                <target>Τα ίδια κουμπιά υπάρχουν στις σειρές, στις σελίδες κόμικ και στα άτομα, και το καθένα εξάγει τον δικό του πίνακα.</target>
+            </trans-unit>
+            <trans-unit id="73hHOCy">
+                <source>description.guided_step_book_export_select</source>
+                <target>Για να πάρετε μόνο μερικά βιβλία και όχι ολόκληρο τον πίνακα, επιλέξτε τα: το πλαίσιο στην κεφαλίδα επιλέγει όλη τη σελίδα.</target>
+            </trans-unit>
+            <trans-unit id="EYOLNre">
+                <source>description.guided_step_book_export_selection</source>
+                <target>Η γραμμή εμφανίζεται μόλις επιλεγεί μια σειρά, και εξάγει μόνο όσα είναι επιλεγμένα.</target>
+            </trans-unit>
+            <trans-unit id="xivBkbL">
+                <source>description.guided_step_book_hidden_done</source>
+                <target>Η σελίδα του απαντά 404 και δεν αφαιρέθηκε τίποτα: δεν είναι ο κάδος.</target>
+            </trans-unit>
+            <trans-unit id="CRFYTFB">
+                <source>description.guided_step_book_hidden_edit</source>
+                <target>Ο ίδιος διακόπτης υπάρχει στη φόρμα, όπου αυτό που αλλάζει γράφεται από κάτω.</target>
+            </trans-unit>
+            <trans-unit id="vY1T86z">
+                <source>description.guided_step_book_hidden_field</source>
+                <target>Πρώτη καρτέλα, δίπλα στο «Δημοσιεύτηκε»: η γραμμή βοήθειας λέει πού δεν απαντά πια ένα κρυφό βιβλίο.</target>
+            </trans-unit>
+            <trans-unit id="pK3uZII">
+                <source>description.guided_step_book_hidden_open</source>
+                <target>Η λίστα των βιβλίων, όπου ο διακόπτης υπάρχει σε κάθε γραμμή.</target>
+            </trans-unit>
+            <trans-unit id="nlryHN4">
+                <source>description.guided_step_book_hidden_switch</source>
+                <target>Ένα κλικ αποσύρει το βιβλίο από τον ιστότοπο, ένα δεύτερο το επαναφέρει, χωρίς άλλη αποθήκευση.</target>
+            </trans-unit>
+            <trans-unit id="7lewQY3">
+                <source>description.guided_step_book_index_blocks</source>
+                <target>Νέα κυκλοφορία, επιχειρήματα, μήνυμα υποδοχής: οι ίδιοι τύποι με μιας σελίδας του ιστότοπου.</target>
+            </trans-unit>
+            <trans-unit id="gLdlRhn">
+                <source>description.guided_step_book_index_intro</source>
+                <target>Η πρόταση του ίδιου του καταλόγου, πάνω από όλα τα άλλα. Αν μείνει κενή, η σελίδα δείχνει εκείνη που έδειχνε πάντα.</target>
+            </trans-unit>
+            <trans-unit id="TbW_RRv">
+                <source>description.guided_step_book_index_open</source>
+                <target>Μια οθόνη για μία μόνο γραμμή, που ανοίγει απευθείας στη φόρμα της: εδώ δεν υπάρχει τίποτα για να εμφανιστεί σε λίστα.</target>
+            </trans-unit>
+            <trans-unit id="u4mVPl1">
+                <source>description.guided_step_book_index_save</source>
+                <target>Η σελίδα των βιβλίων δείχνει την πρόταση και τα μπλοκ μόλις αποθηκευτεί η γραμμή.</target>
+            </trans-unit>
+            <trans-unit id="uM1RqSY">
+                <source>description.guided_step_book_listen_audios</source>
+                <target>Η φωνή που διαβάζει το βιβλίο, σε mp3, ogg, m4a ή wav.</target>
+            </trans-unit>
+            <trans-unit id="Nq1TAE5">
+                <source>description.guided_step_book_listen_cues</source>
+                <target>Ένα αρχείο WebVTT: το δευτερόλεπτο όπου αρχίζει κάθε σελίδα στην ηχογράφηση. Με αυτό, οι σελίδες γυρίζουν στον ρυθμό της φωνής.</target>
+            </trans-unit>
+            <trans-unit id="u7M2BLI">
+                <source>description.guided_step_book_listen_done</source>
+                <target>Η σελίδα ακρόασης απαντά μόνο αν ο ιστότοπος της έχει δώσει διεύθυνση, με το «Πρόθεμα URL των βιβλίων για ακρόαση» στη διαμόρφωση, και ανοίγει μόνο όταν κυκλοφορήσει το βιβλίο: έως τότε, η σελίδα του δείχνει μόνο τους συνδέσμους προς τις εφαρμογές podcast. Η ρύθμιση «Ήχος σελίδας» προσθέτει έναν μικρό ήχο κάθε φορά που η φωνή γυρίζει σελίδα. Κάθε ακρόαση που φτάνει στο τέλος μετριέται. Ο αριθμός εμφανίζεται στη σελίδα του βιβλίου και στη σελίδα ακρόασης μόλις φτάσει τη ρύθμιση «Εμφάνιση ακροάσεων από».</target>
+            </trans-unit>
+            <trans-unit id="GBg0WvF">
+                <source>description.guided_step_book_listen_edit</source>
+                <target>Ένα αποθηκευμένο βιβλίο, του οποίου έχετε πρόχειρες τις σελίδες και την ηχογράφηση.</target>
+            </trans-unit>
+            <trans-unit id="z1BcUAF">
+                <source>description.guided_step_book_listen_open</source>
+                <target>Η λίστα των βιβλίων, από όπου ανοίγει εκείνο που θα προσφέρετε για ακρόαση.</target>
+            </trans-unit>
+            <trans-unit id="IpcXafE">
+                <source>description.guided_step_book_listen_pages</source>
+                <target>Μία εικόνα ανά σελίδα, με τη σειρά ανάγνωσης: αυτές γυρίζουν κατά την ακρόαση.</target>
+            </trans-unit>
+            <trans-unit id="GpzK0KT">
+                <source>description.guided_step_book_listen_tab</source>
+                <target>Η δεύτερη καρτέλα, με τα αρχεία του βιβλίου.</target>
+            </trans-unit>
+            <trans-unit id="xJJ7KLd">
+                <source>description.guided_step_book_media_move_done</source>
+                <target>Μένει στο δικό του βιβλίο: μια λίστα άλλου βιβλίου δεν δέχεται το αρχείο, όπου κι αν το σύρετε.</target>
+            </trans-unit>
+            <trans-unit id="gn8tH8A">
+                <source>description.guided_step_book_media_move_edit</source>
+                <target>Η κίνηση αυτή προσφέρεται μόνο σε αποθηκευμένο βιβλίο: ένα βιβλίο που μόλις δημιουργείται δεν έχει ακόμη αρχεία προς μετακίνηση.</target>
+            </trans-unit>
+            <trans-unit id="MDyaxOd">
+                <source>description.guided_step_book_media_move_handle</source>
+                <target>Σύρετέ τη στην άλλη λίστα και αφήστε την: η σελίδα φορτώνει ξανά, και το αρχείο έχει αλλάξει λίστα χωρίς να φύγει από το βιβλίο.</target>
+            </trans-unit>
+            <trans-unit id="Dg0w7Ly">
+                <source>description.guided_step_book_media_move_open</source>
+                <target>Ο κατάλογος, όπου επιλέγετε το βιβλίο που περιέχει το αρχείο.</target>
+            </trans-unit>
+            <trans-unit id="GTYiCCL">
+                <source>description.guided_step_book_media_move_pages</source>
+                <target>Η λίστα από όπου φεύγει ή όπου φτάνει ένα αρχείο. Το ξεφύλλισμα ακριβώς από πάνω δέχεται τα ίδια αρχεία, γι’ αυτό η ανταλλαγή είναι δυνατή.</target>
+            </trans-unit>
+            <trans-unit id="WK1Sl_R">
+                <source>description.guided_step_book_media_move_tab</source>
+                <target>Η καρτέλα με τα αρχεία του βιβλίου: το ξεφύλλισμα, οι σελίδες, οι ηχογραφήσεις και τα βίντεο.</target>
+            </trans-unit>
+            <trans-unit id="AJb3MDd">
+                <source>description.guided_step_book_onix_feed_codes</source>
+                <target>Κάθε κατηγορία έχει τους κωδικούς CLIL, Thema και BISAC: αυτοί τοποθετούν το βιβλίο στα ράφια των βιβλιοπωλείων.</target>
+            </trans-unit>
+            <trans-unit id="9DG6nJ7">
+                <source>description.guided_step_book_onix_feed_done</source>
+                <target>Δώστε τη διεύθυνσή της στα βιβλιοπωλεία και στους διανομείς σας. Περιέχει μόνο τις εκδόσεις με ISBN-13.</target>
+            </trans-unit>
+            <trans-unit id="LZhbLfT">
+                <source>description.guided_step_book_onix_feed_edit</source>
+                <target>Ανοίξτε πρώτα τη διεύθυνση της ροής, και επιστρέψτε μετά για τον εκδοτικό οίκο.</target>
+            </trans-unit>
+            <trans-unit id="bAVzUr_">
+                <source>description.guided_step_book_onix_feed_open</source>
+                <target>Η οθόνη διαμόρφωσης δείχνει μόνο τις δύο ρυθμίσεις της ροής ONIX: τη διεύθυνσή της και το όνομα του εκδοτικού οίκου.</target>
+            </trans-unit>
+            <trans-unit id="ndiNCCV">
+                <source>description.guided_step_book_onix_feed_price</source>
+                <target>Στις εκδόσεις ενός βιβλίου, η καθεμία παίρνει την τιμή της με ΦΠΑ και το νόμισμά της. Χωρίς τιμή, η ροή την ανακοινώνει ως προσεχή ή με τιμή κατόπιν αιτήματος στον εκδοτικό οίκο.</target>
+            </trans-unit>
+            <trans-unit id="oAm3W89">
+                <source>description.guided_step_book_onix_feed_publisher</source>
+                <target>Κάντε το ίδιο για τον εκδοτικό οίκο ONIX: το όνομα που ανακοινώνεται στα βιβλιοπωλεία. Αν μείνει κενό, χρησιμοποιείται το όνομα του ιστότοπου.</target>
+            </trans-unit>
+            <trans-unit id="b3IBzk8">
+                <source>description.guided_step_book_onix_feed_route</source>
+                <target>Μια διεύθυνση όπως «onix.xml» προσφέρει τη ροή στο /onix.xml. Αν μείνει κενή, η ροή δεν προσφέρεται. Κάντε αποθήκευση.</target>
+            </trans-unit>
+            <trans-unit id="s.UyuGM">
+                <source>description.guided_step_book_printables_done</source>
+                <target>Μόλις κυκλοφορήσει το βιβλίο, εμφανίζεται μια ενότητα στη σελίδα του, ακριβώς πριν από τις πληροφορίες, και ένα μπλοκ μπορεί να δείξει όλα αυτά τα βιβλία σε μια σελίδα του ιστότοπου.</target>
+            </trans-unit>
+            <trans-unit id="EhuWwah">
+                <source>description.guided_step_book_printables_edit</source>
+                <target>Επιλέξτε το βιβλίο που θα δεχτεί τα έγγραφα.</target>
+            </trans-unit>
+            <trans-unit id="9ADdrUI">
+                <source>description.guided_step_book_printables_list</source>
+                <target>Μία γραμμή ανά έγγραφο: ένας τίτλος, το αρχείο PDF και, αν το προσφέρει ο ιστότοπός σας, ένα επίπεδο. Η μικρογραφία προέρχεται από την πρώτη σελίδα του PDF. Με ημερομηνία δημοσίευσης, το έγγραφο εμφανίζεται εκείνη την ημέρα, από μόνο του: πρακτικό για να βγάζετε τις σελίδες χρωματισμού μία μία.</target>
+            </trans-unit>
+            <trans-unit id="XhT2pVC">
+                <source>description.guided_step_book_printables_open</source>
+                <target>Τα έγγραφα προς εκτύπωση ανεβαίνουν στο βιβλίο από το οποίο προέρχονται.</target>
+            </trans-unit>
+            <trans-unit id="6aPMgWR">
+                <source>description.guided_step_book_printables_tab</source>
+                <target>Η δεύτερη καρτέλα, με τα αρχεία του βιβλίου.</target>
+            </trans-unit>
+            <trans-unit id="rjCPwF3">
+                <source>description.guided_step_book_reader_add</source>
+                <target>Μια νέα γραμμή ανοίγει μόνη της την παλέτα των τύπων.</target>
+            </trans-unit>
+            <trans-unit id="2XM.fH2">
+                <source>description.guided_step_book_reader_auto_advance</source>
+                <target>Αν δεν είναι επιλεγμένο, τα σημεία συγχρονισμού χρησιμεύουν μόνο στη χειροκίνητη πλοήγηση.</target>
+            </trans-unit>
+            <trans-unit id="__.ujDX">
+                <source>description.guided_step_book_reader_cues</source>
+                <target>Μία γραμμή ανά σελίδα: ο αριθμός της και το δευτερόλεπτο της ηχογράφησης όπου γυρίζει. Αν μείνει κενό, το εργαλείο ανάγνωσης γυρίζει τις σελίδες μόνο του.</target>
+            </trans-unit>
+            <trans-unit id="qeISV6S">
+                <source>description.guided_step_book_reader_done</source>
+                <target>Ανοίξτε τη δημόσια σελίδα: η ηχογράφηση παίζει και το άλμπουμ ξεφυλλίζεται μόνο του.</target>
+            </trans-unit>
+            <trans-unit id="kGIrCrq">
+                <source>description.guided_step_book_reader_edit</source>
+                <target>Ανοίξτε το βιβλίο του οποίου έχετε πρόχειρες τις σελίδες και την ηχογράφηση.</target>
+            </trans-unit>
+            <trans-unit id="MtEL4oD">
+                <source>description.guided_step_book_reader_id</source>
+                <target>Αυτό το αναγνωριστικό είναι η άγκυρα του εργαλείου ανάγνωσης μέσα στη σελίδα, και μόνο ένα μπορεί να το έχει.</target>
+            </trans-unit>
+            <trans-unit id="1LAfhmB">
+                <source>description.guided_step_book_reader_kind</source>
+                <target>Στην παλέτα, το πλακίδιο με το όνομα «Εικονογραφημένη ανάγνωση»: το σχέδιό του δείχνει μια σελίδα και μια γραμμή αναπαραγωγής.</target>
+            </trans-unit>
+            <trans-unit id="jHORAYN">
+                <source>description.guided_step_book_reader_listen</source>
+                <target>Δεν διαβάζει αυτό το μπλοκ: γυρίζει τις σελίδες με βάση το αρχείο χρονισμού που ανεβάσατε στο βιβλίο, στην καρτέλα «Σελίδα».</target>
+            </trans-unit>
+            <trans-unit id="98v3aXG">
+                <source>description.guided_step_book_reader_medias</source>
+                <target>Όλα ανεβαίνουν μαζί: οι εικόνες είναι οι σελίδες, με τη σειρά τους, και το αρχείο ήχου είναι η ηχογράφηση.</target>
+            </trans-unit>
+            <trans-unit id="c3yi.Qb">
+                <source>description.guided_step_book_reader_open</source>
+                <target>Το εργαλείο ανάγνωσης είναι ένα μπλοκ στη σελίδα ενός βιβλίου, οπότε ξεκινάτε από το βιβλίο που περιέχει το άλμπουμ.</target>
+            </trans-unit>
+            <trans-unit id="SGm84w6">
+                <source>description.guided_step_book_reader_save</source>
+                <target>Το μπλοκ αποθηκεύεται μαζί με τη σελίδα, και τα αρχεία του πηγαίνουν στην οριστική τους θέση.</target>
+            </trans-unit>
+            <trans-unit id="4fD3sJ1">
+                <source>description.guided_step_book_reader_tab</source>
+                <target>Η τελευταία καρτέλα της φόρμας είναι εκείνη που συνθέτει τη σελίδα.</target>
+            </trans-unit>
+            <trans-unit id="7HxJV3F">
+                <source>description.guided_step_book_serie_creation_author</source>
+                <target>Πληκτρολογήστε λίγα γράμματα και επιλέξτε από τα άτομα του καταλόγου. Κάθε βιβλίο της σειράς παίρνει το ίδιο άτομο, εκτός αν ορίζει δικό του. Ο εικονογράφος αναφέρεται ακριβώς από κάτω, με τον ίδιο τρόπο.</target>
+            </trans-unit>
+            <trans-unit id="nhaVq7U">
+                <source>description.guided_step_book_serie_creation_covers</source>
+                <target>Οι εικόνες της σειράς χρησιμεύουν ως μικρογραφία στις λίστες και ως εικόνα κοινοποίησης στα κοινωνικά δίκτυα.</target>
+            </trans-unit>
+            <trans-unit id="VHKDJqm">
+                <source>description.guided_step_book_serie_creation_done</source>
+                <target>Μπορεί πλέον να δεχτεί βιβλία και να οριστεί ως προορισμός ενός μενού του ιστότοπου.</target>
+            </trans-unit>
+            <trans-unit id="DTcVNVp">
+                <source>description.guided_step_book_serie_creation_flyer</source>
+                <target>Προαιρετικά: ένα PDF που παρουσιάζει τη σειρά και που οι επισκέπτες κατεβάζουν από το κάτω μέρος της σελίδας της.</target>
+            </trans-unit>
+            <trans-unit id="CxMs4Xs">
+                <source>description.guided_step_book_serie_creation_kind</source>
+                <target>Μια σειρά συγκεντρώνει είτε βιβλία είτε σελίδες κόμικ, και αυτό καθορίζει τη σελίδα που τη δείχνει.</target>
+            </trans-unit>
+            <trans-unit id="ffxeW1q">
+                <source>description.guided_step_book_serie_creation_new</source>
+                <target>Το κουμπί προσθήκης ανοίγει τη φόρμα μιας κενής σειράς.</target>
+            </trans-unit>
+            <trans-unit id="G.Rq1Gq">
+                <source>description.guided_step_book_serie_creation_open</source>
+                <target>Η οθόνη των σειρών δείχνει τις συλλογές του καταλόγου.</target>
+            </trans-unit>
+            <trans-unit id="cNn2kWY">
+                <source>description.guided_step_book_serie_creation_summary</source>
+                <target>Αυτό το κείμενο παρουσιάζει τη σειρά στη δημόσια σελίδα της.</target>
+            </trans-unit>
+            <trans-unit id="5iS67WA">
+                <source>description.guided_step_book_serie_creation_title</source>
+                <target>Ο τίτλος εμφανίζεται στη δημόσια σελίδα της σειράς και στα μενού που οδηγούν σε αυτήν.</target>
+            </trans-unit>
+            <trans-unit id="2.9gtX9">
+                <source>description.guided_step_book_sorting_column</source>
+                <target>Ο αριθμός που δείχνει είναι εκείνος που ακολουθούν οι δημόσιες σελίδες. Αλλάζει με το σύρσιμο, ποτέ με πληκτρολόγηση εδώ.</target>
+            </trans-unit>
+            <trans-unit id="CbkLAuu">
+                <source>description.guided_step_book_sorting_done</source>
+                <target>Φορτώστε ξανά μια δημόσια σελίδα με τις σειρές για να το δείτε. Μια σειρά που προστίθεται αργότερα μπαίνει στο τέλος, μέχρι να τη σύρετε στη θέση της.</target>
+            </trans-unit>
+            <trans-unit id="4fZEPut">
+                <source>description.guided_step_book_sorting_handle</source>
+                <target>Αφήστε την εκεί που τη θέλετε: η νέα σειρά αποθηκεύεται αμέσως, χωρίς να πατήσετε κουμπί.</target>
+            </trans-unit>
+            <trans-unit id="tmNeMsJ">
+                <source>description.guided_step_book_sorting_open</source>
+                <target>Η λίστα των σειρών. Οι συγγραφείς και εικονογράφοι, οι κατηγορίες και οι χαρακτήρες ταξινομούνται ακριβώς με τον ίδιο τρόπο, οι χαρακτήρες μέσα στη σειρά τους.</target>
+            </trans-unit>
+            <trans-unit id="hualbfA">
+                <source>description.guided_step_book_strip_creation_characters</source>
+                <target>Επιλέξτε τους από τους χαρακτήρες της σειράς: κατά τη δημιουργία, η λίστα τους προσφέρει όλους, και περιορίζεται όταν ανοίξετε ξανά τη σελίδα κόμικ.</target>
+            </trans-unit>
+            <trans-unit id="i_zWQS3">
+                <source>description.guided_step_book_strip_creation_done</source>
+                <target>Διαβάζεται μέσα στη σειρά της, φιλτράρεται με βάση τους χαρακτήρες της και απαντά στον αριθμό της.</target>
+            </trans-unit>
+            <trans-unit id="0L78Tsk">
+                <source>description.guided_step_book_strip_creation_media_tab</source>
+                <target>Η δεύτερη καρτέλα της φόρμας, όπου ανεβάζετε το σχέδιο.</target>
+            </trans-unit>
+            <trans-unit id="354TFBQ">
+                <source>description.guided_step_book_strip_creation_medias</source>
+                <target>Είναι η εικόνα που η σελίδα δείχνει σε μεγάλο μέγεθος και η κάρτα της σε μικρό.</target>
+            </trans-unit>
+            <trans-unit id="2AOvCAN">
+                <source>description.guided_step_book_strip_creation_new</source>
+                <target>Το κουμπί «Δημιουργία» ανοίγει τη φόρμα μιας κενής σελίδας κόμικ.</target>
+            </trans-unit>
+            <trans-unit id="sk.4dMp">
+                <source>description.guided_step_book_strip_creation_number</source>
+                <target>Ο αριθμός δίνει τη θέση της στη σειρά και λειτουργεί και ως σύντομη διεύθυνση.</target>
+            </trans-unit>
+            <trans-unit id="1JBYG2.">
+                <source>description.guided_step_book_strip_creation_open</source>
+                <target>Η λίστα με όλες τις σελίδες κόμικ, από όπου δημιουργείτε την επόμενη.</target>
+            </trans-unit>
+            <trans-unit id="DlIbzRk">
+                <source>description.guided_step_book_strip_creation_published</source>
+                <target>Μια μελλοντική ημερομηνία κρατά τη σελίδα κόμικ εκτός των λιστών: η διεύθυνσή της την ανακοινώνει με την ημερομηνία της και προτείνει στους αναγνώστες να ειδοποιηθούν όταν κυκλοφορήσει.</target>
+            </trans-unit>
+            <trans-unit id="JL9wRS1">
+                <source>description.guided_step_book_strip_creation_serie</source>
+                <target>Χάρη στη σειρά, διαβάζεται μετά από τις άλλες, και η διαδρομή πλοήγησης οδηγεί πίσω σε αυτήν.</target>
+            </trans-unit>
+            <trans-unit id="FckYTEl">
+                <source>description.guided_step_book_strip_creation_title</source>
+                <target>Ο τίτλος ονομάζει τη σελίδα κόμικ παντού όπου εμφανίζεται, και από αυτόν προκύπτει η διεύθυνσή της.</target>
+            </trans-unit>
+            <trans-unit id="_wv.XJy">
+                <source>description.guided_step_book_translation_action</source>
+                <target>Το κουμπί ανοίγει το βιβλίο κατευθείαν στην πρώτη γλώσσα προς μετάφραση. Εμφανίζεται μόνο αν ο ιστότοπος δηλώνει περισσότερες από μία γλώσσες.</target>
+            </trans-unit>
+            <trans-unit id="TUsX0g7">
+                <source>description.guided_step_book_translation_done</source>
+                <target>Ανοίξτε τη σελίδα του στη διεύθυνση αυτής της γλώσσας: εκεί ο μεταφρασμένος τίτλος και η περίληψη παίρνουν τη θέση των αρχικών.</target>
+            </trans-unit>
+            <trans-unit id="mQxATAo">
+                <source>description.guided_step_book_translation_locale</source>
+                <target>Οι καρτέλες σάς πηγαίνουν από τη μία γλώσσα στην άλλη. Η πρώτη είναι η γλώσσα στην οποία γράφτηκε το βιβλίο.</target>
+            </trans-unit>
+            <trans-unit id="i2PSx7s">
+                <source>description.guided_step_book_translation_open</source>
+                <target>Η μετάφραση ξεκινά από τη λίστα των βιβλίων.</target>
+            </trans-unit>
+            <trans-unit id="9mQftLS">
+                <source>description.guided_step_book_translation_summary</source>
+                <target>Η περίληψη της αρχικής γλώσσας προτείνεται μέσα σε αγκύλες, και ο Donovan μπορεί να την αναδιατυπώσει κάτω από το πεδίο.</target>
+            </trans-unit>
+            <trans-unit id="sHdWjPg">
+                <source>description.guided_step_book_translation_title</source>
+                <target>Ο τίτλος μέσα σε αγκύλες είναι εκείνος της γλώσσας συγγραφής: εμφανίζεται όσο δεν έχει συμπληρωθεί τίποτα.</target>
+            </trans-unit>
+            <trans-unit id="Kl4RXD0">
+                <source>description.guided_step_book_trash_delete</source>
+                <target>Το εικονίδιο ζητά επιβεβαίωση. Το βιβλίο φεύγει από τον κατάλογο χωρίς να χάσει τίποτε άλλο. Επιλέξτε πολλά βιβλία για να τα μετακινήσετε μαζί.</target>
+            </trans-unit>
+            <trans-unit id="jd8UjNW">
+                <source>description.guided_step_book_trash_done</source>
+                <target>Η επαναφορά ή η οριστική διαγραφή του ανήκει στον διαχειριστή του ιστότοπου, που μπορεί επίσης να επιλέξει πολλά βιβλία για να αδειάσει τον κάδο με μία κίνηση.</target>
+            </trans-unit>
+            <trans-unit id="Tgr4TqW">
+                <source>description.guided_step_book_trash_open</source>
+                <target>Η λίστα των βιβλίων, από όπου ξεκινά και όπου επιστρέφει η κίνηση.</target>
+            </trans-unit>
+            <trans-unit id="Qzxgk28">
+                <source>description.guided_step_book_trash_switch</source>
+                <target>Η ίδια οθόνη δείχνει τι υπάρχει στον κάδο, και επιστρέφει με δεύτερο κλικ.</target>
+            </trans-unit>
+            <trans-unit id="W_pjSq.">
+                <source>description.guided_step_book_version_publication_done</source>
+                <target>Το βιβλίο κρατά τη διεύθυνση και τους αναγνώστες του, και οδηγεί στην προηγούμενη έκδοση.</target>
+            </trans-unit>
+            <trans-unit id="A7nY5mN">
+                <source>description.guided_step_book_version_publication_editions</source>
+                <target>Το ISBN και η ημερομηνία κυκλοφορίας της: με αυτά κυκλοφορεί το νέο κείμενο.</target>
+            </trans-unit>
+            <trans-unit id="b3DtjTg">
+                <source>description.guided_step_book_version_publication_open</source>
+                <target>Η λίστα των βιβλίων, όπου κάθε γραμμή έχει το κουμπί της νέας έκδοσης.</target>
+            </trans-unit>
+            <trans-unit id="sz4ha5a">
+                <source>description.guided_step_book_version_publication_page_tab</source>
+                <target>Η δεύτερη καρτέλα της φόρμας, όπου δηλώνονται οι εκδόσεις.</target>
+            </trans-unit>
+            <trans-unit id="_.gaGuJ">
+                <source>description.guided_step_book_version_publication_pages</source>
+                <target>Οι σελίδες, το ξεφύλλισμα και το αρχείο χρονισμού έφυγαν με το δίδυμο βιβλίο: έδειχναν το προηγούμενο κείμενο.</target>
+            </trans-unit>
+            <trans-unit id="BgcIQsS">
+                <source>description.guided_step_book_version_publication_previous</source>
+                <target>Το πεδίο «Αντικαθιστά» ονομάζει την παλαιότερη έκδοση: κρατά τη σελίδα και το ISBN της, και φεύγει μόνο από τον κατάλογο.</target>
+            </trans-unit>
+            <trans-unit id="RYYQFGu">
+                <source>description.guided_step_book_version_publication_publish</source>
+                <target>Το κουμπί ζητά επιβεβαίωση και μετά ανοίγει το βιβλίο που μένει, χωρίς τις εκδόσεις του, που έφυγαν με το δίδυμο.</target>
+            </trans-unit>
+            <trans-unit id="pVaCw8n">
+                <source>description.guided_step_book_video_add</source>
+                <target>Μια νέα γραμμή ανοίγει κάτω από τα βίντεο που υπάρχουν ήδη.</target>
+            </trans-unit>
+            <trans-unit id="sRWHL8F">
+                <source>description.guided_step_book_video_done</source>
+                <target>Παίζει στη σελίδα του βιβλίου. Αν η ημερομηνία δημοσίευσής του μείνει κενή, ζητείται από την πλατφόρμα του.</target>
+            </trans-unit>
+            <trans-unit id="gyncYWQ">
+                <source>description.guided_step_book_video_edit</source>
+                <target>Εκείνο για το οποίο μιλά το βίντεο.</target>
+            </trans-unit>
+            <trans-unit id="3pVj_YG">
+                <source>description.guided_step_book_video_open</source>
+                <target>Ο κατάλογος, όπου επιλέγετε το βιβλίο.</target>
+            </trans-unit>
+            <trans-unit id="gICn1kT">
+                <source>description.guided_step_book_video_tab</source>
+                <target>Η καρτέλα με τα βίντεο του βιβλίου, στην ενότητα «Παρακολούθηση».</target>
+            </trans-unit>
+            <trans-unit id="FXS4Ghj">
+                <source>description.guided_step_book_video_url</source>
+                <target>Η διεύθυνση του βίντεο στην πλατφόρμα του, ή αφήστε την κενή και ανεβάστε το αρχείο από κάτω. Η μικρογραφία που δείχνουν οι εφαρμογές ανεβαίνει κάτω από τα βίντεο.</target>
+            </trans-unit>
+            <trans-unit id="YKVN37A">
+                <source>flash.book_deleted_permanently</source>
+                <target>Το βιβλίο διαγράφηκε οριστικά</target>
+            </trans-unit>
+            <trans-unit id="0Mn0vSP">
+                <source>flash.book_duplicated</source>
+                <target>Δημιουργήθηκε αντίγραφο του βιβλίου και τώρα το επεξεργάζεστε</target>
+            </trans-unit>
+            <trans-unit id="eSzpG8h">
+                <source>flash.book_restored</source>
+                <target>Το βιβλίο επαναφέρθηκε</target>
+            </trans-unit>
+            <trans-unit id="NihCQZ4">
+                <source>flash.category_deleted_permanently</source>
+                <target>Η κατηγορία διαγράφηκε οριστικά</target>
+            </trans-unit>
+            <trans-unit id="530kFU8">
+                <source>flash.category_duplicated</source>
+                <target>Δημιουργήθηκε αντίγραφο της κατηγορίας και τώρα το επεξεργάζεστε</target>
+            </trans-unit>
+            <trans-unit id="GKjtT3u">
+                <source>flash.category_restored</source>
+                <target>Η κατηγορία επαναφέρθηκε</target>
+            </trans-unit>
+            <trans-unit id="conGOGB">
+                <source>flash.contributor_deleted_permanently</source>
+                <target>Ο συγγραφέας/εικονογράφος διαγράφηκε οριστικά.</target>
+            </trans-unit>
+            <trans-unit id="DSEdkBV">
+                <source>flash.contributor_duplicated</source>
+                <target>Δημιουργήθηκε αντίγραφο του συγγραφέα/εικονογράφου.</target>
+            </trans-unit>
+            <trans-unit id="5bnN6NN">
+                <source>flash.contributor_holds_content</source>
+                <target>Δεν είναι δυνατό: τον αναφέρουν ακόμη βιβλία ή σειρές.</target>
+            </trans-unit>
+            <trans-unit id="LZHMnfn">
+                <source>flash.contributor_holds_shown_content</source>
+                <target>Δεν είναι δυνατή η απόκρυψή του: τον αναφέρουν ακόμη βιβλία ή σειρές που εμφανίζονται.</target>
+            </trans-unit>
+            <trans-unit id="zlKuted">
+                <source>flash.contributor_restored</source>
+                <target>Ο συγγραφέας/εικονογράφος επαναφέρθηκε.</target>
+            </trans-unit>
+            <trans-unit id="GaG0Yzc">
+                <source>flash.import_waiting_serie</source>
+                <target>Η σειρά δημιουργήθηκε κρυφή μέχρι τη δική της εισαγωγή, με όσα την περιμένουν: %list%</target>
+            </trans-unit>
+            <trans-unit id="eNUVmpk">
+                <source>flash.media_move_failed</source>
+                <target>Δεν ήταν δυνατή η μετακίνηση του αρχείου</target>
+            </trans-unit>
+            <trans-unit id="eqbgrdb">
+                <source>flash.media_moved</source>
+                <target>Το αρχείο μετακινήθηκε</target>
+            </trans-unit>
+            <trans-unit id="NRvx77P">
+                <source>flash.serie_deleted_permanently</source>
+                <target>Η σειρά διαγράφηκε οριστικά</target>
+            </trans-unit>
+            <trans-unit id="QU4rm78">
+                <source>flash.serie_duplicated</source>
+                <target>Δημιουργήθηκε αντίγραφο της σειράς και τώρα το επεξεργάζεστε</target>
+            </trans-unit>
+            <trans-unit id="6yEyPcO">
+                <source>flash.serie_holds_content</source>
+                <target>Αυτή η σειρά περιέχει ακόμη βιβλία ή σελίδες κόμικ: συνδέστε τα αλλού ή διαγράψτε τα πρώτα</target>
+            </trans-unit>
+            <trans-unit id="2LQn9_H">
+                <source>flash.serie_holds_shown_content</source>
+                <target>Αυτή η σειρά περιέχει ακόμη ορατά βιβλία ή σελίδες κόμικ: αποκρύψτε τα πρώτα, αλλιώς η σελίδα τους θα οδηγούσε σε μια σειρά που δεν βρίσκεται</target>
+            </trans-unit>
+            <trans-unit id="cBZeBZe">
+                <source>flash.serie_restored</source>
+                <target>Η σειρά επαναφέρθηκε</target>
+            </trans-unit>
+            <trans-unit id="9FAEA3k">
+                <source>flash.strip_deleted_permanently</source>
+                <target>Η σελίδα κόμικ διαγράφηκε οριστικά</target>
+            </trans-unit>
+            <trans-unit id="5_bZbvB">
+                <source>flash.strip_duplicated</source>
+                <target>Δημιουργήθηκε αντίγραφο της σελίδας κόμικ και τώρα το επεξεργάζεστε</target>
+            </trans-unit>
+            <trans-unit id="0cOiVcE">
+                <source>flash.strip_restored</source>
+                <target>Η σελίδα κόμικ επαναφέρθηκε</target>
+            </trans-unit>
+            <trans-unit id="bVh5q5f">
+                <source>flash.version_already_published</source>
+                <target>Αυτό το βιβλίο έχει ήδη αντικατασταθεί από νεότερη έκδοση: η επόμενη έκδοση δημιουργείται από εκείνη</target>
+            </trans-unit>
+            <trans-unit id="HZ5ISPs">
+                <source>flash.version_published</source>
+                <target>Η προηγούμενη έκδοση είναι πλέον το «%title%». Συμπληρώστε εδώ τις μορφές της νέας</target>
+            </trans-unit>
+            <trans-unit id="dnzVgba">
+                <source>label.age</source>
+                <target>Ηλικία</target>
+            </trans-unit>
+            <trans-unit id="mI27.Xt">
+                <source>label.age-help</source>
+                <target>Το κοινό στο οποίο απευθύνεται το βιβλίο, γραμμένο όπως το διαβάζουν οι μηχανές: «3-6», «7-10». Μόνο οι αριθμοί, χωρίς τη λέξη «ετών»: η μονάδα δηλώνεται ήδη από τα δεδομένα.</target>
+            </trans-unit>
+            <trans-unit id="PmT6SQr">
+                <source>label.anchor</source>
+                <target>Άγκυρα</target>
+            </trans-unit>
+            <trans-unit id="ufovuez">
+                <source>label.anchor_help</source>
+                <target>Σύντομο αναγνωριστικό για τη σύνδεση του μενού με αυτή την ενότητα (π.χ. «series»). Κενό = προκύπτει από τον τίτλο.</target>
+            </trans-unit>
+            <trans-unit id="cUeKXyD">
+                <source>label.audios-help</source>
+                <target>Η ηχογράφηση του βιβλίου, σε καθεμία από τις μορφές που μπορεί να πάρει ένας αναγνώστης. Ανήκει στο βιβλίο: η ηχητική έκδοση, πιο κάτω, λέει μόνο με ποιο ISBN κυκλοφορεί.</target>
+            </trans-unit>
+            <trans-unit id="J2_zmdF">
+                <source>label.author</source>
+                <target>Συγγραφέας</target>
+            </trans-unit>
+            <trans-unit id="XlAvQVJ">
+                <source>label.author-help</source>
+                <target>Αν μείνει κενό, το βιβλίο αναφέρει τον συγγραφέα της σειράς του.</target>
+            </trans-unit>
+            <trans-unit id="qoFIukP">
+                <source>label.author_website</source>
+                <target>Ιστότοπος του συγγραφέα</target>
+            </trans-unit>
+            <trans-unit id="BOFffHi">
+                <source>label.back_cover</source>
+                <target>Οπισθόφυλλο</target>
+            </trans-unit>
+            <trans-unit id="8GWFHc0">
+                <source>label.back_cover-help</source>
+                <target>Οπισθόφυλλο. Αν το ανεβάσετε εδώ, το εξώφυλλο γυρίζει με ένα κλικ για να το δείξει</target>
+            </trans-unit>
+            <trans-unit id="LsBidrc">
+                <source>label.background</source>
+                <target>Φόντο της κεφαλίδας</target>
+            </trans-unit>
+            <trans-unit id="N42gEu7">
+                <source>label.background-help</source>
+                <target>Εικόνα φόντου στην κεφαλίδα της σελίδας του βιβλίου. Χωρίς αυτήν, η κεφαλίδα κρατά το φόντο του ιστότοπου</target>
+            </trans-unit>
+            <trans-unit id="_qvWPOd">
+                <source>label.block_books</source>
+                <target>Δημοσιευμένα βιβλία</target>
+            </trans-unit>
+            <trans-unit id="UcMKySL">
+                <source>label.block_books_description</source>
+                <target>Προβάλλει μια επιλογή βιβλίων</target>
+            </trans-unit>
+            <trans-unit id="9OUEqIr">
+                <source>label.block_books_variant</source>
+                <target>Διάταξη στο τηλέφωνο</target>
+            </trans-unit>
+            <trans-unit id="jq7_iQ.">
+                <source>label.block_books_variant_grid</source>
+                <target>Πλέγμα</target>
+            </trans-unit>
+            <trans-unit id=".WKGHr8">
+                <source>label.block_books_variant_help</source>
+                <target>Σε οθόνες μεγαλύτερες από του τηλεφώνου, οι δύο διατάξεις είναι το ίδιο πλέγμα.</target>
+            </trans-unit>
+            <trans-unit id="mYRriul">
+                <source>label.block_books_variant_rail</source>
+                <target>Σειρά με οριζόντια κύλιση</target>
+            </trans-unit>
+            <trans-unit id="8T9Q76Z">
+                <source>label.block_categories</source>
+                <target>Κατηγορίες</target>
+            </trans-unit>
+            <trans-unit id="g7.CWul">
+                <source>label.block_categories_description</source>
+                <target>Προβάλλει μια επιλογή κατηγοριών του καταλόγου</target>
+            </trans-unit>
+            <trans-unit id="8EhvItE">
+                <source>label.block_category_slug</source>
+                <target>Slug της κατηγορίας</target>
+            </trans-unit>
+            <trans-unit id="L6HeG8y">
+                <source>label.block_category_slug_help</source>
+                <target>Αφήστε το κενό για να εμφανίζεται ολόκληρος ο κατάλογος</target>
+            </trans-unit>
+            <trans-unit id="diEBoLH">
+                <source>label.block_content</source>
+                <target>Περιγραφή</target>
+            </trans-unit>
+            <trans-unit id="cC4x2kn">
+                <source>label.block_contributors</source>
+                <target>Συγγραφείς/εικονογράφοι</target>
+            </trans-unit>
+            <trans-unit id="4j9p1.J">
+                <source>label.block_contributors_description</source>
+                <target>Το πλέγμα με τους συγγραφείς και τους εικονογράφους του καταλόγου, όπου ο καθένας οδηγεί στη σελίδα του.</target>
+            </trans-unit>
+            <trans-unit id="8iWTa1A">
+                <source>label.block_display_more_books</source>
+                <target>Εμφάνιση του συνδέσμου «Όλα τα βιβλία»</target>
+            </trans-unit>
+            <trans-unit id="Kse8UC4">
+                <source>label.block_display_more_categories</source>
+                <target>Εμφάνιση του συνδέσμου «Όλες οι κατηγορίες»</target>
+            </trans-unit>
+            <trans-unit id="9S1iovi">
+                <source>label.block_display_more_contributors</source>
+                <target>Εμφάνιση του συνδέσμου «Όλοι οι συγγραφείς μας»</target>
+            </trans-unit>
+            <trans-unit id="GqUll0x">
+                <source>label.block_display_more_series</source>
+                <target>Εμφάνιση του συνδέσμου «Όλες οι σειρές»</target>
+            </trans-unit>
+            <trans-unit id="EOPRqPX">
+                <source>label.block_eyebrow</source>
+                <target>Υπέρτιτλος</target>
+            </trans-unit>
+            <trans-unit id="XvzdMRN">
+                <source>label.block_link_label</source>
+                <target>Κείμενο του συνδέσμου της ενότητας</target>
+            </trans-unit>
+            <trans-unit id="lUsV6nU">
+                <source>label.block_link_url</source>
+                <target>Διεύθυνση του συνδέσμου της ενότητας</target>
+            </trans-unit>
+            <trans-unit id="TbQrtiQ">
+                <source>label.block_link_url_help</source>
+                <target>Ο σύνδεσμος μπαίνει στο τέλος της γραμμής του τίτλου. Χρειάζονται και τα δύο πεδία: το ένα χωρίς το άλλο δεν εμφανίζει τίποτα.</target>
+            </trans-unit>
+            <trans-unit id="yNut8oi">
+                <source>label.block_max_books</source>
+                <target>Πλήθος βιβλίων (κενό = όλα)</target>
+            </trans-unit>
+            <trans-unit id="AvLaFXa">
+                <source>label.block_max_categories</source>
+                <target>Πλήθος κατηγοριών (κενό = όλες)</target>
+            </trans-unit>
+            <trans-unit id="0Nk6p4_">
+                <source>label.block_max_contributors</source>
+                <target>Πλήθος συγγραφέων/εικονογράφων (κενό = όλοι)</target>
+            </trans-unit>
+            <trans-unit id="TL.Ew3D">
+                <source>label.block_max_series</source>
+                <target>Πλήθος σειρών (κενό = όλες)</target>
+            </trans-unit>
+            <trans-unit id="ZN0TBrD">
+                <source>label.block_max_strips</source>
+                <target>Πλήθος σελίδων κόμικ (κενό = όλες)</target>
+            </trans-unit>
+            <trans-unit id="R1IgHIW">
+                <source>label.block_printables</source>
+                <target>Βιβλία με έγγραφα προς εκτύπωση</target>
+            </trans-unit>
+            <trans-unit id="Gd1Ntn7">
+                <source>label.block_printables_description</source>
+                <target>Δείχνει τα δημοσιευμένα βιβλία που προσφέρουν έγγραφα προς εκτύπωση, το καθένα με σύνδεσμο προς την ενότητά του</target>
+            </trans-unit>
+            <trans-unit id="LUKicrM">
+                <source>label.block_random</source>
+                <target>Τυχαία επιλογή</target>
+            </trans-unit>
+            <trans-unit id="uSfEtPG">
+                <source>label.block_random_help</source>
+                <target>Μαζί με ένα μέγιστο πλήθος, επιλέγει τυχαία από ολόκληρο τον κατάλογο και αλλάζει την επιλογή σε κάθε εμφάνιση.</target>
+            </trans-unit>
+            <trans-unit id="w8_6t_3">
+                <source>label.block_reader</source>
+                <target>Εικονογραφημένη ανάγνωση</target>
+            </trans-unit>
+            <trans-unit id="Db44GbH">
+                <source>label.block_reader_auto_advance</source>
+                <target>Η φωνή γυρίζει τις σελίδες</target>
+            </trans-unit>
+            <trans-unit id="Gmwn8yZ">
+                <source>label.block_reader_auto_advance_help</source>
+                <target>Αν δεν είναι επιλεγμένο, τα σημεία συγχρονισμού χρησιμεύουν μόνο στη χειροκίνητη πλοήγηση</target>
+            </trans-unit>
+            <trans-unit id="30VcDCA">
+                <source>label.block_reader_cue_page</source>
+                <target>Σελίδα</target>
+            </trans-unit>
+            <trans-unit id="sdcC2.A">
+                <source>label.block_reader_cue_start</source>
+                <target>Δευτερόλεπτο της ηχογράφησης</target>
+            </trans-unit>
+            <trans-unit id="7UDDPMp">
+                <source>label.block_reader_cues</source>
+                <target>Σημεία συγχρονισμού</target>
+            </trans-unit>
+            <trans-unit id="0sdtoPO">
+                <source>label.block_reader_cues_help</source>
+                <target>Σε ποιο δευτερόλεπτο της ηχογράφησης γυρίζει κάθε σελίδα</target>
+            </trans-unit>
+            <trans-unit id="bvfK8ka">
+                <source>label.block_reader_description</source>
+                <target>Γυρίζει τις σελίδες ενός άλμπουμ καθώς παίζει η ηχογράφηση</target>
+            </trans-unit>
+            <trans-unit id="Ik.O_zA">
+                <source>label.block_reader_id</source>
+                <target>Αναγνωριστικό του εργαλείου ανάγνωσης</target>
+            </trans-unit>
+            <trans-unit id="78jgvf1">
+                <source>label.block_reader_id_help</source>
+                <target>Χρησιμεύει ως άγκυρα μέσα στη σελίδα, ένα εργαλείο ανά αναγνωριστικό</target>
+            </trans-unit>
+            <trans-unit id="us3SJ0p">
+                <source>label.block_reader_media_help</source>
+                <target>Οι σελίδες του άλμπουμ με τη σειρά, και μετά η ηχογράφηση</target>
+            </trans-unit>
+            <trans-unit id="MwGdaKc">
+                <source>label.block_reader_title</source>
+                <target>Τίτλος της ηχογράφησης</target>
+            </trans-unit>
+            <trans-unit id="XWzsDqO">
+                <source>label.block_serie_slug</source>
+                <target>Slug της σειράς</target>
+            </trans-unit>
+            <trans-unit id="LQ52FLt">
+                <source>label.block_serie_slug_help</source>
+                <target>Μία σειρά, ή περισσότερες χωρισμένες με κόμματα: το πλήθος των σελίδων κόμικ ισχύει τότε για την καθεμία.</target>
+            </trans-unit>
+            <trans-unit id="3B_b.1f">
+                <source>label.block_serie_slugs</source>
+                <target>Σειρές προς εμφάνιση (slug χωρισμένα με κόμματα)</target>
+            </trans-unit>
+            <trans-unit id="IyQ939Z">
+                <source>label.block_serie_slugs_help</source>
+                <target>Κενό = ολόκληρος ο κατάλογος. Διαφορετικά, οι σειρές εμφανίζονται με τη σειρά που γράφονται.</target>
+            </trans-unit>
+            <trans-unit id="aVV8G4w">
+                <source>label.block_serie_strips</source>
+                <target>Στριπ μιας σειράς</target>
+            </trans-unit>
+            <trans-unit id="prMBnWg">
+                <source>label.block_serie_strips_description</source>
+                <target>Εμφανίζει τα στριπ (σελίδες κόμικ) μιας σειράς κόμικ</target>
+            </trans-unit>
+            <trans-unit id="k3lHlz1">
+                <source>label.block_series</source>
+                <target>Σειρές</target>
+            </trans-unit>
+            <trans-unit id="vb..Vuq">
+                <source>label.block_series_description</source>
+                <target>Προβάλλει μια επιλογή σειρών βιβλίων</target>
+            </trans-unit>
+            <trans-unit id="GxCNpps">
+                <source>label.block_series_variant</source>
+                <target>Διάταξη</target>
+            </trans-unit>
+            <trans-unit id="AAnX1ww">
+                <source>label.block_series_variant_cards</source>
+                <target>Κάρτες (εξώφυλλο με τον τίτλο από κάτω)</target>
+            </trans-unit>
+            <trans-unit id="8ZjOfwb">
+                <source>label.block_series_variant_help</source>
+                <target>Τα πλακίδια και οι μικρογραφίες δείχνουν επίσης πόσα βιβλία έχουν κυκλοφορήσει και τη γλώσσα.</target>
+            </trans-unit>
+            <trans-unit id="1pXr8c_">
+                <source>label.block_series_variant_thumbnails</source>
+                <target>Τετράγωνες μικρογραφίες</target>
+            </trans-unit>
+            <trans-unit id="KfUKmgL">
+                <source>label.block_series_variant_tiles</source>
+                <target>Πλακίδια (το εξώφυλλο γεμίζει το πλαίσιο)</target>
+            </trans-unit>
+            <trans-unit id="t9d9.Qz">
+                <source>label.block_title</source>
+                <target>Τίτλος</target>
+            </trans-unit>
+            <trans-unit id="_LI5GD2">
+                <source>label.block_to_be_published</source>
+                <target>Προσεχή βιβλία</target>
+            </trans-unit>
+            <trans-unit id="fDNeD9v">
+                <source>label.block_to_be_published_description</source>
+                <target>Δείχνει τα προσεχή βιβλία</target>
+            </trans-unit>
+            <trans-unit id="OncQEBy">
+                <source>label.blocks</source>
+                <target>Μπλοκ</target>
+            </trans-unit>
+            <trans-unit id="I7CDqV3">
+                <source>label.blocks-help</source>
+                <target>Προσθήκη μπλοκ περιεχομένου στη σελίδα</target>
+            </trans-unit>
+            <trans-unit id="5VjVcR3">
+                <source>label.book</source>
+                <target>Βιβλίο</target>
+            </trans-unit>
+            <trans-unit id="8UAq6ua">
+                <source>label.book_contributor</source>
+                <target>Άτομο</target>
+            </trans-unit>
+            <trans-unit id="N.7q3_l">
+                <source>label.book_contributors</source>
+                <target>Συμμετέχοντες</target>
+            </trans-unit>
+            <trans-unit id="7OjFZVA">
+                <source>label.book_contributors-help</source>
+                <target>Ποιος άλλος συμμετείχε στο βιβλίο, όπως η φωνή που το διάβασε ή η πένα που το πέρασε σε άλλη γλώσσα. Μία γραμμή ανά άτομο και ρόλο. Ο συγγραφέας και ο εικονογράφος δεν συμπληρώνονται εδώ: έχουν δικό τους πεδίο πιο πάνω, και λαμβάνονται από τη σειρά όταν το βιβλίο δεν ορίζει κανέναν</target>
+            </trans-unit>
+            <trans-unit id="Cva7dGG">
+                <source>label.book_cover-help</source>
+                <target>Το εξώφυλλο του βιβλίου, αυτό που εμφανίζεται στην αρχή της σελίδας</target>
+            </trans-unit>
+            <trans-unit id="ZJlIbsN">
+                <source>label.book_released_discover</source>
+                <target>Γνωρίστε το βιβλίο</target>
+            </trans-unit>
+            <trans-unit id="O4guNPz">
+                <source>label.book_released_intro</source>
+                <target>Ζητήσατε να ειδοποιηθείτε για την κυκλοφορία του βιβλίου «%book%»: είναι πλέον διαθέσιμο.</target>
+            </trans-unit>
+            <trans-unit id="GmpNcwY">
+                <source>label.book_released_last</source>
+                <target>Αυτό είναι το μοναδικό μήνυμα που θα λάβετε για αυτό το βιβλίο, και η διεύθυνσή σας μόλις διαγράφηκε από τη λίστα.</target>
+            </trans-unit>
+            <trans-unit id="QfsBeGk">
+                <source>label.book_released_subject</source>
+                <target>Το βιβλίο που περιμένατε κυκλοφόρησε</target>
+            </trans-unit>
+            <trans-unit id="o_KHEEL">
+                <source>label.book_sample_book_hours_summary</source>
+                <target>Το επόμενο μυθιστόρημα της Camille Ferrand, υπό προετοιμασία.</target>
+            </trans-unit>
+            <trans-unit id="eARFLwk">
+                <source>label.book_sample_book_hours_title</source>
+                <target>Οι φωτεινές ώρες</target>
+            </trans-unit>
+            <trans-unit id="lVqHnfz">
+                <source>label.book_sample_book_quay_summary</source>
+                <target>Ένα καλοκαίρι, ένα σπίτι δίπλα στο νερό, και τρία παιδιά που αποφασίζουν να μην πουν τίποτα στους μεγάλους.</target>
+            </trans-unit>
+            <trans-unit id="OZJrY2w">
+                <source>label.book_sample_book_quay_title</source>
+                <target>Το σπίτι στην αποβάθρα</target>
+            </trans-unit>
+            <trans-unit id="AkT5ebM">
+                <source>label.book_sample_book_thread_one_summary</source>
+                <target>Μια παλαιοπώλισσα κληρονομεί ένα ξυλουργείο και τη μισή από μια ιστορία που δεν της είπαν ποτέ.</target>
+            </trans-unit>
+            <trans-unit id="OaSfxTQ">
+                <source>label.book_sample_book_thread_one_title</source>
+                <target>Η κόκκινη κλωστή, τόμος 1</target>
+            </trans-unit>
+            <trans-unit id="UXsWG9O">
+                <source>label.book_sample_book_thread_two_summary</source>
+                <target>Το εργαστήριο δουλεύει ξανά, αλλά οι παραγγελίες έρχονται από ανθρώπους που ξέρουν πολύ καλά τι ψάχνουν.</target>
+            </trans-unit>
+            <trans-unit id="FBNwI7B">
+                <source>label.book_sample_book_thread_two_title</source>
+                <target>Η κόκκινη κλωστή, τόμος 2</target>
+            </trans-unit>
+            <trans-unit id="npvrC4Q">
+                <source>label.book_sample_category_notebooks_summary</source>
+                <target>Όσα γράφονται δίπλα στη δουλειά: σημειώσεις, σκίτσα, δοκίμια.</target>
+            </trans-unit>
+            <trans-unit id="mnq9cHw">
+                <source>label.book_sample_category_notebooks_title</source>
+                <target>Σημειωματάρια</target>
+            </trans-unit>
+            <trans-unit id="SaArtop">
+                <source>label.book_sample_category_novels_summary</source>
+                <target>Μεγάλες ιστορίες, για όσους αγαπούν να παίρνουν τον χρόνο τους.</target>
+            </trans-unit>
+            <trans-unit id="HLHXP1Y">
+                <source>label.book_sample_category_novels_title</source>
+                <target>Μυθιστορήματα</target>
+            </trans-unit>
+            <trans-unit id="aeOZ3vV">
+                <source>label.book_sample_category_youth_summary</source>
+                <target>Ιστορίες για ανάγνωση μόνοι ή με παρέα, από τις πρώτες κιόλας σελίδες.</target>
+            </trans-unit>
+            <trans-unit id="n.WVegE">
+                <source>label.book_sample_category_youth_title</source>
+                <target>Παιδικά</target>
+            </trans-unit>
+            <trans-unit id="L4zYmvJ">
+                <source>label.book_sample_language</source>
+                <target>el</target>
+            </trans-unit>
+            <trans-unit id="9TgzrBS">
+                <source>label.book_sample_serie_strips_summary</source>
+                <target>Σύντομες σελίδες κόμικ, με μια ανατροπή στο τέλος της καθεμιάς.</target>
+            </trans-unit>
+            <trans-unit id="8TBl25o">
+                <source>label.book_sample_serie_strips_title</source>
+                <target>Μικρά καρέ</target>
+            </trans-unit>
+            <trans-unit id="H0it.SZ">
+                <source>label.book_sample_serie_thread_summary</source>
+                <target>Δύο τόμοι γύρω από το ίδιο εργαστήριο, όπου επισκευάζεται ό,τι πετούν οι άλλοι.</target>
+            </trans-unit>
+            <trans-unit id="K2gvseK">
+                <source>label.book_sample_serie_thread_title</source>
+                <target>Η κόκκινη κλωστή</target>
+            </trans-unit>
+            <trans-unit id="daUoDco">
+                <source>label.book_sample_serie_workshop_summary</source>
+                <target>Σύντομες ιστορίες, από όσα ακούει κανείς όταν δουλεύει με τα χέρια του.</target>
+            </trans-unit>
+            <trans-unit id="jGzZzdP">
+                <source>label.book_sample_serie_workshop_title</source>
+                <target>Σημειωματάρια του εργαστηρίου</target>
+            </trans-unit>
+            <trans-unit id="8mwJdHJ">
+                <source>label.book_sample_strip_title</source>
+                <target>Σελίδα %number%</target>
+            </trans-unit>
+            <trans-unit id="l.w15Mh">
+                <source>label.book_search</source>
+                <target>Αναζήτηση βιβλίου</target>
+            </trans-unit>
+            <trans-unit id="du_dLxG">
+                <source>label.book_social</source>
+                <target>Κοινωνικά δίκτυα</target>
+            </trans-unit>
+            <trans-unit id="u9gMY6p">
+                <source>label.book_social_date_format</source>
+                <target>d/m</target>
+            </trans-unit>
+            <trans-unit id="8.5cP6T">
+                <source>label.book_social_published</source>
+                <target>Δημοσίευση: %date%</target>
+            </trans-unit>
+            <trans-unit id="g_ZrDBE">
+                <source>label.book_social_reserved</source>
+                <target>Δέσμευση: %date%</target>
+            </trans-unit>
+            <trans-unit id="QMoEfWk">
+                <source>label.books</source>
+                <target>Βιβλία</target>
+            </trans-unit>
+            <trans-unit id="sKLYBAY">
+                <source>label.books_index</source>
+                <target>Σελίδα των βιβλίων</target>
+            </trans-unit>
+            <trans-unit id="pSpJ2NZ">
+                <source>label.books_index_blocks-help</source>
+                <target>Όσα λέει η σελίδα των βιβλίων πάνω από τη λίστα της</target>
+            </trans-unit>
+            <trans-unit id="sZVAwlI">
+                <source>label.books_more</source>
+                <target>Γνωρίστε όλα τα βιβλία μας</target>
+            </trans-unit>
+            <trans-unit id="eCcX0_G">
+                <source>label.breadcrumb</source>
+                <target>Διαδρομή πλοήγησης</target>
+            </trans-unit>
+            <trans-unit id="MJfK172">
+                <source>label.buy</source>
+                <target>Αγορά</target>
+            </trans-unit>
+            <trans-unit id="cr038xh">
+                <source>label.buy-intro</source>
+                <target>Αυτό το βιβλίο πωλείται στις παρακάτω διευθύνσεις.</target>
+            </trans-unit>
+            <trans-unit id="lJESZdW">
+                <source>label.buy_links-help</source>
+                <target>Τα βιβλιοπωλεία όπου πωλείται το βιβλίο, και το κατάστημα του ίδιου του ιστότοπου, που προβάλλεται στη σελίδα.</target>
+            </trans-unit>
+            <trans-unit id="hGAxJ_T">
+                <source>label.catalog</source>
+                <target>Κατάλογος</target>
+            </trans-unit>
+            <trans-unit id="7qqvm2o">
+                <source>label.categories</source>
+                <target>Κατηγορίες</target>
+            </trans-unit>
+            <trans-unit id="ptxe5V2">
+                <source>label.categories-help</source>
+                <target>Για τι μιλά το βιβλίο. Ένα βιβλίο μπορεί να έχει πολλές κατηγορίες ή καμία.</target>
+            </trans-unit>
+            <trans-unit id="s.qKVcQ">
+                <source>label.categories_all</source>
+                <target>Όλες οι κατηγορίες μας</target>
+            </trans-unit>
+            <trans-unit id="My2i5PY">
+                <source>label.categories_more</source>
+                <target>Γνωρίστε όλες τις κατηγορίες μας</target>
+            </trans-unit>
+            <trans-unit id="xS4pB3k">
+                <source>label.category</source>
+                <target>Κατηγορία</target>
+            </trans-unit>
+            <trans-unit id="xhVIWY9">
+                <source>label.category_books</source>
+                <target>Βιβλία</target>
+            </trans-unit>
+            <trans-unit id="eRCGjDU">
+                <source>label.category_code</source>
+                <target>Κωδικοί ταξινόμησης</target>
+            </trans-unit>
+            <trans-unit id="GmMf4lO">
+                <source>label.category_code-help</source>
+                <target>Οι κωδικοί της κατηγορίας στις ταξινομήσεις του κλάδου, που διαβιβάζονται στα online βιβλιοπωλεία μέσω της ροής ONIX. Αφήστε τους κενούς αν δεν τους χρειάζεστε.</target>
+            </trans-unit>
+            <trans-unit id="6ewv1y0">
+                <source>label.category_summary-help</source>
+                <target>Η πρόταση που παρουσιάζει την κατηγορία, στην αρχή της σελίδας της και στα αποτελέσματα αναζήτησης.</target>
+            </trans-unit>
+            <trans-unit id="DvKtdHA">
+                <source>label.channel_apple</source>
+                <target>Apple Books</target>
+            </trans-unit>
+            <trans-unit id="1pJuIYl">
+                <source>label.channel_google</source>
+                <target>Google Play Books</target>
+            </trans-unit>
+            <trans-unit id="Pjyoz6K">
+                <source>label.channel_onix</source>
+                <target>Δημόσια ροή ONIX (βιβλιοπωλεία)</target>
+            </trans-unit>
+            <trans-unit id="eUavIn2">
+                <source>label.channel_shop</source>
+                <target>Κατάστημα του ιστότοπου</target>
+            </trans-unit>
+            <trans-unit id="OcWTEKZ">
+                <source>label.character</source>
+                <target>Χαρακτήρας</target>
+            </trans-unit>
+            <trans-unit id="T.DlcMr">
+                <source>label.character_group</source>
+                <target>Ομάδα</target>
+            </trans-unit>
+            <trans-unit id="hufLBdF">
+                <source>label.character_slug-help</source>
+                <target>Αυτό που περιέχουν οι σελίδες κόμικ και οι διευθύνσεις: η μετονομασία του αλλάζει όλους τους συνδέσμους που ονομάζουν αυτόν τον χαρακτήρα.</target>
+            </trans-unit>
+            <trans-unit id="J2ePCOx">
+                <source>label.characters</source>
+                <target>Χαρακτήρες</target>
+            </trans-unit>
+            <trans-unit id="qkNRraw">
+                <source>label.characters-help</source>
+                <target>Μία εικόνα ανά χαρακτήρα, με το όνομα του χαρακτήρα που δείχνει: το σήμα αναζήτησης έχει τότε αυτό το πρόσωπο και όχι μόνο το όνομα.</target>
+            </trans-unit>
+            <trans-unit id="Hoz1eZl">
+                <source>label.characters_section</source>
+                <target>Ποιοι είναι;</target>
+            </trans-unit>
+            <trans-unit id="HRhFPBo">
+                <source>label.coloring</source>
+                <target>Ζωγραφιά (PNG)</target>
+            </trans-unit>
+            <trans-unit id="LbArub9">
+                <source>label.coloring_crayons</source>
+                <target>Ξυλομπογιές</target>
+            </trans-unit>
+            <trans-unit id="oIfQzXw">
+                <source>label.coloring_no_kind</source>
+                <target>Χωρίς επίπεδο</target>
+            </trans-unit>
+            <trans-unit id="G15OnOu">
+                <source>label.coloring_out_now</source>
+                <target>Ορατό</target>
+            </trans-unit>
+            <trans-unit id="IafW00u">
+                <source>label.coloring_out_on</source>
+                <target>Κυκλοφορεί στις %date%</target>
+            </trans-unit>
+            <trans-unit id="bTwRHdo">
+                <source>label.coloring_published_on-help</source>
+                <target>Κενό: ορατή αμέσως μετά την αποθήκευση. Με ημερομηνία: η ζωγραφιά εμφανίζεται εκείνη την ημέρα, από μόνη της.</target>
+            </trans-unit>
+            <trans-unit id="ZbWw4qC">
+                <source>label.coloring_source</source>
+                <target>Έγχρωμη εικονογράφηση</target>
+            </trans-unit>
+            <trans-unit id="ZS5yTJO">
+                <source>label.coloring_source-help</source>
+                <target>Η εικονογράφηση από την οποία προέρχεται η ζωγραφιά: τα χρώματά της δίνουν τις ξυλομπογιές και μετά δεν διατηρείται. Αν τη στείλετε ξανά, οι ξυλομπογιές υπολογίζονται από την αρχή.</target>
+            </trans-unit>
+            <trans-unit id="lB9667S">
+                <source>label.colorings</source>
+                <target>Για χρωμάτισμα στην οθόνη</target>
+            </trans-unit>
+            <trans-unit id="sD3Jww1">
+                <source>label.colorings-help</source>
+                <target>Ζωγραφιές σε PNG, με μαύρες γραμμές σε λευκό φόντο, που ένα παιδί χρωματίζει με ένα άγγιγμα στην εφαρμογή.</target>
+            </trans-unit>
+            <trans-unit id="Z5EF8Ps">
+                <source>label.colorings_preview</source>
+                <target>Ζωγραφιές για χρωμάτισμα: %title%</target>
+            </trans-unit>
+            <trans-unit id="SPyzAHG">
+                <source>label.colorings_preview-help</source>
+                <target>Όπως θα τις δείξει η εφαρμογή, μαζί με όσες περιμένουν την ημέρα τους.</target>
+            </trans-unit>
+            <trans-unit id="2uyvh3r">
+                <source>label.colorings_preview_none</source>
+                <target>Αυτό το βιβλίο δεν έχει ζωγραφιές για χρωμάτισμα στην οθόνη.</target>
+            </trans-unit>
+            <trans-unit id="fBgQMYT">
+                <source>label.contributor</source>
+                <target>Συγγραφέας/εικονογράφος</target>
+            </trans-unit>
+            <trans-unit id="sQ8j0Zw">
+                <source>label.contributor_books</source>
+                <target>Τα βιβλία του</target>
+            </trans-unit>
+            <trans-unit id="iEFxilh">
+                <source>label.contributor_buy</source>
+                <target>Αγορά</target>
+            </trans-unit>
+            <trans-unit id="nSTkSch">
+                <source>label.contributor_link_url-help</source>
+                <target>Η διεύθυνση της σελίδας αυτού του ατόμου στην πλατφόρμα, επικολλημένη όπως δίνεται: η σελίδα συγγραφέα του, όχι η σελίδα ενός βιβλίου.</target>
+            </trans-unit>
+            <trans-unit id="CkEdMQp">
+                <source>label.contributor_links-help</source>
+                <target>Οι πλατφόρμες όπου υπάρχουν τα βιβλία του, και το κατάστημα του ίδιου του ιστότοπου, που προβάλλεται στη σελίδα.</target>
+            </trans-unit>
+            <trans-unit id="NpZVHh8">
+                <source>label.contributor_series</source>
+                <target>Οι σειρές του</target>
+            </trans-unit>
+            <trans-unit id="fHT3Bmp">
+                <source>label.contributor_summary-help</source>
+                <target>Ποιο είναι αυτό το άτομο, σε λίγες προτάσεις: αυτό το κείμενο ανοίγει τη σελίδα του και χρησιμεύει ως περιγραφή στα κοινωνικά δίκτυα.</target>
+            </trans-unit>
+            <trans-unit id="C5TwOKs">
+                <source>label.contributors</source>
+                <target>Συγγραφείς/εικονογράφοι</target>
+            </trans-unit>
+            <trans-unit id="qv.kxFP">
+                <source>label.contributors_all</source>
+                <target>Όλοι οι συγγραφείς και εικονογράφοι μας</target>
+            </trans-unit>
+            <trans-unit id="s7LRnf0">
+                <source>label.contributors_more</source>
+                <target>Γνωρίστε όλους τους συγγραφείς μας</target>
+            </trans-unit>
+            <trans-unit id="eyjXZ2b">
+                <source>label.copy_suffix</source>
+                <target>αντίγραφο</target>
+            </trans-unit>
+            <trans-unit id="iFh7z4x">
+                <source>label.cover</source>
+                <target>Εξώφυλλο</target>
+            </trans-unit>
+            <trans-unit id="J918vOD">
+                <source>label.cover-help</source>
+                <target>Εικόνα εξωφύλλου της σειράς</target>
+            </trans-unit>
+            <trans-unit id="emPIlPf">
+                <source>label.creation</source>
+                <target>Δημιουργήθηκε στις</target>
+            </trans-unit>
+            <trans-unit id="65YupRM">
+                <source>label.crowdfunding</source>
+                <target>Συμμετοχική χρηματοδότηση</target>
+            </trans-unit>
+            <trans-unit id="fC9uyAS">
+                <source>label.crowdfunding_end_date</source>
+                <target>Ημερομηνία λήξης της συμμετοχικής χρηματοδότησης</target>
+            </trans-unit>
+            <trans-unit id="x5e1r02">
+                <source>label.crowdfunding_ended</source>
+                <target>Η καμπάνια έληξε</target>
+            </trans-unit>
+            <trans-unit id="vFl.DpO">
+                <source>label.crowdfunding_support</source>
+                <target>Υποστηρίξτε το βιβλίο</target>
+            </trans-unit>
+            <trans-unit id="QDj0v.K">
+                <source>label.cues-help</source>
+                <target>Ένα αρχείο WebVTT (.vtt): πότε αρχίζει κάθε σελίδα στην ηχογράφηση, με αναγνωριστικό κάθε σημείου τον αριθμό της σελίδας. Με αυτό, η σελίδα ακρόασης γυρίζει τις σελίδες στον ρυθμό της φωνής.</target>
+            </trans-unit>
+            <trans-unit id="aIZFxNx">
+                <source>label.data</source>
+                <target>Πληροφορίες αυτού του ιστότοπου</target>
+            </trans-unit>
+            <trans-unit id="TdQ3Sze">
+                <source>label.edition</source>
+                <target>Μορφή</target>
+            </trans-unit>
+            <trans-unit id="gFCcRcr">
+                <source>label.edition_apple_delivered_at</source>
+                <target>Παραδόθηκε στην Apple Books στις</target>
+            </trans-unit>
+            <trans-unit id="fkuJAKg">
+                <source>label.edition_apple_vendor_id</source>
+                <target>Αναγνωριστικό Apple Books</target>
+            </trans-unit>
+            <trans-unit id="Q0IAhm2">
+                <source>label.edition_apple_vendor_id-help</source>
+                <target>Συμπληρώνεται από την παράδοση στην Apple Books. Γράψτε το μόνο για βιβλίο που δημιουργήθηκε στον ιστότοπο της Apple, αν λείπει ο σύνδεσμος Apple Books</target>
+            </trans-unit>
+            <trans-unit id="fC_vJAg">
+                <source>label.edition_audio</source>
+                <target>Ήχος</target>
+            </trans-unit>
+            <trans-unit id="m_M6n_4">
+                <source>label.edition_channels</source>
+                <target>Διανομή</target>
+            </trans-unit>
+            <trans-unit id="vIcKNIZ">
+                <source>label.edition_channels-help</source>
+                <target>Εκεί όπου στέλνεται αυτή η έκδοση. Τα αρχεία φυλάσσονται εκτός δημόσιας πρόσβασης και αντιγράφονται σε κάθε επιλεγμένο κανάλι.</target>
+            </trans-unit>
+            <trans-unit id="bCtPwn9">
+                <source>label.edition_currency</source>
+                <target>Νόμισμα</target>
+            </trans-unit>
+            <trans-unit id="RSLhjze">
+                <source>label.edition_digital</source>
+                <target>Ψηφιακό</target>
+            </trans-unit>
+            <trans-unit id="Kfl8WNl">
+                <source>label.edition_file_audio</source>
+                <target>Αρχείο ήχου (MP3)</target>
+            </trans-unit>
+            <trans-unit id="Pi3nbdx">
+                <source>label.edition_file_booklet</source>
+                <target>Φυλλάδιο PDF</target>
+            </trans-unit>
+            <trans-unit id="jECCFRS">
+                <source>label.edition_file_cover_back</source>
+                <target>Οπισθόφυλλο (JPEG)</target>
+            </trans-unit>
+            <trans-unit id="Ge_gKv4">
+                <source>label.edition_file_cover_front</source>
+                <target>Εξώφυλλο (JPEG)</target>
+            </trans-unit>
+            <trans-unit id="1zVyB1K">
+                <source>label.edition_file_cover_front-help</source>
+                <target>Όπως σχεδιάστηκε, τουλάχιστον 1024 pixel στη μικρή πλευρά, 1400 για το EPUB που παραδίδεται στην Apple Books: τα βιβλιοπωλεία και το κατάστημα το λαμβάνουν και αλλάζουν μόνα τους το μέγεθός του</target>
+            </trans-unit>
+            <trans-unit id="5sApxF0">
+                <source>label.edition_file_earlier_version</source>
+                <target>%title%, αρχική έκδοση</target>
+            </trans-unit>
+            <trans-unit id="xpZYJz1">
+                <source>label.edition_file_epub</source>
+                <target>Αρχείο EPUB</target>
+            </trans-unit>
+            <trans-unit id="_nDuLPZ">
+                <source>label.edition_file_epub_read_aloud</source>
+                <target>Αρχείο EPUB που διαβάζεται φωναχτά</target>
+            </trans-unit>
+            <trans-unit id="d6syFiI">
+                <source>label.edition_file_epub_sample</source>
+                <target>Απόσπασμα EPUB</target>
+            </trans-unit>
+            <trans-unit id="rYPH10H">
+                <source>label.edition_file_epub_sample-help</source>
+                <target>Οι πρώτες σελίδες του EPUB που διαβάζεται φωναχτά, με τον ήχο τους: η Apple Books δεν δέχεται τέτοιο βιβλίο χωρίς το απόσπασμά του. Δεν πωλείται ποτέ</target>
+            </trans-unit>
+            <trans-unit id="61LczxL">
+                <source>label.edition_file_pdf</source>
+                <target>Αρχείο PDF</target>
+            </trans-unit>
+            <trans-unit id="m8NP.UV">
+                <source>label.edition_file_price</source>
+                <target>Τιμή καταστήματος</target>
+            </trans-unit>
+            <trans-unit id="9gyzQZp">
+                <source>label.edition_file_price-help</source>
+                <target>Τιμή αυτού του αρχείου με ΦΠΑ στο κατάστημα του ιστότοπου, 0 για δωρεάν αρχείο. Ισχύει αφού ανέβει το αρχείο. Η ροή ONIX ανακοινώνει την τιμή της έκδοσης.</target>
+            </trans-unit>
+            <trans-unit id="jcIPZDZ">
+                <source>label.edition_file_read_aloud</source>
+                <target>Διαβάζεται φωναχτά</target>
+            </trans-unit>
+            <trans-unit id="PYHsetH">
+                <source>label.edition_file_read_aloud-help</source>
+                <target>Το EPUB διαβάζει φωναχτά τις σελίδες του μαζί με το κείμενο. Αυτό αναφέρεται στον αγοραστή στο κατάστημα.</target>
+            </trans-unit>
+            <trans-unit id="8EpoZoD">
+                <source>label.edition_file_read_aloud_description</source>
+                <target>EPUB που διαβάζεται φωναχτά: το κείμενο εμφανίζεται και μια φωνή το διαβάζει, σελίδα προς σελίδα. Η ανάγνωση μπορεί να απενεργοποιηθεί στις ρυθμίσεις της συσκευής ανάγνωσης.</target>
+            </trans-unit>
+            <trans-unit id="JsXZydc">
+                <source>label.edition_format-help</source>
+                <target>Πώς παρουσιάζεται αυτή η μορφή: 15 x 21 cm, PDF, MP3…</target>
+            </trans-unit>
+            <trans-unit id="l9nCA.O">
+                <source>label.edition_kind</source>
+                <target>Μορφή</target>
+            </trans-unit>
+            <trans-unit id="N1XBJc6">
+                <source>label.edition_links-help</source>
+                <target>Οι πλατφόρμες που πωλούν ή διανέμουν αυτή τη μορφή, μία γραμμή ανά πλατφόρμα. Για το έντυπο, είναι η διεύθυνση του καταστήματος όπου το παραγγέλνει κανείς</target>
+            </trans-unit>
+            <trans-unit id="ouaKwGN">
+                <source>label.edition_medias-help</source>
+                <target>Τα αρχεία μόνο αυτής της μορφής: οι σελίδες της, η ηχογράφησή της, το εξώφυλλό της</target>
+            </trans-unit>
+            <trans-unit id="OWlt0ni">
+                <source>label.edition_out_of_print</source>
+                <target>Εξαντλημένη</target>
+            </trans-unit>
+            <trans-unit id="CgtmpOn">
+                <source>label.edition_out_of_print-help</source>
+                <target>Η έκδοση δεν πωλείται πια: το κατάστημα την αποσύρει, η ροή ONIX την ανακοινώνει ως εξαντλημένη, τα βιβλιοπωλεία κρατούν την εγγραφή της χωρίς να τη διαθέτουν προς αγορά και η Apple Books την αποσύρει από την πώληση.</target>
+            </trans-unit>
+            <trans-unit id="7FRsJeY">
+                <source>label.edition_pages-help</source>
+                <target>Το πλήθος των σελίδων αυτής της έκδοσης</target>
+            </trans-unit>
+            <trans-unit id="cC9wtp5">
+                <source>label.edition_paper</source>
+                <target>Έντυπη</target>
+            </trans-unit>
+            <trans-unit id="F3toTwm">
+                <source>label.edition_price</source>
+                <target>Τιμή πώλησης</target>
+            </trans-unit>
+            <trans-unit id="cnPlkIL">
+                <source>label.edition_price-help</source>
+                <target>Τιμή καταλόγου με ΦΠΑ, που ανακοινώνεται στα online βιβλιοπωλεία μέσω της ροής ONIX. 0 για δωρεάν βιβλίο. Αν μείνει κενή, η έκδοση ανακοινώνεται χωρίς τιμή.</target>
+            </trans-unit>
+            <trans-unit id="NbK0Mua">
+                <source>label.editions</source>
+                <target>Μορφές</target>
+            </trans-unit>
+            <trans-unit id="dA4zsHN">
+                <source>label.editions-help</source>
+                <target>Κάθε μορφή στην οποία κυκλοφορεί το βιβλίο (ηχητική, ψηφιακή, έντυπη), που ανοίγει επιτόπου με το ISBN, την ημερομηνία, τα αρχεία και τις πλατφόρμες της. Ένα κείμενο ξαναγραμμένο, αναθεωρημένο ή με νέα εικονογράφηση δεν είναι μορφή: είναι ξεχωριστό βιβλίο, που συνδέεται με αυτό μέσω του πεδίου «Αντικαταστάθηκε από». Η διαγραφή μιας μορφής διαγράφει και τα αρχεία της</target>
+            </trans-unit>
+            <trans-unit id="J2sBc_e">
+                <source>label.export</source>
+                <target>Εξαγωγή</target>
+            </trans-unit>
+            <trans-unit id="qn48T.y">
+                <source>label.export_csv</source>
+                <target>CSV</target>
+            </trans-unit>
+            <trans-unit id="eofHajn">
+                <source>label.export_json</source>
+                <target>JSON</target>
+            </trans-unit>
+            <trans-unit id="D3JAAvE">
+                <source>label.export_selection</source>
+                <target>Εξαγωγή επιλεγμένων</target>
+            </trans-unit>
+            <trans-unit id="u_a7b8K">
+                <source>label.export_sql</source>
+                <target>SQL</target>
+            </trans-unit>
+            <trans-unit id="FY6ur3b">
+                <source>label.feed_books</source>
+                <target>Νέα βιβλία</target>
+            </trans-unit>
+            <trans-unit id="3fSWto9">
+                <source>label.feed_strips</source>
+                <target>Τελευταίες σελίδες κόμικ</target>
+            </trans-unit>
+            <trans-unit id="LHpZe.c">
+                <source>label.fieldset_this_language</source>
+                <target>Σε αυτή τη γλώσσα (%language%)</target>
+            </trans-unit>
+            <trans-unit id="p8XUdUk">
+                <source>label.fieldset_this_language_help</source>
+                <target>Αυτά τα κείμενα ανήκουν μόνο σε αυτή τη γλώσσα. Τα άλλα πεδία (αριθμός, slug, ISBN, ημερομηνίες, σύνδεσμοι πώλησης) είναι ίδια παντού και αλλάζουν στην οθόνη της αρχικής γλώσσας.</target>
+            </trans-unit>
+            <trans-unit id="Na2sWb9">
+                <source>label.flipbook</source>
+                <target>Ξεφύλλισμα</target>
+            </trans-unit>
+            <trans-unit id="tqRCFmw">
+                <source>label.flipbook-help</source>
+                <target>Το βίντεο που γυρίζει τις σελίδες του βιβλίου. Ένα mp4. Το ξεφύλλισμα ενός άλμπουμ ανήκει στην έκδοση που το κυκλοφόρησε και προστίθεται σε εκείνη.</target>
+            </trans-unit>
+            <trans-unit id="3W1V4Dv">
+                <source>label.flyer</source>
+                <target>Φυλλάδιο</target>
+            </trans-unit>
+            <trans-unit id="LGIQaI0">
+                <source>label.flyer-help</source>
+                <target>Το φυλλάδιο της σειράς, σε PDF, που διατίθεται για λήψη στο κάτω μέρος της σελίδας της (ονομάζεται αυτόματα flyer-{slug}.pdf)</target>
+            </trans-unit>
+            <trans-unit id="T_NhlJ6">
+                <source>label.flyer_download</source>
+                <target>Λήψη του φυλλαδίου</target>
+            </trans-unit>
+            <trans-unit id="9MH_2LN">
+                <source>label.flyer_intro</source>
+                <target>Όλη η σειρά με μια ματιά, για εκτύπωση ή για κοινοποίηση.</target>
+            </trans-unit>
+            <trans-unit id="gv8hrJY">
+                <source>label.format</source>
+                <target>Παρουσίαση</target>
+            </trans-unit>
+            <trans-unit id="bNuzkC8">
+                <source>label.gallery_showcase_book_books</source>
+                <target>Βιβλία (μπλοκ)</target>
+            </trans-unit>
+            <trans-unit id="E2G1hsf">
+                <source>label.gallery_showcase_book_books_description</source>
+                <target>Λίστα με τα τελευταία δημοσιευμένα βιβλία</target>
+            </trans-unit>
+            <trans-unit id="ZQmWP93">
+                <source>label.gallery_showcase_book_categories</source>
+                <target>Κατηγορίες (μπλοκ)</target>
+            </trans-unit>
+            <trans-unit id="m1A0orl">
+                <source>label.gallery_showcase_book_categories_description</source>
+                <target>Λίστα με τις κατηγορίες του καταλόγου</target>
+            </trans-unit>
+            <trans-unit id="6WoIf1t">
+                <source>label.gallery_showcase_book_serie_strips</source>
+                <target>Σελίδες κόμικ μιας σειράς (μπλοκ)</target>
+            </trans-unit>
+            <trans-unit id="kTjDJpb">
+                <source>label.gallery_showcase_book_serie_strips_description</source>
+                <target>Λίστα με τις δημοσιευμένες σελίδες κόμικ μιας σειράς</target>
+            </trans-unit>
+            <trans-unit id="dt0pFIs">
+                <source>label.gallery_showcase_book_series</source>
+                <target>Σειρές (μπλοκ)</target>
+            </trans-unit>
+            <trans-unit id="dGn5mKO">
+                <source>label.gallery_showcase_book_series_description</source>
+                <target>Λίστα με τις σειρές κόμικ ή βιβλίων</target>
+            </trans-unit>
+            <trans-unit id="IwPUWI9">
+                <source>label.gallery_showcase_book_to_be_published</source>
+                <target>Προσεχή βιβλία (μπλοκ)</target>
+            </trans-unit>
+            <trans-unit id="4VaL1RS">
+                <source>label.gallery_showcase_book_to_be_published_description</source>
+                <target>Λίστα με τα βιβλία που ετοιμάζονται προς έκδοση</target>
+            </trans-unit>
+            <trans-unit id="jwfpzUj">
+                <source>label.get_free</source>
+                <target>Δωρεάν απόκτηση</target>
+            </trans-unit>
+            <trans-unit id="kX5XMTj">
+                <source>label.get_free-intro</source>
+                <target>Η ψηφιακή έκδοση αυτού του βιβλίου προσφέρεται δωρεάν στις παρακάτω διευθύνσεις.</target>
+            </trans-unit>
+            <trans-unit id="A0pNxaG">
+                <source>label.guided_project_book_apple_delivery</source>
+                <target>Παράδοση των ψηφιακών βιβλίων στην Apple Books</target>
+            </trans-unit>
+            <trans-unit id="oPngwpd">
+                <source>label.guided_project_book_category_creation</source>
+                <target>Δημιουργία κατηγορίας</target>
+            </trans-unit>
+            <trans-unit id="aTTwAAP">
+                <source>label.guided_project_book_character_creation</source>
+                <target>Προσθήκη χαρακτήρων σε μια σειρά</target>
+            </trans-unit>
+            <trans-unit id="8CSwMvy">
+                <source>label.guided_project_book_colorings</source>
+                <target>Διάθεση ζωγραφιών για χρωμάτισμα στην οθόνη</target>
+            </trans-unit>
+            <trans-unit id="xHGOxRr">
+                <source>label.guided_project_book_composition</source>
+                <target>Εμπλουτισμός της σελίδας ενός βιβλίου</target>
+            </trans-unit>
+            <trans-unit id="ys9Iyq_">
+                <source>label.guided_project_book_contributor_creation</source>
+                <target>Προσθήκη συγγραφέα ή εικονογράφου</target>
+            </trans-unit>
+            <trans-unit id="MTgV_FZ">
+                <source>label.guided_project_book_creation</source>
+                <target>Δημοσίευση βιβλίου</target>
+            </trans-unit>
+            <trans-unit id="2Cx7Ddy">
+                <source>label.guided_project_book_duplication</source>
+                <target>Αντιγραφή βιβλίου αντί για νέα πληκτρολόγηση</target>
+            </trans-unit>
+            <trans-unit id="_2ZkC5e">
+                <source>label.guided_project_book_edition_sale</source>
+                <target>Πώληση μιας έκδοσης σε αρχεία</target>
+            </trans-unit>
+            <trans-unit id="JPFRtvT">
+                <source>label.guided_project_book_edition_withdrawal</source>
+                <target>Απόσυρση μιας έκδοσης από την πώληση</target>
+            </trans-unit>
+            <trans-unit id="TUyJ6vi">
+                <source>label.guided_project_book_export</source>
+                <target>Εξαγωγή του καταλόγου σε αρχείο</target>
+            </trans-unit>
+            <trans-unit id="oyXCY_1">
+                <source>label.guided_project_book_hidden</source>
+                <target>Απόσυρση βιβλίου από τον ιστότοπο</target>
+            </trans-unit>
+            <trans-unit id="pn5Sg_O">
+                <source>label.guided_project_book_index</source>
+                <target>Ρύθμιση της σελίδας των βιβλίων</target>
+            </trans-unit>
+            <trans-unit id="lwr0zp0">
+                <source>label.guided_project_book_listen</source>
+                <target>Διάθεση βιβλίου για ακρόαση</target>
+            </trans-unit>
+            <trans-unit id="TJaUAmd">
+                <source>label.guided_project_book_media_move</source>
+                <target>Μετακίνηση αρχείου από μια λίστα σε άλλη</target>
+            </trans-unit>
+            <trans-unit id="pid02Cs">
+                <source>label.guided_project_book_onix_feed</source>
+                <target>Άνοιγμα του καταλόγου στα βιβλιοπωλεία (ONIX)</target>
+            </trans-unit>
+            <trans-unit id="pT1QbYD">
+                <source>label.guided_project_book_printables</source>
+                <target>Διάθεση εγγράφων προς εκτύπωση</target>
+            </trans-unit>
+            <trans-unit id="j9o3bim">
+                <source>label.guided_project_book_reader</source>
+                <target>Εγκατάσταση του εργαλείου ανάγνωσης σελίδα προς σελίδα</target>
+            </trans-unit>
+            <trans-unit id="fp0G5g8">
+                <source>label.guided_project_book_serie_creation</source>
+                <target>Δημιουργία σειράς</target>
+            </trans-unit>
+            <trans-unit id="i17PpOE">
+                <source>label.guided_project_book_sorting</source>
+                <target>Καθορισμός της σειράς των λιστών</target>
+            </trans-unit>
+            <trans-unit id="9Q84XCP">
+                <source>label.guided_project_book_strip_creation</source>
+                <target>Δημοσίευση σελίδας κόμικ</target>
+            </trans-unit>
+            <trans-unit id="qwcFsNd">
+                <source>label.guided_project_book_translation</source>
+                <target>Μετάφραση βιβλίου</target>
+            </trans-unit>
+            <trans-unit id="dMs_Dy.">
+                <source>label.guided_project_book_trash</source>
+                <target>Μετακίνηση βιβλίου στον κάδο</target>
+            </trans-unit>
+            <trans-unit id="a0rsniN">
+                <source>label.guided_project_book_version_publication</source>
+                <target>Δημοσίευση νέας έκδοσης</target>
+            </trans-unit>
+            <trans-unit id="B1nyFL3">
+                <source>label.guided_project_book_video</source>
+                <target>Προσθήκη βίντεο σε βιβλίο</target>
+            </trans-unit>
+            <trans-unit id="YYyofAp">
+                <source>label.guided_step_book_apple_delivery_account</source>
+                <target>Ο πάροχος και ο λογαριασμός</target>
+            </trans-unit>
+            <trans-unit id="OoYAjhu">
+                <source>label.guided_step_book_apple_delivery_done</source>
+                <target>Η παράδοση είναι έτοιμη</target>
+            </trans-unit>
+            <trans-unit id="2Qk6ksm">
+                <source>label.guided_step_book_apple_delivery_edit</source>
+                <target>Τροποποιήστε μια ρύθμιση</target>
+            </trans-unit>
+            <trans-unit id="yrcDu3g">
+                <source>label.guided_step_book_apple_delivery_editions</source>
+                <target>Οι εκδόσεις προς παράδοση</target>
+            </trans-unit>
+            <trans-unit id="EYQUYwz">
+                <source>label.guided_step_book_apple_delivery_open</source>
+                <target>Οι ρυθμίσεις της Apple Books</target>
+            </trans-unit>
+            <trans-unit id="yQf.53Q">
+                <source>label.guided_step_book_apple_delivery_transporter</source>
+                <target>Η διαδρομή του Transporter</target>
+            </trans-unit>
+            <trans-unit id="CsL_Bx8">
+                <source>label.guided_step_book_category_creation_code</source>
+                <target>Οι κωδικοί ταξινόμησης</target>
+            </trans-unit>
+            <trans-unit id="brfTO8G">
+                <source>label.guided_step_book_category_creation_done</source>
+                <target>Ολοκληρώθηκε</target>
+            </trans-unit>
+            <trans-unit id="JHMjd6m">
+                <source>label.guided_step_book_category_creation_new</source>
+                <target>Δημιουργία</target>
+            </trans-unit>
+            <trans-unit id="magZAfd">
+                <source>label.guided_step_book_category_creation_open</source>
+                <target>Ανοίξτε τις κατηγορίες</target>
+            </trans-unit>
+            <trans-unit id="0q5di8m">
+                <source>label.guided_step_book_category_creation_save</source>
+                <target>Αποθηκεύστε</target>
+            </trans-unit>
+            <trans-unit id="kNKbB.o">
+                <source>label.guided_step_book_category_creation_summary</source>
+                <target>Η παρουσίαση</target>
+            </trans-unit>
+            <trans-unit id="XfYYiRM">
+                <source>label.guided_step_book_category_creation_title</source>
+                <target>Το όνομα</target>
+            </trans-unit>
+            <trans-unit id="98hgU5A">
+                <source>label.guided_step_book_character_creation_done</source>
+                <target>Η σειρά έχει τους χαρακτήρες της</target>
+            </trans-unit>
+            <trans-unit id="jRhfcsm">
+                <source>label.guided_step_book_character_creation_group</source>
+                <target>Κατατάξτε τον, αν χρειάζεται</target>
+            </trans-unit>
+            <trans-unit id="T3y7829">
+                <source>label.guided_step_book_character_creation_name</source>
+                <target>Δώστε του όνομα</target>
+            </trans-unit>
+            <trans-unit id="16jqOCM">
+                <source>label.guided_step_book_character_creation_new</source>
+                <target>Δημιουργήστε έναν</target>
+            </trans-unit>
+            <trans-unit id="FaVl9Mo">
+                <source>label.guided_step_book_character_creation_open</source>
+                <target>Ανοίξτε τους χαρακτήρες</target>
+            </trans-unit>
+            <trans-unit id="EHfTCTO">
+                <source>label.guided_step_book_character_creation_portrait</source>
+                <target>Δώστε του ένα πρόσωπο</target>
+            </trans-unit>
+            <trans-unit id="Ie2Pt6y">
+                <source>label.guided_step_book_character_creation_presentation</source>
+                <target>Παρουσιάστε τον</target>
+            </trans-unit>
+            <trans-unit id="D7KTHA7">
+                <source>label.guided_step_book_character_creation_save</source>
+                <target>Αποθηκεύστε</target>
+            </trans-unit>
+            <trans-unit id="LmEfPv4">
+                <source>label.guided_step_book_character_creation_serie</source>
+                <target>Συνδέστε τον με τη σειρά του</target>
+            </trans-unit>
+            <trans-unit id="rJJeM9m">
+                <source>label.guided_step_book_character_creation_slug</source>
+                <target>Ελέγξτε τη διεύθυνσή του</target>
+            </trans-unit>
+            <trans-unit id="a3gAtCW">
+                <source>label.guided_step_book_colorings_list</source>
+                <target>Προσθέστε τις ζωγραφιές σας</target>
+            </trans-unit>
+            <trans-unit id="Yx5Zlct">
+                <source>label.guided_step_book_colorings_preview</source>
+                <target>Ελέγξτε τις πριν κυκλοφορήσουν</target>
+            </trans-unit>
+            <trans-unit id="8EtrFFM">
+                <source>label.guided_step_book_composition_add</source>
+                <target>Προσθέστε ένα μπλοκ</target>
+            </trans-unit>
+            <trans-unit id="EAWPGoE">
+                <source>label.guided_step_book_composition_done</source>
+                <target>Η σελίδα είναι έτοιμη</target>
+            </trans-unit>
+            <trans-unit id="LCHRmAw">
+                <source>label.guided_step_book_composition_edit</source>
+                <target>Επεξεργαστείτε ένα βιβλίο</target>
+            </trans-unit>
+            <trans-unit id="s0X0VjJ">
+                <source>label.guided_step_book_composition_heading</source>
+                <target>Γράψτε την εισαγωγή μέσα στο μπλοκ</target>
+            </trans-unit>
+            <trans-unit id="XUDzoXg">
+                <source>label.guided_step_book_composition_listing</source>
+                <target>Επιλέξτε μια λίστα του καταλόγου</target>
+            </trans-unit>
+            <trans-unit id="hiz8WZC">
+                <source>label.guided_step_book_composition_open</source>
+                <target>Ανοίξτε τα βιβλία</target>
+            </trans-unit>
+            <trans-unit id="PDm39I8">
+                <source>label.guided_step_book_composition_save</source>
+                <target>Αποθηκεύστε το βιβλίο</target>
+            </trans-unit>
+            <trans-unit id="llAwvx2">
+                <source>label.guided_step_book_composition_tab</source>
+                <target>Ανοίξτε την καρτέλα «Μπλοκ»</target>
+            </trans-unit>
+            <trans-unit id="ezePHfM">
+                <source>label.guided_step_book_contributor_creation_done</source>
+                <target>Το άτομο βρίσκεται στον κατάλογο</target>
+            </trans-unit>
+            <trans-unit id="T7ttjxD">
+                <source>label.guided_step_book_contributor_creation_links</source>
+                <target>Πού πωλούνται τα βιβλία του</target>
+            </trans-unit>
+            <trans-unit id="W2.gBd2">
+                <source>label.guided_step_book_contributor_creation_name</source>
+                <target>Πληκτρολογήστε το όνομά του</target>
+            </trans-unit>
+            <trans-unit id="dK1LnYl">
+                <source>label.guided_step_book_contributor_creation_new</source>
+                <target>Κάντε κλικ στο «Προσθήκη»</target>
+            </trans-unit>
+            <trans-unit id="Nj3zdsg">
+                <source>label.guided_step_book_contributor_creation_open</source>
+                <target>Ανοίξτε το «Συγγραφείς/εικονογράφοι»</target>
+            </trans-unit>
+            <trans-unit id="L9u2_8t">
+                <source>label.guided_step_book_contributor_creation_portrait</source>
+                <target>Ανεβάστε το πορτρέτο του</target>
+            </trans-unit>
+            <trans-unit id="y0guhNO">
+                <source>label.guided_step_book_contributor_creation_save</source>
+                <target>Αποθηκεύστε</target>
+            </trans-unit>
+            <trans-unit id="GcLYalj">
+                <source>label.guided_step_book_contributor_creation_summary</source>
+                <target>Γράψτε το βιογραφικό του</target>
+            </trans-unit>
+            <trans-unit id="Fs4JtHA">
+                <source>label.guided_step_book_contributor_creation_website</source>
+                <target>Δηλώστε τον ιστότοπό του</target>
+            </trans-unit>
+            <trans-unit id="kBrZaFD">
+                <source>label.guided_step_book_creation_author</source>
+                <target>Αναφέρετε τον δημιουργό του</target>
+            </trans-unit>
+            <trans-unit id="_VVsFwO">
+                <source>label.guided_step_book_creation_categories</source>
+                <target>Οι κατηγορίες</target>
+            </trans-unit>
+            <trans-unit id="r3JBrmu">
+                <source>label.guided_step_book_creation_contributors</source>
+                <target>Αναφέρετε τους άλλους συμμετέχοντες</target>
+            </trans-unit>
+            <trans-unit id="AHQWS0V">
+                <source>label.guided_step_book_creation_done</source>
+                <target>Το βιβλίο δημοσιεύτηκε</target>
+            </trans-unit>
+            <trans-unit id="GgaitM0">
+                <source>label.guided_step_book_creation_edition_channels</source>
+                <target>Επιλέξτε τα κανάλια της</target>
+            </trans-unit>
+            <trans-unit id="PwRtO8d">
+                <source>label.guided_step_book_creation_editions</source>
+                <target>Προσθέστε τις εκδόσεις του</target>
+            </trans-unit>
+            <trans-unit id="kHcVJom">
+                <source>label.guided_step_book_creation_editions_add</source>
+                <target>Προσθέστε μια έκδοση</target>
+            </trans-unit>
+            <trans-unit id="bCq2l8L">
+                <source>label.guided_step_book_creation_new</source>
+                <target>Δημιουργήστε ένα βιβλίο</target>
+            </trans-unit>
+            <trans-unit id="Wmxx5wx">
+                <source>label.guided_step_book_creation_open</source>
+                <target>Ανοίξτε τα βιβλία</target>
+            </trans-unit>
+            <trans-unit id="HeNzTmi">
+                <source>label.guided_step_book_creation_page_tab</source>
+                <target>Ανοίξτε την καρτέλα «Σελίδα»</target>
+            </trans-unit>
+            <trans-unit id="WRbMRY9">
+                <source>label.guided_step_book_creation_published</source>
+                <target>Ορίστε την ημερομηνία κυκλοφορίας</target>
+            </trans-unit>
+            <trans-unit id="St9PERz">
+                <source>label.guided_step_book_creation_report</source>
+                <target>Ανοίξτε ή κλείστε τις αναφορές</target>
+            </trans-unit>
+            <trans-unit id="X0hP6co">
+                <source>label.guided_step_book_creation_save</source>
+                <target>Αποθηκεύστε το βιβλίο</target>
+            </trans-unit>
+            <trans-unit id="Q6u5St9">
+                <source>label.guided_step_book_creation_serie</source>
+                <target>Συνδέστε το με μια σειρά</target>
+            </trans-unit>
+            <trans-unit id="r8dIS66">
+                <source>label.guided_step_book_creation_title</source>
+                <target>Δώστε έναν τίτλο</target>
+            </trans-unit>
+            <trans-unit id="uaCOur8">
+                <source>label.guided_step_book_duplication_done</source>
+                <target>Το αντίγραφο είναι ένα αυτοτελές βιβλίο</target>
+            </trans-unit>
+            <trans-unit id="iEuaVgv">
+                <source>label.guided_step_book_duplication_duplicate</source>
+                <target>Κάντε κλικ στο «Δημιουργία αντιγράφου»</target>
+            </trans-unit>
+            <trans-unit id="MZ4szrN">
+                <source>label.guided_step_book_duplication_open</source>
+                <target>Ανοίξτε το «Βιβλία»</target>
+            </trans-unit>
+            <trans-unit id="u2VTaV1">
+                <source>label.guided_step_book_duplication_save</source>
+                <target>Αποθηκεύστε</target>
+            </trans-unit>
+            <trans-unit id="t8L9Ndy">
+                <source>label.guided_step_book_duplication_title</source>
+                <target>Μετονομάστε το αντίγραφο</target>
+            </trans-unit>
+            <trans-unit id="8ksUY7n">
+                <source>label.guided_step_book_edition_sale_channels</source>
+                <target>Επιλέξτε τα κανάλια της</target>
+            </trans-unit>
+            <trans-unit id="nyyUER3">
+                <source>label.guided_step_book_edition_sale_covers</source>
+                <target>Ανεβάστε τα εξώφυλλά της</target>
+            </trans-unit>
+            <trans-unit id="WecJhTI">
+                <source>label.guided_step_book_edition_sale_done</source>
+                <target>Η έκδοση πωλείται</target>
+            </trans-unit>
+            <trans-unit id="1iQb8Z2">
+                <source>label.guided_step_book_edition_sale_edit</source>
+                <target>Επεξεργαστείτε το βιβλίο</target>
+            </trans-unit>
+            <trans-unit id="XhoSfGm">
+                <source>label.guided_step_book_edition_sale_files</source>
+                <target>Ανεβάστε τα αρχεία της με τις τιμές τους</target>
+            </trans-unit>
+            <trans-unit id="4Pewzfi">
+                <source>label.guided_step_book_edition_sale_open</source>
+                <target>Ανοίξτε το «Βιβλία»</target>
+            </trans-unit>
+            <trans-unit id="lXoSolY">
+                <source>label.guided_step_book_edition_sale_save</source>
+                <target>Αποθηκεύστε το βιβλίο</target>
+            </trans-unit>
+            <trans-unit id="DYcLftq">
+                <source>label.guided_step_book_edition_sale_tab</source>
+                <target>Ανοίξτε την καρτέλα «Σελίδα»</target>
+            </trans-unit>
+            <trans-unit id="tghcDPW">
+                <source>label.guided_step_book_edition_sale_unfold</source>
+                <target>Ανοίξτε το πλαίσιο της έκδοσης</target>
+            </trans-unit>
+            <trans-unit id="vzfT2bF">
+                <source>label.guided_step_book_edition_withdrawal_done</source>
+                <target>Η έκδοση είναι εξαντλημένη</target>
+            </trans-unit>
+            <trans-unit id="1tWrgXi">
+                <source>label.guided_step_book_edition_withdrawal_edit</source>
+                <target>Επεξεργαστείτε το βιβλίο</target>
+            </trans-unit>
+            <trans-unit id="v2XZDc2">
+                <source>label.guided_step_book_edition_withdrawal_open</source>
+                <target>Ανοίξτε το «Βιβλία»</target>
+            </trans-unit>
+            <trans-unit id="40uX7Qf">
+                <source>label.guided_step_book_edition_withdrawal_out_of_print</source>
+                <target>Επιλέξτε «Εξαντλημένη»</target>
+            </trans-unit>
+            <trans-unit id="3hmcziC">
+                <source>label.guided_step_book_edition_withdrawal_save</source>
+                <target>Αποθηκεύστε το βιβλίο</target>
+            </trans-unit>
+            <trans-unit id="m4XDwgO">
+                <source>label.guided_step_book_edition_withdrawal_tab</source>
+                <target>Ανοίξτε την καρτέλα «Σελίδα»</target>
+            </trans-unit>
+            <trans-unit id="0uXQKs.">
+                <source>label.guided_step_book_edition_withdrawal_unfold</source>
+                <target>Ανοίξτε το πλαίσιο της έκδοσης</target>
+            </trans-unit>
+            <trans-unit id="._biBpn">
+                <source>label.guided_step_book_export_done</source>
+                <target>Το αρχείο βρίσκεται στον υπολογιστή σας</target>
+            </trans-unit>
+            <trans-unit id="ULdRQkW">
+                <source>label.guided_step_book_export_format</source>
+                <target>Επιλέξτε μια μορφή</target>
+            </trans-unit>
+            <trans-unit id="dUz.hdf">
+                <source>label.guided_step_book_export_group</source>
+                <target>Ανοίξτε το «Εξαγωγή»</target>
+            </trans-unit>
+            <trans-unit id="l8fxUAK">
+                <source>label.guided_step_book_export_open</source>
+                <target>Ανοίξτε το «Βιβλία»</target>
+            </trans-unit>
+            <trans-unit id="iNRwswL">
+                <source>label.guided_step_book_export_select</source>
+                <target>Επιλέξτε γραμμές</target>
+            </trans-unit>
+            <trans-unit id="Gzulau8">
+                <source>label.guided_step_book_export_selection</source>
+                <target>Εξαγάγετε τις επιλεγμένες</target>
+            </trans-unit>
+            <trans-unit id="DPrkE93">
+                <source>label.guided_step_book_hidden_done</source>
+                <target>Το βιβλίο αποσύρθηκε από τον ιστότοπο</target>
+            </trans-unit>
+            <trans-unit id="oSG6SO3">
+                <source>label.guided_step_book_hidden_edit</source>
+                <target>Ανοίξτε το βιβλίο</target>
+            </trans-unit>
+            <trans-unit id="bGUB4rq">
+                <source>label.guided_step_book_hidden_field</source>
+                <target>Βρείτε τον διακόπτη «Κρυφό»</target>
+            </trans-unit>
+            <trans-unit id="FcFWNoI">
+                <source>label.guided_step_book_hidden_open</source>
+                <target>Ανοίξτε τον κατάλογο</target>
+            </trans-unit>
+            <trans-unit id="BWLwocj">
+                <source>label.guided_step_book_hidden_save</source>
+                <target>Αποθηκεύστε το βιβλίο</target>
+            </trans-unit>
+            <trans-unit id="gVP4uae">
+                <source>label.guided_step_book_hidden_switch</source>
+                <target>Γυρίστε τον διακόπτη της γραμμής στο «Κρυφό»</target>
+            </trans-unit>
+            <trans-unit id="31MTdyQ">
+                <source>label.guided_step_book_index_blocks</source>
+                <target>Συνθέστε ό,τι βρίσκεται πάνω από τη λίστα</target>
+            </trans-unit>
+            <trans-unit id="pn9Tn0T">
+                <source>label.guided_step_book_index_intro</source>
+                <target>Γράψτε τη φράση υποδοχής</target>
+            </trans-unit>
+            <trans-unit id="LUl78yT">
+                <source>label.guided_step_book_index_open</source>
+                <target>Ανοίξτε τη σελίδα των βιβλίων</target>
+            </trans-unit>
+            <trans-unit id="wRYLiMx">
+                <source>label.guided_step_book_index_save</source>
+                <target>Αποθηκεύστε</target>
+            </trans-unit>
+            <trans-unit id="k5fy8jR">
+                <source>label.guided_step_book_listen_audios</source>
+                <target>Ανεβάστε την ηχογράφηση</target>
+            </trans-unit>
+            <trans-unit id="gqnjuSc">
+                <source>label.guided_step_book_listen_cues</source>
+                <target>Ανεβάστε το αρχείο χρονισμού</target>
+            </trans-unit>
+            <trans-unit id="uXd2u7h">
+                <source>label.guided_step_book_listen_done</source>
+                <target>Το βιβλίο διατίθεται για ακρόαση</target>
+            </trans-unit>
+            <trans-unit id="FWaDppm">
+                <source>label.guided_step_book_listen_edit</source>
+                <target>Επεξεργαστείτε ένα υπάρχον βιβλίο</target>
+            </trans-unit>
+            <trans-unit id="V2owBho">
+                <source>label.guided_step_book_listen_open</source>
+                <target>Ανοίξτε τον κατάλογο</target>
+            </trans-unit>
+            <trans-unit id="ezskkFE">
+                <source>label.guided_step_book_listen_pages</source>
+                <target>Ανεβάστε τις σελίδες</target>
+            </trans-unit>
+            <trans-unit id="IPn5pmX">
+                <source>label.guided_step_book_listen_save</source>
+                <target>Αποθηκεύστε</target>
+            </trans-unit>
+            <trans-unit id="q3nYC.p">
+                <source>label.guided_step_book_listen_tab</source>
+                <target>Ανοίξτε την καρτέλα «Σελίδα»</target>
+            </trans-unit>
+            <trans-unit id="gyflFGQ">
+                <source>label.guided_step_book_media_move_done</source>
+                <target>Το αρχείο άλλαξε λίστα</target>
+            </trans-unit>
+            <trans-unit id="q8b9XiV">
+                <source>label.guided_step_book_media_move_edit</source>
+                <target>Επεξεργαστείτε ένα υπάρχον βιβλίο</target>
+            </trans-unit>
+            <trans-unit id="cbJARJb">
+                <source>label.guided_step_book_media_move_handle</source>
+                <target>Πιάστε μια γραμμή από τη λαβή της</target>
+            </trans-unit>
+            <trans-unit id="YJB04Qd">
+                <source>label.guided_step_book_media_move_open</source>
+                <target>Ανοίξτε το «Βιβλία»</target>
+            </trans-unit>
+            <trans-unit id="vwfszAl">
+                <source>label.guided_step_book_media_move_pages</source>
+                <target>Βρείτε τις σελίδες</target>
+            </trans-unit>
+            <trans-unit id="tpdpeQW">
+                <source>label.guided_step_book_media_move_tab</source>
+                <target>Ανοίξτε την καρτέλα «Σελίδα»</target>
+            </trans-unit>
+            <trans-unit id="kqliaXO">
+                <source>label.guided_step_book_onix_feed_codes</source>
+                <target>Οι κωδικοί των κατηγοριών</target>
+            </trans-unit>
+            <trans-unit id="NXtCHE5">
+                <source>label.guided_step_book_onix_feed_done</source>
+                <target>Η ροή είναι ανοιχτή</target>
+            </trans-unit>
+            <trans-unit id="1EEfXJp">
+                <source>label.guided_step_book_onix_feed_edit</source>
+                <target>Τροποποιήστε μια ρύθμιση</target>
+            </trans-unit>
+            <trans-unit id="9NwuK0O">
+                <source>label.guided_step_book_onix_feed_open</source>
+                <target>Οι ρυθμίσεις της ροής</target>
+            </trans-unit>
+            <trans-unit id="MVORvCk">
+                <source>label.guided_step_book_onix_feed_price</source>
+                <target>Η τιμή κάθε έκδοσης</target>
+            </trans-unit>
+            <trans-unit id="g69EUAU">
+                <source>label.guided_step_book_onix_feed_publisher</source>
+                <target>Το όνομα του εκδοτικού οίκου</target>
+            </trans-unit>
+            <trans-unit id="wGrW78y">
+                <source>label.guided_step_book_onix_feed_route</source>
+                <target>Η διεύθυνση της ροής</target>
+            </trans-unit>
+            <trans-unit id="lo66gRg">
+                <source>label.guided_step_book_printables_done</source>
+                <target>Αποθηκεύστε</target>
+            </trans-unit>
+            <trans-unit id="fsw4ulY">
+                <source>label.guided_step_book_printables_edit</source>
+                <target>Επεξεργαστείτε ένα βιβλίο</target>
+            </trans-unit>
+            <trans-unit id="wWx6YW7">
+                <source>label.guided_step_book_printables_list</source>
+                <target>Προσθέστε τα PDF σας</target>
+            </trans-unit>
+            <trans-unit id="IJR7QyX">
+                <source>label.guided_step_book_printables_open</source>
+                <target>Ανοίξτε τη λίστα των βιβλίων</target>
+            </trans-unit>
+            <trans-unit id="9s_P1GA">
+                <source>label.guided_step_book_printables_tab</source>
+                <target>Ανοίξτε την καρτέλα «Σελίδα»</target>
+            </trans-unit>
+            <trans-unit id="yilasXR">
+                <source>label.guided_step_book_reader_add</source>
+                <target>Προσθέστε ένα μπλοκ</target>
+            </trans-unit>
+            <trans-unit id="sMLYucH">
+                <source>label.guided_step_book_reader_auto_advance</source>
+                <target>Αφήστε τη φωνή να γυρίζει τις σελίδες</target>
+            </trans-unit>
+            <trans-unit id="Bj0THum">
+                <source>label.guided_step_book_reader_cues</source>
+                <target>Χρονομετρήστε τις σελίδες</target>
+            </trans-unit>
+            <trans-unit id="59KYh2N">
+                <source>label.guided_step_book_reader_done</source>
+                <target>Το εργαλείο ανάγνωσης είναι έτοιμο</target>
+            </trans-unit>
+            <trans-unit id="aDR2EaP">
+                <source>label.guided_step_book_reader_edit</source>
+                <target>Επεξεργαστείτε το βιβλίο</target>
+            </trans-unit>
+            <trans-unit id="QnJi367">
+                <source>label.guided_step_book_reader_id</source>
+                <target>Ονομάστε το εργαλείο ανάγνωσης</target>
+            </trans-unit>
+            <trans-unit id="RjacHFG">
+                <source>label.guided_step_book_reader_kind</source>
+                <target>Επιλέξτε το εργαλείο ανάγνωσης</target>
+            </trans-unit>
+            <trans-unit id="Ca.4d_U">
+                <source>label.guided_step_book_reader_listen</source>
+                <target>Και η σελίδα ακρόασης;</target>
+            </trans-unit>
+            <trans-unit id="p84J8SH">
+                <source>label.guided_step_book_reader_medias</source>
+                <target>Επισυνάψτε τις σελίδες και την ηχογράφηση</target>
+            </trans-unit>
+            <trans-unit id="95a8yt3">
+                <source>label.guided_step_book_reader_open</source>
+                <target>Ανοίξτε τον κατάλογο</target>
+            </trans-unit>
+            <trans-unit id="i_.kfxi">
+                <source>label.guided_step_book_reader_save</source>
+                <target>Αποθηκεύστε</target>
+            </trans-unit>
+            <trans-unit id="GF.Nu1N">
+                <source>label.guided_step_book_reader_tab</source>
+                <target>Πηγαίνετε στα μπλοκ</target>
+            </trans-unit>
+            <trans-unit id="vxlTXH9">
+                <source>label.guided_step_book_serie_creation_author</source>
+                <target>Αναφέρετε τον δημιουργό του</target>
+            </trans-unit>
+            <trans-unit id="rA2nQBx">
+                <source>label.guided_step_book_serie_creation_covers</source>
+                <target>Ανεβάστε το εξώφυλλο</target>
+            </trans-unit>
+            <trans-unit id="wm4.DVG">
+                <source>label.guided_step_book_serie_creation_done</source>
+                <target>Η σειρά δημιουργήθηκε</target>
+            </trans-unit>
+            <trans-unit id="LYxNJbH">
+                <source>label.guided_step_book_serie_creation_flyer</source>
+                <target>Ανεβάστε το φυλλάδιο</target>
+            </trans-unit>
+            <trans-unit id="cS2j7Cd">
+                <source>label.guided_step_book_serie_creation_kind</source>
+                <target>Επιλέξτε τον τύπο</target>
+            </trans-unit>
+            <trans-unit id="X7WOJ_w">
+                <source>label.guided_step_book_serie_creation_new</source>
+                <target>Δημιουργία σειράς</target>
+            </trans-unit>
+            <trans-unit id="uIiGkw2">
+                <source>label.guided_step_book_serie_creation_open</source>
+                <target>Ανοίξτε τις σειρές</target>
+            </trans-unit>
+            <trans-unit id="uuhUdEM">
+                <source>label.guided_step_book_serie_creation_save</source>
+                <target>Αποθηκεύστε τη σειρά</target>
+            </trans-unit>
+            <trans-unit id="U9U3glF">
+                <source>label.guided_step_book_serie_creation_summary</source>
+                <target>Γράψτε την περίληψη</target>
+            </trans-unit>
+            <trans-unit id="2IxEFDa">
+                <source>label.guided_step_book_serie_creation_title</source>
+                <target>Δώστε έναν τίτλο</target>
+            </trans-unit>
+            <trans-unit id="6oYJgSV">
+                <source>label.guided_step_book_sorting_column</source>
+                <target>Δείτε τη στήλη «Θέση»</target>
+            </trans-unit>
+            <trans-unit id="E6Vuuwp">
+                <source>label.guided_step_book_sorting_done</source>
+                <target>Ο ιστότοπος ακολουθεί αυτή τη διάταξη</target>
+            </trans-unit>
+            <trans-unit id="SMsJMZH">
+                <source>label.guided_step_book_sorting_handle</source>
+                <target>Σύρετε μια γραμμή από τη λαβή της</target>
+            </trans-unit>
+            <trans-unit id="Yb79XfM">
+                <source>label.guided_step_book_sorting_open</source>
+                <target>Ανοίξτε το «Σειρές»</target>
+            </trans-unit>
+            <trans-unit id="0LQKKD8">
+                <source>label.guided_step_book_strip_creation_characters</source>
+                <target>Πείτε ποιος μιλά</target>
+            </trans-unit>
+            <trans-unit id="KCK8HEk">
+                <source>label.guided_step_book_strip_creation_done</source>
+                <target>Η σελίδα κόμικ είναι online</target>
+            </trans-unit>
+            <trans-unit id="iqbMk5d">
+                <source>label.guided_step_book_strip_creation_media_tab</source>
+                <target>Ανοίξτε την καρτέλα «Πολυμέσα»</target>
+            </trans-unit>
+            <trans-unit id="Et9Ju5b">
+                <source>label.guided_step_book_strip_creation_medias</source>
+                <target>Ανεβάστε το σχέδιο</target>
+            </trans-unit>
+            <trans-unit id="KQ_EU6l">
+                <source>label.guided_step_book_strip_creation_new</source>
+                <target>Δημιουργήστε μια σελίδα κόμικ</target>
+            </trans-unit>
+            <trans-unit id="cdYPadH">
+                <source>label.guided_step_book_strip_creation_number</source>
+                <target>Αριθμήστε τη</target>
+            </trans-unit>
+            <trans-unit id="mUJ6X4C">
+                <source>label.guided_step_book_strip_creation_open</source>
+                <target>Ανοίξτε τις σελίδες κόμικ</target>
+            </trans-unit>
+            <trans-unit id="ibSAfpH">
+                <source>label.guided_step_book_strip_creation_published</source>
+                <target>Ορίστε την ημερομηνία κυκλοφορίας</target>
+            </trans-unit>
+            <trans-unit id="Lvu9crm">
+                <source>label.guided_step_book_strip_creation_save</source>
+                <target>Αποθηκεύστε</target>
+            </trans-unit>
+            <trans-unit id="V_B.uPO">
+                <source>label.guided_step_book_strip_creation_serie</source>
+                <target>Συνδέστε τη με τη σειρά της</target>
+            </trans-unit>
+            <trans-unit id="eJnKowv">
+                <source>label.guided_step_book_strip_creation_title</source>
+                <target>Δώστε της έναν τίτλο</target>
+            </trans-unit>
+            <trans-unit id="BFz211V">
+                <source>label.guided_step_book_translation_action</source>
+                <target>Ανοίξτε την οθόνη γλώσσας</target>
+            </trans-unit>
+            <trans-unit id="f2sd9FI">
+                <source>label.guided_step_book_translation_done</source>
+                <target>Το βιβλίο διαβάζεται σε αυτή τη γλώσσα</target>
+            </trans-unit>
+            <trans-unit id="zYWWz4X">
+                <source>label.guided_step_book_translation_locale</source>
+                <target>Επιλέξτε τη γλώσσα</target>
+            </trans-unit>
+            <trans-unit id="QqkW.Ip">
+                <source>label.guided_step_book_translation_open</source>
+                <target>Ανοίξτε τον κατάλογο</target>
+            </trans-unit>
+            <trans-unit id="7hk52yW">
+                <source>label.guided_step_book_translation_save</source>
+                <target>Αποθηκεύστε</target>
+            </trans-unit>
+            <trans-unit id="WadSqJk">
+                <source>label.guided_step_book_translation_summary</source>
+                <target>Μεταφράστε την περίληψη</target>
+            </trans-unit>
+            <trans-unit id="M.t_Yip">
+                <source>label.guided_step_book_translation_title</source>
+                <target>Μεταφράστε τον τίτλο</target>
+            </trans-unit>
+            <trans-unit id="omgz67L">
+                <source>label.guided_step_book_trash_delete</source>
+                <target>Μετακινήστε το βιβλίο στον κάδο</target>
+            </trans-unit>
+            <trans-unit id="pA9ispE">
+                <source>label.guided_step_book_trash_done</source>
+                <target>Το βιβλίο βρίσκεται στον κάδο</target>
+            </trans-unit>
+            <trans-unit id="tw899tf">
+                <source>label.guided_step_book_trash_open</source>
+                <target>Ανοίξτε τον κατάλογο</target>
+            </trans-unit>
+            <trans-unit id="zTUSiEd">
+                <source>label.guided_step_book_trash_switch</source>
+                <target>Δείτε τον κάδο</target>
+            </trans-unit>
+            <trans-unit id="6nOpxha">
+                <source>label.guided_step_book_version_publication_done</source>
+                <target>Η νέα έκδοση κυκλοφόρησε</target>
+            </trans-unit>
+            <trans-unit id="7ej4vQO">
+                <source>label.guided_step_book_version_publication_editions</source>
+                <target>Δηλώστε τη νέα μορφή</target>
+            </trans-unit>
+            <trans-unit id="IXNadIW">
+                <source>label.guided_step_book_version_publication_open</source>
+                <target>Ανοίξτε τον κατάλογο</target>
+            </trans-unit>
+            <trans-unit id="SecFyj3">
+                <source>label.guided_step_book_version_publication_page_tab</source>
+                <target>Ανοίξτε την καρτέλα «Σελίδα»</target>
+            </trans-unit>
+            <trans-unit id="DMk5Xgn">
+                <source>label.guided_step_book_version_publication_pages</source>
+                <target>Ανεβάστε τις νέες σελίδες</target>
+            </trans-unit>
+            <trans-unit id="IreQ5kh">
+                <source>label.guided_step_book_version_publication_previous</source>
+                <target>Ελέγξτε το δίδυμο βιβλίο</target>
+            </trans-unit>
+            <trans-unit id="9CpPQbg">
+                <source>label.guided_step_book_version_publication_publish</source>
+                <target>Δημιουργήστε τη νέα έκδοση του βιβλίου</target>
+            </trans-unit>
+            <trans-unit id="zsR1kmI">
+                <source>label.guided_step_book_version_publication_save</source>
+                <target>Αποθηκεύστε</target>
+            </trans-unit>
+            <trans-unit id="2E2NOD8">
+                <source>label.guided_step_book_video_add</source>
+                <target>Προσθέστε ένα βίντεο</target>
+            </trans-unit>
+            <trans-unit id="D1IGu3B">
+                <source>label.guided_step_book_video_done</source>
+                <target>Το βίντεο είναι online</target>
+            </trans-unit>
+            <trans-unit id=".0mqGSz">
+                <source>label.guided_step_book_video_edit</source>
+                <target>Επεξεργαστείτε το βιβλίο</target>
+            </trans-unit>
+            <trans-unit id="c7.mb6v">
+                <source>label.guided_step_book_video_open</source>
+                <target>Ανοίξτε το «Βιβλία»</target>
+            </trans-unit>
+            <trans-unit id="gV6CARg">
+                <source>label.guided_step_book_video_save</source>
+                <target>Αποθηκεύστε το βιβλίο</target>
+            </trans-unit>
+            <trans-unit id="Jhq1dKn">
+                <source>label.guided_step_book_video_tab</source>
+                <target>Ανοίξτε την καρτέλα «Σελίδα»</target>
+            </trans-unit>
+            <trans-unit id="c2c4Uz4">
+                <source>label.guided_step_book_video_url</source>
+                <target>Επικολλήστε τη διεύθυνσή του</target>
+            </trans-unit>
+            <trans-unit id="T5sqP.N">
+                <source>label.health_check_link_broken</source>
+                <target>Κατεστραμμένος σύνδεσμος (HTTP %code%)</target>
+            </trans-unit>
+            <trans-unit id="DOJ7pMz">
+                <source>label.health_check_link_internal</source>
+                <target>Διεύθυνση του ίδιου του ιστότοπου: δεν υπάρχει τίποτα προς έλεγχο όσο η διεύθυνση του ιστότοπου δεν έχει συμπληρωθεί.</target>
+            </trans-unit>
+            <trans-unit id="7cT9Emx">
+                <source>label.health_check_link_invalid</source>
+                <target>Μη έγκυρη διεύθυνση: μια πλατφόρμα δηλώνεται με ολόκληρη τη διεύθυνσή της, μαζί με το πρωτόκολλο</target>
+            </trans-unit>
+            <trans-unit id="0Mnj4tJ">
+                <source>label.health_check_link_ok</source>
+                <target>Ο σύνδεσμος λειτουργεί (HTTP %code%)</target>
+            </trans-unit>
+            <trans-unit id="7QuGHmg">
+                <source>label.health_check_link_refused</source>
+                <target>Η πλατφόρμα αρνείται τους αυτόματους ελέγχους (HTTP %code%)</target>
+            </trans-unit>
+            <trans-unit id="CXF8rlr">
+                <source>label.health_check_link_unreachable</source>
+                <target>Καμία απάντηση: λήξη χρονικού ορίου, άγνωστος τομέας ή άρνηση σύνδεσης</target>
+            </trans-unit>
+            <trans-unit id="F3Oy_bs">
+                <source>label.hero</source>
+                <target>Κεφαλίδα</target>
+            </trans-unit>
+            <trans-unit id="w3xdU2K">
+                <source>label.hidden</source>
+                <target>Κρυφό</target>
+            </trans-unit>
+            <trans-unit id="lnkpGAh">
+                <source>label.hidden-help</source>
+                <target>Αν είναι κρυφό, μένει εδώ με όλο το περιεχόμενό του, αλλά δεν εμφανίζεται πια στον ιστότοπο ούτε στον χάρτη ιστότοπου μετά την επόμενη δημιουργία του</target>
+            </trans-unit>
+            <trans-unit id="n8eShlM">
+                <source>label.illustrator</source>
+                <target>Εικονογράφος</target>
+            </trans-unit>
+            <trans-unit id="96Owpzg">
+                <source>label.illustrator-help</source>
+                <target>Αν μείνει κενό, το βιβλίο αναφέρει τον εικονογράφο της σειράς του.</target>
+            </trans-unit>
+            <trans-unit id="ak4Wfta">
+                <source>label.illustrator_website</source>
+                <target>Ιστότοπος του εικονογράφου</target>
+            </trans-unit>
+            <trans-unit id="vdNqq8K">
+                <source>label.info_book</source>
+                <target>Λίστα με όλα τα δημοσιευμένα βιβλία. Δημιουργήστε, επεξεργαστείτε ή διαγράψτε ένα βιβλίο: πληροφορίες, συγγραφέας, εικονογράφος, σύνδεσμοι πώλησης, μάρκετινγκ, Τύπος και μπλοκ περιεχομένου.</target>
+            </trans-unit>
+            <trans-unit id="4A6KvGV">
+                <source>label.info_books_index</source>
+                <target>Η αρχική σελίδα των βιβλίων: όσα λέει πάνω από τα βιβλία που παραθέτει, με τα ίδια μπλοκ που έχει και η σελίδα ενός βιβλίου.</target>
+            </trans-unit>
+            <trans-unit id="rBI9eRF">
+                <source>label.info_category</source>
+                <target>Λίστα με όλες τις κατηγορίες του καταλόγου. Δημιουργήστε, επεξεργαστείτε ή διαγράψτε μια κατηγορία. Εδώ διαχειρίζεστε και τα μπλοκ περιεχομένου της σελίδας της. Ένα βιβλίο παίρνει όσες χρειάζεται από τη δική του φόρμα.</target>
+            </trans-unit>
+            <trans-unit id="_GRvq0D">
+                <source>label.info_character</source>
+                <target>Ποιοι ζουν στις σειρές σας: ένας χαρακτήρας έχει το πρόσωπό του, την παρουσίασή του και το slug με το οποίο φιλτράρονται οι σελίδες κόμικ του.</target>
+            </trans-unit>
+            <trans-unit id="nD1o3ug">
+                <source>label.info_contributor</source>
+                <target>Οι συγγραφείς και οι εικονογράφοι του καταλόγου. Ο καθένας έχει τη σελίδα του, με όσα έχει υπογράψει. Ένα βιβλίο ή μια σειρά τους επιλέγει από αυτή τη λίστα, χωρίς να ξαναγράφεται το όνομά τους.</target>
+            </trans-unit>
+            <trans-unit id="GnG1EEx">
+                <source>label.info_serie</source>
+                <target>Λίστα με όλες τις διαθέσιμες σειρές (βιβλίων ή σελίδων κόμικ). Δημιουργήστε, επεξεργαστείτε ή διαγράψτε μια σειρά. Εδώ διαχειρίζεστε και τα εξώφυλλα, τα λογότυπα και τα μπλοκ περιεχομένου.</target>
+            </trans-unit>
+            <trans-unit id="5jiWcnN">
+                <source>label.info_strip</source>
+                <target>Λίστα με όλες τις δημοσιευμένες σελίδες κόμικ. Δημιουργήστε, επεξεργαστείτε ή διαγράψτε μια σελίδα κόμικ, συνδεδεμένη με τη σειρά της. Εδώ διαχειρίζεστε και τα πολυμέσα και τα μπλοκ περιεχομένου.</target>
+            </trans-unit>
+            <trans-unit id="JiCbNQT">
+                <source>label.info_versions</source>
+                <target>Εκδόσεις pdf, epub και ηχητική διαθέσιμες στο κατάστημα</target>
+            </trans-unit>
+            <trans-unit id="4meBJqw">
+                <source>label.informations</source>
+                <target>Πληροφορίες</target>
+            </trans-unit>
+            <trans-unit id="YtqDGiK">
+                <source>label.intro</source>
+                <target>Εισαγωγική φράση</target>
+            </trans-unit>
+            <trans-unit id="e9WnV3E">
+                <source>label.intro-help</source>
+                <target>Η πρόταση που λέει ο κατάλογος πάνω από όλα τα άλλα. Αν μείνει κενή, η σελίδα δείχνει την προεπιλεγμένη</target>
+            </trans-unit>
+            <trans-unit id="epzp_XV">
+                <source>label.isbn</source>
+                <target>ISBN</target>
+            </trans-unit>
+            <trans-unit id="NdoELG0">
+                <source>label.kind</source>
+                <target>Τύπος</target>
+            </trans-unit>
+            <trans-unit id="Ogsv.lD">
+                <source>label.language</source>
+                <target>Γλώσσα</target>
+            </trans-unit>
+            <trans-unit id="O2cYnja">
+                <source>label.link_kind</source>
+                <target>Πλατφόρμα</target>
+            </trans-unit>
+            <trans-unit id="1o36fiC">
+                <source>label.link_shop</source>
+                <target>Το κατάστημά μας</target>
+            </trans-unit>
+            <trans-unit id="a_COAJl">
+                <source>label.link_url</source>
+                <target>Διεύθυνση</target>
+            </trans-unit>
+            <trans-unit id="QFClv0P">
+                <source>label.link_url-help</source>
+                <target>Η διεύθυνση της σελίδας του βιβλίου στην πλατφόρμα, αντιγραμμένη ως έχει</target>
+            </trans-unit>
+            <trans-unit id="7BYqEbj">
+                <source>label.links</source>
+                <target>Σύνδεσμοι</target>
+            </trans-unit>
+            <trans-unit id="cmegPzc">
+                <source>label.listen_book_page</source>
+                <target>Προβολή της σελίδας του βιβλίου</target>
+            </trans-unit>
+            <trans-unit id="lEOK178">
+                <source>label.listen_download</source>
+                <target>Λήψη για ακρόαση εκτός σύνδεσης</target>
+            </trans-unit>
+            <trans-unit id="dlHaEys">
+                <source>label.listen_empty</source>
+                <target>Δεν υπάρχει προς το παρόν βιβλίο για ακρόαση.</target>
+            </trans-unit>
+            <trans-unit id="m_ePHcV">
+                <source>label.listen_index</source>
+                <target>Για ακρόαση</target>
+            </trans-unit>
+            <trans-unit id="GJrzplD">
+                <source>label.listen_links-help</source>
+                <target>Οι εφαρμογές podcast και τα καταστήματα ηχητικών βιβλίων όπου ακούγεται το βιβλίο.</target>
+            </trans-unit>
+            <trans-unit id="S_Q22.F">
+                <source>label.listen_plays</source>
+                <target>%count% ακρόαση|%count% ακροάσεις</target>
+            </trans-unit>
+            <trans-unit id="3GxSEoz">
+                <source>label.listen_to</source>
+                <target>Ακρόαση: %title%</target>
+            </trans-unit>
+            <trans-unit id="QTcROVI">
+                <source>label.listen_with_pages</source>
+                <target>Ακρόαση με τις σελίδες</target>
+            </trans-unit>
+            <trans-unit id="knMSD8.">
+                <source>label.load_more</source>
+                <target>Εμφάνιση περισσότερων</target>
+            </trans-unit>
+            <trans-unit id="CicLx_A">
+                <source>label.logo</source>
+                <target>Λογότυπο</target>
+            </trans-unit>
+            <trans-unit id="pHhCyEQ">
+                <source>label.logo-help</source>
+                <target>Λογότυπο της σειράς (ονομάζεται αυτόματα logo-{slug}.webp)</target>
+            </trans-unit>
+            <trans-unit id="Tvz9Ozb">
+                <source>label.marketing</source>
+                <target>Μάρκετινγκ</target>
+            </trans-unit>
+            <trans-unit id="hC0xs1.">
+                <source>label.media</source>
+                <target>Πολυμέσα</target>
+            </trans-unit>
+            <trans-unit id="NjiEgem">
+                <source>label.media_audio_mp3</source>
+                <target>Ήχος MP3</target>
+            </trans-unit>
+            <trans-unit id="Toeh2vi">
+                <source>label.media_audio_ogg</source>
+                <target>Ήχος OGG</target>
+            </trans-unit>
+            <trans-unit id="N.4jGcp">
+                <source>label.media_background</source>
+                <target>Φόντο σελίδας</target>
+            </trans-unit>
+            <trans-unit id="KVlWaEg">
+                <source>label.media_cover</source>
+                <target>Εξώφυλλο</target>
+            </trans-unit>
+            <trans-unit id="q.6gwge">
+                <source>label.media_cover_back</source>
+                <target>Οπισθόφυλλο</target>
+            </trans-unit>
+            <trans-unit id="UlP8A1b">
+                <source>label.media_cues</source>
+                <target>Χρονισμός των σελίδων (VTT)</target>
+            </trans-unit>
+            <trans-unit id="JkZCnc5">
+                <source>label.media_flipbook</source>
+                <target>Ξεφύλλισμα</target>
+            </trans-unit>
+            <trans-unit id="RrU6t5I">
+                <source>label.media_kind</source>
+                <target>Τύπος αρχείου</target>
+            </trans-unit>
+            <trans-unit id="gNZs8lY">
+                <source>label.media_page</source>
+                <target>Σελίδα</target>
+            </trans-unit>
+            <trans-unit id="ePhkkFg">
+                <source>label.media_video_cover</source>
+                <target>Μικρογραφία του βίντεο</target>
+            </trans-unit>
+            <trans-unit id="baXk6pr">
+                <source>label.modification</source>
+                <target>Τροποποιήθηκε στις</target>
+            </trans-unit>
+            <trans-unit id="aSiMEIt">
+                <source>label.name</source>
+                <target>Όνομα</target>
+            </trans-unit>
+            <trans-unit id="h4VMNLj">
+                <source>label.newer_version</source>
+                <target>Αντικαταστάθηκε από</target>
+            </trans-unit>
+            <trans-unit id="uNwDDu9">
+                <source>label.newer_version-help</source>
+                <target>Το βιβλίο που αντικαθιστά αυτό εδώ: μια έκδοση με νέα εικονογράφηση, αναθεωρημένη ή με νέα σελιδοποίηση. Αν συμπληρωθεί, αυτό το βιβλίο φεύγει από τον κατάλογο αλλά κρατά τη σελίδα του, το ISBN του και τη θέση του στον χάρτη ιστότοπου: φτάνει κανείς σε αυτό από εκείνο που το αντικαθιστά. Συνδέστε το μόνο τη στιγμή που δημοσιεύετε τη νέα έκδοση: φεύγει αμέσως από τον κατάλογο, ακόμη κι αν εκείνη είναι ακόμη κρυφή ή προσεχής.</target>
+            </trans-unit>
+            <trans-unit id="C62419s">
+                <source>label.next</source>
+                <target>Επόμενη</target>
+            </trans-unit>
+            <trans-unit id="hNBabny">
+                <source>label.next_strip</source>
+                <target>Επόμενη σελίδα κόμικ</target>
+            </trans-unit>
+            <trans-unit id="soosUuE">
+                <source>label.no_result</source>
+                <target>Δεν βρέθηκε κανένα αποτέλεσμα για την αναζήτησή σας.</target>
+            </trans-unit>
+            <trans-unit id="ETm69DF">
+                <source>label.number</source>
+                <target>Αριθμός</target>
+            </trans-unit>
+            <trans-unit id="_uPHbFb">
+                <source>label.number-help</source>
+                <target>Ο αριθμός του τόμου μέσα στη σειρά</target>
+            </trans-unit>
+            <trans-unit id="NO1olHI">
+                <source>label.other_links-help</source>
+                <target>Πλατφόρμες που το είδος τους δεν ανήκει στο λεξιλόγιο αυτού του bundle: καμία κάρτα της σελίδας δεν τις εμφανίζει.</target>
+            </trans-unit>
+            <trans-unit id="NNJfHkT">
+                <source>label.other_shops</source>
+                <target>Άλλα καταστήματα</target>
+            </trans-unit>
+            <trans-unit id="v3vowTX">
+                <source>label.other_versions</source>
+                <target>Άλλες εκδόσεις</target>
+            </trans-unit>
+            <trans-unit id="OmyXHwr">
+                <source>label.page</source>
+                <target>Σελίδα</target>
+            </trans-unit>
+            <trans-unit id="dfCuHTM">
+                <source>label.pages</source>
+                <target>Σελίδες</target>
+            </trans-unit>
+            <trans-unit id="_lq_oHy">
+                <source>label.pages-help</source>
+                <target>Οι σελίδες που δείχνει το βιβλίο: μερικές για ξεφύλλισμα πριν από την αγορά, ή όλες. Με αρχείο χρονισμού (VTT), είναι εκείνες που γυρίζει η ηχογράφηση.</target>
+            </trans-unit>
+            <trans-unit id="Nupwtac">
+                <source>label.podcasts</source>
+                <target>Ακρόαση</target>
+            </trans-unit>
+            <trans-unit id="G6x7ccq">
+                <source>label.podcasts-intro</source>
+                <target>Ακούστε αυτό το βιβλίο να διαβάζεται φωναχτά, πάρτε μαζί σας την ηχογράφηση ή ακολουθήστε το στην εφαρμογή podcast που χρησιμοποιείτε.</target>
+            </trans-unit>
+            <trans-unit id="LFTVZ7g">
+                <source>label.portrait</source>
+                <target>Πορτρέτο</target>
+            </trans-unit>
+            <trans-unit id="ZfZHbC.">
+                <source>label.portrait-help</source>
+                <target>Η φωτογραφία που εμφανίζεται στην κάρτα του και ανοίγει τη σελίδα του. Μία μόνο: αν ανεβάσετε άλλο αρχείο, αντικαθιστά αυτό.</target>
+            </trans-unit>
+            <trans-unit id="Rfi.GLm">
+                <source>label.position</source>
+                <target>Θέση</target>
+            </trans-unit>
+            <trans-unit id="Q1eLOqX">
+                <source>label.presentation</source>
+                <target>Παρουσίαση</target>
+            </trans-unit>
+            <trans-unit id="Sf1AIVC">
+                <source>label.presse</source>
+                <target>Τύπος</target>
+            </trans-unit>
+            <trans-unit id="qRwFlMY">
+                <source>label.previous</source>
+                <target>Προηγούμενη</target>
+            </trans-unit>
+            <trans-unit id="NP8UY1s">
+                <source>label.previous_strip</source>
+                <target>Προηγούμενη σελίδα κόμικ</target>
+            </trans-unit>
+            <trans-unit id="iRGRYsw">
+                <source>label.previous_version</source>
+                <target>Αντικαθιστά</target>
+            </trans-unit>
+            <trans-unit id="zqt.DUP">
+                <source>label.previous_version-help</source>
+                <target>Το βιβλίο που αντικαθιστά αυτό εδώ: η έκδοση πριν από την εικονογράφηση, την αναθεώρηση ή τη νέα σελιδοποίηση. Είναι ο ίδιος σύνδεσμος με το «Αντικαταστάθηκε από», από την άλλη πλευρά: αν τον συμπληρώσετε εδώ, είναι σαν να ανοίγετε το άλλο βιβλίο για να τον γράψετε εκεί.</target>
+            </trans-unit>
+            <trans-unit id="._9LubL">
+                <source>label.previous_version_suffix</source>
+                <target> (προηγούμενη έκδοση)</target>
+            </trans-unit>
+            <trans-unit id="RhmJhza">
+                <source>label.printable</source>
+                <target>Έγγραφο προς εκτύπωση (PDF)</target>
+            </trans-unit>
+            <trans-unit id="ytPF5.m">
+                <source>label.printable_kind</source>
+                <target>Επίπεδο</target>
+            </trans-unit>
+            <trans-unit id="DQzNWp0">
+                <source>label.printable_published_on</source>
+                <target>Ημερομηνία δημοσίευσης</target>
+            </trans-unit>
+            <trans-unit id="dD69zYv">
+                <source>label.printable_published_on-help</source>
+                <target>Κενό: ορατό αμέσως μετά την αποθήκευση. Με ημερομηνία: το έγγραφο εμφανίζεται εκείνη την ημέρα, από μόνο του.</target>
+            </trans-unit>
+            <trans-unit id="buEZzM2">
+                <source>label.printables</source>
+                <target>Για εκτύπωση</target>
+            </trans-unit>
+            <trans-unit id="oELlJcB">
+                <source>label.printables-intro</source>
+                <target>Έγγραφα από αυτό το βιβλίο, δωρεάν, για να τα εκτυπώσετε στο σπίτι.</target>
+            </trans-unit>
+            <trans-unit id="JNo2Slc">
+                <source>label.published</source>
+                <target>Δημοσιεύτηκε</target>
+            </trans-unit>
+            <trans-unit id="mjjW62t">
+                <source>label.published_date</source>
+                <target>Ημερομηνία δημοσίευσης</target>
+            </trans-unit>
+            <trans-unit id="beGy9uw">
+                <source>label.published_on</source>
+                <target>Ημερομηνία δημοσίευσης</target>
+            </trans-unit>
+            <trans-unit id="MbC7mHW">
+                <source>label.read</source>
+                <target>Ανάγνωση</target>
+            </trans-unit>
+            <trans-unit id="WJDa7ZT">
+                <source>label.read-intro</source>
+                <target>Ξεφυλλίστε τις πρώτες σελίδες αυτού του βιβλίου.</target>
+            </trans-unit>
+            <trans-unit id="pqqOcjv">
+                <source>label.release_alert_confirmation_intro</source>
+                <target>Θα λάβετε ειδοποίηση με email μόλις κυκλοφορήσει ο τίτλος «%book%».</target>
+            </trans-unit>
+            <trans-unit id="4YQFjgT">
+                <source>label.release_alert_confirmation_once</source>
+                <target>Θα λάβετε ένα μόνο μήνυμα, εκείνο της κυκλοφορίας, και τίποτε άλλο.</target>
+            </trans-unit>
+            <trans-unit id="gk.U.BZ">
+                <source>label.release_alert_confirmation_subject</source>
+                <target>Θα ειδοποιηθείτε για την κυκλοφορία</target>
+            </trans-unit>
+            <trans-unit id="QM7PYkW">
+                <source>label.release_alert_confirmation_unsubscribe</source>
+                <target>Δεν ζητήσατε τίποτα ή αλλάξατε γνώμη; Διαγραφείτε από τη λίστα εδώ: %url%</target>
+            </trans-unit>
+            <trans-unit id="1MkoJRR">
+                <source>label.release_alert_email</source>
+                <target>Η διεύθυνση email σας</target>
+            </trans-unit>
+            <trans-unit id="5VP4hMt">
+                <source>label.release_alert_email_help</source>
+                <target>Χρησιμοποιείται μόνο για να σας ειδοποιήσουμε για αυτή την κυκλοφορία.</target>
+            </trans-unit>
+            <trans-unit id="8_vS6eM">
+                <source>label.release_alert_intro</source>
+                <target>Γράψτε τη διεύθυνσή σας για να ειδοποιηθείτε μόλις κυκλοφορήσει ο τίτλος «%book%».</target>
+            </trans-unit>
+            <trans-unit id="bZs81Nz">
+                <source>label.release_alert_notify_me</source>
+                <target>Ειδοποίηση για την κυκλοφορία</target>
+            </trans-unit>
+            <trans-unit id="ru2YlIe">
+                <source>label.release_alert_submit</source>
+                <target>Ειδοποίηση</target>
+            </trans-unit>
+            <trans-unit id="kKub2X9">
+                <source>label.release_alert_title</source>
+                <target>Ειδοποίηση για την κυκλοφορία του τίτλου «%book%»</target>
+            </trans-unit>
+            <trans-unit id="0WA254k">
+                <source>label.release_alert_unsubscribe_submit</source>
+                <target>Επιβεβαίωση της διαγραφής μου</target>
+            </trans-unit>
+            <trans-unit id="j6qQsJz">
+                <source>label.release_alert_unsubscribe_title</source>
+                <target>Διαγραφή από την ειδοποίηση κυκλοφορίας</target>
+            </trans-unit>
+            <trans-unit id="vduZRt9">
+                <source>label.release_alert_unsubscribed_title</source>
+                <target>Διαγραφή από τη λίστα</target>
+            </trans-unit>
+            <trans-unit id="Gj4Ca1d">
+                <source>label.role</source>
+                <target>Ρόλος</target>
+            </trans-unit>
+            <trans-unit id="8Ss6PNi">
+                <source>label.role_narrator</source>
+                <target>Αφήγηση</target>
+            </trans-unit>
+            <trans-unit id="z3jpW2W">
+                <source>label.role_translator</source>
+                <target>Μετάφραση</target>
+            </trans-unit>
+            <trans-unit id="wuLVBeQ">
+                <source>label.search_placeholder</source>
+                <target>Πληκτρολογήστε τους χαρακτήρες προς αναζήτηση</target>
+            </trans-unit>
+            <trans-unit id="LqQIe5o">
+                <source>label.section_background</source>
+                <target>Φόντο της ενότητας</target>
+            </trans-unit>
+            <trans-unit id="S3aOJc1">
+                <source>label.section_background_dark</source>
+                <target>Σκούρο</target>
+            </trans-unit>
+            <trans-unit id="dG59CiC">
+                <source>label.section_background_help</source>
+                <target>Βάφει την ενότητα με ενιαίο χρώμα σε όλο το πλάτος. Τα κείμενα, οι διαχωριστικές γραμμές και τα κουμπιά της αντιστρέφονται αυτόματα για να παραμένουν ευανάγνωστα.</target>
+            </trans-unit>
+            <trans-unit id="gxWXTr3">
+                <source>label.section_background_muted</source>
+                <target>Ανοιχτό γκρι</target>
+            </trans-unit>
+            <trans-unit id="UcA_IiR">
+                <source>label.section_background_none</source>
+                <target>Κανένα (φόντο της σελίδας)</target>
+            </trans-unit>
+            <trans-unit id="r82HE3G">
+                <source>label.section_background_primary</source>
+                <target>Κύριο χρώμα</target>
+            </trans-unit>
+            <trans-unit id="k_6r8.5">
+                <source>label.serie</source>
+                <target>Σειρά</target>
+            </trans-unit>
+            <trans-unit id="PGie5WM">
+                <source>label.serie_books</source>
+                <target>Βιβλία της σειράς</target>
+            </trans-unit>
+            <trans-unit id="_9bIEnd">
+                <source>label.series</source>
+                <target>Σειρές</target>
+            </trans-unit>
+            <trans-unit id="0_AR.rM">
+                <source>label.series_all</source>
+                <target>Όλες οι σειρές μας</target>
+            </trans-unit>
+            <trans-unit id="5zU4NCz">
+                <source>label.series_more</source>
+                <target>Γνωρίστε όλες τις σειρές μας</target>
+            </trans-unit>
+            <trans-unit id="0kGqgMZ">
+                <source>label.slug</source>
+                <target>Slug</target>
+            </trans-unit>
+            <trans-unit id="cAzQ79U">
+                <source>label.source_url</source>
+                <target>URL πηγής</target>
+            </trans-unit>
+            <trans-unit id="RTbheVs">
+                <source>label.source_url_link</source>
+                <target>Προβολή της πηγής</target>
+            </trans-unit>
+            <trans-unit id="zKIDThO">
+                <source>label.strip</source>
+                <target>Σελίδα κόμικ</target>
+            </trans-unit>
+            <trans-unit id="pXlAsPE">
+                <source>label.strip_cases</source>
+                <target>Καρέ καρέ</target>
+            </trans-unit>
+            <trans-unit id="JtBKS58">
+                <source>label.strip_media_card</source>
+                <target>Κάρτα</target>
+            </trans-unit>
+            <trans-unit id=".wVoLZE">
+                <source>label.strip_media_case</source>
+                <target>Καρέ</target>
+            </trans-unit>
+            <trans-unit id="axhBYPd">
+                <source>label.strip_media_gallery</source>
+                <target>Χωρίς ρόλο (γκαλερί)</target>
+            </trans-unit>
+            <trans-unit id=".weY5CM">
+                <source>label.strip_media_gallery-help</source>
+                <target>Ό,τι δεν ανήκει στις δύο παραπάνω ενότητες: μια σελίδα κόμικ που οι εικόνες της διαβάζονται ως σύνολο, και οι εικόνες που προσθέτουν οι εντολές. Χωρίς ρόλο, εμφανίζονται σε μία ενιαία γκαλερί.</target>
+            </trans-unit>
+            <trans-unit id="oo4oP63">
+                <source>label.strip_media_page</source>
+                <target>Ολόκληρη σελίδα</target>
+            </trans-unit>
+            <trans-unit id="VEcCTny">
+                <source>label.strip_media_thumbnail</source>
+                <target>Μικρογραφία</target>
+            </trans-unit>
+            <trans-unit id="EEBE_JH">
+                <source>label.strip_page</source>
+                <target>Ολόκληρη σελίδα</target>
+            </trans-unit>
+            <trans-unit id="Ek58H82">
+                <source>label.strip_read_serie</source>
+                <target>Ανάγνωση των σελίδων κόμικ της σειράς «%serie%»</target>
+            </trans-unit>
+            <trans-unit id="ggs_2Ko">
+                <source>label.strip_released_intro</source>
+                <target>Ζητήσατε να ειδοποιηθείτε για την κυκλοφορία της σελίδας κόμικ «%strip%»: είναι πλέον online.</target>
+            </trans-unit>
+            <trans-unit id="uiP2FBD">
+                <source>label.strip_released_last</source>
+                <target>Αυτό είναι το μοναδικό μήνυμα που θα λάβετε για αυτή τη σελίδα κόμικ, και η διεύθυνσή σας μόλις διαγράφηκε από τη λίστα.</target>
+            </trans-unit>
+            <trans-unit id="MDSgnQp">
+                <source>label.strip_released_read</source>
+                <target>Ανάγνωση της σελίδας κόμικ</target>
+            </trans-unit>
+            <trans-unit id="PKyQJzb">
+                <source>label.strip_released_subject</source>
+                <target>Η σελίδα κόμικ που περιμένατε κυκλοφόρησε</target>
+            </trans-unit>
+            <trans-unit id="DSj269.">
+                <source>label.strip_search</source>
+                <target>Αναζήτηση σελίδας κόμικ</target>
+            </trans-unit>
+            <trans-unit id="iXv7ipA">
+                <source>label.strip_social</source>
+                <target>Κοινωνικά δίκτυα</target>
+            </trans-unit>
+            <trans-unit id="O3AIz2a">
+                <source>label.strip_social_date_format</source>
+                <target>d/m</target>
+            </trans-unit>
+            <trans-unit id="DeDP9.R">
+                <source>label.strip_social_published</source>
+                <target>Δημοσιεύτηκε: %date%</target>
+            </trans-unit>
+            <trans-unit id="RyLMKF9">
+                <source>label.strip_social_reserved</source>
+                <target>Δεσμεύτηκε: %date%</target>
+            </trans-unit>
+            <trans-unit id="dMmVK80">
+                <source>label.strip_to_be_published</source>
+                <target>Προσεχής σελίδα κόμικ</target>
+            </trans-unit>
+            <trans-unit id="D88P91q">
+                <source>label.strip_transcription</source>
+                <target>Μεταγραφή κειμένου</target>
+            </trans-unit>
+            <trans-unit id="3ORIptn">
+                <source>label.strips</source>
+                <target>Σελίδες κόμικ</target>
+            </trans-unit>
+            <trans-unit id="rU_RhF3">
+                <source>label.strips_series</source>
+                <target>Σειρές κόμικ</target>
+            </trans-unit>
+            <trans-unit id="vE2_pUg">
+                <source>label.subject_scheme_bisac</source>
+                <target>BISAC</target>
+            </trans-unit>
+            <trans-unit id="yBNXJ5e">
+                <source>label.subject_scheme_bisac-help</source>
+                <target>Αμερικανική ταξινόμηση, που διαβάζουν η Apple, η Kobo και η Google, π.χ. JUV010000.</target>
+            </trans-unit>
+            <trans-unit id="S0ZcehE">
+                <source>label.subject_scheme_clil</source>
+                <target>CLIL</target>
+            </trans-unit>
+            <trans-unit id="bOqvwUX">
+                <source>label.subject_scheme_clil-help</source>
+                <target>Ταξινόμηση του βιβλίου στη Γαλλία, π.χ. 3730 (Άλμπουμ).</target>
+            </trans-unit>
+            <trans-unit id="OcszL82">
+                <source>label.subject_scheme_thema</source>
+                <target>Thema</target>
+            </trans-unit>
+            <trans-unit id="zFoM9WY">
+                <source>label.subject_scheme_thema-help</source>
+                <target>Διεθνής ταξινόμηση: το θέμα και μετά οι προσδιορισμοί του, χωρισμένα με ένα διάστημα, π.χ. YBCS1 5AC.</target>
+            </trans-unit>
+            <trans-unit id="WuyBhau">
+                <source>label.summary</source>
+                <target>Περίληψη</target>
+            </trans-unit>
+            <trans-unit id="ZIbme0L">
+                <source>label.title</source>
+                <target>Τίτλος</target>
+            </trans-unit>
+            <trans-unit id="ILdbCR.">
+                <source>label.to_be_published</source>
+                <target>Προσεχώς</target>
+            </trans-unit>
+            <trans-unit id="R_14dQa">
+                <source>label.translations</source>
+                <target>Μεταφράσεις</target>
+            </trans-unit>
+            <trans-unit id="m8LmJYp">
+                <source>label.video</source>
+                <target>Βίντεο</target>
+            </trans-unit>
+            <trans-unit id="WFlu1B4">
+                <source>label.video_cover-help</source>
+                <target>Εικόνα 16:9 που δείχνουν οι εφαρμογές πριν παίξουν το βίντεο του βιβλίου. Η σελίδα του ιστότοπου δεν την εμφανίζει.</target>
+            </trans-unit>
+            <trans-unit id="J3JiqWF">
+                <source>label.video_upload_date</source>
+                <target>Ημερομηνία δημοσίευσης στο διαδίκτυο</target>
+            </trans-unit>
+            <trans-unit id="XLTn4A2">
+                <source>label.video_upload_date-help</source>
+                <target>Ημέρα που το βίντεο δημοσιεύτηκε στην πλατφόρμα του, την οποία συμπληρώνει η εντολή c975l:book:video-upload-dates. Δίνει στην Google την ημερομηνία του βίντεο, αλλιώς τη θέση της παίρνει η κυκλοφορία του βιβλίου</target>
+            </trans-unit>
+            <trans-unit id="eRXVDgZ">
+                <source>label.videos</source>
+                <target>Βίντεο</target>
+            </trans-unit>
+            <trans-unit id="bihMliu">
+                <source>label.videos-help</source>
+                <target>Τα βίντεο του βιβλίου: ένα μεταφορτωμένο αρχείο, η διεύθυνση ενός βίντεο που φιλοξενείται αλλού, ή και τα δύο, οπότε η σελίδα δείχνει το φιλοξενούμενο βίντεο.</target>
+            </trans-unit>
+            <trans-unit id="m7mVNh_">
+                <source>label.watch</source>
+                <target>Παρακολούθηση</target>
+            </trans-unit>
+            <trans-unit id="haFwvlg">
+                <source>label.watch-intro</source>
+                <target>Δείτε αυτό το βιβλίο σε εικόνες: τα βίντεό του.</target>
+            </trans-unit>
+            <trans-unit id="KIMWThR">
+                <source>label.watch_links-help</source>
+                <target>Οι πλατφόρμες όπου προβάλλεται το βιβλίο.</target>
+            </trans-unit>
+            <trans-unit id="yNfDnqa">
+                <source>label.watch_on_youtube</source>
+                <target>Παρακολούθηση στο YouTube</target>
+            </trans-unit>
+            <trans-unit id="rJFIqnF">
+                <source>label.website</source>
+                <target>Ιστότοπος</target>
+            </trans-unit>
+            <trans-unit id="mRRxT4w">
+                <source>text.books_explanation</source>
+                <target>Αυτά τα βιβλία διατίθενται σε διάφορες πλατφόρμες και μορφές. Επιλέξτε ένα βιβλίο για να δείτε τις πληροφορίες του.</target>
+            </trans-unit>
+            <trans-unit id="fuR_yEp">
+                <source>text.meta_books</source>
+                <target>Όλα τα βιβλία που έχει εκδώσει ο ιστότοπος %site%: διαβάστε την περίληψή τους, ξεφυλλίστε τις σελίδες τους και παραγγείλτε τα online.</target>
+            </trans-unit>
+            <trans-unit id="KBPaYJS">
+                <source>text.meta_categories</source>
+                <target>Οι κατηγορίες βιβλίων στον ιστότοπο %site%, για περιήγηση σε όλο τον κατάλογο ανά είδος και θέμα.</target>
+            </trans-unit>
+            <trans-unit id="9zvmHg9">
+                <source>text.meta_contributor</source>
+                <target>%name%, στις εκδόσεις του ιστότοπου %site%: παρουσίαση και λίστα των βιβλίων.</target>
+            </trans-unit>
+            <trans-unit id="GG.83Id">
+                <source>text.meta_contributors</source>
+                <target>Οι συγγραφείς και οι εικονογράφοι του ιστότοπου %site%, με το βιογραφικό τους και τη λίστα των βιβλίων τους.</target>
+            </trans-unit>
+            <trans-unit id="a8Qr9ym">
+                <source>text.meta_listen</source>
+                <target>Τα βιβλία για ακρόαση στον ιστότοπο %site%: ιστορίες που διαβάζονται φωναχτά, για να τις ακούσετε απευθείας online.</target>
+            </trans-unit>
+            <trans-unit id="Xd9p5cD">
+                <source>text.meta_series</source>
+                <target>Όλες οι σειρές βιβλίων στον ιστότοπο %site%, καθεμία με τους τόμους, τον κόσμο και την περίληψή της.</target>
+            </trans-unit>
+            <trans-unit id="mF9uVqb">
+                <source>text.meta_strip</source>
+                <target>%title%, μια σελίδα κόμικ από τον ιστότοπο %site% για ανάγνωση online. %summary%</target>
+            </trans-unit>
+            <trans-unit id="P.DE_dT">
+                <source>text.meta_strips</source>
+                <target>Όλες οι σειρές κόμικ στον ιστότοπο %site%, για ανάγνωση online, σελίδα προς σελίδα.</target>
+            </trans-unit>
+            <trans-unit id="SYzuLh_">
+                <source>text.release_alert_already_published</source>
+                <target>Αυτό το βιβλίο έχει ήδη κυκλοφορήσει: μπορείτε να το γνωρίσετε από τώρα.</target>
+            </trans-unit>
+            <trans-unit id="Ga3wjSz">
+                <source>text.release_alert_privacy</source>
+                <target>Η διεύθυνσή σας διατηρείται μόνο για να σας ανακοινώσουμε αυτή την κυκλοφορία, και διαγράφεται αμέσως μετά την αποστολή. Λαμβάνετε αμέσως ένα email επιβεβαίωσης, με τον σύνδεσμο για να διαγραφείτε.</target>
+            </trans-unit>
+            <trans-unit id="A3vhiwv">
+                <source>text.release_alert_subscribed</source>
+                <target>Καταγράφηκε: θα ειδοποιηθείτε μόλις κυκλοφορήσει. Μόλις σας στάλθηκε ένα email επιβεβαίωσης.</target>
+            </trans-unit>
+            <trans-unit id="qfS4PRc">
+                <source>text.release_alert_unavailable</source>
+                <target>Αυτό το βιβλίο δεν υπάρχει πια στον κατάλογο, δεν θα σταλεί email κυκλοφορίας.</target>
+            </trans-unit>
+            <trans-unit id="dxjjuJP">
+                <source>text.release_alert_unsubscribe_confirm</source>
+                <target>Ένα κλικ και η διεύθυνσή σας φεύγει από αυτή τη λίστα αναμονής: δεν θα ειδοποιηθείτε για αυτή την κυκλοφορία.</target>
+            </trans-unit>
+            <trans-unit id="ofTxT19">
+                <source>text.release_alert_unsubscribed</source>
+                <target>Η διεύθυνσή σας διαγράφηκε: δεν θα λάβετε ανακοίνωση κυκλοφορίας.</target>
+            </trans-unit>
+            <trans-unit id="7TID4un">
+                <source>text.series</source>
+                <target>Αυτή η ιστορία ανήκει στη σειρά μας</target>
+            </trans-unit>
+            <trans-unit id="vHINqha">
+                <source>text.strip_release_alert_already_published</source>
+                <target>Αυτή η σελίδα κόμικ έχει ήδη κυκλοφορήσει: μπορείτε να τη διαβάσετε από τώρα.</target>
+            </trans-unit>
+            <trans-unit id="X24pGlU">
+                <source>text.strip_release_alert_unavailable</source>
+                <target>Αυτή η σελίδα κόμικ δεν είναι πια online, δεν θα σταλεί email κυκλοφορίας.</target>
+            </trans-unit>
+            <trans-unit id="qkILXsD">
+                <source>text.strip_release_date</source>
+                <target>Κυκλοφορία στις %date%</target>
+            </trans-unit>
+        </body>
+    </file>
+</xliff>

@@ -1,0 +1,279 @@
+<?xml version="1.0"?>
+<xliff version="1.2" xmlns="urn:oasis:names:tc:xliff:document:1.2">
+    <file source-language="en" target-language="lt" datatype="plaintext" original="site_config.fr.xlf">
+        <body>
+            <trans-unit id="ns87f4F">
+                <source>description.book_apple_password</source>
+                <target>Šios „Apple“ paskyros programos slaptažodis (account.apple.com, prisijungimo ir saugos skiltis), su kuriuo nereikia dviejų veiksnių autentifikavimo kodo</target>
+            </trans-unit>
+            <trans-unit id="E1Ag1vx">
+                <source>description.book_apple_provider</source>
+                <target>Trumpasis leidyklos „iTunes Connect“ tiekėjo pavadinimas, kokį jį pateikia „iTMSTransporter -m provider“</target>
+            </trans-unit>
+            <trans-unit id="mpxXzGR">
+                <source>description.book_apple_store</source>
+                <target>Dviejų raidžių kodas šalies, kurios „Apple Books“ parduotuvė kasnakt tikrinama ir į kurią veda prie knygų pridedamos nuorodos; numatytoji reikšmė – „fr“</target>
+            </trans-unit>
+            <trans-unit id="806Ksia">
+                <source>description.book_apple_transporter</source>
+                <target>Absoliutusis „iTMSTransporter“ kelias serveryje (pavyzdžiui, /home/account/itms/bin/iTMSTransporter, įdiegtas iš „iTunes Connect“); ši programa pristato „Apple Books“ leidimus, pažymėtus „Apple Books“. Jei laukas tuščias, niekas nepristatoma</target>
+            </trans-unit>
+            <trans-unit id="Af2ueAE">
+                <source>description.book_apple_user</source>
+                <target>Knygas pristatančios „iTunes Connect“ paskyros „Apple“ identifikatorius</target>
+            </trans-unit>
+            <trans-unit id="Q6bTgHt">
+                <source>description.book_catalog_title</source>
+                <target>Žodis, kuriuo vadinasi knygas išvardijantis puslapis („Istorijos“, „Mūsų albumai“). Jei laukas tuščias, lieka modulio žodis.</target>
+            </trans-unit>
+            <trans-unit id="0kXsg9a">
+                <source>description.book_confetti</source>
+                <target>Atvėrus knygos puslapį pažyra konfeti. Lankytojams, pasirinkusiems mažiau animacijos, nieko nerodoma.</target>
+            </trans-unit>
+            <trans-unit id="kH1_oBJ">
+                <source>description.book_google_collection</source>
+                <target>Kolekcijos kodas, kurį „Google Play Books“ suteikė leidyklai (partnerių centras, šablonų tvarkymas, išplėstiniai nustatymai), pvz., „337R84F“. Juo pavadinami pasiimami aplankai.</target>
+            </trans-unit>
+            <trans-unit id="UocoDeC">
+                <source>description.book_google_password</source>
+                <target>Slaptažodis, kartu su naudotojo vardu pateiktas „Google“, tik iš raidžių ir skaitmenų. Be naudotojo vardo ir slaptažodžio niekas nepateikiama.</target>
+            </trans-unit>
+            <trans-unit id="17JmN_c">
+                <source>description.book_google_user</source>
+                <target>Naudotojo vardas, kurį leidykla pateikia „Google“, kad ši pasiimtų aplankus, tik iš raidžių ir skaitmenų.</target>
+            </trans-unit>
+            <trans-unit id="HC5m5kS">
+                <source>description.book_gplay_affiliate</source>
+                <target>Pridedamas prie knygų „Google Play“ adresų, kad pardavimai iš svetainės būtų priskirti jums. Jei laukas tuščias, adresas atveriamas toks, koks išsaugotas</target>
+            </trans-unit>
+            <trans-unit id="4hRTGMu">
+                <source>description.book_isbn_prefixes</source>
+                <target>Leidyklos ISBN šaknys, po vieną eilutėje ir su brūkšneliais, pvz., „978-2-488750“. Kur ISBN skaidomas, iš paties numerio nustatyti negalima: tai lemia oficialūs Tarptautinės ISBN agentūros intervalai. Numeris, neprasidedantis nė viena nurodyta šaknimi, rodomas be brūkšnelių.</target>
+            </trans-unit>
+            <trans-unit id="sauDePq">
+                <source>description.book_listen_data</source>
+                <target>Svetainei būdingi laukai (atskirti kableliais, pavyzdžiui, idea), kuriuos JSON formato klausymosi puslapis perduoda mobiliosioms programėlėms. Tuščia: jokių</target>
+            </trans-unit>
+            <trans-unit id="L6F9Rf2">
+                <source>description.book_onix_publisher</source>
+                <target>Leidyklos pavadinimas, nurodomas ONIX sraute, pvz., „Éditions Lolant“. Jei laukas tuščias, naudojamas svetainės pavadinimas.</target>
+            </trans-unit>
+            <trans-unit id="J.AoxnV">
+                <source>description.book_page_sound</source>
+                <target>Klausymosi puslapyje paleidžia trumpą garsą, kai knygos įrašas verčia puslapį</target>
+            </trans-unit>
+            <trans-unit id="0QyXXPC">
+                <source>description.book_plays_minimum</source>
+                <target>Perklausų (svetainėje ir programėlėse) skaičius, nuo kurio istorijos klausymosi puslapyje ir jos pačios puslapyje rodoma bendra perklausų suma</target>
+            </trans-unit>
+            <trans-unit id="DXvp5yF">
+                <source>description.book_rating</source>
+                <target>Rodo skaitytojų įvertinimą knygos, serijos ir komikso puslapio peržiūroje, taip pat prie kiekvienos miniatiūros knygų ir komikso puslapių sąrašuose. Netrukus pasirodysianti knyga iki išleidimo dienos įvertinimo neturi. Piktograma ir skalė nustatomos „UiBundle“ nustatymuose.</target>
+            </trans-unit>
+            <trans-unit id="FVHF9Tx">
+                <source>description.book_route_book</source>
+                <target>Pirmasis knygos URL segmentas, pvz., "knyga" adresui /knyga/mano-pavadinimas. Jei laukas tuščias, puslapis visai nebepateikiamas.</target>
+            </trans-unit>
+            <trans-unit id="JLsjBEA">
+                <source>description.book_route_book_shortcut</source>
+                <target>Trumposios nuorodos, kuria bendrinama knyga, raidė, pvz., „b“ adresui /b3; skaičius yra knygos numeris. Patogu socialiniuose tinkluose, kur trumpą adresą lengva perskaityti ir įvesti. Jei laukas tuščias, tokie adresai nepateikiami.</target>
+            </trans-unit>
+            <trans-unit id="sKxO26f">
+                <source>description.book_route_books</source>
+                <target>Pirmasis knygų sąrašo URL segmentas, pvz., "knygos" adresui /knygos. Pakeitimas įsigalioja iš karto, bet senieji URL grąžina nerastą puslapį: jei jie indeksuoti, numatykite peradresavimą. Jei laukas tuščias, puslapis visai nebepateikiamas – taip nustatoma svetainėje, kurios knygos skaitomos jos pačios adresais.</target>
+            </trans-unit>
+            <trans-unit id="S.gP_be">
+                <source>description.book_route_categories</source>
+                <target>Pirmasis katalogo kategorijų sąrašo URL segmentas, pvz., "kategorijos", o po juo – ir kiekvienos kategorijos puslapio (/kategorijos/romanai). Jei laukas tuščias, puslapiai nepateikiami: kategorijos knygų puslapiuose lieka kaip paprasti raktažodžiai.</target>
+            </trans-unit>
+            <trans-unit id="TzhcPoc">
+                <source>description.book_route_contributor</source>
+                <target>Pirmasis kiekvieno autoriaus ar iliustruotojo puslapio URL segmentas, pvz., "autorius" (/autorius/jo-vardas). Jei laukas tuščias, puslapiai visai nebepateikiami.</target>
+            </trans-unit>
+            <trans-unit id="jPP.wp2">
+                <source>description.book_route_contributors</source>
+                <target>Pirmasis autorių ir iliustruotojų sąrašo URL segmentas, pvz., "autoriai". Jei laukas tuščias, sąrašas visai nebepateikiamas.</target>
+            </trans-unit>
+            <trans-unit id="jXRXnlN">
+                <source>description.book_route_google</source>
+                <target>Aplankų, kuriuos „Google Play Books“ pasiima pati („automated content fetching“), adreso segmentas, pvz., „google-knygos“ (/google-knygos/onix/ ir /google-knygos/ebooks/). Jei laukas tuščias, niekas nepateikiama.</target>
+            </trans-unit>
+            <trans-unit id="qIHKFOC">
+                <source>description.book_route_listen</source>
+                <target>Pirmasis knygų, turinčių įrašą, sąrašo URL segmentas, pvz., "klausyti", o po juo – ir kiekvienos knygos grotuvo (/klausyti/mano-knyga); jei knyga turi laiko žymių failą, puslapiai keičiasi kartu su garsu. Jei laukas tuščias, puslapiai nepateikiami.</target>
+            </trans-unit>
+            <trans-unit id="U0yqlO4">
+                <source>description.book_route_onix</source>
+                <target>Katalogo ONIX 3.0 srauto adresas, pvz., "onix.xml" (/onix.xml); sraute yra ir netrukus pasirodysiančios knygos, jį skaito internetiniai knygynai ir įkėlimo scenarijai. Jei laukas tuščias, srautas nepateikiamas.</target>
+            </trans-unit>
+            <trans-unit id=".Lh8WS.">
+                <source>description.book_route_series</source>
+                <target>Pirmasis knygų serijų sąrašo URL segmentas, pvz., "serijos", o po juo – ir kiekvienos serijos puslapio (/serijos/mano-serija). Jei laukas tuščias, puslapiai visai nebepateikiami.</target>
+            </trans-unit>
+            <trans-unit id="WHOfVA_">
+                <source>description.book_route_strip</source>
+                <target>Pirmasis komikso puslapio URL segmentas, pvz., "strip" adresui /strip/mano-puslapis. Jei laukas tuščias, puslapis visai nebepateikiamas.</target>
+            </trans-unit>
+            <trans-unit id="1VPI5Vc">
+                <source>description.book_route_strip_shortcut</source>
+                <target>Trumposios nuorodos, kuria bendrinamas komikso puslapis, raidė, pvz., „s“ adresui /s3; skaičius yra komikso puslapio numeris. Jei laukas tuščias, tokie adresai nepateikiami.</target>
+            </trans-unit>
+            <trans-unit id="dSr9fKF">
+                <source>description.book_route_strips</source>
+                <target>Pirmasis komikso puslapių serijų sąrašo URL segmentas, pvz., "strips", o po juo – ir kiekvienos serijos puslapio (/strips/mano-serija). Komikso puslapis skaitomas savo serijoje, niekada ne čia. Jei laukas tuščias, puslapiai visai nebepateikiami.</target>
+            </trans-unit>
+            <trans-unit id="sM83c.J">
+                <source>description.book_serie_blocks</source>
+                <target>Kur serijos puslapyje rodomi administravimo aplinkoje sudaryti blokai: "after" – po jos turinio sąrašu, "before" – virš jo.</target>
+            </trans-unit>
+            <trans-unit id="50YtJwJ">
+                <source>description.book_strip_card</source>
+                <target>Ką sąraše rodo komikso puslapio kortelė: "image" – piešinį, "text" – santrauką, "both" – abu, "thumbnail" – komikso puslapio miniatiūrą su nuoroda ir pavadinimu, be kortelės rėmelio.</target>
+            </trans-unit>
+            <trans-unit id="V3_94QE">
+                <source>description.book_strip_card_icon</source>
+                <target>Ženklo, dedamo ant komikso puslapio kortelės, failas, pvz., "logo.webp". Jei laukas tuščias, ženklo ant kortelės nėra.</target>
+            </trans-unit>
+            <trans-unit id="97tKwDe">
+                <source>description.book_strip_rating_icon</source>
+                <target>Piktograma, kuria vertinamas komikso puslapis, kai ji turi skirtis nuo likusios svetainės dalies. Jei laukas tuščias, komikso puslapiui galioja bendrasis nustatymas.</target>
+            </trans-unit>
+            <trans-unit id="rqRLEqH">
+                <source>label.book_apple_password</source>
+                <target>„Apple Books“: programos slaptažodis</target>
+            </trans-unit>
+            <trans-unit id="YlDH4rN">
+                <source>label.book_apple_provider</source>
+                <target>„Apple Books“: tiekėjas</target>
+            </trans-unit>
+            <trans-unit id="cWsWYsN">
+                <source>label.book_apple_store</source>
+                <target>„Apple Books“: parduotuvės šalis</target>
+            </trans-unit>
+            <trans-unit id="ZbWPSYt">
+                <source>label.book_apple_transporter</source>
+                <target>„Apple Books“: „Transporter“</target>
+            </trans-unit>
+            <trans-unit id="4ly76J2">
+                <source>label.book_apple_user</source>
+                <target>„Apple Books“: „Apple“ identifikatorius</target>
+            </trans-unit>
+            <trans-unit id="71hczgd">
+                <source>label.book_catalog_title</source>
+                <target>Katalogo pavadinimas</target>
+            </trans-unit>
+            <trans-unit id="YqtsJyE">
+                <source>label.book_confetti</source>
+                <target>Konfeti atvėrus</target>
+            </trans-unit>
+            <trans-unit id="mnx3AbU">
+                <source>label.book_google_collection</source>
+                <target>„Google“ kolekcijos kodas</target>
+            </trans-unit>
+            <trans-unit id="C1QsqbV">
+                <source>label.book_google_password</source>
+                <target>„Google Play Books“ slaptažodis</target>
+            </trans-unit>
+            <trans-unit id="OoLCZk_">
+                <source>label.book_google_user</source>
+                <target>„Google Play Books“ naudotojo vardas</target>
+            </trans-unit>
+            <trans-unit id="pasNlFf">
+                <source>label.book_gplay_affiliate</source>
+                <target>„Google Play“ partnerio identifikatorius</target>
+            </trans-unit>
+            <trans-unit id="S6xSPpL">
+                <source>label.book_isbn_prefixes</source>
+                <target>ISBN šaknys</target>
+            </trans-unit>
+            <trans-unit id="NPmHruI">
+                <source>label.book_listen_data</source>
+                <target>Programėlėms perduodami svetainės laukai</target>
+            </trans-unit>
+            <trans-unit id="rGKmHO2">
+                <source>label.book_onix_publisher</source>
+                <target>ONIX leidykla</target>
+            </trans-unit>
+            <trans-unit id="4VFjkIr">
+                <source>label.book_page_sound</source>
+                <target>Puslapio garsas</target>
+            </trans-unit>
+            <trans-unit id="90IkMeu">
+                <source>label.book_plays_minimum</source>
+                <target>Perklausų skaičius rodomas nuo</target>
+            </trans-unit>
+            <trans-unit id="ZRe0eUt">
+                <source>label.book_rating</source>
+                <target>Skaitytojų įvertinimai</target>
+            </trans-unit>
+            <trans-unit id="WO0oclL">
+                <source>label.book_route_book</source>
+                <target>Knygos puslapio URL prefiksas</target>
+            </trans-unit>
+            <trans-unit id="KF3jgYn">
+                <source>label.book_route_book_shortcut</source>
+                <target>Knygos trumposios nuorodos raidė</target>
+            </trans-unit>
+            <trans-unit id="MGsjb2q">
+                <source>label.book_route_books</source>
+                <target>Knygų sąrašo URL prefiksas</target>
+            </trans-unit>
+            <trans-unit id="zIWscEd">
+                <source>label.book_route_categories</source>
+                <target>Knygų kategorijų sąrašo URL prefiksas</target>
+            </trans-unit>
+            <trans-unit id="77RpenE">
+                <source>label.book_route_contributor</source>
+                <target>Autoriaus puslapio URL prefiksas</target>
+            </trans-unit>
+            <trans-unit id="Q28nR8K">
+                <source>label.book_route_contributors</source>
+                <target>Autorių sąrašo URL prefiksas</target>
+            </trans-unit>
+            <trans-unit id="drYsZpv">
+                <source>label.book_route_google</source>
+                <target>„Google Play Books“ aplankas</target>
+            </trans-unit>
+            <trans-unit id="Cn3xAEJ">
+                <source>label.book_route_listen</source>
+                <target>Klausomų knygų URL prefiksas</target>
+            </trans-unit>
+            <trans-unit id="fOYZtyV">
+                <source>label.book_route_onix</source>
+                <target>ONIX srauto adresas</target>
+            </trans-unit>
+            <trans-unit id="2Rx4Gha">
+                <source>label.book_route_series</source>
+                <target>Knygų serijų sąrašo URL prefiksas</target>
+            </trans-unit>
+            <trans-unit id="HBhNDc6">
+                <source>label.book_route_strip</source>
+                <target>Komikso puslapio URL prefiksas</target>
+            </trans-unit>
+            <trans-unit id="3xRtgFn">
+                <source>label.book_route_strip_shortcut</source>
+                <target>Komikso puslapio trumposios nuorodos raidė</target>
+            </trans-unit>
+            <trans-unit id="hLojFlN">
+                <source>label.book_route_strips</source>
+                <target>Komikso puslapių serijų sąrašo URL prefiksas</target>
+            </trans-unit>
+            <trans-unit id="MiScnGM">
+                <source>label.book_serie_blocks</source>
+                <target>Serijos blokai</target>
+            </trans-unit>
+            <trans-unit id="V.QanLq">
+                <source>label.book_strip_card</source>
+                <target>Komikso puslapio kortelė</target>
+            </trans-unit>
+            <trans-unit id="eTyg50T">
+                <source>label.book_strip_card_icon</source>
+                <target>Komikso puslapių kortelių ženklas</target>
+            </trans-unit>
+            <trans-unit id="QBcKIBY">
+                <source>label.book_strip_rating_icon</source>
+                <target>Komikso puslapių įvertinimo piktograma</target>
+            </trans-unit>
+        </body>
+    </file>
+</xliff>

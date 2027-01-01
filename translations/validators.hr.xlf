@@ -1,0 +1,27 @@
+<?xml version="1.0"?>
+<xliff version="1.2" xmlns="urn:oasis:names:tc:xliff:document:1.2">
+    <file source-language="en" target-language="hr" datatype="plaintext" original="validators.en.xlf">
+        <body>
+            <trans-unit id="TZixjD4">
+                <source>label.character_slug-unique</source>
+                <target>Lik iz ovog serijala već koristi tu adresu</target>
+            </trans-unit>
+            <trans-unit id="nHuBlaU">
+                <source>label.coloring_not_png</source>
+                <target>Ovaj crtež mora biti PNG datoteka</target>
+            </trans-unit>
+            <trans-unit id="Ri_Y7jV">
+                <source>label.contributor_role_duplicate</source>
+                <target>Ova osoba već ima tu ulogu u knjizi, odaberite drugu ulogu ili drugu osobu</target>
+            </trans-unit>
+            <trans-unit id="62M6aq9">
+                <source>label.media_without_file</source>
+                <target>Ova stavka nema datoteku, dodajte je ili izbrišite redak</target>
+            </trans-unit>
+            <trans-unit id="PcOHM_7">
+                <source>label.printable_not_pdf</source>
+                <target>Ovaj dokument mora biti PDF datoteka</target>
+            </trans-unit>
+        </body>
+    </file>
+</xliff>

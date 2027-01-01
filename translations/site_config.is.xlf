@@ -1,0 +1,279 @@
+<?xml version="1.0"?>
+<xliff version="1.2" xmlns="urn:oasis:names:tc:xliff:document:1.2">
+    <file source-language="en" target-language="is" datatype="plaintext" original="site_config.fr.xlf">
+        <body>
+            <trans-unit id="ns87f4F">
+                <source>description.book_apple_password</source>
+                <target>App-lykilorð þessa Apple-auðkennis (account.apple.com, innskráning og öryggi), sem gerir kóða tveggja þrepa auðkenningar óþarfan</target>
+            </trans-unit>
+            <trans-unit id="E1Ag1vx">
+                <source>description.book_apple_provider</source>
+                <target>Stutt heiti bókaforlagsins sem útgefanda í iTunes Connect, eins og „iTMSTransporter -m provider“ sýnir það</target>
+            </trans-unit>
+            <trans-unit id="mpxXzGR">
+                <source>description.book_apple_store</source>
+                <target>Tveggja stafa kóði landsins þar sem leitað er í Apple Books-versluninni á hverri nóttu og tenglarnir sem bætt er við bækurnar vísa til, sjálfgefið „fr“</target>
+            </trans-unit>
+            <trans-unit id="806Ksia">
+                <source>description.book_apple_transporter</source>
+                <target>Full slóð að iTMSTransporter á þjóninum (til dæmis /home/account/itms/bin/iTMSTransporter, sett upp frá iTunes Connect), sem sendir Apple Books þær útgáfur sem hakað er við „Apple Books“ hjá; ef reiturinn er tómur er ekkert sent</target>
+            </trans-unit>
+            <trans-unit id="Af2ueAE">
+                <source>description.book_apple_user</source>
+                <target>Apple-auðkenni iTunes Connect-aðgangsins sem sendir bækurnar</target>
+            </trans-unit>
+            <trans-unit id="Q6bTgHt">
+                <source>description.book_catalog_title</source>
+                <target>Orðin sem síðan með bókunum kynnir sig með („Sögurnar“, „Myndabækurnar okkar“). Ef reiturinn er tómur heldur hún orði pakkans.</target>
+            </trans-unit>
+            <trans-unit id="0kXsg9a">
+                <source>description.book_confetti</source>
+                <target>Lætur pappírsskrauti rigna þegar síða bókar er opnuð. Ekkert gerist hjá þeim gestum sem hafa beðið um minni hreyfingu.</target>
+            </trans-unit>
+            <trans-unit id="kH1_oBJ">
+                <source>description.book_google_collection</source>
+                <target>Safnkóðinn sem Google Play Books hefur úthlutað bókaforlaginu (samstarfsaðilamiðstöð, stjórna sniðmátum, ítarlegt), t.d. „337R84F“. Hann gefur möppunum sem eru sóttar nafn.</target>
+            </trans-unit>
+            <trans-unit id="UocoDeC">
+                <source>description.book_google_password</source>
+                <target>Lykilorðið sem Google fær með notandanafninu, eingöngu bókstafir og tölustafir. Án notandanafns og lykilorðs er ekkert afhent.</target>
+            </trans-unit>
+            <trans-unit id="17JmN_c">
+                <source>description.book_google_user</source>
+                <target>Notandanafnið sem bókaforlagið gefur Google til að sækja möppurnar, eingöngu bókstafir og tölustafir.</target>
+            </trans-unit>
+            <trans-unit id="HC5m5kS">
+                <source>description.book_gplay_affiliate</source>
+                <target>Bætt við Google Play-slóðir bókanna svo að sala sem kemur frá vefnum sé skráð á þig. Ef reiturinn er tómur opnast slóð eins og hún er vistuð</target>
+            </trans-unit>
+            <trans-unit id="4hRTGMu">
+                <source>description.book_isbn_prefixes</source>
+                <target>ISBN-stofnar forlagsins, einn í hverri línu og með bandstrikum, t.d. „978-2-488750“. Skipting ISBN-númers verður ekki ráðin af númerinu sjálfu: hún kemur úr opinberum númeraröðum Alþjóðlegu ISBN-skrifstofunnar. Númer sem byrjar ekki á neinum skráðum stofni birtist án bandstrika.</target>
+            </trans-unit>
+            <trans-unit id="sauDePq">
+                <source>description.book_listen_data</source>
+                <target>Reitir sem tilheyra vefnum sérstaklega (aðskildir með kommum, til dæmis idea) og síðan „Hlusta“ gefur öppunum á JSON-sniði. Tómt: engir</target>
+            </trans-unit>
+            <trans-unit id="L6F9Rf2">
+                <source>description.book_onix_publisher</source>
+                <target>Nafn bókaforlagsins í ONIX-straumnum, t.d. „Éditions Lolant“. Ef reiturinn er tómur er það nafn vefsins.</target>
+            </trans-unit>
+            <trans-unit id="J.AoxnV">
+                <source>description.book_page_sound</source>
+                <target>Spilar lítið hljóð þegar upptaka bókar flettir síðunni á hlustunarsíðunni</target>
+            </trans-unit>
+            <trans-unit id="0QyXXPC">
+                <source>description.book_plays_minimum</source>
+                <target>Fjöldi hlustana (vefur og öpp) sem þarf til að saga sýni heildarfjöldann á hlustunarsíðunni og á eigin síðu</target>
+            </trans-unit>
+            <trans-unit id="DXvp5yF">
+                <source>description.book_rating</source>
+                <target>Sýnir einkunn lesenda á síðu bókar, bókaflokks og myndasögusíðu og á hverri smámynd í listum yfir bækur og myndasögusíður. Væntanleg bók sýnir enga fyrr en á útgáfudegi. Tákni og kvarða er stýrt í stillingum UiBundle.</target>
+            </trans-unit>
+            <trans-unit id="FVHF9Tx">
+                <source>description.book_route_book</source>
+                <target>Fyrsti hluti vefslóðar bókar, t.d. „bok“ fyrir /bok/titill-minn. Ef reiturinn er tómur er síðan alls ekki birt.</target>
+            </trans-unit>
+            <trans-unit id="JLsjBEA">
+                <source>description.book_route_book_shortcut</source>
+                <target>Bókstafur stuttslóðarinnar sem bók er deilt með, t.d. „b“ fyrir /b3, þar sem talan er númer bókarinnar. Hentugt á samfélagsmiðlum, þar sem stutt slóð er auðlesin og auðslegin. Ef reiturinn er tómur er engin slík slóð birt.</target>
+            </trans-unit>
+            <trans-unit id="sKxO26f">
+                <source>description.book_route_books</source>
+                <target>Fyrsti hluti vefslóðar bókalistans, t.d. „baekur“ fyrir /baekur. Breytingin tekur strax gildi en gömlu vefslóðirnar skila síðu sem finnst ekki: gerðu ráð fyrir framvísun ef leitarvélar hafa skráð þær. Ef reiturinn er tómur er síðan alls ekki birt – það er stillingin fyrir vef þar sem bækurnar eru lesnar á eigin slóðum vefsins.</target>
+            </trans-unit>
+            <trans-unit id="S.gP_be">
+                <source>description.book_route_categories</source>
+                <target>Fyrsti hluti vefslóðar listans yfir efnisflokka, t.d. „efnisflokkar“, og síðu hvers efnisflokks þar undir (/efnisflokkar/skaldsogur). Ef reiturinn er tómur eru síðurnar ekki birtar: efnisflokkarnir sjást áfram á síðum bókanna sem venjuleg efnisorð.</target>
+            </trans-unit>
+            <trans-unit id="TzhcPoc">
+                <source>description.book_route_contributor</source>
+                <target>Fyrsti hluti vefslóðar síðu hvers höfundar eða myndskreytis, t.d. „hofundur“ (/hofundur/nafnid). Ef reiturinn er tómur eru síðurnar alls ekki birtar.</target>
+            </trans-unit>
+            <trans-unit id="jPP.wp2">
+                <source>description.book_route_contributors</source>
+                <target>Fyrsti hluti vefslóðar listans yfir höfunda og myndskreyta, t.d. „hofundar“. Ef reiturinn er tómur er listinn alls ekki birtur.</target>
+            </trans-unit>
+            <trans-unit id="jXRXnlN">
+                <source>description.book_route_google</source>
+                <target>Hluti vefslóðar fyrir möppurnar sem Google Play Books sækir sjálft („automated content fetching“), t.d. „google-baekur“ (/google-baekur/onix/ og /google-baekur/ebooks/). Ef reiturinn er tómur er ekkert afhent.</target>
+            </trans-unit>
+            <trans-unit id="qIHKFOC">
+                <source>description.book_route_listen</source>
+                <target>Fyrsti hluti vefslóðar listans yfir bækur sem eiga sér upptöku, t.d. „hlusta“, og spilara hverrar bókar þar undir (/hlusta/bokin-min), en síður hans flettast með hljóðinu þegar tímamerkjaskrá fylgir. Ef reiturinn er tómur eru síðurnar ekki birtar.</target>
+            </trans-unit>
+            <trans-unit id="U0yqlO4">
+                <source>description.book_route_onix</source>
+                <target>Slóð ONIX 3.0-straums bókalistans, t.d. „onix.xml“ (/onix.xml), að væntanlegum bókum meðtöldum, sem netbókabúðir og innsendingarskriftur lesa. Ef reiturinn er tómur er straumurinn ekki birtur.</target>
+            </trans-unit>
+            <trans-unit id=".Lh8WS.">
+                <source>description.book_route_series</source>
+                <target>Fyrsti hluti vefslóðar listans yfir bókaflokka, t.d. „bokaflokkar“, og síðu hvers bókaflokks þar undir (/bokaflokkar/flokkurinn-minn). Ef reiturinn er tómur eru síðurnar alls ekki birtar.</target>
+            </trans-unit>
+            <trans-unit id="WHOfVA_">
+                <source>description.book_route_strip</source>
+                <target>Fyrsti hluti vefslóðar myndasögusíðu, t.d. „myndasaga“ fyrir /myndasaga/sagan-min. Ef reiturinn er tómur er síðan alls ekki birt.</target>
+            </trans-unit>
+            <trans-unit id="1VPI5Vc">
+                <source>description.book_route_strip_shortcut</source>
+                <target>Bókstafur stuttslóðarinnar sem myndasögusíðu er deilt með, t.d. „s“ fyrir /s3, þar sem talan er númer myndasögusíðunnar. Ef reiturinn er tómur er engin slík slóð birt.</target>
+            </trans-unit>
+            <trans-unit id="dSr9fKF">
+                <source>description.book_route_strips</source>
+                <target>Fyrsti hluti vefslóðar listans yfir myndasöguflokka, t.d. „myndasogur“, og síðu hvers flokks þar undir (/myndasogur/flokkurinn-minn). Myndasögusíða er lesin í flokki sínum, aldrei hér. Ef reiturinn er tómur eru síðurnar alls ekki birtar.</target>
+            </trans-unit>
+            <trans-unit id="sM83c.J">
+                <source>description.book_serie_blocks</source>
+                <target>Hvar blokkirnar sem settar eru saman í umsjónarkerfinu birtast á síðu bókaflokks: „after“ undir listanum yfir það sem flokkurinn geymir, „before“ fyrir ofan hann.</target>
+            </trans-unit>
+            <trans-unit id="50YtJwJ">
+                <source>description.book_strip_card</source>
+                <target>Það sem spjald myndasögusíðu sýnir í listanum: „image“ teikninguna, „text“ samantektina, „both“ hvort tveggja, „thumbnail“ myndasögusíðuna sem smellanlega smámynd með titli, án spjalds utan um.</target>
+            </trans-unit>
+            <trans-unit id="V3_94QE">
+                <source>description.book_strip_card_icon</source>
+                <target>Skrá merkisins sem er sett á spjald myndasögusíðu, t.d. „logo.webp“. Ef reiturinn er tómur ber spjaldið ekkert merki.</target>
+            </trans-unit>
+            <trans-unit id="97tKwDe">
+                <source>description.book_strip_rating_icon</source>
+                <target>Táknið sem myndasögusíðu er gefin einkunn með, þegar það á að vera annað en annars staðar á vefnum. Ef reiturinn er tómur fylgir myndasögusíðan almennu stillingunni.</target>
+            </trans-unit>
+            <trans-unit id="rqRLEqH">
+                <source>label.book_apple_password</source>
+                <target>Apple Books: app-lykilorð</target>
+            </trans-unit>
+            <trans-unit id="YlDH4rN">
+                <source>label.book_apple_provider</source>
+                <target>Apple Books: útgefandi</target>
+            </trans-unit>
+            <trans-unit id="cWsWYsN">
+                <source>label.book_apple_store</source>
+                <target>Apple Books: land verslunarinnar</target>
+            </trans-unit>
+            <trans-unit id="ZbWPSYt">
+                <source>label.book_apple_transporter</source>
+                <target>Apple Books: Transporter</target>
+            </trans-unit>
+            <trans-unit id="4ly76J2">
+                <source>label.book_apple_user</source>
+                <target>Apple Books: Apple-auðkenni</target>
+            </trans-unit>
+            <trans-unit id="71hczgd">
+                <source>label.book_catalog_title</source>
+                <target>Titill bókalistans</target>
+            </trans-unit>
+            <trans-unit id="YqtsJyE">
+                <source>label.book_confetti</source>
+                <target>Pappírsskraut við opnun</target>
+            </trans-unit>
+            <trans-unit id="mnx3AbU">
+                <source>label.book_google_collection</source>
+                <target>Safnkóði Google</target>
+            </trans-unit>
+            <trans-unit id="C1QsqbV">
+                <source>label.book_google_password</source>
+                <target>Lykilorð Google Play Books</target>
+            </trans-unit>
+            <trans-unit id="OoLCZk_">
+                <source>label.book_google_user</source>
+                <target>Notandanafn Google Play Books</target>
+            </trans-unit>
+            <trans-unit id="pasNlFf">
+                <source>label.book_gplay_affiliate</source>
+                <target>Samstarfsauðkenni Google Play</target>
+            </trans-unit>
+            <trans-unit id="S6xSPpL">
+                <source>label.book_isbn_prefixes</source>
+                <target>ISBN-stofnar</target>
+            </trans-unit>
+            <trans-unit id="NPmHruI">
+                <source>label.book_listen_data</source>
+                <target>Eigin reitir sem öppin fá</target>
+            </trans-unit>
+            <trans-unit id="rGKmHO2">
+                <source>label.book_onix_publisher</source>
+                <target>Bókaforlag í ONIX</target>
+            </trans-unit>
+            <trans-unit id="4VFjkIr">
+                <source>label.book_page_sound</source>
+                <target>Síðuhljóð</target>
+            </trans-unit>
+            <trans-unit id="90IkMeu">
+                <source>label.book_plays_minimum</source>
+                <target>Hlustanir sýndar frá og með</target>
+            </trans-unit>
+            <trans-unit id="ZRe0eUt">
+                <source>label.book_rating</source>
+                <target>Einkunnir lesenda</target>
+            </trans-unit>
+            <trans-unit id="WO0oclL">
+                <source>label.book_route_book</source>
+                <target>Forskeyti vefslóðar bókarsíðu</target>
+            </trans-unit>
+            <trans-unit id="KF3jgYn">
+                <source>label.book_route_book_shortcut</source>
+                <target>Bókstafur í stuttslóð bókar</target>
+            </trans-unit>
+            <trans-unit id="MGsjb2q">
+                <source>label.book_route_books</source>
+                <target>Forskeyti vefslóðar bókalista</target>
+            </trans-unit>
+            <trans-unit id="zIWscEd">
+                <source>label.book_route_categories</source>
+                <target>Forskeyti vefslóðar efnisflokkalista</target>
+            </trans-unit>
+            <trans-unit id="77RpenE">
+                <source>label.book_route_contributor</source>
+                <target>Forskeyti vefslóðar höfundarsíðu</target>
+            </trans-unit>
+            <trans-unit id="Q28nR8K">
+                <source>label.book_route_contributors</source>
+                <target>Forskeyti vefslóðar höfundalista</target>
+            </trans-unit>
+            <trans-unit id="drYsZpv">
+                <source>label.book_route_google</source>
+                <target>Mappa Google Play Books</target>
+            </trans-unit>
+            <trans-unit id="Cn3xAEJ">
+                <source>label.book_route_listen</source>
+                <target>Forskeyti vefslóðar bóka til hlustunar</target>
+            </trans-unit>
+            <trans-unit id="fOYZtyV">
+                <source>label.book_route_onix</source>
+                <target>Slóð ONIX-straumsins</target>
+            </trans-unit>
+            <trans-unit id="2Rx4Gha">
+                <source>label.book_route_series</source>
+                <target>Forskeyti vefslóðar bókaflokkalista</target>
+            </trans-unit>
+            <trans-unit id="HBhNDc6">
+                <source>label.book_route_strip</source>
+                <target>Forskeyti vefslóðar myndasögusíðu</target>
+            </trans-unit>
+            <trans-unit id="3xRtgFn">
+                <source>label.book_route_strip_shortcut</source>
+                <target>Bókstafur í stuttslóð myndasögusíðu</target>
+            </trans-unit>
+            <trans-unit id="hLojFlN">
+                <source>label.book_route_strips</source>
+                <target>Forskeyti vefslóðar myndasöguflokkalista</target>
+            </trans-unit>
+            <trans-unit id="MiScnGM">
+                <source>label.book_serie_blocks</source>
+                <target>Blokkir bókaflokks</target>
+            </trans-unit>
+            <trans-unit id="V.QanLq">
+                <source>label.book_strip_card</source>
+                <target>Spjald myndasögusíðu</target>
+            </trans-unit>
+            <trans-unit id="eTyg50T">
+                <source>label.book_strip_card_icon</source>
+                <target>Merki á spjöldum myndasögusíðna</target>
+            </trans-unit>
+            <trans-unit id="QBcKIBY">
+                <source>label.book_strip_rating_icon</source>
+                <target>Tákn einkunna myndasögusíðna</target>
+            </trans-unit>
+        </body>
+    </file>
+</xliff>

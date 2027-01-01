@@ -1,5 +1,15 @@
 [
     {
+        "date": "2027-01-01",
+        "description": [
+            {
+                "en": "Books: a book or a serie can now be declared in twelve more languages: Greek, Romanian, Czech, Slovak, Hungarian, Bulgarian, Croatian, Slovenian, Estonian, Latvian, Lithuanian and Icelandic.",
+                "fr": "Livres : un livre ou une série peut désormais être déclaré en douze langues de plus : grec, roumain, tchèque, slovaque, hongrois, bulgare, croate, slovène, estonien, letton, lituanien et islandais.",
+                "es": "Libros: un libro o una serie puede declararse ahora en doce idiomas más: griego, rumano, checo, eslovaco, húngaro, búlgaro, croata, esloveno, estonio, letón, lituano e islandés."
+            }
+        ]
+    },
+    {
         "date": "2026-12-31",
         "description": [
             {

@@ -1,0 +1,279 @@
+<?xml version="1.0"?>
+<xliff version="1.2" xmlns="urn:oasis:names:tc:xliff:document:1.2">
+    <file source-language="en" target-language="hr" datatype="plaintext" original="site_config.fr.xlf">
+        <body>
+            <trans-unit id="ns87f4F">
+                <source>description.book_apple_password</source>
+                <target>Lozinka za aplikaciju za taj identifikator (account.apple.com, prijava i sigurnost), s kojom nije potreban kod dvostruke provjere autentičnosti</target>
+            </trans-unit>
+            <trans-unit id="E1Ag1vx">
+                <source>description.book_apple_provider</source>
+                <target>Kratki naziv nakladnikova dobavljača u servisu iTunes Connect, onako kako ga ispisuje „iTMSTransporter -m provider”</target>
+            </trans-unit>
+            <trans-unit id="mpxXzGR">
+                <source>description.book_apple_store</source>
+                <target>Dvoslovni kod zemlje čija se trgovina Apple Books provjerava svake noći i na koju vode poveznice dodane knjigama, zadano je „fr”</target>
+            </trans-unit>
+            <trans-unit id="806Ksia">
+                <source>description.book_apple_transporter</source>
+                <target>Apsolutna putanja do programa iTMSTransporter na poslužitelju (na primjer /home/account/itms/bin/iTMSTransporter, instaliran putem servisa iTunes Connect), koji u Apple Books isporučuje izdanja s oznakom „Apple Books”; ako je prazno, ništa se ne isporučuje</target>
+            </trans-unit>
+            <trans-unit id="Af2ueAE">
+                <source>description.book_apple_user</source>
+                <target>Apple identifikator računa iTunes Connect koji isporučuje knjige</target>
+            </trans-unit>
+            <trans-unit id="Q6bTgHt">
+                <source>description.book_catalog_title</source>
+                <target>Naziv pod kojim se predstavlja stranica s popisom knjiga („Priče”, „Naše slikovnice”). Ako je prazno, zadržava naziv iz paketa.</target>
+            </trans-unit>
+            <trans-unit id="0kXsg9a">
+                <source>description.book_confetti</source>
+                <target>Pokreće kišu konfeta pri otvaranju stranice knjige. Ništa se ne pokreće kod posjetitelja koji je zatražio manje animacija.</target>
+            </trans-unit>
+            <trans-unit id="kH1_oBJ">
+                <source>description.book_google_collection</source>
+                <target>Kod zbirke koji su Google Play knjige dodijelile nakladniku (Centar za partnere, Upravljanje predlošcima, Napredno), npr. „337R84F”. Po njemu se nazivaju mape koje se preuzimaju.</target>
+            </trans-unit>
+            <trans-unit id="UocoDeC">
+                <source>description.book_google_password</source>
+                <target>Lozinka koju Google dobiva uz identifikator, samo slova i brojke. Bez identifikatora i lozinke ništa se ne poslužuje.</target>
+            </trans-unit>
+            <trans-unit id="17JmN_c">
+                <source>description.book_google_user</source>
+                <target>Identifikator koji nakladnik daje Googleu za preuzimanje svojih mapa, samo slova i brojke.</target>
+            </trans-unit>
+            <trans-unit id="HC5m5kS">
+                <source>description.book_gplay_affiliate</source>
+                <target>Dodaje se adresama knjiga na Google Playu kako bi vam se pripisale prodaje koje dolaze s web-mjesta. Ako ostane prazno, adresa se otvara onako kako je spremljena</target>
+            </trans-unit>
+            <trans-unit id="4hRTGMu">
+                <source>description.book_isbn_prefixes</source>
+                <target>ISBN korijeni nakladničke kuće, jedan po retku i s crticama, npr. „978-2-488750”. Podjela ISBN-a ne može se izvesti iz broja: određuju je službeni rasponi Međunarodne agencije za ISBN. Broj koji ne počinje nijednim navedenim korijenom prikazuje se bez crtica.</target>
+            </trans-unit>
+            <trans-unit id="sauDePq">
+                <source>description.book_listen_data</source>
+                <target>Polja svojstvena web-mjestu (odvojena zarezima, na primjer idea) koja stranica za slušanje u JSON-u daje mobilnim aplikacijama. Prazno: nijedno</target>
+            </trans-unit>
+            <trans-unit id="L6F9Rf2">
+                <source>description.book_onix_publisher</source>
+                <target>Naziv nakladnika naveden u ONIX feedu, npr. „Éditions Lolant”. Ako je prazno, koristi se naziv web-mjesta.</target>
+            </trans-unit>
+            <trans-unit id="J.AoxnV">
+                <source>description.book_page_sound</source>
+                <target>Reproducira kratak zvuk kad snimka knjige okrene stranicu na stranici za slušanje</target>
+            </trans-unit>
+            <trans-unit id="0QyXXPC">
+                <source>description.book_plays_minimum</source>
+                <target>Broj slušanja (web-mjesto i aplikacije) od kojeg priča prikazuje svoj ukupan zbroj na stranici za slušanje i na vlastitoj stranici</target>
+            </trans-unit>
+            <trans-unit id="DXvp5yF">
+                <source>description.book_rating</source>
+                <target>Prikazuje ocjenu čitatelja na stranici knjige, serijala i stranice stripa te na svakoj minijaturi u popisima knjiga i stranica stripa. Knjiga koja uskoro izlazi ne prikazuje ocjenu prije dana izlaska. Ikona i ljestvica određuju se u postavkama paketa UiBundle.</target>
+            </trans-unit>
+            <trans-unit id="FVHF9Tx">
+                <source>description.book_route_book</source>
+                <target>Prvi dio URL-a knjige, npr. „knjiga” za /knjiga/moj-naslov. Ako je prazno, stranica se uopće ne poslužuje.</target>
+            </trans-unit>
+            <trans-unit id="JLsjBEA">
+                <source>description.book_route_book_shortcut</source>
+                <target>Slovo kratke poveznice za dijeljenje knjige, npr. „b” za /b3, a broj u njoj je broj knjige. Praktično na društvenim mrežama, gdje se kratka adresa lako čita i upisuje. Ako je prazno, takve se adrese ne poslužuju.</target>
+            </trans-unit>
+            <trans-unit id="sKxO26f">
+                <source>description.book_route_books</source>
+                <target>Prvi dio URL-a s popisom knjiga, npr. „knjige” za /knjige. Izmjena vrijedi odmah, ali stari URL-ovi vode na nepostojeću stranicu: predvidite preusmjeravanje ako su indeksirani. Ako je prazno, stranica se uopće ne poslužuje – tako postavlja web-mjesto čije se knjige čitaju na vlastitim adresama.</target>
+            </trans-unit>
+            <trans-unit id="S.gP_be">
+                <source>description.book_route_categories</source>
+                <target>Prvi dio URL-a s popisom kategorija kataloga, npr. „kategorije”, i stranice svake kategorije ispod njega (/kategorije/romani). Ako je prazno, stranice se ne poslužuju: kategorije ostaju prikazane na stranicama knjiga kao obične ključne riječi.</target>
+            </trans-unit>
+            <trans-unit id="TzhcPoc">
+                <source>description.book_route_contributor</source>
+                <target>Prvi dio URL-a stranice svakog autora ili ilustratora, npr. „autor” (/autor/ime-autora). Ako je prazno, stranice se uopće ne poslužuju.</target>
+            </trans-unit>
+            <trans-unit id="jPP.wp2">
+                <source>description.book_route_contributors</source>
+                <target>Prvi dio URL-a s popisom autora i ilustratora, npr. „autori”. Ako je prazno, popis se uopće ne poslužuje.</target>
+            </trans-unit>
+            <trans-unit id="jXRXnlN">
+                <source>description.book_route_google</source>
+                <target>Dio adrese mapa koje Google Play knjige same preuzimaju („automated content fetching”), npr. „google-knjige” (/google-knjige/onix/ i /google-knjige/ebooks/). Ako je prazno, ništa se ne poslužuje.</target>
+            </trans-unit>
+            <trans-unit id="qIHKFOC">
+                <source>description.book_route_listen</source>
+                <target>Prvi dio URL-a s popisom knjiga koje imaju snimku, npr. „slusanje”, i reproduktora svake knjige ispod njega (/slusanje/moja-knjiga), čije se stranice izmjenjuju uz zvuk kad postoji datoteka s vremenskim kodovima. Ako je prazno, stranice se ne poslužuju.</target>
+            </trans-unit>
+            <trans-unit id="U0yqlO4">
+                <source>description.book_route_onix</source>
+                <target>Adresa ONIX 3.0 feeda kataloga, npr. „onix.xml” (/onix.xml), uključujući knjige koje uskoro izlaze, a čitaju ga internetske knjižare i skripte za isporuku. Ako je prazno, feed se ne poslužuje.</target>
+            </trans-unit>
+            <trans-unit id=".Lh8WS.">
+                <source>description.book_route_series</source>
+                <target>Prvi dio URL-a s popisom serijala knjiga, npr. „serijali”, i stranice svakog serijala ispod njega (/serijali/moj-serijal). Ako je prazno, stranice se uopće ne poslužuju.</target>
+            </trans-unit>
+            <trans-unit id="WHOfVA_">
+                <source>description.book_route_strip</source>
+                <target>Prvi dio URL-a stranice stripa, npr. „strip” za /strip/moja-stranica. Ako je prazno, stranica se uopće ne poslužuje.</target>
+            </trans-unit>
+            <trans-unit id="1VPI5Vc">
+                <source>description.book_route_strip_shortcut</source>
+                <target>Slovo kratke poveznice za dijeljenje stranice stripa, npr. „s” za /s3, a broj u njoj je broj stranice stripa. Ako je prazno, takve se adrese ne poslužuju.</target>
+            </trans-unit>
+            <trans-unit id="dSr9fKF">
+                <source>description.book_route_strips</source>
+                <target>Prvi dio URL-a s popisom strip-serijala, npr. „strips”, i stranice svakog serijala ispod njega (/strips/moj-serijal). Stranica stripa čita se u svojem serijalu, nikad ovdje. Ako je prazno, stranice se uopće ne poslužuju.</target>
+            </trans-unit>
+            <trans-unit id="sM83c.J">
+                <source>description.book_serie_blocks</source>
+                <target>Gdje se na stranici serijala prikazuju blokovi složeni u administracijskom sučelju: „after” ispod popisa onoga što serijal sadrži, „before” iznad njega.</target>
+            </trans-unit>
+            <trans-unit id="50YtJwJ">
+                <source>description.book_strip_card</source>
+                <target>Što kartica stranice stripa prikazuje u popisu: „image” njezin crtež, „text” njezin sažetak, „both” oboje, „thumbnail” stranicu stripa kao minijaturu s naslovom na koju se može kliknuti, bez okvira kartice.</target>
+            </trans-unit>
+            <trans-unit id="V3_94QE">
+                <source>description.book_strip_card_icon</source>
+                <target>Datoteka znaka na kartici stranice stripa, npr. „logo.webp”. Ako je prazno, na kartici nema znaka.</target>
+            </trans-unit>
+            <trans-unit id="97tKwDe">
+                <source>description.book_strip_rating_icon</source>
+                <target>Ikona kojom se ocjenjuje stranica stripa kad se treba razlikovati od ikone na ostatku web-mjesta. Ako je prazno, za stranicu stripa vrijedi opća postavka.</target>
+            </trans-unit>
+            <trans-unit id="rqRLEqH">
+                <source>label.book_apple_password</source>
+                <target>Apple Books: lozinka za aplikaciju</target>
+            </trans-unit>
+            <trans-unit id="YlDH4rN">
+                <source>label.book_apple_provider</source>
+                <target>Apple Books: dobavljač</target>
+            </trans-unit>
+            <trans-unit id="cWsWYsN">
+                <source>label.book_apple_store</source>
+                <target>Apple Books: zemlja trgovine</target>
+            </trans-unit>
+            <trans-unit id="ZbWPSYt">
+                <source>label.book_apple_transporter</source>
+                <target>Apple Books: Transporter</target>
+            </trans-unit>
+            <trans-unit id="4ly76J2">
+                <source>label.book_apple_user</source>
+                <target>Apple Books: Apple identifikator</target>
+            </trans-unit>
+            <trans-unit id="71hczgd">
+                <source>label.book_catalog_title</source>
+                <target>Naslov kataloga</target>
+            </trans-unit>
+            <trans-unit id="YqtsJyE">
+                <source>label.book_confetti</source>
+                <target>Konfeti pri otvaranju</target>
+            </trans-unit>
+            <trans-unit id="mnx3AbU">
+                <source>label.book_google_collection</source>
+                <target>Kod zbirke za Google</target>
+            </trans-unit>
+            <trans-unit id="C1QsqbV">
+                <source>label.book_google_password</source>
+                <target>Lozinka za Google Play knjige</target>
+            </trans-unit>
+            <trans-unit id="OoLCZk_">
+                <source>label.book_google_user</source>
+                <target>Identifikator za Google Play knjige</target>
+            </trans-unit>
+            <trans-unit id="pasNlFf">
+                <source>label.book_gplay_affiliate</source>
+                <target>Partnerski identifikator za Google Play</target>
+            </trans-unit>
+            <trans-unit id="S6xSPpL">
+                <source>label.book_isbn_prefixes</source>
+                <target>ISBN korijeni</target>
+            </trans-unit>
+            <trans-unit id="NPmHruI">
+                <source>label.book_listen_data</source>
+                <target>Vlastita polja za aplikacije</target>
+            </trans-unit>
+            <trans-unit id="rGKmHO2">
+                <source>label.book_onix_publisher</source>
+                <target>ONIX nakladnik</target>
+            </trans-unit>
+            <trans-unit id="4VFjkIr">
+                <source>label.book_page_sound</source>
+                <target>Zvuk okretanja stranice</target>
+            </trans-unit>
+            <trans-unit id="90IkMeu">
+                <source>label.book_plays_minimum</source>
+                <target>Slušanja se prikazuju od</target>
+            </trans-unit>
+            <trans-unit id="ZRe0eUt">
+                <source>label.book_rating</source>
+                <target>Ocjene čitatelja</target>
+            </trans-unit>
+            <trans-unit id="WO0oclL">
+                <source>label.book_route_book</source>
+                <target>Prefiks URL-a stranice knjige</target>
+            </trans-unit>
+            <trans-unit id="KF3jgYn">
+                <source>label.book_route_book_shortcut</source>
+                <target>Slovo kratke poveznice knjige</target>
+            </trans-unit>
+            <trans-unit id="MGsjb2q">
+                <source>label.book_route_books</source>
+                <target>Prefiks URL-a popisa knjiga</target>
+            </trans-unit>
+            <trans-unit id="zIWscEd">
+                <source>label.book_route_categories</source>
+                <target>Prefiks URL-a popisa kategorija knjiga</target>
+            </trans-unit>
+            <trans-unit id="77RpenE">
+                <source>label.book_route_contributor</source>
+                <target>Prefiks URL-a stranice autora</target>
+            </trans-unit>
+            <trans-unit id="Q28nR8K">
+                <source>label.book_route_contributors</source>
+                <target>Prefiks URL-a popisa autora</target>
+            </trans-unit>
+            <trans-unit id="drYsZpv">
+                <source>label.book_route_google</source>
+                <target>Mapa za Google Play knjige</target>
+            </trans-unit>
+            <trans-unit id="Cn3xAEJ">
+                <source>label.book_route_listen</source>
+                <target>Prefiks URL-a knjiga za slušanje</target>
+            </trans-unit>
+            <trans-unit id="fOYZtyV">
+                <source>label.book_route_onix</source>
+                <target>Adresa ONIX feeda</target>
+            </trans-unit>
+            <trans-unit id="2Rx4Gha">
+                <source>label.book_route_series</source>
+                <target>Prefiks URL-a popisa serijala knjiga</target>
+            </trans-unit>
+            <trans-unit id="HBhNDc6">
+                <source>label.book_route_strip</source>
+                <target>Prefiks URL-a stranice stripa</target>
+            </trans-unit>
+            <trans-unit id="3xRtgFn">
+                <source>label.book_route_strip_shortcut</source>
+                <target>Slovo kratke poveznice stranice stripa</target>
+            </trans-unit>
+            <trans-unit id="hLojFlN">
+                <source>label.book_route_strips</source>
+                <target>Prefiks URL-a popisa strip-serijala</target>
+            </trans-unit>
+            <trans-unit id="MiScnGM">
+                <source>label.book_serie_blocks</source>
+                <target>Blokovi serijala</target>
+            </trans-unit>
+            <trans-unit id="V.QanLq">
+                <source>label.book_strip_card</source>
+                <target>Kartica stranice stripa</target>
+            </trans-unit>
+            <trans-unit id="eTyg50T">
+                <source>label.book_strip_card_icon</source>
+                <target>Znak na karticama stranica stripa</target>
+            </trans-unit>
+            <trans-unit id="QBcKIBY">
+                <source>label.book_strip_rating_icon</source>
+                <target>Ikona za ocjene stranica stripa</target>
+            </trans-unit>
+        </body>
+    </file>
+</xliff>

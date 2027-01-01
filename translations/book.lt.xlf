@@ -1,0 +1,3447 @@
+<?xml version="1.0"?>
+<xliff version="1.2" xmlns="urn:oasis:names:tc:xliff:document:1.2">
+    <file source-language="en" target-language="lt" datatype="plaintext" original="book.en.xlf">
+        <body>
+            <trans-unit id="IzBoXOt">
+                <source>action.duplicate</source>
+                <target>Dubliuoti</target>
+            </trans-unit>
+            <trans-unit id="dmZnPi4">
+                <source>action.preview_colorings</source>
+                <target>Peržiūrėti spalvinamus piešinius</target>
+            </trans-unit>
+            <trans-unit id="cm16A9p">
+                <source>action.publish_new_version</source>
+                <target>Paskelbti naują versiją</target>
+            </trans-unit>
+            <trans-unit id="He.mYrO">
+                <source>action.publish_new_version_disabled</source>
+                <target>Šią knygą jau pakeitė naujesnė versija – dabar nauja versija kuriama iš jos</target>
+            </trans-unit>
+            <trans-unit id="KrzhzB_">
+                <source>action.restore</source>
+                <target>Atkurti</target>
+            </trans-unit>
+            <trans-unit id="VOwL1H0">
+                <source>action.translate</source>
+                <target>Versti</target>
+            </trans-unit>
+            <trans-unit id="8w7xgsI">
+                <source>action.trash</source>
+                <target>Šiukšliadėžė</target>
+            </trans-unit>
+            <trans-unit id="CTyRVpC">
+                <source>action.view_on_site</source>
+                <target>Žiūrėti svetainėje</target>
+            </trans-unit>
+            <trans-unit id="X4j.TeG">
+                <source>confirm.delete_permanently</source>
+                <target>Visam laikui ištrinti „%title%“ ir visus failus? Šiuo adresu visada bus grąžinamas kodas 410.</target>
+            </trans-unit>
+            <trans-unit id="gtzKxeG">
+                <source>confirm.duplicate</source>
+                <target>Sukurti „%title%“ kopiją su visu turiniu?</target>
+            </trans-unit>
+            <trans-unit id="dm8sVDz">
+                <source>confirm.move_to_trash</source>
+                <target>Perkelti „%title%“ į šiukšliadėžę? Puslapis nebebus rodomas, bet niekas nedings: viską galima atkurti.</target>
+            </trans-unit>
+            <trans-unit id="2pKncNB">
+                <source>confirm.publish_new_version</source>
+                <target>Atidėti tai, kas iki šiol išleista su šia knyga? Bus sukurta knyga dvynė, kuriai atiteks išleisti formatai su savo failais ir platformomis; ši knyga išsaugos savo adresą, įvertinimus ir vertimus ir pradės iš naujo su užpildytinais formatais. Dvynė toliau bus parduodama su savo ISBN, tik nebebus rodoma kataloge.</target>
+            </trans-unit>
+            <trans-unit id="C1W6ukw">
+                <source>description.guided_project_book_apple_delivery</source>
+                <target>„Apple Books“ pati nieko nepaima: katalogas kiekvieną naktį jai pristato „Apple Books“ pažymėtas skaitmenines knygas per serveryje įdiegtą „Transporter“. Skirta tik administratoriui: nustatoma konfigūracijoje.</target>
+            </trans-unit>
+            <trans-unit id="Q5BJ8Ui">
+                <source>description.guided_project_book_category_creation</source>
+                <target>Katalogo tvarkymas pagal temas: kategorija, ją pristatantis sakinys ir knygos, kurios į ją vėliau priskiriamos iš savo formų. Nereikalinga, jei knygas grupuojate tik pagal seriją.</target>
+            </trans-unit>
+            <trans-unit id="g4K6Jac">
+                <source>description.guided_project_book_character_creation</source>
+                <target>Kas kalba komikso puslapiuose: veikėjas, jo portretas ir jį pristatantis sakinys.</target>
+            </trans-unit>
+            <trans-unit id="V9Li2YL">
+                <source>description.guided_project_book_colorings</source>
+                <target>Prie knygos pridėkite PNG piešinių ir kiekvieno iliustraciją: programėlėje juos galima nuspalvinti vienu prisilietimu istorijos spalvomis.</target>
+            </trans-unit>
+            <trans-unit id="YT.YFdA">
+                <source>description.guided_project_book_composition</source>
+                <target>Be savo laukų, knygos puslapis sudaromas iš blokų: juosta, tekstas, galerija, raginimas veikti.</target>
+            </trans-unit>
+            <trans-unit id="CP6tvUt">
+                <source>description.guided_project_book_contributor_creation</source>
+                <target>Asmuo yra katalogo eilutė su atskiru puslapiu, kuriame išvardyti jo darbai. Pirmiausia sukurkite asmenį: paskui jį galima pasirinkti iš šio sąrašo ir nurodyti prie serijos ar knygos.</target>
+            </trans-unit>
+            <trans-unit id="5r9vpv2">
+                <source>description.guided_project_book_creation</source>
+                <target>Knyga, jos serija, išleidimo data ir viršelis: viskas, ko reikia, kad atsirastų jos puslapis.</target>
+            </trans-unit>
+            <trans-unit id="IVy93Pr">
+                <source>description.guided_project_book_duplication</source>
+                <target>Į kitą panaši knyga – ta pati serija, ta pati forma, tos pačios nuorodos – nukopijuojama vienu spustelėjimu, paskui pervadinama. Toks pat mygtukas yra prie serijų, komikso puslapių ir asmenų.</target>
+            </trans-unit>
+            <trans-unit id="HjeId48">
+                <source>description.guided_project_book_edition_sale</source>
+                <target>Skaitmeninis ar garsinis leidimas parduodamas kaip jo failai – EPUB, PDF, brošiūra, MP3: įkelti su kaina ir pažymėti „Parduotuvė“, jie įrašomi į svetainės parduotuvę išsaugant knygą.</target>
+            </trans-unit>
+            <trans-unit id="UE7K7rp">
+                <source>description.guided_project_book_edition_withdrawal</source>
+                <target>Nebeparduodamas leidimas pažymimas kaip išparduotas: parduotuvė jį pašalina, ONIX srautas apie tai praneša knygynams, kurie knygos puslapį palieka, bet pirkti nebesiūlo, o „Apple Books“ nutraukia pardavimą.</target>
+            </trans-unit>
+            <trans-unit id="jlCH.8q">
+                <source>description.guided_project_book_export</source>
+                <target>Katalogas iš svetainės eksportuojamas SQL, CSV arba JSON formatu – atsarginei kopijai, perkėlimui į kitą svetainę, peržiūrai skaičiuoklėje. Skirta tik administratoriui: eksportuojama visa lentelė.</target>
+            </trans-unit>
+            <trans-unit id="d0sG8Yc">
+                <source>description.guided_project_book_hidden</source>
+                <target>Paslėpta knyga lieka kataloge su savo failais, bet lankytojams niekur neberodoma.</target>
+            </trans-unit>
+            <trans-unit id="kQFItdn">
+                <source>description.guided_project_book_index</source>
+                <target>Puslapis, kuriuo atsiveria katalogas: lankytoją pasitinkantis sakinys ir virš sąrašo išdėstyti blokai.</target>
+            </trans-unit>
+            <trans-unit id="eCev1E_">
+                <source>description.guided_project_book_listen</source>
+                <target>Klausymosi puslapis atkuria knygos įrašą ir kartu verčia jos puslapius, be jokių papildomų blokų.</target>
+            </trans-unit>
+            <trans-unit id="FJkrFzq">
+                <source>description.guided_project_book_media_move</source>
+                <target>Į netinkamą sąrašą įkeltą failą galima nuvilkti į tinkamą – pats failas išlieka, todėl jo nereikia ištrinti ir įkelti iš naujo.</target>
+            </trans-unit>
+            <trans-unit id="0usgzut">
+                <source>description.guided_project_book_onix_feed</source>
+                <target>ONIX 3.0 srautas internetiniams knygynams ir platintojams aprašo kiekvieną leidimą, turintį ISBN-13: kainą, prieinamumą, trukmę, klasifikaciją. Skirta tik administratoriui: nustatoma konfigūracijoje.</target>
+            </trans-unit>
+            <trans-unit id="GaHpoWp">
+                <source>description.guided_project_book_printables</source>
+                <target>Spalvinimo lapai, užduočių lapai, iškarpos: įkelkite PDF failus prie knygos, ir jos puslapyje juos iš karto bus galima atsispausdinti.</target>
+            </trans-unit>
+            <trans-unit id="qKPaJ8x">
+                <source>description.guided_project_book_reader</source>
+                <target>Grotuvas atkuria iliustruotos knygos įrašą ir verčia jos puslapius jūsų nurodytomis sekundėmis.</target>
+            </trans-unit>
+            <trans-unit id="vfRiQY8">
+                <source>description.guided_project_book_serie_creation</source>
+                <target>Serija sujungia tos pačios kolekcijos knygas arba komikso puslapius. Sukūrus ją pirmiausia, paskui nereikia grįžti prie kiekvienos knygos ir jos priskirti.</target>
+            </trans-unit>
+            <trans-unit id="MDctu1g">
+                <source>description.guided_project_book_sorting</source>
+                <target>Serijos, asmenys, kategorijos ir veikėjai svetainėje rodomi ta tvarka, kurią čia nustatote vilkdami eilutes – ekrane to niekas nenurodo, o rikiuojant stulpelį pasikeičia tik jūsų matomas vaizdas.</target>
+            </trans-unit>
+            <trans-unit id="0ebzwCX">
+                <source>description.guided_project_book_strip_creation</source>
+                <target>Komikso puslapis, jį pasakojanti serija, jo eilės numeris ir piešinys: viskas, ko reikia, kad jis atsirastų svetainėje.</target>
+            </trans-unit>
+            <trans-unit id="Sr_0fZh">
+                <source>description.guided_project_book_translation</source>
+                <target>Ta pati knyga kita kalba: pavadinimas ir santrauka joje savi, o numeris, leidimai ir pardavimo nuorodos visur tie patys.</target>
+            </trans-unit>
+            <trans-unit id="pNsC2xL">
+                <source>description.guided_project_book_trash</source>
+                <target>Vienu spustelėjimu niekas nedingsta: į šiukšliadėžę perkelta knyga išsaugo savo puslapį ir failus, o tas pats ekranas rodo, kas šiukšliadėžėje yra.</target>
+            </trans-unit>
+            <trans-unit id="5xAALK6">
+                <source>description.guided_project_book_version_publication</source>
+                <target>Tai, kas iki šiol išleista, atidedama į knygą dvynę, o ši knyga išsaugo savo adresą, įvertinimus ir vertimus ir laukia naujo teksto.</target>
+            </trans-unit>
+            <trans-unit id="V_kgLDK">
+                <source>description.guided_project_book_video</source>
+                <target>Anonsas, skaitymas, pokalbis: „YouTube“ patalpintas arba įkeltas vaizdo įrašas rodomas knygos puslapyje ir nurodomas paieškos sistemoms.</target>
+            </trans-unit>
+            <trans-unit id="aGA6z6B">
+                <source>description.guided_step_book_apple_delivery_account</source>
+                <target>Teikėjas, kaip jį nurodo „Transporter“, „Apple“ ID ir programos slaptažodis, sukurtas account.apple.com: SMS žinute siunčiamo kodo nereikės.</target>
+            </trans-unit>
+            <trans-unit id="V5yCiMz">
+                <source>description.guided_step_book_apple_delivery_done</source>
+                <target>Kiekvieną naktį pažymėti leidimai, kurių failai pasikeitė, siunčiami „Apple“; knyga, kurios „Apple“ dar neturi, sukuriama: nemokama pradedama platinti savo išleidimo dieną, o mokama neparduodama, kol „iTunes Connect“ nepasirenkama kaina. Kai „Apple“ pradeda knygą pardavinėti, „Apple Books“ nuoroda prie jos atsiranda savaime.</target>
+            </trans-unit>
+            <trans-unit id="8I_Y7hc">
+                <source>description.guided_step_book_apple_delivery_edit</source>
+                <target>Pradėkite nuo „Transporter“, paskui pereikite prie kitų.</target>
+            </trans-unit>
+            <trans-unit id="LUbahVj">
+                <source>description.guided_step_book_apple_delivery_editions</source>
+                <target>Prie kiekvienos knygos skaitmeninio leidimo pažymėkite „Apple Books“ ir pridėkite EPUB, bent 1400 pikselių priekinį viršelį, o jei EPUB skaitomas balsu – ir ištrauką.</target>
+            </trans-unit>
+            <trans-unit id="Xon1aHX">
+                <source>description.guided_step_book_apple_delivery_open</source>
+                <target>Keturi „Apple Books“ nustatymai: „Transporter“, teikėjas, „Apple“ ID ir programos slaptažodis.</target>
+            </trans-unit>
+            <trans-unit id="UeW8pUN">
+                <source>description.guided_step_book_apple_delivery_transporter</source>
+                <target>Visas iTMSTransporter kelias serveryje, pavyzdžiui, /home/account/itms/bin/iTMSTransporter. Jei laukas tuščias, niekas nepristatoma. Išsaugokite.</target>
+            </trans-unit>
+            <trans-unit id="5kHBelb">
+                <source>description.guided_step_book_category_creation_code</source>
+                <target>Knygų prekybos kodai (CLIL, Thema, BISAC), po vieną lauką kiekvienai klasifikacijai; ONIX srautas juos perduoda internetiniams knygynams. Jei jų nereikia, palikite tuščius.</target>
+            </trans-unit>
+            <trans-unit id="R8Rp9q8">
+                <source>description.guided_step_book_category_creation_done</source>
+                <target>Kategorija sukurta. Priskirkite jai knygas iš jų formų, o jei norite, kad ji turėtų atskirą puslapį, konfigūracijoje užpildykite „Knygų kategorijų sąrašo URL prefiksas“: kitaip jos pavadinimas knygų puslapiuose rodomas be nuorodos.</target>
+            </trans-unit>
+            <trans-unit id="0KowA7R">
+                <source>description.guided_step_book_category_creation_new</source>
+                <target>Mygtukas atveria kūrimo formą.</target>
+            </trans-unit>
+            <trans-unit id="SrfnwAx">
+                <source>description.guided_step_book_category_creation_open</source>
+                <target>Ekrane išvardytos katalogo kategorijos. Kategorija nurodo, apie ką knyga, o serija – kam ji priklauso: knyga gali turėti tiek kategorijų, kiek jai tinka, arba nė vienos.</target>
+            </trans-unit>
+            <trans-unit id="aBC4DCa">
+                <source>description.guided_step_book_category_creation_summary</source>
+                <target>Sakinys kategorijos puslapio viršuje, rodomas ir paieškos rezultatuose. Sąrašas be nė vieno savo žodžio yra puslapis be savo turinio.</target>
+            </trans-unit>
+            <trans-unit id="e8YAjV3">
+                <source>description.guided_step_book_category_creation_title</source>
+                <target>Žodis, pagal kurį skaitytojai ras šias knygas: „Romanai“, „Vaikams ir jaunimui“, „Užrašų knygelės“. Iš jo sudaromas ir kategorijos puslapio adresas.</target>
+            </trans-unit>
+            <trans-unit id="ZOKSiW4">
+                <source>description.guided_step_book_character_creation_done</source>
+                <target>Nuo šiol komikso puslapiuose galima nurodyti, kas kalba, pasirinkus veikėją iš šio sąrašo.</target>
+            </trans-unit>
+            <trans-unit id="FcCmxJl">
+                <source>description.guided_step_book_character_creation_group</source>
+                <target>„Herojai“, „Piktadariai“: pagal tai serijos puslapis padalijamas į kelias eiles. Jei laukas tuščias, visi telpa vienoje.</target>
+            </trans-unit>
+            <trans-unit id="MpAo1.W">
+                <source>description.guided_step_book_character_creation_name</source>
+                <target>Vardas, vartojamas komikso puslapiuose: būtent jis rodomas ženkleliuose.</target>
+            </trans-unit>
+            <trans-unit id="nkDuwic">
+                <source>description.guided_step_book_character_creation_new</source>
+                <target>Mygtukas atveria tuščią veikėjo formą.</target>
+            </trans-unit>
+            <trans-unit id="YyikeqZ">
+                <source>description.guided_step_book_character_creation_open</source>
+                <target>Skiltyje „Veikėjai“ išvardyti visų serijų veikėjai, kiekvienas priskirtas savo serijai.</target>
+            </trans-unit>
+            <trans-unit id="R4qHwEG">
+                <source>description.guided_step_book_character_creation_portrait</source>
+                <target>Portretas, rodomas visuose komikso puslapiuose, kuriuose veikėjas kalba; įkeliamas tik vieną kartą.</target>
+            </trans-unit>
+            <trans-unit id="xSCoGJX">
+                <source>description.guided_step_book_character_creation_presentation</source>
+                <target>Sakinys, rodomas po jo portretu serijos puslapyje.</target>
+            </trans-unit>
+            <trans-unit id="BhLOSNP">
+                <source>description.guided_step_book_character_creation_serie</source>
+                <target>Veikėjas priklauso vienai serijai: dvi serijos gali turėti po savo „Tėtį“.</target>
+            </trans-unit>
+            <trans-unit id="v6XO8dt">
+                <source>description.guided_step_book_character_creation_slug</source>
+                <target>Ji sudaroma iš vardo ir pagal ją filtruojamas komikso puslapių sąrašas. Keiskite ją prieš pirmą kartą paskelbdami, o ne vėliau.</target>
+            </trans-unit>
+            <trans-unit id="Ek0rtWb">
+                <source>description.guided_step_book_colorings_done</source>
+                <target>Kai knyga išleista, programėlė siūlo paskelbtus jos piešinius, kiekvieną su savo pieštukais.</target>
+            </trans-unit>
+            <trans-unit id="eDpofr.">
+                <source>description.guided_step_book_colorings_edit</source>
+                <target>Pasirinkite knygą, prie kurios pridėsite piešinius.</target>
+            </trans-unit>
+            <trans-unit id="In7m337">
+                <source>description.guided_step_book_colorings_list</source>
+                <target>Po vieną eilutę kiekvienam piešiniui: pavadinimas, juodų linijų PNG ir spalvota iliustracija, iš kurios jis sukurtas ir kuri suteikia jam pieštukų spalvas, o jei jūsų svetainėje siūlomi lygiai – ir lygis. Nurodžius paskelbimo datą, piešinys tą dieną atsiranda savaime.</target>
+            </trans-unit>
+            <trans-unit id="8OkeSWe">
+                <source>description.guided_step_book_colorings_open</source>
+                <target>Spalvinami piešiniai pridedami prie knygos, iš kurios jie paimti.</target>
+            </trans-unit>
+            <trans-unit id="G_OK2fs">
+                <source>description.guided_step_book_colorings_preview</source>
+                <target>Šis mygtukas parodo visus knygos piešinius pagal lygį, su pavadinimu, diena ir pieštukais, net ir dar nepaskelbtus.</target>
+            </trans-unit>
+            <trans-unit id="QmMk4WE">
+                <source>description.guided_step_book_composition_add</source>
+                <target>Kiekvienas blokas turi savo tipą ir savo formą, o blokai dedami vienas po kito puslapio tvarka.</target>
+            </trans-unit>
+            <trans-unit id="X53.ITK">
+                <source>description.guided_step_book_composition_done</source>
+                <target>Blokai rodomi po knygos informacija jos viešame puslapyje.</target>
+            </trans-unit>
+            <trans-unit id="wF6oKEe">
+                <source>description.guided_step_book_composition_edit</source>
+                <target>Pieštukas atveria jau sukurtos knygos formą.</target>
+            </trans-unit>
+            <trans-unit id=".WXSibX">
+                <source>description.guided_step_book_composition_heading</source>
+                <target>Dabar sąrašas turi savo viršantraštę, antraštę, pastraipą ir spalvotą foną: virš tinklelio nebereikia dėti bloko „Teksto sekcija“.</target>
+            </trans-unit>
+            <trans-unit id="acTCj2X">
+                <source>description.guided_step_book_composition_listing</source>
+                <target>Sąrašų tipai – knygos, serijos, kategorijos, asmenys, netrukus pasirodysiančios knygos, komikso puslapiai – patys sudaro savo tinklelį iš katalogo ir savaime atsinaujina.</target>
+            </trans-unit>
+            <trans-unit id="xM7BPum">
+                <source>description.guided_step_book_composition_open</source>
+                <target>Knygų ekrane rodomas visas katalogas.</target>
+            </trans-unit>
+            <trans-unit id=".GfS8Qj">
+                <source>description.guided_step_book_composition_tab</source>
+                <target>Paskutiniame formos skirtuke yra puslapio sandara.</target>
+            </trans-unit>
+            <trans-unit id="YJAmTzg">
+                <source>description.guided_step_book_contributor_creation_done</source>
+                <target>Asmens puslapis jau svetainėje, kol kas be jokių darbų. Dabar prie serijos ar knygos jį galima pasirinkti laukuose „Autorius“ ir „Iliustruotojas“, ir darbas jo puslapyje atsiras savaime.</target>
+            </trans-unit>
+            <trans-unit id="BloTzU.">
+                <source>description.guided_step_book_contributor_creation_links</source>
+                <target>Po vieną eilutę kiekvienai platformai su nuoroda į puslapį, kuriame išvardyti visi šio asmens darbai – į jo paties, o ne vienos knygos puslapį. Kiekvienai nuorodai reikia platformos ir viso adreso.</target>
+            </trans-unit>
+            <trans-unit id="ZZSrxfd">
+                <source>description.guided_step_book_contributor_creation_name</source>
+                <target>Vardas ir pavardė, rodomi asmens puslapyje ir po kiekviena jo knyga – iš jų sudaromas ir to puslapio adresas.</target>
+            </trans-unit>
+            <trans-unit id="QWKuofP">
+                <source>description.guided_step_book_contributor_creation_new</source>
+                <target>Mygtukas atveria naujo asmens formą.</target>
+            </trans-unit>
+            <trans-unit id="lHJ5XhH">
+                <source>description.guided_step_book_contributor_creation_open</source>
+                <target>Ekranas, kuriame išvardyti visi kataloge nurodyti asmenys.</target>
+            </trans-unit>
+            <trans-unit id="TabWxmg">
+                <source>description.guided_step_book_contributor_creation_portrait</source>
+                <target>Tik vienas paveikslėlis, rodomas asmens puslapio viršuje – į jau esančią eilutę įkėlus kitą failą, jis pakeičiamas.</target>
+            </trans-unit>
+            <trans-unit id="Tot.bTt">
+                <source>description.guided_step_book_contributor_creation_summary</source>
+                <target>Kelios eilutės, kuriomis prasideda asmens puslapis, virš jo darbų sąrašo.</target>
+            </trans-unit>
+            <trans-unit id="3W3CD9A">
+                <source>description.guided_step_book_contributor_creation_website</source>
+                <target>Asmens svetainės adresas, į kurį nukreipia jo puslapis – knygoje, kurioje jis nurodytas, šio adreso nebėra.</target>
+            </trans-unit>
+            <trans-unit id="jpNzYRk">
+                <source>description.guided_step_book_creation_author</source>
+                <target>Tas pats sąrašas kaip ir serijos. Jei laukas tuščias, serijos knygai priskiriamas serijos autorius – pildykite tik tada, kai knygą parašė kas nors kitas.</target>
+            </trans-unit>
+            <trans-unit id="OKcYtbC">
+                <source>description.guided_step_book_creation_categories</source>
+                <target>Apie ką knyga: tiek kategorijų, kiek jai tinka, arba nė vienos. Aukščiau esanti serija nurodo, kam knyga priklauso, o tai jau kitas klausimas.</target>
+            </trans-unit>
+            <trans-unit id="aQ0akEr">
+                <source>description.guided_step_book_creation_contributors</source>
+                <target>Kas dar prisidėjo – kas ją įgarsino, kas išvertė – po vieną eilutę kiekvienam asmeniui ir vaidmeniui</target>
+            </trans-unit>
+            <trans-unit id="rlVv156">
+                <source>description.guided_step_book_creation_done</source>
+                <target>Knygos puslapis jau svetainėje, o į svetainės žemėlapį jis bus įtrauktas kitą kartą jį atnaujinus; tam skirta sparčioji nuoroda yra valdymo skydelyje.</target>
+            </trans-unit>
+            <trans-unit id="9uBK1xq">
+                <source>description.guided_step_book_creation_edition_channels</source>
+                <target>Pažymėkite, kur siunčiamas leidimas: į svetainės parduotuvę, į knygynų skaitomą ONIX srautą, į „Google Play Books“</target>
+            </trans-unit>
+            <trans-unit id="QLpGkWa">
+                <source>description.guided_step_book_creation_editions</source>
+                <target>Kiekviena išleista knygos forma – popierinė, skaitmeninė, garsinė – su savo ISBN ir išleidimo data, išskleidžiama vietoje</target>
+            </trans-unit>
+            <trans-unit id="6qon4AP">
+                <source>description.guided_step_book_creation_editions_add</source>
+                <target>Mygtukas atveria dar vieną leidimą: jo kaina, parduodami failai ir platinimo kanalai nustatomi pačiame skydelyje</target>
+            </trans-unit>
+            <trans-unit id=".KDAbfg">
+                <source>description.guided_step_book_creation_new</source>
+                <target>Pridėjimo mygtukas atveria tuščios knygos formą.</target>
+            </trans-unit>
+            <trans-unit id="A3d48nx">
+                <source>description.guided_step_book_creation_open</source>
+                <target>Knygų ekrane rodomas visas katalogas.</target>
+            </trans-unit>
+            <trans-unit id="2Y_mLVH">
+                <source>description.guided_step_book_creation_page_tab</source>
+                <target>Antrasis formos skirtukas, kuriame yra leidimai ir sutelktinis finansavimas</target>
+            </trans-unit>
+            <trans-unit id="veI3Jgo">
+                <source>description.guided_step_book_creation_published</source>
+                <target>Knyga be datos arba su būsima data nerodoma viešuose sąrašuose, o patenka tarp netrukus pasirodysiančių.</target>
+            </trans-unit>
+            <trans-unit id="qKmbdpy">
+                <source>description.guided_step_book_creation_report</source>
+                <target>Lankytojai gali pranešti apie problemą po knygos puslapiu, jei pranešimai įjungti. Palikus bendrąjį nustatymą, knygai galioja pranešimų nustatymai, kurie knygoms išjungti, kol jų neįjungiate.</target>
+            </trans-unit>
+            <trans-unit id="Gcj9PEQ">
+                <source>description.guided_step_book_creation_serie</source>
+                <target>Knyga užima savo vietą serijoje, kurios puslapyje tada išvardijami jos tomai.</target>
+            </trans-unit>
+            <trans-unit id="x5k_Kqu">
+                <source>description.guided_step_book_creation_title</source>
+                <target>Pagal pavadinimą užpildoma žemiau esanti URL dalis – tai knygos puslapio adresas.</target>
+            </trans-unit>
+            <trans-unit id="MsQoDAS">
+                <source>description.guided_step_book_duplication_done</source>
+                <target>Su originalu jos niekas nebesieja: pakeitus vieną, kita lieka nepaliesta.</target>
+            </trans-unit>
+            <trans-unit id="Pu.1HXm">
+                <source>description.guided_step_book_duplication_duplicate</source>
+                <target>Patvirtinkite, ir kopija bus iš karto išsaugota paslėpta, su savo failais, nuorodomis ir blokais, o tada atvertas jos redagavimo ekranas: pertvarkę ją, panaikinkite žymėjimą „Paslėptas“. Serijos knygos kartu su ja niekada nekopijuojamos: kiekvienos dubliavimas yra atskiras sprendimas.</target>
+            </trans-unit>
+            <trans-unit id="NmG1rVc">
+                <source>description.guided_step_book_duplication_open</source>
+                <target>Katalogas, kuriame pasirenkama kopijuojama knyga.</target>
+            </trans-unit>
+            <trans-unit id="5z2N2SP">
+                <source>description.guided_step_book_duplication_title</source>
+                <target>Pavadinimas ir adresas pažymėti kaip kopijos, kad nesutaptų su originalu – abu turite perrašyti patys.</target>
+            </trans-unit>
+            <trans-unit id="ScFOzvw">
+                <source>description.guided_step_book_edition_sale_channels</source>
+                <target>„Parduotuvė“ pateikia leidimą pardavimui svetainėje; ONIX ir „Google“ apie jį praneša knygynams ir „Google Play Books“.</target>
+            </trans-unit>
+            <trans-unit id="iXIngu.">
+                <source>description.guided_step_book_edition_sale_covers</source>
+                <target>Priekinis ir galinis viršeliai tokie, kokie nupiešti, niekada neparduodami: su jais knyga rodoma parduotuvėje ir „Google“. Garsiniam leidimui reikia kvadratinio viršelio, be jo „Google“ jis nesiunčiamas.</target>
+            </trans-unit>
+            <trans-unit id="S5uubtb">
+                <source>description.guided_step_book_edition_sale_done</source>
+                <target>Knygos produktas įrašomas į parduotuvę, po vieną prekę kiekvienam failui; elektronines ir garsines knygas „Google“ pasiima pati.</target>
+            </trans-unit>
+            <trans-unit id="O.G..T1">
+                <source>description.guided_step_book_edition_sale_edit</source>
+                <target>Ta, kurios skaitmeninis ar garsinis leidimas paruoštas parduoti.</target>
+            </trans-unit>
+            <trans-unit id="LgOc2qn">
+                <source>description.guided_step_book_edition_sale_files</source>
+                <target>Po vieną vietą kiekvienam leidimo parduodamam failui, kiekvienas su savo kaina su PVM: skaitmeniniam leidimui – EPUB (pažymėkite „Skaitoma balsu“, jei jis skaito savo tekstą), PDF ir brošiūra, garsiniam leidimui – MP3. Jei virš failų nurodyta vieša skaitmeninio leidimo kaina yra 0, knyga dovanojama: tada jos puslapyje rašoma „Gauti nemokamai“.</target>
+            </trans-unit>
+            <trans-unit id="wdXHhRC">
+                <source>description.guided_step_book_edition_sale_open</source>
+                <target>Katalogas, kuriame pasirenkama parduodama knyga.</target>
+            </trans-unit>
+            <trans-unit id="4_lptoQ">
+                <source>description.guided_step_book_edition_sale_tab</source>
+                <target>Skirtukas, kuriame yra knygos leidimai.</target>
+            </trans-unit>
+            <trans-unit id="FRdlJpz">
+                <source>description.guided_step_book_edition_sale_unfold</source>
+                <target>Spustelėkite parduodamo leidimo pavadinimą: atsivers jo skydelis.</target>
+            </trans-unit>
+            <trans-unit id="ywSsFKr">
+                <source>description.guided_step_book_edition_withdrawal_done</source>
+                <target>Parduotuvė jį pašalina, ONIX srautas nuo šiol praneša, kad jis išparduotas, o „Apple Books“ šiąnakt nutraukia pardavimą; knygynai knygos puslapį palieka, bet pirkti nebesiūlo.</target>
+            </trans-unit>
+            <trans-unit id="xG0xtYi">
+                <source>description.guided_step_book_edition_withdrawal_edit</source>
+                <target>Ta, kurios leidimas nebeparduodamas.</target>
+            </trans-unit>
+            <trans-unit id="ChsQGND">
+                <source>description.guided_step_book_edition_withdrawal_open</source>
+                <target>Katalogas, kuriame pasirenkama knyga.</target>
+            </trans-unit>
+            <trans-unit id="iEQFDqb">
+                <source>description.guided_step_book_edition_withdrawal_out_of_print</source>
+                <target>Diena, kai leidimas nustojamas pardavinėti.</target>
+            </trans-unit>
+            <trans-unit id="xkLH2qO">
+                <source>description.guided_step_book_edition_withdrawal_tab</source>
+                <target>Skirtukas, kuriame yra knygos leidimai.</target>
+            </trans-unit>
+            <trans-unit id="e4QQ7dn">
+                <source>description.guided_step_book_edition_withdrawal_unfold</source>
+                <target>Spustelėkite nebeparduodamo leidimo pavadinimą: atsivers jo skydelis.</target>
+            </trans-unit>
+            <trans-unit id="_tWJalT">
+                <source>description.guided_step_book_export_done</source>
+                <target>JSON failą galima importuoti kitoje svetainėje, kuri skaito tuos pačius raktus, kuriuos įrašė ši.</target>
+            </trans-unit>
+            <trans-unit id="bpp2yWI">
+                <source>description.guided_step_book_export_format</source>
+                <target>CSV atveriamas skaičiuokle, JSON galima importuoti, SQL atkuria lentelę tokią, kokia ji yra. Failas atsisiunčiamas iš karto.</target>
+            </trans-unit>
+            <trans-unit id="5u7hs_M">
+                <source>description.guided_step_book_export_group</source>
+                <target>Mygtukas sujungia tris formatus viename meniu.</target>
+            </trans-unit>
+            <trans-unit id="H48OCeo">
+                <source>description.guided_step_book_export_open</source>
+                <target>Tokie patys mygtukai yra prie serijų, komikso puslapių ir asmenų; kiekvienas eksportuoja savo lentelę.</target>
+            </trans-unit>
+            <trans-unit id="73hHOCy">
+                <source>description.guided_step_book_export_select</source>
+                <target>Jei norite eksportuoti tik kelias knygas, o ne visą lentelę, pažymėkite jas – langelis lentelės antraštėje pažymi visą puslapį iš karto.</target>
+            </trans-unit>
+            <trans-unit id="EYOLNre">
+                <source>description.guided_step_book_export_selection</source>
+                <target>Juosta atsiranda, kai tik pažymima kuri nors eilutė, ir eksportuoja tik tai, kas pažymėta.</target>
+            </trans-unit>
+            <trans-unit id="xivBkbL">
+                <source>description.guided_step_book_hidden_done</source>
+                <target>Jos puslapis grąžina kodą 404, bet niekas nepašalinta: tai ne šiukšliadėžė.</target>
+            </trans-unit>
+            <trans-unit id="CRFYTFB">
+                <source>description.guided_step_book_hidden_edit</source>
+                <target>Toks pat jungiklis yra knygos formoje, po juo parašyta, ką jis keičia.</target>
+            </trans-unit>
+            <trans-unit id="vY1T86z">
+                <source>description.guided_step_book_hidden_field</source>
+                <target>Pirmasis skirtukas, šalia „Paskelbta“: pagalbos eilutėje nurodyta, ko paslėpta knyga nebeteikia.</target>
+            </trans-unit>
+            <trans-unit id="pK3uZII">
+                <source>description.guided_step_book_hidden_open</source>
+                <target>Knygų sąrašas, kuriame jungiklis yra kiekvienoje eilutėje.</target>
+            </trans-unit>
+            <trans-unit id="nlryHN4">
+                <source>description.guided_step_book_hidden_switch</source>
+                <target>Vienas spustelėjimas pašalina knygą iš svetainės, antras ją grąžina; daugiau nieko išsaugoti nereikia.</target>
+            </trans-unit>
+            <trans-unit id="7lewQY3">
+                <source>description.guided_step_book_index_blocks</source>
+                <target>Naujiena, privalumai, sveikinimo žodis: tie patys tipai kaip ir svetainės puslapyje.</target>
+            </trans-unit>
+            <trans-unit id="gLdlRhn">
+                <source>description.guided_step_book_index_intro</source>
+                <target>Paties katalogo sakinys, rodomas virš viso kito; jei laukas tuščias, puslapyje lieka sakinys, rodytas visada.</target>
+            </trans-unit>
+            <trans-unit id="TbW_RRv">
+                <source>description.guided_step_book_index_open</source>
+                <target>Ekranas vienam vieninteliam įrašui, iš karto atveriantis jo formą: sąrašo čia nėra.</target>
+            </trans-unit>
+            <trans-unit id="u4mVPl1">
+                <source>description.guided_step_book_index_save</source>
+                <target>Knygų puslapyje sakinys ir blokai atsiranda, kai tik eilutė išsaugoma.</target>
+            </trans-unit>
+            <trans-unit id="uM1RqSY">
+                <source>description.guided_step_book_listen_audios</source>
+                <target>Knygą skaitantis balsas mp3, ogg, m4a arba wav formatu.</target>
+            </trans-unit>
+            <trans-unit id="Nq1TAE5">
+                <source>description.guided_step_book_listen_cues</source>
+                <target>WebVTT failas: sekundė, kurią įraše prasideda kiekvienas puslapis. Su juo puslapiai verčiami pagal balsą.</target>
+            </trans-unit>
+            <trans-unit id="u7M2BLI">
+                <source>description.guided_step_book_listen_done</source>
+                <target>Klausymosi puslapis veikia tik tada, kai svetainėje jam suteiktas adresas, tai yra konfigūracijos nustatymas „Klausomų knygų URL prefiksas“, ir atveriamas tik išleidus knygą: iki tol knygos puslapyje rodomos tik nuorodos į tinklalaidžių programėles. Nustatymas „Puslapio garsas“ prideda trumpą garsą kaskart, kai balsas verčia puslapį. Kiekviena iki galo išklausyta perklausa skaičiuojama; skaičius knygos ir klausymosi puslapiuose rodomas, kai pasiekia nustatymo „Perklausų skaičius rodomas nuo“ reikšmę.</target>
+            </trans-unit>
+            <trans-unit id="GBg0WvF">
+                <source>description.guided_step_book_listen_edit</source>
+                <target>Jau išsaugota knyga, kurios puslapius ir įrašą turite po ranka.</target>
+            </trans-unit>
+            <trans-unit id="z1BcUAF">
+                <source>description.guided_step_book_listen_open</source>
+                <target>Knygų sąrašas, iš kurio atveriama klausymuisi skirta knyga.</target>
+            </trans-unit>
+            <trans-unit id="IpcXafE">
+                <source>description.guided_step_book_listen_pages</source>
+                <target>Po vieną paveikslėlį kiekvienam puslapiui, skaitymo tvarka: būtent jie keičiasi klausantis.</target>
+            </trans-unit>
+            <trans-unit id="GpzK0KT">
+                <source>description.guided_step_book_listen_tab</source>
+                <target>Antrasis skirtukas, kuriame yra knygos failai.</target>
+            </trans-unit>
+            <trans-unit id="xJJ7KLd">
+                <source>description.guided_step_book_media_move_done</source>
+                <target>Jis lieka savo knygoje: kitos knygos sąrašas nėra tinkama vieta, kad ir kur vilktumėte.</target>
+            </trans-unit>
+            <trans-unit id="gn8tH8A">
+                <source>description.guided_step_book_media_move_edit</source>
+                <target>Tai galima daryti tik jau išsaugotoje knygoje: kuriama knyga dar neturi failų, kuriuos būtų galima perkelti.</target>
+            </trans-unit>
+            <trans-unit id="MDyaxOd">
+                <source>description.guided_step_book_media_move_handle</source>
+                <target>Nuvilkite eilutę ant kito sąrašo ir paleiskite: puslapis bus įkeltas iš naujo, o failas pakeis sąrašą, likdamas toje pačioje knygoje.</target>
+            </trans-unit>
+            <trans-unit id="Dg0w7Ly">
+                <source>description.guided_step_book_media_move_open</source>
+                <target>Katalogas, kuriame pasirenkama knyga su šiuo failu.</target>
+            </trans-unit>
+            <trans-unit id="GTYiCCL">
+                <source>description.guided_step_book_media_move_pages</source>
+                <target>Sąrašas, iš kurio failas išeina arba į kurį patenka – aukščiau esantis vartymas priima tuos pačius failus, todėl juos galima sukeisti.</target>
+            </trans-unit>
+            <trans-unit id="WK1Sl_R">
+                <source>description.guided_step_book_media_move_tab</source>
+                <target>Skirtukas, kuriame yra knygos failai: vartymas, puslapiai, garso ir vaizdo įrašai.</target>
+            </trans-unit>
+            <trans-unit id="AJb3MDd">
+                <source>description.guided_step_book_onix_feed_codes</source>
+                <target>Kiekviena kategorija turi savo CLIL, Thema ir BISAC kodus: pagal juos knyga priskiriama knygynų skyriams.</target>
+            </trans-unit>
+            <trans-unit id="9DG6nJ7">
+                <source>description.guided_step_book_onix_feed_done</source>
+                <target>Srauto adresą nurodykite savo knygynams ir platintojams. Jame yra tik leidimai, turintys ISBN-13.</target>
+            </trans-unit>
+            <trans-unit id="LZhbLfT">
+                <source>description.guided_step_book_onix_feed_edit</source>
+                <target>Pirmiausia atverkite srauto adresą, prie leidyklos grįšite vėliau.</target>
+            </trans-unit>
+            <trans-unit id="bAVzUr_">
+                <source>description.guided_step_book_onix_feed_open</source>
+                <target>Konfigūracijos ekrane rodomi tik du ONIX srauto nustatymai: jo adresas ir leidyklos pavadinimas.</target>
+            </trans-unit>
+            <trans-unit id="ndiNCCV">
+                <source>description.guided_step_book_onix_feed_price</source>
+                <target>Kiekvienam knygos leidimui nurodoma kaina su PVM ir valiuta. Jei kainos nėra, sraute nurodoma, kad leidimas dar pasirodys arba kad kainos reikia teirautis leidykloje.</target>
+            </trans-unit>
+            <trans-unit id="oAm3W89">
+                <source>description.guided_step_book_onix_feed_publisher</source>
+                <target>Tą patį padarykite su ONIX leidykla: tai pavadinimas, nurodomas knygynams. Jei laukas tuščias, naudojamas svetainės pavadinimas.</target>
+            </trans-unit>
+            <trans-unit id="b3IBzk8">
+                <source>description.guided_step_book_onix_feed_route</source>
+                <target>Nurodžius adresą, pavyzdžiui, „onix.xml“, srautas pateikiamas adresu /onix.xml. Jei laukas tuščias, jis nepateikiamas. Išsaugokite.</target>
+            </trans-unit>
+            <trans-unit id="s.UyuGM">
+                <source>description.guided_step_book_printables_done</source>
+                <target>Kai knyga išleidžiama, jos puslapyje prieš pat informaciją atsiranda sekcija, o bloku svetainės puslapyje galima išvardyti visas tokias knygas.</target>
+            </trans-unit>
+            <trans-unit id="EhuWwah">
+                <source>description.guided_step_book_printables_edit</source>
+                <target>Pasirinkite knygą, prie kurios pridėsite dokumentus.</target>
+            </trans-unit>
+            <trans-unit id="9ADdrUI">
+                <source>description.guided_step_book_printables_list</source>
+                <target>Po vieną eilutę kiekvienam dokumentui: pavadinimas, PDF failas ir lygis, jei jūsų svetainėje jie siūlomi. Miniatiūra sukuriama iš pirmojo PDF puslapio. Nurodžius paskelbimo datą, dokumentas tą dieną atsiranda savaime: patogu spalvinimo lapus skelbti po vieną.</target>
+            </trans-unit>
+            <trans-unit id="XhT2pVC">
+                <source>description.guided_step_book_printables_open</source>
+                <target>Spausdinami dokumentai įkeliami prie knygos, iš kurios jie paimti.</target>
+            </trans-unit>
+            <trans-unit id="6aPMgWR">
+                <source>description.guided_step_book_printables_tab</source>
+                <target>Antrasis skirtukas, kuriame yra knygos failai.</target>
+            </trans-unit>
+            <trans-unit id="rjCPwF3">
+                <source>description.guided_step_book_reader_add</source>
+                <target>Nauja eilutė pati atveria tipų paletę.</target>
+            </trans-unit>
+            <trans-unit id="2XM.fH2">
+                <source>description.guided_step_book_reader_auto_advance</source>
+                <target>Jei nepažymėta, žymės naudojamos tik verčiant puslapius rankiniu būdu.</target>
+            </trans-unit>
+            <trans-unit id="__.ujDX">
+                <source>description.guided_step_book_reader_cues</source>
+                <target>Po vieną eilutę kiekvienam puslapiui: jo numeris ir įrašo sekundė, kurią jis verčiamas. Jei palikta tuščia, grotuvas puslapius verčia pats.</target>
+            </trans-unit>
+            <trans-unit id="qeISV6S">
+                <source>description.guided_step_book_reader_done</source>
+                <target>Atverkite viešą puslapį: įrašas groja, o iliustruota knyga verčiama pati.</target>
+            </trans-unit>
+            <trans-unit id="kGIrCrq">
+                <source>description.guided_step_book_reader_edit</source>
+                <target>Atverkite knygą, kurios puslapius ir įrašą turite po ranka.</target>
+            </trans-unit>
+            <trans-unit id="MtEL4oD">
+                <source>description.guided_step_book_reader_id</source>
+                <target>Šis identifikatorius yra grotuvo prieraišas puslapyje, todėl jį gali turėti tik vienas grotuvas.</target>
+            </trans-unit>
+            <trans-unit id="1LAfhmB">
+                <source>description.guided_step_book_reader_kind</source>
+                <target>Paletėje – plytelė pavadinimu „Iliustruotas grotuvas“: joje pavaizduotas puslapis ir atkūrimo juosta.</target>
+            </trans-unit>
+            <trans-unit id="jHORAYN">
+                <source>description.guided_step_book_reader_listen</source>
+                <target>Jis šio bloko nenaudoja: puslapiai verčiami pagal laiko žymių failą, įkeltą prie knygos skirtuke „Puslapis“.</target>
+            </trans-unit>
+            <trans-unit id="98v3aXG">
+                <source>description.guided_step_book_reader_medias</source>
+                <target>Viskas įkeliama vienu kartu: paveikslėliai yra puslapiai iš eilės, o garso failas – įrašas.</target>
+            </trans-unit>
+            <trans-unit id="c3yi.Qb">
+                <source>description.guided_step_book_reader_open</source>
+                <target>Grotuvas yra knygos puslapio blokas, todėl pradedama nuo knygos, kurioje yra iliustruoti puslapiai.</target>
+            </trans-unit>
+            <trans-unit id="SGm84w6">
+                <source>description.guided_step_book_reader_save</source>
+                <target>Blokas išsaugomas kartu su puslapiu, o jo failai perkeliami į galutinę vietą.</target>
+            </trans-unit>
+            <trans-unit id="4fD3sJ1">
+                <source>description.guided_step_book_reader_tab</source>
+                <target>Puslapis sudaromas paskutiniame formos skirtuke.</target>
+            </trans-unit>
+            <trans-unit id="7HxJV3F">
+                <source>description.guided_step_book_serie_creation_author</source>
+                <target>Įveskite kelias raides ir pasirinkite autorių iš katalogo asmenų – jis priskiriamas kiekvienai serijos knygai, jei joje nenurodytas kitas. Iliustruotojas taip pat nurodomas šiek tiek žemiau.</target>
+            </trans-unit>
+            <trans-unit id="nhaVq7U">
+                <source>description.guided_step_book_serie_creation_covers</source>
+                <target>Serijos paveikslėliai sąrašuose rodomi kaip jos miniatiūra, o socialiniuose tinkluose – kaip bendrinimo paveikslėlis.</target>
+            </trans-unit>
+            <trans-unit id="VHKDJqm">
+                <source>description.guided_step_book_serie_creation_done</source>
+                <target>Dabar į ją galima dėti knygas, taip pat nukreipti į ją svetainės meniu.</target>
+            </trans-unit>
+            <trans-unit id="DTcVNVp">
+                <source>description.guided_step_book_serie_creation_flyer</source>
+                <target>Nebūtina: seriją pristatantis PDF, kurį lankytojai gali atsisiųsti jos puslapio apačioje.</target>
+            </trans-unit>
+            <trans-unit id="CxMs4Xs">
+                <source>description.guided_step_book_serie_creation_kind</source>
+                <target>Serija sujungia knygas arba komikso puslapius, ir nuo to priklauso, kuriame puslapyje ji rodoma.</target>
+            </trans-unit>
+            <trans-unit id="ffxeW1q">
+                <source>description.guided_step_book_serie_creation_new</source>
+                <target>Pridėjimo mygtukas atveria tuščios serijos formą.</target>
+            </trans-unit>
+            <trans-unit id="G.Rq1Gq">
+                <source>description.guided_step_book_serie_creation_open</source>
+                <target>Serijų ekrane išvardytos katalogo kolekcijos.</target>
+            </trans-unit>
+            <trans-unit id="cNn2kWY">
+                <source>description.guided_step_book_serie_creation_summary</source>
+                <target>Šis tekstas pristato seriją viešame jos puslapyje.</target>
+            </trans-unit>
+            <trans-unit id="5iS67WA">
+                <source>description.guided_step_book_serie_creation_title</source>
+                <target>Pavadinimas rodomas viešame serijos puslapyje ir į ją nukreipiančiuose meniu.</target>
+            </trans-unit>
+            <trans-unit id="2.9gtX9">
+                <source>description.guided_step_book_sorting_column</source>
+                <target>Čia rodomu numeriu vadovaujasi vieši puslapiai – jis įrašomas velkant, kaip paaiškinta toliau, ir niekada neįvedamas čia.</target>
+            </trans-unit>
+            <trans-unit id="CbkLAuu">
+                <source>description.guided_step_book_sorting_done</source>
+                <target>Kad tai pamatytumėte, iš naujo įkelkite viešą puslapį su serijų sąrašu. Vėliau pridėta serija atsiduria gale, kol nuvelkama į savo vietą.</target>
+            </trans-unit>
+            <trans-unit id="4fZEPut">
+                <source>description.guided_step_book_sorting_handle</source>
+                <target>Paleiskite ją ten, kur norite: nauja tvarka išsaugoma iš karto, jokio mygtuko spausti nereikia.</target>
+            </trans-unit>
+            <trans-unit id="tmNeMsJ">
+                <source>description.guided_step_book_sorting_open</source>
+                <target>Serijų sąrašas. Autoriai ir iliustruotojai, kategorijos ir veikėjai rikiuojami lygiai taip pat, veikėjai – savo serijoje.</target>
+            </trans-unit>
+            <trans-unit id="hualbfA">
+                <source>description.guided_step_book_strip_creation_characters</source>
+                <target>Pasirinkite juos iš serijos veikėjų: kuriant sąraše rodomi visų serijų veikėjai, o išsaugojus ir vėl atvėrus komikso puslapį, sąrašas susiaurėja.</target>
+            </trans-unit>
+            <trans-unit id="i_zWQS3">
+                <source>description.guided_step_book_strip_creation_done</source>
+                <target>Jis skaitomas savo serijoje, filtruojamas pagal veikėjus ir pasiekiamas pagal numerį.</target>
+            </trans-unit>
+            <trans-unit id="0L78Tsk">
+                <source>description.guided_step_book_strip_creation_media_tab</source>
+                <target>Antrasis formos skirtukas, kuriame įkeliamas piešinys.</target>
+            </trans-unit>
+            <trans-unit id="354TFBQ">
+                <source>description.guided_step_book_strip_creation_medias</source>
+                <target>Šis paveikslėlis puslapyje rodomas visu dydžiu, o kortelėje – sumažintas.</target>
+            </trans-unit>
+            <trans-unit id="2AOvCAN">
+                <source>description.guided_step_book_strip_creation_new</source>
+                <target>Mygtukas „Sukurti“ atveria tuščio komikso puslapio formą.</target>
+            </trans-unit>
+            <trans-unit id="sk.4dMp">
+                <source>description.guided_step_book_strip_creation_number</source>
+                <target>Numeris nurodo vietą serijoje ir kartu veikia kaip trumpasis adresas.</target>
+            </trans-unit>
+            <trans-unit id="1JBYG2.">
+                <source>description.guided_step_book_strip_creation_open</source>
+                <target>Visų komikso puslapių sąrašas, iš kurio kuriamas kitas.</target>
+            </trans-unit>
+            <trans-unit id="DlIbzRk">
+                <source>description.guided_step_book_strip_creation_published</source>
+                <target>Jei nurodyta būsima data, komikso puslapis sąrašuose nerodomas: jo puslapyje skelbiama ta data ir skaitytojams siūloma gauti pranešimą, kai jis pasirodys.</target>
+            </trans-unit>
+            <trans-unit id="JL9wRS1">
+                <source>description.guided_step_book_strip_creation_serie</source>
+                <target>Dėl serijos jis skaitomas po kitų, o naršymo kelias veda atgal į ją.</target>
+            </trans-unit>
+            <trans-unit id="FckYTEl">
+                <source>description.guided_step_book_strip_creation_title</source>
+                <target>Pavadinimas rodomas visuose sąrašuose, iš jo sudaromas ir adresas.</target>
+            </trans-unit>
+            <trans-unit id="_wv.XJy">
+                <source>description.guided_step_book_translation_action</source>
+                <target>Mygtukas knygą atveria iš karto pirmąja kalba, į kurią reikia versti. Jis rodomas tik tada, kai svetainėje nurodyta daugiau nei viena kalba.</target>
+            </trans-unit>
+            <trans-unit id="TUsX0g7">
+                <source>description.guided_step_book_translation_done</source>
+                <target>Atverkite jos puslapį tos kalbos adresu: vietoj pradinės kalbos pavadinimo ir santraukos ten rodomi išverstieji.</target>
+            </trans-unit>
+            <trans-unit id="mQxATAo">
+                <source>description.guided_step_book_translation_locale</source>
+                <target>Skirtukais pereinama iš vienos kalbos į kitą; pirmoji yra ta, kuria knyga buvo parašyta.</target>
+            </trans-unit>
+            <trans-unit id="i2PSx7s">
+                <source>description.guided_step_book_translation_open</source>
+                <target>Vertimas pradedamas nuo knygų sąrašo.</target>
+            </trans-unit>
+            <trans-unit id="9mQftLS">
+                <source>description.guided_step_book_translation_summary</source>
+                <target>Pradinės kalbos santrauka pateikiama laužtiniuose skliaustuose, o po lauku „Donovan“ gali ją perfrazuoti.</target>
+            </trans-unit>
+            <trans-unit id="sHdWjPg">
+                <source>description.guided_step_book_translation_title</source>
+                <target>Pavadinimas laužtiniuose skliaustuose yra pradinės kalbos: jis rodomas, kol nieko neįvedate.</target>
+            </trans-unit>
+            <trans-unit id="Kl4RXD0">
+                <source>description.guided_step_book_trash_delete</source>
+                <target>Piktograma paprašo patvirtinti; knyga dingsta iš katalogo, bet daugiau nieko nepraranda. Pažymėkite kelias knygas, kad perkeltumėte jas kartu.</target>
+            </trans-unit>
+            <trans-unit id="jd8UjNW">
+                <source>description.guided_step_book_trash_done</source>
+                <target>Atkurti ją arba ištrinti visam laikui gali svetainės administratorius; jis taip pat gali pažymėti kelias knygas ir ištuštinti šiukšliadėžę vienu kartu.</target>
+            </trans-unit>
+            <trans-unit id="Tgr4TqW">
+                <source>description.guided_step_book_trash_open</source>
+                <target>Knygų sąrašas, kuriame veiksmas prasideda ir baigiasi.</target>
+            </trans-unit>
+            <trans-unit id="Qzxgk28">
+                <source>description.guided_step_book_trash_switch</source>
+                <target>Tas pats ekranas parodo, kas yra šiukšliadėžėje, o antru spustelėjimu grįžtama atgal.</target>
+            </trans-unit>
+            <trans-unit id="W_pjSq.">
+                <source>description.guided_step_book_version_publication_done</source>
+                <target>Knyga išsaugo savo adresą ir skaitytojus, o ankstesnę versiją galima pasiekti iš jos.</target>
+            </trans-unit>
+            <trans-unit id="A7nY5mN">
+                <source>description.guided_step_book_version_publication_editions</source>
+                <target>Jo ISBN ir išleidimo data: taip išleidžiamas naujas tekstas.</target>
+            </trans-unit>
+            <trans-unit id="b3DtjTg">
+                <source>description.guided_step_book_version_publication_open</source>
+                <target>Knygų sąrašas, kurio kiekvienoje eilutėje yra versijų veiksmas.</target>
+            </trans-unit>
+            <trans-unit id="sz4ha5a">
+                <source>description.guided_step_book_version_publication_page_tab</source>
+                <target>Antrasis formos skirtukas, kuriame nurodomi formatai.</target>
+            </trans-unit>
+            <trans-unit id="_.gaGuJ">
+                <source>description.guided_step_book_version_publication_pages</source>
+                <target>Puslapiai, vartymas ir laiko žymės perkelti pas dvynę: jie rodė ankstesnį tekstą.</target>
+            </trans-unit>
+            <trans-unit id="BgcIQsS">
+                <source>description.guided_step_book_version_publication_previous</source>
+                <target>Lauke „Pakeičia“ nurodyta atidėta versija: ji išsaugo savo puslapį ir ISBN, tik dingsta iš katalogo.</target>
+            </trans-unit>
+            <trans-unit id="RYYQFGu">
+                <source>description.guided_step_book_version_publication_publish</source>
+                <target>Mygtukas paprašo patvirtinti ir atveria liekančią knygą – jau be formatų, nes jie perkelti pas dvynę.</target>
+            </trans-unit>
+            <trans-unit id="pVaCw8n">
+                <source>description.guided_step_book_video_add</source>
+                <target>Po jau pridėtais vaizdo įrašais atsiveria nauja eilutė.</target>
+            </trans-unit>
+            <trans-unit id="sRWHL8F">
+                <source>description.guided_step_book_video_done</source>
+                <target>Jis žiūrimas knygos puslapyje; jei įkėlimo data nenurodyta, jos teiraujamasi platformos.</target>
+            </trans-unit>
+            <trans-unit id="gyncYWQ">
+                <source>description.guided_step_book_video_edit</source>
+                <target>Ta, apie kurią yra vaizdo įrašas.</target>
+            </trans-unit>
+            <trans-unit id="3pVj_YG">
+                <source>description.guided_step_book_video_open</source>
+                <target>Katalogas, kuriame pasirenkama knyga.</target>
+            </trans-unit>
+            <trans-unit id="gICn1kT">
+                <source>description.guided_step_book_video_tab</source>
+                <target>Skirtukas, kuriame yra knygos vaizdo įrašai, dalyje „Žiūrėti“.</target>
+            </trans-unit>
+            <trans-unit id="FXS4Ghj">
+                <source>description.guided_step_book_video_url</source>
+                <target>Patalpinto vaizdo įrašo adresas; arba palikite tuščią ir įkelkite failą žemiau. Programėlėse rodoma miniatiūra įkeliama po vaizdo įrašais.</target>
+            </trans-unit>
+            <trans-unit id="YKVN37A">
+                <source>flash.book_deleted_permanently</source>
+                <target>Knyga ištrinta visam laikui</target>
+            </trans-unit>
+            <trans-unit id="0Mn0vSP">
+                <source>flash.book_duplicated</source>
+                <target>Knyga dubliuota, redaguojate jos kopiją</target>
+            </trans-unit>
+            <trans-unit id="eSzpG8h">
+                <source>flash.book_restored</source>
+                <target>Knyga atkurta</target>
+            </trans-unit>
+            <trans-unit id="NihCQZ4">
+                <source>flash.category_deleted_permanently</source>
+                <target>Kategorija ištrinta visam laikui</target>
+            </trans-unit>
+            <trans-unit id="530kFU8">
+                <source>flash.category_duplicated</source>
+                <target>Kategorija dubliuota, redaguojate jos kopiją</target>
+            </trans-unit>
+            <trans-unit id="GKjtT3u">
+                <source>flash.category_restored</source>
+                <target>Kategorija atkurta</target>
+            </trans-unit>
+            <trans-unit id="conGOGB">
+                <source>flash.contributor_deleted_permanently</source>
+                <target>Autorius arba iliustruotojas ištrintas visam laikui.</target>
+            </trans-unit>
+            <trans-unit id="DSEdkBV">
+                <source>flash.contributor_duplicated</source>
+                <target>Autorius arba iliustruotojas dubliuotas.</target>
+            </trans-unit>
+            <trans-unit id="5bnN6NN">
+                <source>flash.contributor_holds_content</source>
+                <target>Negalima: jis dar nurodytas prie knygų arba serijų.</target>
+            </trans-unit>
+            <trans-unit id="LZHMnfn">
+                <source>flash.contributor_holds_shown_content</source>
+                <target>Paslėpti negalima: jis dar nurodytas prie rodomų knygų arba serijų.</target>
+            </trans-unit>
+            <trans-unit id="zlKuted">
+                <source>flash.contributor_restored</source>
+                <target>Autorius arba iliustruotojas atkurtas.</target>
+            </trans-unit>
+            <trans-unit id="GaG0Yzc">
+                <source>flash.import_waiting_serie</source>
+                <target>Serija sukurta paslėpta, kol bus importuota ji pati; jos laukia: %list%</target>
+            </trans-unit>
+            <trans-unit id="eNUVmpk">
+                <source>flash.media_move_failed</source>
+                <target>Failo perkelti nepavyko</target>
+            </trans-unit>
+            <trans-unit id="eqbgrdb">
+                <source>flash.media_moved</source>
+                <target>Failas perkeltas</target>
+            </trans-unit>
+            <trans-unit id="NRvx77P">
+                <source>flash.serie_deleted_permanently</source>
+                <target>Serija ištrinta visam laikui</target>
+            </trans-unit>
+            <trans-unit id="QU4rm78">
+                <source>flash.serie_duplicated</source>
+                <target>Serija dubliuota, redaguojate jos kopiją</target>
+            </trans-unit>
+            <trans-unit id="6yEyPcO">
+                <source>flash.serie_holds_content</source>
+                <target>Šioje serijoje dar yra knygų arba komikso puslapių: pirmiausia priskirkite juos kitur arba ištrinkite</target>
+            </trans-unit>
+            <trans-unit id="2LQn9_H">
+                <source>flash.serie_holds_shown_content</source>
+                <target>Šioje serijoje dar yra rodomų knygų arba komikso puslapių: pirmiausia juos paslėpkite, kitaip jų puslapiai nukreiptų į nerandamą seriją</target>
+            </trans-unit>
+            <trans-unit id="cBZeBZe">
+                <source>flash.serie_restored</source>
+                <target>Serija atkurta</target>
+            </trans-unit>
+            <trans-unit id="9FAEA3k">
+                <source>flash.strip_deleted_permanently</source>
+                <target>Komikso puslapis ištrintas visam laikui</target>
+            </trans-unit>
+            <trans-unit id="5_bZbvB">
+                <source>flash.strip_duplicated</source>
+                <target>Komikso puslapis dubliuotas, redaguojate jo kopiją</target>
+            </trans-unit>
+            <trans-unit id="0cOiVcE">
+                <source>flash.strip_restored</source>
+                <target>Komikso puslapis atkurtas</target>
+            </trans-unit>
+            <trans-unit id="bVh5q5f">
+                <source>flash.version_already_published</source>
+                <target>Šią knygą jau pakeitė naujesnė versija: dabar nauja versija kuriama iš jos</target>
+            </trans-unit>
+            <trans-unit id="HZ5ISPs">
+                <source>flash.version_published</source>
+                <target>Ankstesnė versija dabar yra „%title%“ – čia užpildykite naujosios formatus</target>
+            </trans-unit>
+            <trans-unit id="dnzVgba">
+                <source>label.age</source>
+                <target>Amžius</target>
+            </trans-unit>
+            <trans-unit id="mI27.Xt">
+                <source>label.age-help</source>
+                <target>Skaitytojai, kuriems skirta knyga, užrašyti taip, kaip skaito paieškos sistemos: „3-6“, „7-10“. Tik skaičiai, be žodžio „metai“: matavimo vienetas jau numatytas pačiuose duomenyse.</target>
+            </trans-unit>
+            <trans-unit id="PmT6SQr">
+                <source>label.anchor</source>
+                <target>Inkaras</target>
+            </trans-unit>
+            <trans-unit id="ufovuez">
+                <source>label.anchor_help</source>
+                <target>Trumpas identifikatorius, kuriuo meniu susiejamas su šia sekcija (pvz., "series"). Tuščia = sudaromas iš antraštės.</target>
+            </trans-unit>
+            <trans-unit id="cUeKXyD">
+                <source>label.audios-help</source>
+                <target>Knygos įrašas visais formatais, kuriuos skaitytojas gali atsisiųsti. Jis priklauso knygai: toliau esantis garso formatas nurodo tik ISBN, su kuriuo ji išleidžiama.</target>
+            </trans-unit>
+            <trans-unit id="J2_zmdF">
+                <source>label.author</source>
+                <target>Autorius</target>
+            </trans-unit>
+            <trans-unit id="XlAvQVJ">
+                <source>label.author-help</source>
+                <target>Jei laukas tuščias, knygai priskiriamas jos serijos autorius.</target>
+            </trans-unit>
+            <trans-unit id="qoFIukP">
+                <source>label.author_website</source>
+                <target>Autoriaus svetainė</target>
+            </trans-unit>
+            <trans-unit id="BOFffHi">
+                <source>label.back_cover</source>
+                <target>Galinis viršelis</target>
+            </trans-unit>
+            <trans-unit id="8GWFHc0">
+                <source>label.back_cover-help</source>
+                <target>Galinis viršelis. Jei jis čia įkeltas, spustelėjus viršelis apsiverčia ir jį parodo</target>
+            </trans-unit>
+            <trans-unit id="LsBidrc">
+                <source>label.background</source>
+                <target>Viršutinės juostos fonas</target>
+            </trans-unit>
+            <trans-unit id="N42gEu7">
+                <source>label.background-help</source>
+                <target>Knygos puslapio antraštės fono paveikslėlis. Be jo lieka svetainės fonas</target>
+            </trans-unit>
+            <trans-unit id="_qvWPOd">
+                <source>label.block_books</source>
+                <target>Išleistos knygos</target>
+            </trans-unit>
+            <trans-unit id="UcMKySL">
+                <source>label.block_books_description</source>
+                <target>Išryškina pasirinktas knygas</target>
+            </trans-unit>
+            <trans-unit id="9OUEqIr">
+                <source>label.block_books_variant</source>
+                <target>Išdėstymas telefone</target>
+            </trans-unit>
+            <trans-unit id="jq7_iQ.">
+                <source>label.block_books_variant_grid</source>
+                <target>Tinklelis</target>
+            </trans-unit>
+            <trans-unit id=".WKGHr8">
+                <source>label.block_books_variant_help</source>
+                <target>Didesniuose nei telefonas ekranuose abu išdėstymai yra tas pats tinklelis.</target>
+            </trans-unit>
+            <trans-unit id="mYRriul">
+                <source>label.block_books_variant_rail</source>
+                <target>Slenkama juosta</target>
+            </trans-unit>
+            <trans-unit id="8T9Q76Z">
+                <source>label.block_categories</source>
+                <target>Kategorijos</target>
+            </trans-unit>
+            <trans-unit id="g7.CWul">
+                <source>label.block_categories_description</source>
+                <target>Išryškina pasirinktas katalogo kategorijas</target>
+            </trans-unit>
+            <trans-unit id="8EhvItE">
+                <source>label.block_category_slug</source>
+                <target>Kategorijos URL dalis</target>
+            </trans-unit>
+            <trans-unit id="L6HeG8y">
+                <source>label.block_category_slug_help</source>
+                <target>Palikite tuščią, jei norite rodyti visą katalogą</target>
+            </trans-unit>
+            <trans-unit id="diEBoLH">
+                <source>label.block_content</source>
+                <target>Aprašymas</target>
+            </trans-unit>
+            <trans-unit id="cC4x2kn">
+                <source>label.block_contributors</source>
+                <target>Autoriai ir iliustruotojai</target>
+            </trans-unit>
+            <trans-unit id="4j9p1.J">
+                <source>label.block_contributors_description</source>
+                <target>Katalogo autorių ir iliustruotojų tinklelis; kiekvienas veda į savo puslapį.</target>
+            </trans-unit>
+            <trans-unit id="8iWTa1A">
+                <source>label.block_display_more_books</source>
+                <target>Rodyti nuorodą „Visos knygos“</target>
+            </trans-unit>
+            <trans-unit id="Kse8UC4">
+                <source>label.block_display_more_categories</source>
+                <target>Rodyti nuorodą „Visos kategorijos“</target>
+            </trans-unit>
+            <trans-unit id="9S1iovi">
+                <source>label.block_display_more_contributors</source>
+                <target>Rodyti nuorodą „Visi mūsų autoriai“</target>
+            </trans-unit>
+            <trans-unit id="GqUll0x">
+                <source>label.block_display_more_series</source>
+                <target>Rodyti nuorodą „Visos serijos“</target>
+            </trans-unit>
+            <trans-unit id="EOPRqPX">
+                <source>label.block_eyebrow</source>
+                <target>Viršantraštė</target>
+            </trans-unit>
+            <trans-unit id="XvzdMRN">
+                <source>label.block_link_label</source>
+                <target>Sekcijos nuorodos etiketė</target>
+            </trans-unit>
+            <trans-unit id="lUsV6nU">
+                <source>label.block_link_url</source>
+                <target>Sekcijos nuorodos adresas</target>
+            </trans-unit>
+            <trans-unit id="TbQrtiQ">
+                <source>label.block_link_url_help</source>
+                <target>Nuoroda dedama antraštės eilutės gale. Reikia abiejų laukų: užpildžius tik vieną, nieko nerodoma.</target>
+            </trans-unit>
+            <trans-unit id="yNut8oi">
+                <source>label.block_max_books</source>
+                <target>Knygų skaičius (tuščia = visos)</target>
+            </trans-unit>
+            <trans-unit id="AvLaFXa">
+                <source>label.block_max_categories</source>
+                <target>Kategorijų skaičius (tuščia = visos)</target>
+            </trans-unit>
+            <trans-unit id="0Nk6p4_">
+                <source>label.block_max_contributors</source>
+                <target>Autorių ir iliustruotojų skaičius (tuščia = visi)</target>
+            </trans-unit>
+            <trans-unit id="TL.Ew3D">
+                <source>label.block_max_series</source>
+                <target>Serijų skaičius (tuščia = visos)</target>
+            </trans-unit>
+            <trans-unit id="ZN0TBrD">
+                <source>label.block_max_strips</source>
+                <target>Komikso puslapių skaičius (tuščia = visi)</target>
+            </trans-unit>
+            <trans-unit id="R1IgHIW">
+                <source>label.block_printables</source>
+                <target>Knygos su spausdinamais dokumentais</target>
+            </trans-unit>
+            <trans-unit id="Gd1Ntn7">
+                <source>label.block_printables_description</source>
+                <target>Išvardija išleistas knygas, prie kurių yra spausdinamų dokumentų; kiekviena veda į savo sekciją</target>
+            </trans-unit>
+            <trans-unit id="LUKicrM">
+                <source>label.block_random</source>
+                <target>Atsitiktinis parinkimas</target>
+            </trans-unit>
+            <trans-unit id="uSfEtPG">
+                <source>label.block_random_help</source>
+                <target>Nurodžius didžiausią skaičių, atsitiktinai parenkama iš viso katalogo, kaskart rodant vis kitaip.</target>
+            </trans-unit>
+            <trans-unit id="w8_6t_3">
+                <source>label.block_reader</source>
+                <target>Iliustruotas grotuvas</target>
+            </trans-unit>
+            <trans-unit id="Db44GbH">
+                <source>label.block_reader_auto_advance</source>
+                <target>Balsas verčia puslapius</target>
+            </trans-unit>
+            <trans-unit id="Gmwn8yZ">
+                <source>label.block_reader_auto_advance_help</source>
+                <target>Jei nepažymėta, žymės naudojamos tik verčiant puslapius rankiniu būdu</target>
+            </trans-unit>
+            <trans-unit id="30VcDCA">
+                <source>label.block_reader_cue_page</source>
+                <target>Puslapis</target>
+            </trans-unit>
+            <trans-unit id="sdcC2.A">
+                <source>label.block_reader_cue_start</source>
+                <target>Garso takelio sekundė</target>
+            </trans-unit>
+            <trans-unit id="7UDDPMp">
+                <source>label.block_reader_cues</source>
+                <target>Žymės</target>
+            </trans-unit>
+            <trans-unit id="0sdtoPO">
+                <source>label.block_reader_cues_help</source>
+                <target>Kurią garso takelio sekundę verčiamas kiekvienas puslapis</target>
+            </trans-unit>
+            <trans-unit id="bvfK8ka">
+                <source>label.block_reader_description</source>
+                <target>Verčia iliustruotos knygos puslapius pagal garso takelį</target>
+            </trans-unit>
+            <trans-unit id="Ik.O_zA">
+                <source>label.block_reader_id</source>
+                <target>Grotuvo identifikatorius</target>
+            </trans-unit>
+            <trans-unit id="78jgvf1">
+                <source>label.block_reader_id_help</source>
+                <target>Naudojamas kaip prieraišas puslapyje, kiekvienam identifikatoriui – tik vienas grotuvas</target>
+            </trans-unit>
+            <trans-unit id="us3SJ0p">
+                <source>label.block_reader_media_help</source>
+                <target>Iliustruotos knygos puslapiai iš eilės, paskui garso takelis</target>
+            </trans-unit>
+            <trans-unit id="MwGdaKc">
+                <source>label.block_reader_title</source>
+                <target>Garso takelio pavadinimas</target>
+            </trans-unit>
+            <trans-unit id="XWzsDqO">
+                <source>label.block_serie_slug</source>
+                <target>Serijos URL dalis</target>
+            </trans-unit>
+            <trans-unit id="LQ52FLt">
+                <source>label.block_serie_slug_help</source>
+                <target>Viena serija arba kelios, atskirtos kableliais – tada komikso puslapių skaičius taikomas kiekvienai.</target>
+            </trans-unit>
+            <trans-unit id="3B_b.1f">
+                <source>label.block_serie_slugs</source>
+                <target>Rodomos serijos (URL dalys, atskirtos kableliais)</target>
+            </trans-unit>
+            <trans-unit id="IyQ939Z">
+                <source>label.block_serie_slugs_help</source>
+                <target>Tuščia = visas katalogas. Kitu atveju nurodytos serijos rodomos ta tvarka, kuria įrašytos.</target>
+            </trans-unit>
+            <trans-unit id="aVV8G4w">
+                <source>label.block_serie_strips</source>
+                <target>Serijos komikso puslapiai</target>
+            </trans-unit>
+            <trans-unit id="prMBnWg">
+                <source>label.block_serie_strips_description</source>
+                <target>Rodo komiksų serijos puslapius</target>
+            </trans-unit>
+            <trans-unit id="k3lHlz1">
+                <source>label.block_series</source>
+                <target>Serijos</target>
+            </trans-unit>
+            <trans-unit id="vb..Vuq">
+                <source>label.block_series_description</source>
+                <target>Išryškina pasirinktas knygų serijas</target>
+            </trans-unit>
+            <trans-unit id="GxCNpps">
+                <source>label.block_series_variant</source>
+                <target>Išdėstymas</target>
+            </trans-unit>
+            <trans-unit id="AAnX1ww">
+                <source>label.block_series_variant_cards</source>
+                <target>Kortelės (viršelis, po juo pavadinimas)</target>
+            </trans-unit>
+            <trans-unit id="8ZjOfwb">
+                <source>label.block_series_variant_help</source>
+                <target>Plytelėse ir miniatiūrose taip pat rodoma, kiek knygų išleista ir kokia kalba.</target>
+            </trans-unit>
+            <trans-unit id="1pXr8c_">
+                <source>label.block_series_variant_thumbnails</source>
+                <target>Kvadratinės miniatiūros</target>
+            </trans-unit>
+            <trans-unit id="KfUKmgL">
+                <source>label.block_series_variant_tiles</source>
+                <target>Plytelės (viršelis per visą kadrą)</target>
+            </trans-unit>
+            <trans-unit id="t9d9.Qz">
+                <source>label.block_title</source>
+                <target>Pavadinimas</target>
+            </trans-unit>
+            <trans-unit id="_LI5GD2">
+                <source>label.block_to_be_published</source>
+                <target>Netrukus pasirodysiančios knygos</target>
+            </trans-unit>
+            <trans-unit id="fDNeD9v">
+                <source>label.block_to_be_published_description</source>
+                <target>Išvardija netrukus pasirodysiančias knygas</target>
+            </trans-unit>
+            <trans-unit id="OncQEBy">
+                <source>label.blocks</source>
+                <target>Blokai</target>
+            </trans-unit>
+            <trans-unit id="I7CDqV3">
+                <source>label.blocks-help</source>
+                <target>Pridėti į puslapį turinio blokų</target>
+            </trans-unit>
+            <trans-unit id="5VjVcR3">
+                <source>label.book</source>
+                <target>Knyga</target>
+            </trans-unit>
+            <trans-unit id="8UAq6ua">
+                <source>label.book_contributor</source>
+                <target>Asmuo</target>
+            </trans-unit>
+            <trans-unit id="N.7q3_l">
+                <source>label.book_contributors</source>
+                <target>Prisidėję asmenys</target>
+            </trans-unit>
+            <trans-unit id="7OjFZVA">
+                <source>label.book_contributors-help</source>
+                <target>Kas dar prisidėjo prie knygos – kas ją įgarsino, kas išvertė į kitą kalbą. Po vieną eilutę kiekvienam asmeniui ir vaidmeniui. Autorius ir iliustruotojas čia neįrašomi: kiekvienas turi savo lauką aukščiau, o jei knygoje nenurodyti, imami iš serijos</target>
+            </trans-unit>
+            <trans-unit id="Cva7dGG">
+                <source>label.book_cover-help</source>
+                <target>Priekinis knygos viršelis, rodomas puslapio viršuje</target>
+            </trans-unit>
+            <trans-unit id="ZJlIbsN">
+                <source>label.book_released_discover</source>
+                <target>Atrasti knygą</target>
+            </trans-unit>
+            <trans-unit id="O4guNPz">
+                <source>label.book_released_intro</source>
+                <target>Prašėte pranešti, kai bus išleista knyga %book%: ją jau galima įsigyti.</target>
+            </trans-unit>
+            <trans-unit id="GmpNcwY">
+                <source>label.book_released_last</source>
+                <target>Tai vienintelis laiškas, kurį gausite dėl šios knygos; jūsų adresas ką tik ištrintas iš sąrašo.</target>
+            </trans-unit>
+            <trans-unit id="QfsBeGk">
+                <source>label.book_released_subject</source>
+                <target>Knyga, kurios laukėte, jau išleista</target>
+            </trans-unit>
+            <trans-unit id="o_KHEEL">
+                <source>label.book_sample_book_hours_summary</source>
+                <target>Rengiamas naujas Camille Ferrand romanas.</target>
+            </trans-unit>
+            <trans-unit id="eARFLwk">
+                <source>label.book_sample_book_hours_title</source>
+                <target>Šviesios valandos</target>
+            </trans-unit>
+            <trans-unit id="lVqHnfz">
+                <source>label.book_sample_book_quay_summary</source>
+                <target>Viena vasara, namas prie vandens ir trys vaikai, nusprendę nieko nesakyti suaugusiesiems.</target>
+            </trans-unit>
+            <trans-unit id="OZJrY2w">
+                <source>label.book_sample_book_quay_title</source>
+                <target>Namas krantinėje</target>
+            </trans-unit>
+            <trans-unit id="AkT5ebM">
+                <source>label.book_sample_book_thread_one_summary</source>
+                <target>Sendaikčių prekeivė paveldi staliaus dirbtuvę ir pusę istorijos, kurios jai niekas niekada nepapasakojo.</target>
+            </trans-unit>
+            <trans-unit id="OaSfxTQ">
+                <source>label.book_sample_book_thread_one_title</source>
+                <target>Raudonas siūlas, 1 tomas</target>
+            </trans-unit>
+            <trans-unit id="UXsWG9O">
+                <source>label.book_sample_book_thread_two_summary</source>
+                <target>Dirbtuvė vėl veikia, bet užsakymai ateina iš žmonių, kurie pernelyg gerai žino, ko ieško.</target>
+            </trans-unit>
+            <trans-unit id="FBNwI7B">
+                <source>label.book_sample_book_thread_two_title</source>
+                <target>Raudonas siūlas, 2 tomas</target>
+            </trans-unit>
+            <trans-unit id="npvrC4Q">
+                <source>label.book_sample_category_notebooks_summary</source>
+                <target>Kas užrašoma dirbant: pastabos, eskizai, bandymai.</target>
+            </trans-unit>
+            <trans-unit id="mnq9cHw">
+                <source>label.book_sample_category_notebooks_title</source>
+                <target>Užrašų knygelės</target>
+            </trans-unit>
+            <trans-unit id="SaArtop">
+                <source>label.book_sample_category_novels_summary</source>
+                <target>Ilgi pasakojimai tiems, kurie mėgsta neskubėti.</target>
+            </trans-unit>
+            <trans-unit id="HLHXP1Y">
+                <source>label.book_sample_category_novels_title</source>
+                <target>Romanai</target>
+            </trans-unit>
+            <trans-unit id="aeOZ3vV">
+                <source>label.book_sample_category_youth_summary</source>
+                <target>Istorijos, kurias galima skaityti vienam arba dviese nuo pat pirmųjų puslapių.</target>
+            </trans-unit>
+            <trans-unit id="n.WVegE">
+                <source>label.book_sample_category_youth_title</source>
+                <target>Vaikams ir jaunimui</target>
+            </trans-unit>
+            <trans-unit id="L4zYmvJ">
+                <source>label.book_sample_language</source>
+                <target>lt</target>
+            </trans-unit>
+            <trans-unit id="9TgzrBS">
+                <source>label.book_sample_serie_strips_summary</source>
+                <target>Trumpi komikso puslapiai, kiekvieno apačioje – netikėta pabaiga.</target>
+            </trans-unit>
+            <trans-unit id="8TBl25o">
+                <source>label.book_sample_serie_strips_title</source>
+                <target>Maži kadrai</target>
+            </trans-unit>
+            <trans-unit id="H0it.SZ">
+                <source>label.book_sample_serie_thread_summary</source>
+                <target>Du tomai apie tą pačią dirbtuvę, kurioje taisoma tai, ką kiti išmeta.</target>
+            </trans-unit>
+            <trans-unit id="K2gvseK">
+                <source>label.book_sample_serie_thread_title</source>
+                <target>Raudonas siūlas</target>
+            </trans-unit>
+            <trans-unit id="daUoDco">
+                <source>label.book_sample_serie_workshop_summary</source>
+                <target>Trumpi pasakojimai apie tai, ką išgirsti dirbdamas rankomis.</target>
+            </trans-unit>
+            <trans-unit id="jGzZzdP">
+                <source>label.book_sample_serie_workshop_title</source>
+                <target>Dirbtuvės užrašai</target>
+            </trans-unit>
+            <trans-unit id="8mwJdHJ">
+                <source>label.book_sample_strip_title</source>
+                <target>Puslapis %number%</target>
+            </trans-unit>
+            <trans-unit id="l.w15Mh">
+                <source>label.book_search</source>
+                <target>Ieškoti knygos</target>
+            </trans-unit>
+            <trans-unit id="du_dLxG">
+                <source>label.book_social</source>
+                <target>Socialiniai tinklai</target>
+            </trans-unit>
+            <trans-unit id="u9gMY6p">
+                <source>label.book_social_date_format</source>
+                <target>m-d</target>
+            </trans-unit>
+            <trans-unit id="8.5cP6T">
+                <source>label.book_social_published</source>
+                <target>Paskelbta %date%</target>
+            </trans-unit>
+            <trans-unit id="g_ZrDBE">
+                <source>label.book_social_reserved</source>
+                <target>Rezervuota %date%</target>
+            </trans-unit>
+            <trans-unit id="QMoEfWk">
+                <source>label.books</source>
+                <target>Knygos</target>
+            </trans-unit>
+            <trans-unit id="sKLYBAY">
+                <source>label.books_index</source>
+                <target>Knygų puslapis</target>
+            </trans-unit>
+            <trans-unit id="pSpJ2NZ">
+                <source>label.books_index_blocks-help</source>
+                <target>Kas knygų puslapyje rodoma virš sąrašo</target>
+            </trans-unit>
+            <trans-unit id="sZVAwlI">
+                <source>label.books_more</source>
+                <target>Atraskite visas mūsų knygas</target>
+            </trans-unit>
+            <trans-unit id="eCcX0_G">
+                <source>label.breadcrumb</source>
+                <target>Naršymo kelias</target>
+            </trans-unit>
+            <trans-unit id="MJfK172">
+                <source>label.buy</source>
+                <target>Pirkti</target>
+            </trans-unit>
+            <trans-unit id="cr038xh">
+                <source>label.buy-intro</source>
+                <target>Šią knygą galima įsigyti toliau nurodytais adresais.</target>
+            </trans-unit>
+            <trans-unit id="lJESZdW">
+                <source>label.buy_links-help</source>
+                <target>Knygynai, kuriuose galima nusipirkti knygą, ir pati svetainės parduotuvė, puslapyje rodoma pirmoje vietoje.</target>
+            </trans-unit>
+            <trans-unit id="hGAxJ_T">
+                <source>label.catalog</source>
+                <target>Katalogas</target>
+            </trans-unit>
+            <trans-unit id="7qqvm2o">
+                <source>label.categories</source>
+                <target>Kategorijos</target>
+            </trans-unit>
+            <trans-unit id="ptxe5V2">
+                <source>label.categories-help</source>
+                <target>Apie ką knyga. Ji gali turėti kelias kategorijas arba nė vienos.</target>
+            </trans-unit>
+            <trans-unit id="s.qKVcQ">
+                <source>label.categories_all</source>
+                <target>Visos mūsų kategorijos</target>
+            </trans-unit>
+            <trans-unit id="My2i5PY">
+                <source>label.categories_more</source>
+                <target>Atraskite visas mūsų kategorijas</target>
+            </trans-unit>
+            <trans-unit id="xS4pB3k">
+                <source>label.category</source>
+                <target>Kategorija</target>
+            </trans-unit>
+            <trans-unit id="xhVIWY9">
+                <source>label.category_books</source>
+                <target>Knygos</target>
+            </trans-unit>
+            <trans-unit id="eRCGjDU">
+                <source>label.category_code</source>
+                <target>Klasifikacijos kodai</target>
+            </trans-unit>
+            <trans-unit id="GmMf4lO">
+                <source>label.category_code-help</source>
+                <target>Kategorijos kodai knygų prekybos klasifikacijose, ONIX srautu perduodami internetiniams knygynams. Jei jų nereikia, palikite tuščią.</target>
+            </trans-unit>
+            <trans-unit id="6ewv1y0">
+                <source>label.category_summary-help</source>
+                <target>Kategoriją pristatantis sakinys jos puslapio viršuje ir paieškos rezultatuose.</target>
+            </trans-unit>
+            <trans-unit id="DvKtdHA">
+                <source>label.channel_apple</source>
+                <target>Apple Books</target>
+            </trans-unit>
+            <trans-unit id="1pJuIYl">
+                <source>label.channel_google</source>
+                <target>Google Play Books</target>
+            </trans-unit>
+            <trans-unit id="Pjyoz6K">
+                <source>label.channel_onix</source>
+                <target>Viešas ONIX srautas (knygynams)</target>
+            </trans-unit>
+            <trans-unit id="eUavIn2">
+                <source>label.channel_shop</source>
+                <target>Svetainės parduotuvė</target>
+            </trans-unit>
+            <trans-unit id="OcWTEKZ">
+                <source>label.character</source>
+                <target>Veikėjas</target>
+            </trans-unit>
+            <trans-unit id="T.DlcMr">
+                <source>label.character_group</source>
+                <target>Grupė</target>
+            </trans-unit>
+            <trans-unit id="hufLBdF">
+                <source>label.character_slug-help</source>
+                <target>Tai naudojama komikso puslapiuose ir adresuose: pervadinus pasikeičia visos šį veikėją nurodančios nuorodos.</target>
+            </trans-unit>
+            <trans-unit id="J2ePCOx">
+                <source>label.characters</source>
+                <target>Veikėjai</target>
+            </trans-unit>
+            <trans-unit id="qkNRraw">
+                <source>label.characters-help</source>
+                <target>Po vieną paveikslėlį kiekvienam veikėjui, pavadintą jo vardu: tada paieškos ženklelyje rodomas ne tik vardas, bet ir veidas.</target>
+            </trans-unit>
+            <trans-unit id="Hoz1eZl">
+                <source>label.characters_section</source>
+                <target>Kas jie tokie?</target>
+            </trans-unit>
+            <trans-unit id="HRhFPBo">
+                <source>label.coloring</source>
+                <target>Piešinys (PNG)</target>
+            </trans-unit>
+            <trans-unit id="LbArub9">
+                <source>label.coloring_crayons</source>
+                <target>Pieštukai</target>
+            </trans-unit>
+            <trans-unit id="oIfQzXw">
+                <source>label.coloring_no_kind</source>
+                <target>Be lygio</target>
+            </trans-unit>
+            <trans-unit id="G15OnOu">
+                <source>label.coloring_out_now</source>
+                <target>Rodoma</target>
+            </trans-unit>
+            <trans-unit id="IafW00u">
+                <source>label.coloring_out_on</source>
+                <target>Pasirodymo data: %date%</target>
+            </trans-unit>
+            <trans-unit id="bTwRHdo">
+                <source>label.coloring_published_on-help</source>
+                <target>Tuščia: rodoma iš karto išsaugojus. Nurodžius datą, piešinys tą dieną atsiranda savaime.</target>
+            </trans-unit>
+            <trans-unit id="ZbWw4qC">
+                <source>label.coloring_source</source>
+                <target>Spalvota iliustracija</target>
+            </trans-unit>
+            <trans-unit id="ZS5yTJO">
+                <source>label.coloring_source-help</source>
+                <target>Iliustracija, iš kurios sukurtas piešinys: iš jos spalvų sudaromi pieštukai, o pati ji nesaugoma. Įkėlus ją iš naujo, pieštukai perskaičiuojami.</target>
+            </trans-unit>
+            <trans-unit id="lB9667S">
+                <source>label.colorings</source>
+                <target>Spalvinti ekrane</target>
+            </trans-unit>
+            <trans-unit id="sD3Jww1">
+                <source>label.colorings-help</source>
+                <target>PNG piešiniai juodomis linijomis baltame fone, kuriuos vaikas programėlėje nuspalvina vienu prisilietimu.</target>
+            </trans-unit>
+            <trans-unit id="Z5EF8Ps">
+                <source>label.colorings_preview</source>
+                <target>Spalvinami piešiniai: %title%</target>
+            </trans-unit>
+            <trans-unit id="SPyzAHG">
+                <source>label.colorings_preview-help</source>
+                <target>Tokie, kokius juos rodys programėlė, įskaitant laukiančius savo dienos.</target>
+            </trans-unit>
+            <trans-unit id="2uyvh3r">
+                <source>label.colorings_preview_none</source>
+                <target>Prie šios knygos nėra ekrane spalvinamų piešinių.</target>
+            </trans-unit>
+            <trans-unit id="fBgQMYT">
+                <source>label.contributor</source>
+                <target>Autorius arba iliustruotojas</target>
+            </trans-unit>
+            <trans-unit id="sQ8j0Zw">
+                <source>label.contributor_books</source>
+                <target>Autoriaus knygos</target>
+            </trans-unit>
+            <trans-unit id="iEFxilh">
+                <source>label.contributor_buy</source>
+                <target>Pirkti</target>
+            </trans-unit>
+            <trans-unit id="nSTkSch">
+                <source>label.contributor_link_url-help</source>
+                <target>Šio asmens puslapio platformoje adresas, įklijuotas toks, koks pateiktas – autoriaus, o ne knygos puslapio.</target>
+            </trans-unit>
+            <trans-unit id="CkEdMQp">
+                <source>label.contributor_links-help</source>
+                <target>Platformos, kuriose galima rasti šio asmens knygų, ir pati svetainės parduotuvė, puslapyje rodoma pirmoje vietoje.</target>
+            </trans-unit>
+            <trans-unit id="NpZVHh8">
+                <source>label.contributor_series</source>
+                <target>Autoriaus serijos</target>
+            </trans-unit>
+            <trans-unit id="fHT3Bmp">
+                <source>label.contributor_summary-help</source>
+                <target>Kas šis asmuo, keliais sakiniais: šiuo tekstu prasideda jo puslapis, jis naudojamas ir kaip aprašas socialiniuose tinkluose.</target>
+            </trans-unit>
+            <trans-unit id="C5TwOKs">
+                <source>label.contributors</source>
+                <target>Autoriai ir iliustruotojai</target>
+            </trans-unit>
+            <trans-unit id="qv.kxFP">
+                <source>label.contributors_all</source>
+                <target>Visi mūsų autoriai ir iliustruotojai</target>
+            </trans-unit>
+            <trans-unit id="s7LRnf0">
+                <source>label.contributors_more</source>
+                <target>Atraskite visus mūsų autorius</target>
+            </trans-unit>
+            <trans-unit id="eyjXZ2b">
+                <source>label.copy_suffix</source>
+                <target>kopija</target>
+            </trans-unit>
+            <trans-unit id="iFh7z4x">
+                <source>label.cover</source>
+                <target>Viršelis</target>
+            </trans-unit>
+            <trans-unit id="J918vOD">
+                <source>label.cover-help</source>
+                <target>Serijos viršelio paveikslėlis</target>
+            </trans-unit>
+            <trans-unit id="emPIlPf">
+                <source>label.creation</source>
+                <target>Sukūrimo data</target>
+            </trans-unit>
+            <trans-unit id="65YupRM">
+                <source>label.crowdfunding</source>
+                <target>Sutelktinis finansavimas</target>
+            </trans-unit>
+            <trans-unit id="fC9uyAS">
+                <source>label.crowdfunding_end_date</source>
+                <target>Sutelktinio finansavimo pabaigos data</target>
+            </trans-unit>
+            <trans-unit id="x5e1r02">
+                <source>label.crowdfunding_ended</source>
+                <target>Kampanija baigėsi</target>
+            </trans-unit>
+            <trans-unit id="vFl.DpO">
+                <source>label.crowdfunding_support</source>
+                <target>Paremti knygą</target>
+            </trans-unit>
+            <trans-unit id="QDj0v.K">
+                <source>label.cues-help</source>
+                <target>WebVTT failas (.vtt): kada įraše prasideda kiekvienas puslapis; kiekvienos žymės identifikatorius yra puslapio numeris. Su juo klausymosi puslapyje puslapiai verčiami pagal balsą.</target>
+            </trans-unit>
+            <trans-unit id="aIZFxNx">
+                <source>label.data</source>
+                <target>Svetainei būdinga informacija</target>
+            </trans-unit>
+            <trans-unit id="TdQ3Sze">
+                <source>label.edition</source>
+                <target>Formatas</target>
+            </trans-unit>
+            <trans-unit id="gFCcRcr">
+                <source>label.edition_apple_delivered_at</source>
+                <target>Pristatymo „Apple Books“ data</target>
+            </trans-unit>
+            <trans-unit id="fkuJAKg">
+                <source>label.edition_apple_vendor_id</source>
+                <target>„Apple Books“ identifikatorius</target>
+            </trans-unit>
+            <trans-unit id="Q0IAhm2">
+                <source>label.edition_apple_vendor_id-help</source>
+                <target>Užpildoma pristatant „Apple Books“; įveskite tik tada, jei knyga sukurta „Apple“ svetainėje ir trūksta jos „Apple Books“ nuorodos</target>
+            </trans-unit>
+            <trans-unit id="fC_vJAg">
+                <source>label.edition_audio</source>
+                <target>Garso įrašas</target>
+            </trans-unit>
+            <trans-unit id="m_M6n_4">
+                <source>label.edition_channels</source>
+                <target>Platinimas</target>
+            </trans-unit>
+            <trans-unit id="vIcKNIZ">
+                <source>label.edition_channels-help</source>
+                <target>Kur siunčiamas šis leidimas. Failai laikomi viešai neprieinamoje vietoje ir kopijuojami į kiekvieną pažymėtą kanalą.</target>
+            </trans-unit>
+            <trans-unit id="bCtPwn9">
+                <source>label.edition_currency</source>
+                <target>Valiuta</target>
+            </trans-unit>
+            <trans-unit id="RSLhjze">
+                <source>label.edition_digital</source>
+                <target>Skaitmeninė</target>
+            </trans-unit>
+            <trans-unit id="Kfl8WNl">
+                <source>label.edition_file_audio</source>
+                <target>Garso failas (MP3)</target>
+            </trans-unit>
+            <trans-unit id="Pi3nbdx">
+                <source>label.edition_file_booklet</source>
+                <target>PDF brošiūra</target>
+            </trans-unit>
+            <trans-unit id="jECCFRS">
+                <source>label.edition_file_cover_back</source>
+                <target>Galinis viršelis (JPEG)</target>
+            </trans-unit>
+            <trans-unit id="Ge_gKv4">
+                <source>label.edition_file_cover_front</source>
+                <target>Priekinis viršelis (JPEG)</target>
+            </trans-unit>
+            <trans-unit id="1zVyB1K">
+                <source>label.edition_file_cover_front-help</source>
+                <target>Toks, koks nupieštas, trumpoji kraštinė – bent 1024 pikseliai, o „Apple Books“ pristatomam EPUB – 1400: knygynai ir parduotuvė jį gauna ir patys keičia dydį</target>
+            </trans-unit>
+            <trans-unit id="5sApxF0">
+                <source>label.edition_file_earlier_version</source>
+                <target>%title% pradinė versija</target>
+            </trans-unit>
+            <trans-unit id="xpZYJz1">
+                <source>label.edition_file_epub</source>
+                <target>EPUB failas</target>
+            </trans-unit>
+            <trans-unit id="_nDuLPZ">
+                <source>label.edition_file_epub_read_aloud</source>
+                <target>Balsu skaitomas EPUB failas</target>
+            </trans-unit>
+            <trans-unit id="d6syFiI">
+                <source>label.edition_file_epub_sample</source>
+                <target>EPUB ištrauka</target>
+            </trans-unit>
+            <trans-unit id="rYPH10H">
+                <source>label.edition_file_epub_sample-help</source>
+                <target>Pirmieji balsu skaitomo EPUB puslapiai su garsu: be ištraukos „Apple Books“ tokios knygos nepriima. Niekada neparduodama</target>
+            </trans-unit>
+            <trans-unit id="61LczxL">
+                <source>label.edition_file_pdf</source>
+                <target>PDF failas</target>
+            </trans-unit>
+            <trans-unit id="m8NP.UV">
+                <source>label.edition_file_price</source>
+                <target>Kaina parduotuvėje</target>
+            </trans-unit>
+            <trans-unit id="9gyzQZp">
+                <source>label.edition_file_price-help</source>
+                <target>Šio failo kaina su PVM svetainės parduotuvėje, 0 – nemokamam failui; taikoma, kai failas įkeltas. ONIX sraute nurodoma leidimo kaina.</target>
+            </trans-unit>
+            <trans-unit id="jcIPZDZ">
+                <source>label.edition_file_read_aloud</source>
+                <target>Skaitoma balsu</target>
+            </trans-unit>
+            <trans-unit id="PYHsetH">
+                <source>label.edition_file_read_aloud-help</source>
+                <target>EPUB balsu skaito savo puslapius kartu su tekstu. Apie tai parduotuvėje pranešama pirkėjui.</target>
+            </trans-unit>
+            <trans-unit id="8EpoZoD">
+                <source>label.edition_file_read_aloud_description</source>
+                <target>Balsu skaitomas EPUB: rodomas tekstas, o balsas jį skaito puslapis po puslapio. Skaitymą balsu galima išjungti skaityklės nustatymuose.</target>
+            </trans-unit>
+            <trans-unit id="JsXZydc">
+                <source>label.edition_format-help</source>
+                <target>Kokiu pavidalu pateikiamas šis formatas: 15 x 21 cm, PDF, MP3…</target>
+            </trans-unit>
+            <trans-unit id="l9nCA.O">
+                <source>label.edition_kind</source>
+                <target>Formatas</target>
+            </trans-unit>
+            <trans-unit id="N1XBJc6">
+                <source>label.edition_links-help</source>
+                <target>Platformos, kuriose šis formatas parduodamas arba platinamas – po vieną eilutę kiekvienai platformai. Popierinei knygai tai parduotuvės, kurioje ją galima užsisakyti, adresas</target>
+            </trans-unit>
+            <trans-unit id="ouaKwGN">
+                <source>label.edition_medias-help</source>
+                <target>Tik šio formato failai – jo puslapiai, įrašas, viršelis</target>
+            </trans-unit>
+            <trans-unit id="OWlt0ni">
+                <source>label.edition_out_of_print</source>
+                <target>Išparduota</target>
+            </trans-unit>
+            <trans-unit id="CgtmpOn">
+                <source>label.edition_out_of_print-help</source>
+                <target>Leidimas nebeparduodamas: parduotuvė jį pašalina, ONIX srautas praneša, kad jis išparduotas, knygynai palieka jo puslapį, bet pirkti nebesiūlo, o „Apple Books“ nutraukia pardavimą.</target>
+            </trans-unit>
+            <trans-unit id="7FRsJeY">
+                <source>label.edition_pages-help</source>
+                <target>Šios versijos puslapių skaičius</target>
+            </trans-unit>
+            <trans-unit id="cC9wtp5">
+                <source>label.edition_paper</source>
+                <target>Popierinė knyga</target>
+            </trans-unit>
+            <trans-unit id="F3toTwm">
+                <source>label.edition_price</source>
+                <target>Kaina</target>
+            </trans-unit>
+            <trans-unit id="cnPlkIL">
+                <source>label.edition_price-help</source>
+                <target>Vieša kaina su PVM, ONIX srautu pranešama internetiniams knygynams. Nemokamai knygai – 0. Jei laukas tuščias, leidimas skelbiamas be kainos.</target>
+            </trans-unit>
+            <trans-unit id="NbK0Mua">
+                <source>label.editions</source>
+                <target>Formatai</target>
+            </trans-unit>
+            <trans-unit id="dA4zsHN">
+                <source>label.editions-help</source>
+                <target>Kiekvienas formatas, kuriuo išleidžiama knyga – garsinis, skaitmeninis, popierinis – išskleidžiamas čia pat su savo ISBN, data, failais ir platformomis. Perrašytas, pataisytas ar naujai iliustruotas tekstas nėra formatas: tai atskira knyga, su šia susieta lauku „Ją pakeitė“. Ištrynus formatą, ištrinami ir jo failai</target>
+            </trans-unit>
+            <trans-unit id="J2sBc_e">
+                <source>label.export</source>
+                <target>Eksportuoti</target>
+            </trans-unit>
+            <trans-unit id="qn48T.y">
+                <source>label.export_csv</source>
+                <target>CSV</target>
+            </trans-unit>
+            <trans-unit id="eofHajn">
+                <source>label.export_json</source>
+                <target>JSON</target>
+            </trans-unit>
+            <trans-unit id="D3JAAvE">
+                <source>label.export_selection</source>
+                <target>Eksportuoti pažymėtus</target>
+            </trans-unit>
+            <trans-unit id="u_a7b8K">
+                <source>label.export_sql</source>
+                <target>SQL</target>
+            </trans-unit>
+            <trans-unit id="FY6ur3b">
+                <source>label.feed_books</source>
+                <target>Naujos knygos</target>
+            </trans-unit>
+            <trans-unit id="3fSWto9">
+                <source>label.feed_strips</source>
+                <target>Naujausi komikso puslapiai</target>
+            </trans-unit>
+            <trans-unit id="LHpZe.c">
+                <source>label.fieldset_this_language</source>
+                <target>Šia kalba (%language%)</target>
+            </trans-unit>
+            <trans-unit id="p8XUdUk">
+                <source>label.fieldset_this_language_help</source>
+                <target>Šie tekstai priklauso tik šiai kalbai. Kiti laukai – numeris, URL dalis, ISBN, datos, pardavimo nuorodos – visur tie patys ir keičiami pradinės kalbos ekrane.</target>
+            </trans-unit>
+            <trans-unit id="Na2sWb9">
+                <source>label.flipbook</source>
+                <target>Vartymas</target>
+            </trans-unit>
+            <trans-unit id="tqRCFmw">
+                <source>label.flipbook-help</source>
+                <target>Vaizdo įrašas, kuriame verčiami knygos puslapiai. MP4 failas. Albumo vartymas priklauso jį išleidusiam leidimui ir pridedamas prie jo.</target>
+            </trans-unit>
+            <trans-unit id="3W1V4Dv">
+                <source>label.flyer</source>
+                <target>Skrajutė</target>
+            </trans-unit>
+            <trans-unit id="LGIQaI0">
+                <source>label.flyer-help</source>
+                <target>Serijos skrajutė PDF formatu, kurią galima atsisiųsti jos puslapio apačioje (automatiškai pavadinama flyer-{slug}.pdf)</target>
+            </trans-unit>
+            <trans-unit id="T_NhlJ6">
+                <source>label.flyer_download</source>
+                <target>Atsisiųsti skrajutę</target>
+            </trans-unit>
+            <trans-unit id="9MH_2LN">
+                <source>label.flyer_intro</source>
+                <target>Visa serija vienu žvilgsniu – spausdinkite arba bendrinkite.</target>
+            </trans-unit>
+            <trans-unit id="gv8hrJY">
+                <source>label.format</source>
+                <target>Pateikimas</target>
+            </trans-unit>
+            <trans-unit id="bNuzkC8">
+                <source>label.gallery_showcase_book_books</source>
+                <target>Knygos (blokas)</target>
+            </trans-unit>
+            <trans-unit id="E2G1hsf">
+                <source>label.gallery_showcase_book_books_description</source>
+                <target>Naujausių išleistų knygų sąrašas</target>
+            </trans-unit>
+            <trans-unit id="ZQmWP93">
+                <source>label.gallery_showcase_book_categories</source>
+                <target>Kategorijos (blokas)</target>
+            </trans-unit>
+            <trans-unit id="m1A0orl">
+                <source>label.gallery_showcase_book_categories_description</source>
+                <target>Katalogo kategorijų sąrašas</target>
+            </trans-unit>
+            <trans-unit id="6WoIf1t">
+                <source>label.gallery_showcase_book_serie_strips</source>
+                <target>Serijos komikso puslapiai (blokas)</target>
+            </trans-unit>
+            <trans-unit id="kTjDJpb">
+                <source>label.gallery_showcase_book_serie_strips_description</source>
+                <target>Paskelbtų serijos komikso puslapių sąrašas</target>
+            </trans-unit>
+            <trans-unit id="dt0pFIs">
+                <source>label.gallery_showcase_book_series</source>
+                <target>Serijos (blokas)</target>
+            </trans-unit>
+            <trans-unit id="dGn5mKO">
+                <source>label.gallery_showcase_book_series_description</source>
+                <target>Komiksų arba knygų serijų sąrašas</target>
+            </trans-unit>
+            <trans-unit id="IwPUWI9">
+                <source>label.gallery_showcase_book_to_be_published</source>
+                <target>Netrukus pasirodysiančios knygos (blokas)</target>
+            </trans-unit>
+            <trans-unit id="4VaL1RS">
+                <source>label.gallery_showcase_book_to_be_published_description</source>
+                <target>Rengiamų išleisti knygų sąrašas</target>
+            </trans-unit>
+            <trans-unit id="jwfpzUj">
+                <source>label.get_free</source>
+                <target>Gauti nemokamai</target>
+            </trans-unit>
+            <trans-unit id="kX5XMTj">
+                <source>label.get_free-intro</source>
+                <target>Skaitmeninę šios knygos versiją dovanojame toliau nurodytais adresais.</target>
+            </trans-unit>
+            <trans-unit id="A0pNxaG">
+                <source>label.guided_project_book_apple_delivery</source>
+                <target>Pristatyti elektronines knygas „Apple Books“</target>
+            </trans-unit>
+            <trans-unit id="oPngwpd">
+                <source>label.guided_project_book_category_creation</source>
+                <target>Sukurti kategoriją</target>
+            </trans-unit>
+            <trans-unit id="aTTwAAP">
+                <source>label.guided_project_book_character_creation</source>
+                <target>Sukurti serijos veikėjus</target>
+            </trans-unit>
+            <trans-unit id="8CSwMvy">
+                <source>label.guided_project_book_colorings</source>
+                <target>Pasiūlyti piešinių spalvinti ekrane</target>
+            </trans-unit>
+            <trans-unit id="xHGOxRr">
+                <source>label.guided_project_book_composition</source>
+                <target>Papildyti knygos puslapį</target>
+            </trans-unit>
+            <trans-unit id="ys9Iyq_">
+                <source>label.guided_project_book_contributor_creation</source>
+                <target>Pridėti autorių arba iliustruotoją</target>
+            </trans-unit>
+            <trans-unit id="MTgV_FZ">
+                <source>label.guided_project_book_creation</source>
+                <target>Išleisti knygą</target>
+            </trans-unit>
+            <trans-unit id="2Cx7Ddy">
+                <source>label.guided_project_book_duplication</source>
+                <target>Nukopijuoti knygą, užuot vedus iš naujo</target>
+            </trans-unit>
+            <trans-unit id="_2ZkC5e">
+                <source>label.guided_project_book_edition_sale</source>
+                <target>Parduoti leidimą failais</target>
+            </trans-unit>
+            <trans-unit id="JPFRtvT">
+                <source>label.guided_project_book_edition_withdrawal</source>
+                <target>Nutraukti leidimo pardavimą</target>
+            </trans-unit>
+            <trans-unit id="TUyJ6vi">
+                <source>label.guided_project_book_export</source>
+                <target>Išsaugoti katalogą faile</target>
+            </trans-unit>
+            <trans-unit id="oyXCY_1">
+                <source>label.guided_project_book_hidden</source>
+                <target>Pašalinti knygą iš svetainės</target>
+            </trans-unit>
+            <trans-unit id="pn5Sg_O">
+                <source>label.guided_project_book_index</source>
+                <target>Sutvarkyti knygų puslapį</target>
+            </trans-unit>
+            <trans-unit id="lwr0zp0">
+                <source>label.guided_project_book_listen</source>
+                <target>Leisti klausytis knygos</target>
+            </trans-unit>
+            <trans-unit id="TJaUAmd">
+                <source>label.guided_project_book_media_move</source>
+                <target>Perkelti failą iš vieno sąrašo į kitą</target>
+            </trans-unit>
+            <trans-unit id="pid02Cs">
+                <source>label.guided_project_book_onix_feed</source>
+                <target>Atverti katalogą knygynams (ONIX)</target>
+            </trans-unit>
+            <trans-unit id="pT1QbYD">
+                <source>label.guided_project_book_printables</source>
+                <target>Pasiūlyti spausdinamų dokumentų</target>
+            </trans-unit>
+            <trans-unit id="j9o3bim">
+                <source>label.guided_project_book_reader</source>
+                <target>Įdiegti verčiamų puslapių grotuvą</target>
+            </trans-unit>
+            <trans-unit id="fp0G5g8">
+                <source>label.guided_project_book_serie_creation</source>
+                <target>Sukurti seriją</target>
+            </trans-unit>
+            <trans-unit id="i17PpOE">
+                <source>label.guided_project_book_sorting</source>
+                <target>Nustatyti sąrašų tvarką</target>
+            </trans-unit>
+            <trans-unit id="9Q84XCP">
+                <source>label.guided_project_book_strip_creation</source>
+                <target>Paskelbti komikso puslapį</target>
+            </trans-unit>
+            <trans-unit id="qwcFsNd">
+                <source>label.guided_project_book_translation</source>
+                <target>Išversti knygą</target>
+            </trans-unit>
+            <trans-unit id="dMs_Dy.">
+                <source>label.guided_project_book_trash</source>
+                <target>Perkelti knygą į šiukšliadėžę</target>
+            </trans-unit>
+            <trans-unit id="a0rsniN">
+                <source>label.guided_project_book_version_publication</source>
+                <target>Paskelbti naują versiją</target>
+            </trans-unit>
+            <trans-unit id="B1nyFL3">
+                <source>label.guided_project_book_video</source>
+                <target>Pridėti prie knygos vaizdo įrašą</target>
+            </trans-unit>
+            <trans-unit id="YYyofAp">
+                <source>label.guided_step_book_apple_delivery_account</source>
+                <target>Tiekėjas ir paskyra</target>
+            </trans-unit>
+            <trans-unit id="OoYAjhu">
+                <source>label.guided_step_book_apple_delivery_done</source>
+                <target>Pristatymas paruoštas</target>
+            </trans-unit>
+            <trans-unit id="2Qk6ksm">
+                <source>label.guided_step_book_apple_delivery_edit</source>
+                <target>Redaguoti nustatymą</target>
+            </trans-unit>
+            <trans-unit id="yrcDu3g">
+                <source>label.guided_step_book_apple_delivery_editions</source>
+                <target>Pristatomi leidimai</target>
+            </trans-unit>
+            <trans-unit id="EYQUYwz">
+                <source>label.guided_step_book_apple_delivery_open</source>
+                <target>„Apple Books“ nustatymai</target>
+            </trans-unit>
+            <trans-unit id="yQf.53Q">
+                <source>label.guided_step_book_apple_delivery_transporter</source>
+                <target>„Transporter“ kelias</target>
+            </trans-unit>
+            <trans-unit id="CsL_Bx8">
+                <source>label.guided_step_book_category_creation_code</source>
+                <target>Klasifikacijos kodai</target>
+            </trans-unit>
+            <trans-unit id="brfTO8G">
+                <source>label.guided_step_book_category_creation_done</source>
+                <target>Atlikta</target>
+            </trans-unit>
+            <trans-unit id="JHMjd6m">
+                <source>label.guided_step_book_category_creation_new</source>
+                <target>Sukurti</target>
+            </trans-unit>
+            <trans-unit id="magZAfd">
+                <source>label.guided_step_book_category_creation_open</source>
+                <target>Atverti kategorijas</target>
+            </trans-unit>
+            <trans-unit id="0q5di8m">
+                <source>label.guided_step_book_category_creation_save</source>
+                <target>Išsaugoti</target>
+            </trans-unit>
+            <trans-unit id="kNKbB.o">
+                <source>label.guided_step_book_category_creation_summary</source>
+                <target>Pristatymas</target>
+            </trans-unit>
+            <trans-unit id="XfYYiRM">
+                <source>label.guided_step_book_category_creation_title</source>
+                <target>Pavadinimas</target>
+            </trans-unit>
+            <trans-unit id="98hgU5A">
+                <source>label.guided_step_book_character_creation_done</source>
+                <target>Serija turi savo veikėjus</target>
+            </trans-unit>
+            <trans-unit id="jRhfcsm">
+                <source>label.guided_step_book_character_creation_group</source>
+                <target>Prireikus priskirti grupei</target>
+            </trans-unit>
+            <trans-unit id="T3y7829">
+                <source>label.guided_step_book_character_creation_name</source>
+                <target>Suteikti vardą</target>
+            </trans-unit>
+            <trans-unit id="16jqOCM">
+                <source>label.guided_step_book_character_creation_new</source>
+                <target>Sukurti veikėją</target>
+            </trans-unit>
+            <trans-unit id="FaVl9Mo">
+                <source>label.guided_step_book_character_creation_open</source>
+                <target>Atverti veikėjus</target>
+            </trans-unit>
+            <trans-unit id="EHfTCTO">
+                <source>label.guided_step_book_character_creation_portrait</source>
+                <target>Suteikti veidą</target>
+            </trans-unit>
+            <trans-unit id="Ie2Pt6y">
+                <source>label.guided_step_book_character_creation_presentation</source>
+                <target>Pristatyti veikėją</target>
+            </trans-unit>
+            <trans-unit id="D7KTHA7">
+                <source>label.guided_step_book_character_creation_save</source>
+                <target>Išsaugoti</target>
+            </trans-unit>
+            <trans-unit id="LmEfPv4">
+                <source>label.guided_step_book_character_creation_serie</source>
+                <target>Priskirti serijai</target>
+            </trans-unit>
+            <trans-unit id="rJJeM9m">
+                <source>label.guided_step_book_character_creation_slug</source>
+                <target>Patikrinti adresą</target>
+            </trans-unit>
+            <trans-unit id="a3gAtCW">
+                <source>label.guided_step_book_colorings_list</source>
+                <target>Pridėti piešinius</target>
+            </trans-unit>
+            <trans-unit id="Yx5Zlct">
+                <source>label.guided_step_book_colorings_preview</source>
+                <target>Patikrinti juos prieš pasirodant</target>
+            </trans-unit>
+            <trans-unit id="8EtrFFM">
+                <source>label.guided_step_book_composition_add</source>
+                <target>Pridėti bloką</target>
+            </trans-unit>
+            <trans-unit id="EAWPGoE">
+                <source>label.guided_step_book_composition_done</source>
+                <target>Puslapis sudarytas</target>
+            </trans-unit>
+            <trans-unit id="LCHRmAw">
+                <source>label.guided_step_book_composition_edit</source>
+                <target>Redaguoti knygą</target>
+            </trans-unit>
+            <trans-unit id="s0X0VjJ">
+                <source>label.guided_step_book_composition_heading</source>
+                <target>Įžangą parašyti pačiame bloke</target>
+            </trans-unit>
+            <trans-unit id="XUDzoXg">
+                <source>label.guided_step_book_composition_listing</source>
+                <target>Pasirinkti katalogo sąrašą</target>
+            </trans-unit>
+            <trans-unit id="hiz8WZC">
+                <source>label.guided_step_book_composition_open</source>
+                <target>Atverti knygas</target>
+            </trans-unit>
+            <trans-unit id="PDm39I8">
+                <source>label.guided_step_book_composition_save</source>
+                <target>Išsaugoti knygą</target>
+            </trans-unit>
+            <trans-unit id="llAwvx2">
+                <source>label.guided_step_book_composition_tab</source>
+                <target>Atverti skirtuką „Blokai“</target>
+            </trans-unit>
+            <trans-unit id="ezePHfM">
+                <source>label.guided_step_book_contributor_creation_done</source>
+                <target>Asmuo įtrauktas į katalogą</target>
+            </trans-unit>
+            <trans-unit id="T7ttjxD">
+                <source>label.guided_step_book_contributor_creation_links</source>
+                <target>Kur galima įsigyti jo knygų</target>
+            </trans-unit>
+            <trans-unit id="W2.gBd2">
+                <source>label.guided_step_book_contributor_creation_name</source>
+                <target>Įvesti vardą ir pavardę</target>
+            </trans-unit>
+            <trans-unit id="dK1LnYl">
+                <source>label.guided_step_book_contributor_creation_new</source>
+                <target>Spustelėti „Pridėti“</target>
+            </trans-unit>
+            <trans-unit id="Nj3zdsg">
+                <source>label.guided_step_book_contributor_creation_open</source>
+                <target>Atverti „Autoriai ir iliustruotojai“</target>
+            </trans-unit>
+            <trans-unit id="L9u2_8t">
+                <source>label.guided_step_book_contributor_creation_portrait</source>
+                <target>Įkelti portretą</target>
+            </trans-unit>
+            <trans-unit id="y0guhNO">
+                <source>label.guided_step_book_contributor_creation_save</source>
+                <target>Išsaugoti</target>
+            </trans-unit>
+            <trans-unit id="GcLYalj">
+                <source>label.guided_step_book_contributor_creation_summary</source>
+                <target>Parašyti biografiją</target>
+            </trans-unit>
+            <trans-unit id="Fs4JtHA">
+                <source>label.guided_step_book_contributor_creation_website</source>
+                <target>Nurodyti svetainę</target>
+            </trans-unit>
+            <trans-unit id="kBrZaFD">
+                <source>label.guided_step_book_creation_author</source>
+                <target>Nurodyti autorių</target>
+            </trans-unit>
+            <trans-unit id="_VVsFwO">
+                <source>label.guided_step_book_creation_categories</source>
+                <target>Kategorijos</target>
+            </trans-unit>
+            <trans-unit id="r3JBrmu">
+                <source>label.guided_step_book_creation_contributors</source>
+                <target>Nurodyti kitus prisidėjusius asmenis</target>
+            </trans-unit>
+            <trans-unit id="AHQWS0V">
+                <source>label.guided_step_book_creation_done</source>
+                <target>Knyga išleista</target>
+            </trans-unit>
+            <trans-unit id="GgaitM0">
+                <source>label.guided_step_book_creation_edition_channels</source>
+                <target>Pasirinkti platinimo kanalus</target>
+            </trans-unit>
+            <trans-unit id="PwRtO8d">
+                <source>label.guided_step_book_creation_editions</source>
+                <target>Pridėti leidimus</target>
+            </trans-unit>
+            <trans-unit id="kHcVJom">
+                <source>label.guided_step_book_creation_editions_add</source>
+                <target>Pridėti leidimą</target>
+            </trans-unit>
+            <trans-unit id="bCq2l8L">
+                <source>label.guided_step_book_creation_new</source>
+                <target>Sukurti knygą</target>
+            </trans-unit>
+            <trans-unit id="Wmxx5wx">
+                <source>label.guided_step_book_creation_open</source>
+                <target>Atverti knygas</target>
+            </trans-unit>
+            <trans-unit id="HeNzTmi">
+                <source>label.guided_step_book_creation_page_tab</source>
+                <target>Atverti skirtuką „Puslapis“</target>
+            </trans-unit>
+            <trans-unit id="WRbMRY9">
+                <source>label.guided_step_book_creation_published</source>
+                <target>Nurodyti išleidimo datą</target>
+            </trans-unit>
+            <trans-unit id="St9PERz">
+                <source>label.guided_step_book_creation_report</source>
+                <target>Įjungti arba išjungti pranešimus apie problemas</target>
+            </trans-unit>
+            <trans-unit id="X0hP6co">
+                <source>label.guided_step_book_creation_save</source>
+                <target>Išsaugoti knygą</target>
+            </trans-unit>
+            <trans-unit id="Q6u5St9">
+                <source>label.guided_step_book_creation_serie</source>
+                <target>Priskirti serijai</target>
+            </trans-unit>
+            <trans-unit id="r8dIS66">
+                <source>label.guided_step_book_creation_title</source>
+                <target>Suteikti pavadinimą</target>
+            </trans-unit>
+            <trans-unit id="uaCOur8">
+                <source>label.guided_step_book_duplication_done</source>
+                <target>Kopija yra visavertė knyga</target>
+            </trans-unit>
+            <trans-unit id="iEuaVgv">
+                <source>label.guided_step_book_duplication_duplicate</source>
+                <target>Spustelėti „Dubliuoti“</target>
+            </trans-unit>
+            <trans-unit id="MZ4szrN">
+                <source>label.guided_step_book_duplication_open</source>
+                <target>Atverti „Knygos“</target>
+            </trans-unit>
+            <trans-unit id="u2VTaV1">
+                <source>label.guided_step_book_duplication_save</source>
+                <target>Išsaugoti</target>
+            </trans-unit>
+            <trans-unit id="t8L9Ndy">
+                <source>label.guided_step_book_duplication_title</source>
+                <target>Pervadinti kopiją</target>
+            </trans-unit>
+            <trans-unit id="8ksUY7n">
+                <source>label.guided_step_book_edition_sale_channels</source>
+                <target>Pažymėti platinimo kanalus</target>
+            </trans-unit>
+            <trans-unit id="nyyUER3">
+                <source>label.guided_step_book_edition_sale_covers</source>
+                <target>Įkelti viršelius</target>
+            </trans-unit>
+            <trans-unit id="WecJhTI">
+                <source>label.guided_step_book_edition_sale_done</source>
+                <target>Leidimas parduodamas</target>
+            </trans-unit>
+            <trans-unit id="1iQb8Z2">
+                <source>label.guided_step_book_edition_sale_edit</source>
+                <target>Redaguoti knygą</target>
+            </trans-unit>
+            <trans-unit id="XhoSfGm">
+                <source>label.guided_step_book_edition_sale_files</source>
+                <target>Įkelti failus ir nurodyti jų kainas</target>
+            </trans-unit>
+            <trans-unit id="4Pewzfi">
+                <source>label.guided_step_book_edition_sale_open</source>
+                <target>Atverti „Knygos“</target>
+            </trans-unit>
+            <trans-unit id="lXoSolY">
+                <source>label.guided_step_book_edition_sale_save</source>
+                <target>Išsaugoti knygą</target>
+            </trans-unit>
+            <trans-unit id="DYcLftq">
+                <source>label.guided_step_book_edition_sale_tab</source>
+                <target>Atverti skirtuką „Puslapis“</target>
+            </trans-unit>
+            <trans-unit id="tghcDPW">
+                <source>label.guided_step_book_edition_sale_unfold</source>
+                <target>Išskleisti leidimą</target>
+            </trans-unit>
+            <trans-unit id="vzfT2bF">
+                <source>label.guided_step_book_edition_withdrawal_done</source>
+                <target>Leidimas išparduotas</target>
+            </trans-unit>
+            <trans-unit id="1tWrgXi">
+                <source>label.guided_step_book_edition_withdrawal_edit</source>
+                <target>Redaguoti knygą</target>
+            </trans-unit>
+            <trans-unit id="v2XZDc2">
+                <source>label.guided_step_book_edition_withdrawal_open</source>
+                <target>Atverti „Knygos“</target>
+            </trans-unit>
+            <trans-unit id="40uX7Qf">
+                <source>label.guided_step_book_edition_withdrawal_out_of_print</source>
+                <target>Pažymėti „Išparduota“</target>
+            </trans-unit>
+            <trans-unit id="3hmcziC">
+                <source>label.guided_step_book_edition_withdrawal_save</source>
+                <target>Išsaugoti knygą</target>
+            </trans-unit>
+            <trans-unit id="m4XDwgO">
+                <source>label.guided_step_book_edition_withdrawal_tab</source>
+                <target>Atverti skirtuką „Puslapis“</target>
+            </trans-unit>
+            <trans-unit id="0uXQKs.">
+                <source>label.guided_step_book_edition_withdrawal_unfold</source>
+                <target>Išskleisti leidimą</target>
+            </trans-unit>
+            <trans-unit id="._biBpn">
+                <source>label.guided_step_book_export_done</source>
+                <target>Failas jūsų kompiuteryje</target>
+            </trans-unit>
+            <trans-unit id="ULdRQkW">
+                <source>label.guided_step_book_export_format</source>
+                <target>Pasirinkti formatą</target>
+            </trans-unit>
+            <trans-unit id="dUz.hdf">
+                <source>label.guided_step_book_export_group</source>
+                <target>Išskleisti „Eksportuoti“</target>
+            </trans-unit>
+            <trans-unit id="l8fxUAK">
+                <source>label.guided_step_book_export_open</source>
+                <target>Atverti „Knygos“</target>
+            </trans-unit>
+            <trans-unit id="iNRwswL">
+                <source>label.guided_step_book_export_select</source>
+                <target>Pažymėti eilutes</target>
+            </trans-unit>
+            <trans-unit id="Gzulau8">
+                <source>label.guided_step_book_export_selection</source>
+                <target>Eksportuoti pažymėtas eilutes</target>
+            </trans-unit>
+            <trans-unit id="DPrkE93">
+                <source>label.guided_step_book_hidden_done</source>
+                <target>Knyga pašalinta iš svetainės</target>
+            </trans-unit>
+            <trans-unit id="oSG6SO3">
+                <source>label.guided_step_book_hidden_edit</source>
+                <target>Atverti knygą</target>
+            </trans-unit>
+            <trans-unit id="bGUB4rq">
+                <source>label.guided_step_book_hidden_field</source>
+                <target>Rasti jungiklį „Paslėpta“</target>
+            </trans-unit>
+            <trans-unit id="FcFWNoI">
+                <source>label.guided_step_book_hidden_open</source>
+                <target>Atverti katalogą</target>
+            </trans-unit>
+            <trans-unit id="BWLwocj">
+                <source>label.guided_step_book_hidden_save</source>
+                <target>Išsaugoti knygą</target>
+            </trans-unit>
+            <trans-unit id="gVP4uae">
+                <source>label.guided_step_book_hidden_switch</source>
+                <target>Perjungti eilutę į „Paslėpta“</target>
+            </trans-unit>
+            <trans-unit id="31MTdyQ">
+                <source>label.guided_step_book_index_blocks</source>
+                <target>Sudėlioti, kas rodoma virš sąrašo</target>
+            </trans-unit>
+            <trans-unit id="pn9Tn0T">
+                <source>label.guided_step_book_index_intro</source>
+                <target>Parašyti pasveikinimo sakinį</target>
+            </trans-unit>
+            <trans-unit id="LUl78yT">
+                <source>label.guided_step_book_index_open</source>
+                <target>Atverti knygų puslapį</target>
+            </trans-unit>
+            <trans-unit id="wRYLiMx">
+                <source>label.guided_step_book_index_save</source>
+                <target>Išsaugoti</target>
+            </trans-unit>
+            <trans-unit id="k5fy8jR">
+                <source>label.guided_step_book_listen_audios</source>
+                <target>Įkelti įrašą</target>
+            </trans-unit>
+            <trans-unit id="gqnjuSc">
+                <source>label.guided_step_book_listen_cues</source>
+                <target>Įkelti laiko žymes</target>
+            </trans-unit>
+            <trans-unit id="uXd2u7h">
+                <source>label.guided_step_book_listen_done</source>
+                <target>Knygos galima klausytis</target>
+            </trans-unit>
+            <trans-unit id="FWaDppm">
+                <source>label.guided_step_book_listen_edit</source>
+                <target>Redaguoti esamą knygą</target>
+            </trans-unit>
+            <trans-unit id="V2owBho">
+                <source>label.guided_step_book_listen_open</source>
+                <target>Atverti katalogą</target>
+            </trans-unit>
+            <trans-unit id="ezskkFE">
+                <source>label.guided_step_book_listen_pages</source>
+                <target>Įkelti puslapius</target>
+            </trans-unit>
+            <trans-unit id="IPn5pmX">
+                <source>label.guided_step_book_listen_save</source>
+                <target>Išsaugoti</target>
+            </trans-unit>
+            <trans-unit id="q3nYC.p">
+                <source>label.guided_step_book_listen_tab</source>
+                <target>Atverti skirtuką „Puslapis“</target>
+            </trans-unit>
+            <trans-unit id="gyflFGQ">
+                <source>label.guided_step_book_media_move_done</source>
+                <target>Failas perkeltas į kitą sąrašą</target>
+            </trans-unit>
+            <trans-unit id="q8b9XiV">
+                <source>label.guided_step_book_media_move_edit</source>
+                <target>Redaguoti esamą knygą</target>
+            </trans-unit>
+            <trans-unit id="cbJARJb">
+                <source>label.guided_step_book_media_move_handle</source>
+                <target>Paimti eilutę už rankenėlės</target>
+            </trans-unit>
+            <trans-unit id="YJB04Qd">
+                <source>label.guided_step_book_media_move_open</source>
+                <target>Atverti „Knygos“</target>
+            </trans-unit>
+            <trans-unit id="vwfszAl">
+                <source>label.guided_step_book_media_move_pages</source>
+                <target>Rasti puslapius</target>
+            </trans-unit>
+            <trans-unit id="tpdpeQW">
+                <source>label.guided_step_book_media_move_tab</source>
+                <target>Atverti skirtuką „Puslapis“</target>
+            </trans-unit>
+            <trans-unit id="kqliaXO">
+                <source>label.guided_step_book_onix_feed_codes</source>
+                <target>Kategorijų kodai</target>
+            </trans-unit>
+            <trans-unit id="NXtCHE5">
+                <source>label.guided_step_book_onix_feed_done</source>
+                <target>Srautas atvertas</target>
+            </trans-unit>
+            <trans-unit id="1EEfXJp">
+                <source>label.guided_step_book_onix_feed_edit</source>
+                <target>Redaguoti nustatymą</target>
+            </trans-unit>
+            <trans-unit id="9NwuK0O">
+                <source>label.guided_step_book_onix_feed_open</source>
+                <target>Srauto nustatymai</target>
+            </trans-unit>
+            <trans-unit id="MVORvCk">
+                <source>label.guided_step_book_onix_feed_price</source>
+                <target>Kiekvieno leidimo kaina</target>
+            </trans-unit>
+            <trans-unit id="g69EUAU">
+                <source>label.guided_step_book_onix_feed_publisher</source>
+                <target>Leidyklos pavadinimas</target>
+            </trans-unit>
+            <trans-unit id="wGrW78y">
+                <source>label.guided_step_book_onix_feed_route</source>
+                <target>Srauto adresas</target>
+            </trans-unit>
+            <trans-unit id="lo66gRg">
+                <source>label.guided_step_book_printables_done</source>
+                <target>Išsaugoti</target>
+            </trans-unit>
+            <trans-unit id="fsw4ulY">
+                <source>label.guided_step_book_printables_edit</source>
+                <target>Redaguoti knygą</target>
+            </trans-unit>
+            <trans-unit id="wWx6YW7">
+                <source>label.guided_step_book_printables_list</source>
+                <target>Pridėti PDF failus</target>
+            </trans-unit>
+            <trans-unit id="IJR7QyX">
+                <source>label.guided_step_book_printables_open</source>
+                <target>Atverti knygų sąrašą</target>
+            </trans-unit>
+            <trans-unit id="9s_P1GA">
+                <source>label.guided_step_book_printables_tab</source>
+                <target>Atverti skirtuką „Puslapis“</target>
+            </trans-unit>
+            <trans-unit id="yilasXR">
+                <source>label.guided_step_book_reader_add</source>
+                <target>Pridėti bloką</target>
+            </trans-unit>
+            <trans-unit id="sMLYucH">
+                <source>label.guided_step_book_reader_auto_advance</source>
+                <target>Leisti balsui versti puslapius</target>
+            </trans-unit>
+            <trans-unit id="Bj0THum">
+                <source>label.guided_step_book_reader_cues</source>
+                <target>Nustatyti puslapių laiką</target>
+            </trans-unit>
+            <trans-unit id="59KYh2N">
+                <source>label.guided_step_book_reader_done</source>
+                <target>Grotuvas paruoštas</target>
+            </trans-unit>
+            <trans-unit id="aDR2EaP">
+                <source>label.guided_step_book_reader_edit</source>
+                <target>Redaguoti knygą</target>
+            </trans-unit>
+            <trans-unit id="QnJi367">
+                <source>label.guided_step_book_reader_id</source>
+                <target>Suteikti grotuvui identifikatorių</target>
+            </trans-unit>
+            <trans-unit id="RjacHFG">
+                <source>label.guided_step_book_reader_kind</source>
+                <target>Pasirinkti grotuvą</target>
+            </trans-unit>
+            <trans-unit id="Ca.4d_U">
+                <source>label.guided_step_book_reader_listen</source>
+                <target>O klausymosi puslapis?</target>
+            </trans-unit>
+            <trans-unit id="p84J8SH">
+                <source>label.guided_step_book_reader_medias</source>
+                <target>Pridėti puslapius ir įrašą</target>
+            </trans-unit>
+            <trans-unit id="95a8yt3">
+                <source>label.guided_step_book_reader_open</source>
+                <target>Atverti katalogą</target>
+            </trans-unit>
+            <trans-unit id="i_.kfxi">
+                <source>label.guided_step_book_reader_save</source>
+                <target>Išsaugoti</target>
+            </trans-unit>
+            <trans-unit id="GF.Nu1N">
+                <source>label.guided_step_book_reader_tab</source>
+                <target>Pereiti prie blokų</target>
+            </trans-unit>
+            <trans-unit id="vxlTXH9">
+                <source>label.guided_step_book_serie_creation_author</source>
+                <target>Nurodyti autorių</target>
+            </trans-unit>
+            <trans-unit id="rA2nQBx">
+                <source>label.guided_step_book_serie_creation_covers</source>
+                <target>Įkelti viršelį</target>
+            </trans-unit>
+            <trans-unit id="wm4.DVG">
+                <source>label.guided_step_book_serie_creation_done</source>
+                <target>Serija sukurta</target>
+            </trans-unit>
+            <trans-unit id="LYxNJbH">
+                <source>label.guided_step_book_serie_creation_flyer</source>
+                <target>Įkelti skrajutę</target>
+            </trans-unit>
+            <trans-unit id="cS2j7Cd">
+                <source>label.guided_step_book_serie_creation_kind</source>
+                <target>Pasirinkti tipą</target>
+            </trans-unit>
+            <trans-unit id="X7WOJ_w">
+                <source>label.guided_step_book_serie_creation_new</source>
+                <target>Sukurti seriją</target>
+            </trans-unit>
+            <trans-unit id="uIiGkw2">
+                <source>label.guided_step_book_serie_creation_open</source>
+                <target>Atverti serijas</target>
+            </trans-unit>
+            <trans-unit id="uuhUdEM">
+                <source>label.guided_step_book_serie_creation_save</source>
+                <target>Išsaugoti seriją</target>
+            </trans-unit>
+            <trans-unit id="U9U3glF">
+                <source>label.guided_step_book_serie_creation_summary</source>
+                <target>Parašyti santrauką</target>
+            </trans-unit>
+            <trans-unit id="2IxEFDa">
+                <source>label.guided_step_book_serie_creation_title</source>
+                <target>Suteikti pavadinimą</target>
+            </trans-unit>
+            <trans-unit id="6oYJgSV">
+                <source>label.guided_step_book_sorting_column</source>
+                <target>Pažvelgti į stulpelį „Pozicija“</target>
+            </trans-unit>
+            <trans-unit id="E6Vuuwp">
+                <source>label.guided_step_book_sorting_done</source>
+                <target>Svetainė laikosi šios tvarkos</target>
+            </trans-unit>
+            <trans-unit id="SMsJMZH">
+                <source>label.guided_step_book_sorting_handle</source>
+                <target>Nuvilkti eilutę už rankenėlės</target>
+            </trans-unit>
+            <trans-unit id="Yb79XfM">
+                <source>label.guided_step_book_sorting_open</source>
+                <target>Atverti „Serijos“</target>
+            </trans-unit>
+            <trans-unit id="0LQKKD8">
+                <source>label.guided_step_book_strip_creation_characters</source>
+                <target>Nurodyti, kas kalba</target>
+            </trans-unit>
+            <trans-unit id="KCK8HEk">
+                <source>label.guided_step_book_strip_creation_done</source>
+                <target>Komikso puslapis jau svetainėje</target>
+            </trans-unit>
+            <trans-unit id="iqbMk5d">
+                <source>label.guided_step_book_strip_creation_media_tab</source>
+                <target>Atverti skirtuką „Medija“</target>
+            </trans-unit>
+            <trans-unit id="Et9Ju5b">
+                <source>label.guided_step_book_strip_creation_medias</source>
+                <target>Įkelti piešinį</target>
+            </trans-unit>
+            <trans-unit id="KQ_EU6l">
+                <source>label.guided_step_book_strip_creation_new</source>
+                <target>Sukurti komikso puslapį</target>
+            </trans-unit>
+            <trans-unit id="cdYPadH">
+                <source>label.guided_step_book_strip_creation_number</source>
+                <target>Suteikti numerį</target>
+            </trans-unit>
+            <trans-unit id="mUJ6X4C">
+                <source>label.guided_step_book_strip_creation_open</source>
+                <target>Atverti komikso puslapius</target>
+            </trans-unit>
+            <trans-unit id="ibSAfpH">
+                <source>label.guided_step_book_strip_creation_published</source>
+                <target>Nurodyti pasirodymo datą</target>
+            </trans-unit>
+            <trans-unit id="Lvu9crm">
+                <source>label.guided_step_book_strip_creation_save</source>
+                <target>Išsaugoti</target>
+            </trans-unit>
+            <trans-unit id="V_B.uPO">
+                <source>label.guided_step_book_strip_creation_serie</source>
+                <target>Priskirti serijai</target>
+            </trans-unit>
+            <trans-unit id="eJnKowv">
+                <source>label.guided_step_book_strip_creation_title</source>
+                <target>Suteikti pavadinimą</target>
+            </trans-unit>
+            <trans-unit id="BFz211V">
+                <source>label.guided_step_book_translation_action</source>
+                <target>Atverti kalbos ekraną</target>
+            </trans-unit>
+            <trans-unit id="f2sd9FI">
+                <source>label.guided_step_book_translation_done</source>
+                <target>Knygą galima skaityti šia kalba</target>
+            </trans-unit>
+            <trans-unit id="zYWWz4X">
+                <source>label.guided_step_book_translation_locale</source>
+                <target>Pasirinkti kalbą</target>
+            </trans-unit>
+            <trans-unit id="QqkW.Ip">
+                <source>label.guided_step_book_translation_open</source>
+                <target>Atverti katalogą</target>
+            </trans-unit>
+            <trans-unit id="7hk52yW">
+                <source>label.guided_step_book_translation_save</source>
+                <target>Išsaugoti</target>
+            </trans-unit>
+            <trans-unit id="WadSqJk">
+                <source>label.guided_step_book_translation_summary</source>
+                <target>Išversti santrauką</target>
+            </trans-unit>
+            <trans-unit id="M.t_Yip">
+                <source>label.guided_step_book_translation_title</source>
+                <target>Išversti pavadinimą</target>
+            </trans-unit>
+            <trans-unit id="omgz67L">
+                <source>label.guided_step_book_trash_delete</source>
+                <target>Perkelti knygą į šiukšliadėžę</target>
+            </trans-unit>
+            <trans-unit id="pA9ispE">
+                <source>label.guided_step_book_trash_done</source>
+                <target>Knyga šiukšliadėžėje</target>
+            </trans-unit>
+            <trans-unit id="tw899tf">
+                <source>label.guided_step_book_trash_open</source>
+                <target>Atverti katalogą</target>
+            </trans-unit>
+            <trans-unit id="zTUSiEd">
+                <source>label.guided_step_book_trash_switch</source>
+                <target>Pažvelgti į šiukšliadėžę</target>
+            </trans-unit>
+            <trans-unit id="6nOpxha">
+                <source>label.guided_step_book_version_publication_done</source>
+                <target>Nauja versija išleista</target>
+            </trans-unit>
+            <trans-unit id="7ej4vQO">
+                <source>label.guided_step_book_version_publication_editions</source>
+                <target>Nurodyti naują formatą</target>
+            </trans-unit>
+            <trans-unit id="IXNadIW">
+                <source>label.guided_step_book_version_publication_open</source>
+                <target>Atverti katalogą</target>
+            </trans-unit>
+            <trans-unit id="SecFyj3">
+                <source>label.guided_step_book_version_publication_page_tab</source>
+                <target>Atverti skirtuką „Puslapis“</target>
+            </trans-unit>
+            <trans-unit id="DMk5Xgn">
+                <source>label.guided_step_book_version_publication_pages</source>
+                <target>Įkelti naujus puslapius</target>
+            </trans-unit>
+            <trans-unit id="IreQ5kh">
+                <source>label.guided_step_book_version_publication_previous</source>
+                <target>Patikrinti dvynę</target>
+            </trans-unit>
+            <trans-unit id="9CpPQbg">
+                <source>label.guided_step_book_version_publication_publish</source>
+                <target>Sukurti naują knygos versiją</target>
+            </trans-unit>
+            <trans-unit id="zsR1kmI">
+                <source>label.guided_step_book_version_publication_save</source>
+                <target>Išsaugoti</target>
+            </trans-unit>
+            <trans-unit id="2E2NOD8">
+                <source>label.guided_step_book_video_add</source>
+                <target>Pridėti vaizdo įrašą</target>
+            </trans-unit>
+            <trans-unit id="D1IGu3B">
+                <source>label.guided_step_book_video_done</source>
+                <target>Vaizdo įrašas jau svetainėje</target>
+            </trans-unit>
+            <trans-unit id=".0mqGSz">
+                <source>label.guided_step_book_video_edit</source>
+                <target>Redaguoti knygą</target>
+            </trans-unit>
+            <trans-unit id="c7.mb6v">
+                <source>label.guided_step_book_video_open</source>
+                <target>Atverti „Knygos“</target>
+            </trans-unit>
+            <trans-unit id="gV6CARg">
+                <source>label.guided_step_book_video_save</source>
+                <target>Išsaugoti knygą</target>
+            </trans-unit>
+            <trans-unit id="Jhq1dKn">
+                <source>label.guided_step_book_video_tab</source>
+                <target>Atverti skirtuką „Puslapis“</target>
+            </trans-unit>
+            <trans-unit id="c2c4Uz4">
+                <source>label.guided_step_book_video_url</source>
+                <target>Įklijuoti adresą</target>
+            </trans-unit>
+            <trans-unit id="T5sqP.N">
+                <source>label.health_check_link_broken</source>
+                <target>Neveikianti nuoroda (HTTP %code%)</target>
+            </trans-unit>
+            <trans-unit id="DOJ7pMz">
+                <source>label.health_check_link_internal</source>
+                <target>Pačios svetainės adresas: kol svetainės adresas nenurodytas, tikrinti nėra ko.</target>
+            </trans-unit>
+            <trans-unit id="7cT9Emx">
+                <source>label.health_check_link_invalid</source>
+                <target>Netinkamas adresas: platformai nurodomas visas adresas, įskaitant protokolą</target>
+            </trans-unit>
+            <trans-unit id="0Mnj4tJ">
+                <source>label.health_check_link_ok</source>
+                <target>Nuoroda pasiekiama (HTTP %code%)</target>
+            </trans-unit>
+            <trans-unit id="7QuGHmg">
+                <source>label.health_check_link_refused</source>
+                <target>Platforma neleidžia automatinio tikrinimo (HTTP %code%)</target>
+            </trans-unit>
+            <trans-unit id="CXF8rlr">
+                <source>label.health_check_link_unreachable</source>
+                <target>Atsakymo nėra: baigėsi laukimo laikas, domenas nerastas arba ryšys atmestas</target>
+            </trans-unit>
+            <trans-unit id="F3Oy_bs">
+                <source>label.hero</source>
+                <target>Puslapio antraštė</target>
+            </trans-unit>
+            <trans-unit id="w3xdU2K">
+                <source>label.hidden</source>
+                <target>Paslėptas</target>
+            </trans-unit>
+            <trans-unit id="lnkpGAh">
+                <source>label.hidden-help</source>
+                <target>Paslėpus knyga lieka čia su visu savo turiniu, bet neberodoma svetainėje, o kitą kartą atnaujinus svetainės žemėlapį – ir jame</target>
+            </trans-unit>
+            <trans-unit id="n8eShlM">
+                <source>label.illustrator</source>
+                <target>Iliustruotojas</target>
+            </trans-unit>
+            <trans-unit id="96Owpzg">
+                <source>label.illustrator-help</source>
+                <target>Jei laukas tuščias, knygai priskiriamas jos serijos iliustruotojas.</target>
+            </trans-unit>
+            <trans-unit id="ak4Wfta">
+                <source>label.illustrator_website</source>
+                <target>Iliustruotojo svetainė</target>
+            </trans-unit>
+            <trans-unit id="vdNqq8K">
+                <source>label.info_book</source>
+                <target>Visų išleistų knygų sąrašas. Kurkite, redaguokite arba trinkite knygas: informacija, autorius, iliustruotojas, pardavimo nuorodos, rinkodara, spauda ir turinio blokai.</target>
+            </trans-unit>
+            <trans-unit id="4A6KvGV">
+                <source>label.info_books_index</source>
+                <target>Knygų sąrašo puslapis: tai, kas jame rašoma virš išvardytų knygų, sudaroma iš tų pačių blokų kaip ir knygos puslapis.</target>
+            </trans-unit>
+            <trans-unit id="rBI9eRF">
+                <source>label.info_category</source>
+                <target>Visų katalogo kategorijų sąrašas. Kurkite, redaguokite arba trinkite kategorijas; čia pat tvarkomi ir jų puslapių turinio blokai. Knygai kategorijos – tiek, kiek reikia – priskiriamos jos pačios formoje.</target>
+            </trans-unit>
+            <trans-unit id="_GRvq0D">
+                <source>label.info_character</source>
+                <target>Kas gyvena jūsų serijose: veikėjas turi veidą, pristatymą ir URL dalį, pagal kurią filtruojami jo komikso puslapiai.</target>
+            </trans-unit>
+            <trans-unit id="nD1o3ug">
+                <source>label.info_contributor</source>
+                <target>Katalogo autoriai ir iliustruotojai. Kiekvienas turi savo puslapį, kuriame išvardyti jo darbai. Knygoje ar serijoje jie pasirenkami iš šio sąrašo, užuot vardą ir pavardę vedus iš naujo.</target>
+            </trans-unit>
+            <trans-unit id="GnG1EEx">
+                <source>label.info_serie</source>
+                <target>Visų turimų serijų (knygų arba komikso puslapių) sąrašas. Kurkite, redaguokite arba trinkite serijas; čia pat tvarkomi ir viršeliai, logotipai bei turinio blokai.</target>
+            </trans-unit>
+            <trans-unit id="5jiWcnN">
+                <source>label.info_strip</source>
+                <target>Visų paskelbtų komikso puslapių sąrašas. Kurkite, redaguokite arba trinkite serijai priskirtus komikso puslapius; čia pat tvarkoma ir medija bei turinio blokai.</target>
+            </trans-unit>
+            <trans-unit id="JiCbNQT">
+                <source>label.info_versions</source>
+                <target>Parduotuvėje galima įsigyti PDF, EPUB ir garso versijas</target>
+            </trans-unit>
+            <trans-unit id="4meBJqw">
+                <source>label.informations</source>
+                <target>Informacija</target>
+            </trans-unit>
+            <trans-unit id="YtqDGiK">
+                <source>label.intro</source>
+                <target>Įžanginis sakinys</target>
+            </trans-unit>
+            <trans-unit id="e9WnV3E">
+                <source>label.intro-help</source>
+                <target>Sakinys, kuris kataloge rodomas virš viso kito; jei laukas tuščias, puslapyje rodomas numatytasis</target>
+            </trans-unit>
+            <trans-unit id="epzp_XV">
+                <source>label.isbn</source>
+                <target>ISBN</target>
+            </trans-unit>
+            <trans-unit id="NdoELG0">
+                <source>label.kind</source>
+                <target>Tipas</target>
+            </trans-unit>
+            <trans-unit id="Ogsv.lD">
+                <source>label.language</source>
+                <target>Kalba</target>
+            </trans-unit>
+            <trans-unit id="O2cYnja">
+                <source>label.link_kind</source>
+                <target>Platforma</target>
+            </trans-unit>
+            <trans-unit id="1o36fiC">
+                <source>label.link_shop</source>
+                <target>Mūsų parduotuvė</target>
+            </trans-unit>
+            <trans-unit id="a_COAJl">
+                <source>label.link_url</source>
+                <target>Adresas</target>
+            </trans-unit>
+            <trans-unit id="QFClv0P">
+                <source>label.link_url-help</source>
+                <target>Knygos puslapio platformoje adresas, nukopijuotas toks, koks yra</target>
+            </trans-unit>
+            <trans-unit id="7BYqEbj">
+                <source>label.links</source>
+                <target>Nuorodos</target>
+            </trans-unit>
+            <trans-unit id="cmegPzc">
+                <source>label.listen_book_page</source>
+                <target>Žiūrėti knygos puslapį</target>
+            </trans-unit>
+            <trans-unit id="lEOK178">
+                <source>label.listen_download</source>
+                <target>Atsisiųsti ir klausytis neprisijungus</target>
+            </trans-unit>
+            <trans-unit id="dlHaEys">
+                <source>label.listen_empty</source>
+                <target>Kol kas nėra knygų, kurių būtų galima klausytis.</target>
+            </trans-unit>
+            <trans-unit id="m_ePHcV">
+                <source>label.listen_index</source>
+                <target>Klausomos knygos</target>
+            </trans-unit>
+            <trans-unit id="GJrzplD">
+                <source>label.listen_links-help</source>
+                <target>Tinklalaidžių programėlės ir garsinių knygų parduotuvės, kuriose galima klausytis knygos.</target>
+            </trans-unit>
+            <trans-unit id="S_Q22.F">
+                <source>label.listen_plays</source>
+                <target>%count% perklausa|%count% perklausos|%count% perklausų</target>
+            </trans-unit>
+            <trans-unit id="3GxSEoz">
+                <source>label.listen_to</source>
+                <target>Klausytis: %title%</target>
+            </trans-unit>
+            <trans-unit id="QTcROVI">
+                <source>label.listen_with_pages</source>
+                <target>Klausytis ir sekti puslapius</target>
+            </trans-unit>
+            <trans-unit id="knMSD8.">
+                <source>label.load_more</source>
+                <target>Rodyti daugiau</target>
+            </trans-unit>
+            <trans-unit id="CicLx_A">
+                <source>label.logo</source>
+                <target>Logotipas</target>
+            </trans-unit>
+            <trans-unit id="pHhCyEQ">
+                <source>label.logo-help</source>
+                <target>Serijos logotipas (automatiškai pavadinamas logo-{slug}.webp)</target>
+            </trans-unit>
+            <trans-unit id="Tvz9Ozb">
+                <source>label.marketing</source>
+                <target>Rinkodara</target>
+            </trans-unit>
+            <trans-unit id="hC0xs1.">
+                <source>label.media</source>
+                <target>Medija</target>
+            </trans-unit>
+            <trans-unit id="NjiEgem">
+                <source>label.media_audio_mp3</source>
+                <target>MP3 garso įrašas</target>
+            </trans-unit>
+            <trans-unit id="Toeh2vi">
+                <source>label.media_audio_ogg</source>
+                <target>OGG garso įrašas</target>
+            </trans-unit>
+            <trans-unit id="N.4jGcp">
+                <source>label.media_background</source>
+                <target>Puslapio fonas</target>
+            </trans-unit>
+            <trans-unit id="KVlWaEg">
+                <source>label.media_cover</source>
+                <target>Viršelis</target>
+            </trans-unit>
+            <trans-unit id="q.6gwge">
+                <source>label.media_cover_back</source>
+                <target>Galinis viršelis</target>
+            </trans-unit>
+            <trans-unit id="UlP8A1b">
+                <source>label.media_cues</source>
+                <target>Puslapių laiko žymės (VTT)</target>
+            </trans-unit>
+            <trans-unit id="JkZCnc5">
+                <source>label.media_flipbook</source>
+                <target>Vartymas</target>
+            </trans-unit>
+            <trans-unit id="RrU6t5I">
+                <source>label.media_kind</source>
+                <target>Failo tipas</target>
+            </trans-unit>
+            <trans-unit id="gNZs8lY">
+                <source>label.media_page</source>
+                <target>Puslapis</target>
+            </trans-unit>
+            <trans-unit id="ePhkkFg">
+                <source>label.media_video_cover</source>
+                <target>Vaizdo įrašo miniatiūra</target>
+            </trans-unit>
+            <trans-unit id="baXk6pr">
+                <source>label.modification</source>
+                <target>Pakeista</target>
+            </trans-unit>
+            <trans-unit id="aSiMEIt">
+                <source>label.name</source>
+                <target>Pavadinimas</target>
+            </trans-unit>
+            <trans-unit id="h4VMNLj">
+                <source>label.newer_version</source>
+                <target>Ją pakeitė</target>
+            </trans-unit>
+            <trans-unit id="uNwDDu9">
+                <source>label.newer_version-help</source>
+                <target>Knyga, kuri pakeičia šią – naujai iliustruota, pataisyta arba perdaryta versija. Užpildžius lauką, ši knyga dingsta iš katalogo, bet išsaugo savo puslapį, ISBN ir vietą svetainės žemėlapyje: ją galima pasiekti iš ją pakeičiančios knygos. Susiekite tik tada, kai skelbiate naują versiją: ši knyga iš katalogo dingsta iš karto, net jei naujoji dar paslėpta arba neišleista.</target>
+            </trans-unit>
+            <trans-unit id="C62419s">
+                <source>label.next</source>
+                <target>Kitas</target>
+            </trans-unit>
+            <trans-unit id="hNBabny">
+                <source>label.next_strip</source>
+                <target>Kitas komikso puslapis</target>
+            </trans-unit>
+            <trans-unit id="soosUuE">
+                <source>label.no_result</source>
+                <target>Pagal jūsų užklausą nieko nerasta.</target>
+            </trans-unit>
+            <trans-unit id="ETm69DF">
+                <source>label.number</source>
+                <target>Numeris</target>
+            </trans-unit>
+            <trans-unit id="_uPHbFb">
+                <source>label.number-help</source>
+                <target>Tomo numeris serijoje</target>
+            </trans-unit>
+            <trans-unit id="NO1olHI">
+                <source>label.other_links-help</source>
+                <target>Platformos, kurių rūšies šis modulis nepažįsta: jos nerodomos nė vienoje puslapio kortelėje.</target>
+            </trans-unit>
+            <trans-unit id="NNJfHkT">
+                <source>label.other_shops</source>
+                <target>Kitos parduotuvės</target>
+            </trans-unit>
+            <trans-unit id="v3vowTX">
+                <source>label.other_versions</source>
+                <target>Kitos versijos</target>
+            </trans-unit>
+            <trans-unit id="OmyXHwr">
+                <source>label.page</source>
+                <target>Puslapis</target>
+            </trans-unit>
+            <trans-unit id="dfCuHTM">
+                <source>label.pages</source>
+                <target>Puslapiai</target>
+            </trans-unit>
+            <trans-unit id="_lq_oHy">
+                <source>label.pages-help</source>
+                <target>Knygos rodomi puslapiai: keli, kad būtų galima pavartyti prieš perkant, arba visi. Jei yra laiko žymių failas (VTT), būtent jie keičiasi grojant įrašui.</target>
+            </trans-unit>
+            <trans-unit id="Nupwtac">
+                <source>label.podcasts</source>
+                <target>Klausytis</target>
+            </trans-unit>
+            <trans-unit id="G6x7ccq">
+                <source>label.podcasts-intro</source>
+                <target>Klausykitės balsu skaitomos knygos, atsisiųskite įrašą arba sekite ją savo tinklalaidžių programėlėje.</target>
+            </trans-unit>
+            <trans-unit id="LFTVZ7g">
+                <source>label.portrait</source>
+                <target>Portretas</target>
+            </trans-unit>
+            <trans-unit id="ZfZHbC.">
+                <source>label.portrait-help</source>
+                <target>Nuotrauka, kuri rodoma asmens kortelėje ir kuria prasideda jo puslapis. Tik viena: įkėlus kitą failą, ši pakeičiama.</target>
+            </trans-unit>
+            <trans-unit id="Rfi.GLm">
+                <source>label.position</source>
+                <target>Pozicija</target>
+            </trans-unit>
+            <trans-unit id="Q1eLOqX">
+                <source>label.presentation</source>
+                <target>Pateikimas</target>
+            </trans-unit>
+            <trans-unit id="Sf1AIVC">
+                <source>label.presse</source>
+                <target>Spauda</target>
+            </trans-unit>
+            <trans-unit id="qRwFlMY">
+                <source>label.previous</source>
+                <target>Ankstesnis</target>
+            </trans-unit>
+            <trans-unit id="NP8UY1s">
+                <source>label.previous_strip</source>
+                <target>Ankstesnis komikso puslapis</target>
+            </trans-unit>
+            <trans-unit id="iRGRYsw">
+                <source>label.previous_version</source>
+                <target>Pakeičia</target>
+            </trans-unit>
+            <trans-unit id="zqt.DUP">
+                <source>label.previous_version-help</source>
+                <target>Knyga, kurią ši pakeičia – versija prieš ją iliustruojant, taisant arba perdarant. Tai ta pati sąsaja kaip „Ją pakeitė“, tik iš kitos pusės: užpildyti ją čia yra tas pats, kas atverti kitą knygą ir įrašyti ją ten.</target>
+            </trans-unit>
+            <trans-unit id="._9LubL">
+                <source>label.previous_version_suffix</source>
+                <target> – ankstesnė versija</target>
+            </trans-unit>
+            <trans-unit id="RhmJhza">
+                <source>label.printable</source>
+                <target>Spausdinamas dokumentas (PDF)</target>
+            </trans-unit>
+            <trans-unit id="ytPF5.m">
+                <source>label.printable_kind</source>
+                <target>Lygis</target>
+            </trans-unit>
+            <trans-unit id="DQzNWp0">
+                <source>label.printable_published_on</source>
+                <target>Paskelbimo data</target>
+            </trans-unit>
+            <trans-unit id="dD69zYv">
+                <source>label.printable_published_on-help</source>
+                <target>Tuščia: rodoma iš karto išsaugojus. Nurodžius datą, dokumentas tą dieną atsiranda savaime.</target>
+            </trans-unit>
+            <trans-unit id="buEZzM2">
+                <source>label.printables</source>
+                <target>Spausdinimui</target>
+            </trans-unit>
+            <trans-unit id="oELlJcB">
+                <source>label.printables-intro</source>
+                <target>Nemokami šios knygos dokumentai, kuriuos galite išsispausdinti namuose.</target>
+            </trans-unit>
+            <trans-unit id="JNo2Slc">
+                <source>label.published</source>
+                <target>Paskelbta</target>
+            </trans-unit>
+            <trans-unit id="mjjW62t">
+                <source>label.published_date</source>
+                <target>Išleidimo data</target>
+            </trans-unit>
+            <trans-unit id="beGy9uw">
+                <source>label.published_on</source>
+                <target>Paskelbimo data</target>
+            </trans-unit>
+            <trans-unit id="MbC7mHW">
+                <source>label.read</source>
+                <target>Skaityti</target>
+            </trans-unit>
+            <trans-unit id="WJDa7ZT">
+                <source>label.read-intro</source>
+                <target>Pavartykite pirmuosius šios knygos puslapius.</target>
+            </trans-unit>
+            <trans-unit id="pqqOcjv">
+                <source>label.release_alert_confirmation_intro</source>
+                <target>Kai tik bus išleista %book%, gausite el. laišką.</target>
+            </trans-unit>
+            <trans-unit id="4YQFjgT">
+                <source>label.release_alert_confirmation_once</source>
+                <target>Gausite tik vieną laišką – apie pasirodymą, ir nieko daugiau.</target>
+            </trans-unit>
+            <trans-unit id="gk.U.BZ">
+                <source>label.release_alert_confirmation_subject</source>
+                <target>Gausite pranešimą, kai knyga bus išleista</target>
+            </trans-unit>
+            <trans-unit id="QM7PYkW">
+                <source>label.release_alert_confirmation_unsubscribe</source>
+                <target>Nieko neprašėte arba persigalvojote? Pranešimo atsisakyti galite čia: %url%</target>
+            </trans-unit>
+            <trans-unit id="1MkoJRR">
+                <source>label.release_alert_email</source>
+                <target>Jūsų el. pašto adresas</target>
+            </trans-unit>
+            <trans-unit id="5VP4hMt">
+                <source>label.release_alert_email_help</source>
+                <target>Jis naudojamas tik pranešti jums apie šį pasirodymą.</target>
+            </trans-unit>
+            <trans-unit id="8_vS6eM">
+                <source>label.release_alert_intro</source>
+                <target>Nurodykite savo adresą ir gausite pranešimą, kai tik pasirodys %book%.</target>
+            </trans-unit>
+            <trans-unit id="bZs81Nz">
+                <source>label.release_alert_notify_me</source>
+                <target>Pranešti man, kai pasirodys</target>
+            </trans-unit>
+            <trans-unit id="ru2YlIe">
+                <source>label.release_alert_submit</source>
+                <target>Pranešti man</target>
+            </trans-unit>
+            <trans-unit id="kKub2X9">
+                <source>label.release_alert_title</source>
+                <target>Gauti pranešimą, kai pasirodys %book%</target>
+            </trans-unit>
+            <trans-unit id="0WA254k">
+                <source>label.release_alert_unsubscribe_submit</source>
+                <target>Patvirtinti, kad pranešimo atsisakau</target>
+            </trans-unit>
+            <trans-unit id="j6qQsJz">
+                <source>label.release_alert_unsubscribe_title</source>
+                <target>Pranešimo apie pasirodymą atsisakymas</target>
+            </trans-unit>
+            <trans-unit id="vduZRt9">
+                <source>label.release_alert_unsubscribed_title</source>
+                <target>Pranešimo atsisakyta</target>
+            </trans-unit>
+            <trans-unit id="Gj4Ca1d">
+                <source>label.role</source>
+                <target>Vaidmuo</target>
+            </trans-unit>
+            <trans-unit id="8Ss6PNi">
+                <source>label.role_narrator</source>
+                <target>Skaitovas</target>
+            </trans-unit>
+            <trans-unit id="z3jpW2W">
+                <source>label.role_translator</source>
+                <target>Vertėjas</target>
+            </trans-unit>
+            <trans-unit id="wuLVBeQ">
+                <source>label.search_placeholder</source>
+                <target>Įveskite ieškomą tekstą</target>
+            </trans-unit>
+            <trans-unit id="LqQIe5o">
+                <source>label.section_background</source>
+                <target>Sekcijos fonas</target>
+            </trans-unit>
+            <trans-unit id="S3aOJc1">
+                <source>label.section_background_dark</source>
+                <target>Tamsus</target>
+            </trans-unit>
+            <trans-unit id="dG59CiC">
+                <source>label.section_background_help</source>
+                <target>Nuspalvina sekciją vientisa spalva per visą plotį – jos tekstų, skiriamųjų linijų ir mygtukų spalvos automatiškai apverčiamos, kad viskas liktų įskaitoma.</target>
+            </trans-unit>
+            <trans-unit id="gxWXTr3">
+                <source>label.section_background_muted</source>
+                <target>Šviesiai pilkas</target>
+            </trans-unit>
+            <trans-unit id="UcA_IiR">
+                <source>label.section_background_none</source>
+                <target>Nėra (puslapio fonas)</target>
+            </trans-unit>
+            <trans-unit id="r82HE3G">
+                <source>label.section_background_primary</source>
+                <target>Pagrindinė spalva</target>
+            </trans-unit>
+            <trans-unit id="k_6r8.5">
+                <source>label.serie</source>
+                <target>Serija</target>
+            </trans-unit>
+            <trans-unit id="PGie5WM">
+                <source>label.serie_books</source>
+                <target>Serijos knygos</target>
+            </trans-unit>
+            <trans-unit id="_9bIEnd">
+                <source>label.series</source>
+                <target>Serijos</target>
+            </trans-unit>
+            <trans-unit id="0_AR.rM">
+                <source>label.series_all</source>
+                <target>Visos mūsų serijos</target>
+            </trans-unit>
+            <trans-unit id="5zU4NCz">
+                <source>label.series_more</source>
+                <target>Atraskite visas mūsų serijas</target>
+            </trans-unit>
+            <trans-unit id="0kGqgMZ">
+                <source>label.slug</source>
+                <target>URL pavadinimas</target>
+            </trans-unit>
+            <trans-unit id="cAzQ79U">
+                <source>label.source_url</source>
+                <target>Šaltinio URL</target>
+            </trans-unit>
+            <trans-unit id="RTbheVs">
+                <source>label.source_url_link</source>
+                <target>Žiūrėti šaltinį</target>
+            </trans-unit>
+            <trans-unit id="zKIDThO">
+                <source>label.strip</source>
+                <target>Komikso puslapis</target>
+            </trans-unit>
+            <trans-unit id="pXlAsPE">
+                <source>label.strip_cases</source>
+                <target>Kadras po kadro</target>
+            </trans-unit>
+            <trans-unit id="JtBKS58">
+                <source>label.strip_media_card</source>
+                <target>Kortelė</target>
+            </trans-unit>
+            <trans-unit id=".wVoLZE">
+                <source>label.strip_media_case</source>
+                <target>Kadras</target>
+            </trans-unit>
+            <trans-unit id="axhBYPd">
+                <source>label.strip_media_gallery</source>
+                <target>Be vaidmens (galerija)</target>
+            </trans-unit>
+            <trans-unit id=".weY5CM">
+                <source>label.strip_media_gallery-help</source>
+                <target>Tai, kas nepatenka į dvi aukščiau esančias dalis: komikso puslapis, kurio kiekvienas paveikslėlis skaitomas kaip visuma, ir komandomis įkelti paveikslėliai. Be vaidmens jie rodomi viena galerija.</target>
+            </trans-unit>
+            <trans-unit id="oo4oP63">
+                <source>label.strip_media_page</source>
+                <target>Visas komikso puslapis</target>
+            </trans-unit>
+            <trans-unit id="VEcCTny">
+                <source>label.strip_media_thumbnail</source>
+                <target>Miniatiūra</target>
+            </trans-unit>
+            <trans-unit id="EEBE_JH">
+                <source>label.strip_page</source>
+                <target>Visas komikso puslapis</target>
+            </trans-unit>
+            <trans-unit id="Ek58H82">
+                <source>label.strip_read_serie</source>
+                <target>Skaityti serijos komikso puslapius: %serie%</target>
+            </trans-unit>
+            <trans-unit id="ggs_2Ko">
+                <source>label.strip_released_intro</source>
+                <target>Prašėte pranešti, kai pasirodys %strip%: šis komikso puslapis jau svetainėje.</target>
+            </trans-unit>
+            <trans-unit id="uiP2FBD">
+                <source>label.strip_released_last</source>
+                <target>Tai vienintelis laiškas, kurį gausite dėl šio komikso puslapio; jūsų adresas ką tik ištrintas iš sąrašo.</target>
+            </trans-unit>
+            <trans-unit id="MDSgnQp">
+                <source>label.strip_released_read</source>
+                <target>Skaityti komikso puslapį</target>
+            </trans-unit>
+            <trans-unit id="PKyQJzb">
+                <source>label.strip_released_subject</source>
+                <target>Komikso puslapis, kurio laukėte, jau pasirodė</target>
+            </trans-unit>
+            <trans-unit id="DSj269.">
+                <source>label.strip_search</source>
+                <target>Ieškoti komikso puslapio</target>
+            </trans-unit>
+            <trans-unit id="iXv7ipA">
+                <source>label.strip_social</source>
+                <target>Socialiniai tinklai</target>
+            </trans-unit>
+            <trans-unit id="O3AIz2a">
+                <source>label.strip_social_date_format</source>
+                <target>m-d</target>
+            </trans-unit>
+            <trans-unit id="DeDP9.R">
+                <source>label.strip_social_published</source>
+                <target>Paskelbta %date%</target>
+            </trans-unit>
+            <trans-unit id="RyLMKF9">
+                <source>label.strip_social_reserved</source>
+                <target>Rezervuota %date%</target>
+            </trans-unit>
+            <trans-unit id="dMmVK80">
+                <source>label.strip_to_be_published</source>
+                <target>Netrukus pasirodysiantis komikso puslapis</target>
+            </trans-unit>
+            <trans-unit id="D88P91q">
+                <source>label.strip_transcription</source>
+                <target>Transkripcija</target>
+            </trans-unit>
+            <trans-unit id="3ORIptn">
+                <source>label.strips</source>
+                <target>Komikso puslapiai</target>
+            </trans-unit>
+            <trans-unit id="rU_RhF3">
+                <source>label.strips_series</source>
+                <target>Komikso puslapių serijos</target>
+            </trans-unit>
+            <trans-unit id="vE2_pUg">
+                <source>label.subject_scheme_bisac</source>
+                <target>BISAC</target>
+            </trans-unit>
+            <trans-unit id="yBNXJ5e">
+                <source>label.subject_scheme_bisac-help</source>
+                <target>Amerikietiška klasifikacija, kurią skaito „Apple“, „Kobo“ ir „Google“, pvz., JUV010000.</target>
+            </trans-unit>
+            <trans-unit id="S0ZcehE">
+                <source>label.subject_scheme_clil</source>
+                <target>CLIL</target>
+            </trans-unit>
+            <trans-unit id="bOqvwUX">
+                <source>label.subject_scheme_clil-help</source>
+                <target>Prancūzijos knygų prekybos klasifikacija, pvz., 3730 (albumai).</target>
+            </trans-unit>
+            <trans-unit id="OcszL82">
+                <source>label.subject_scheme_thema</source>
+                <target>Thema</target>
+            </trans-unit>
+            <trans-unit id="zFoM9WY">
+                <source>label.subject_scheme_thema-help</source>
+                <target>Tarptautinė klasifikacija: tema, paskui jos patikslinimai, atskirti tarpu, pvz., YBCS1 5AC.</target>
+            </trans-unit>
+            <trans-unit id="WuyBhau">
+                <source>label.summary</source>
+                <target>Santrauka</target>
+            </trans-unit>
+            <trans-unit id="ZIbme0L">
+                <source>label.title</source>
+                <target>Pavadinimas</target>
+            </trans-unit>
+            <trans-unit id="ILdbCR.">
+                <source>label.to_be_published</source>
+                <target>Netrukus pasirodys</target>
+            </trans-unit>
+            <trans-unit id="R_14dQa">
+                <source>label.translations</source>
+                <target>Vertimai</target>
+            </trans-unit>
+            <trans-unit id="m8LmJYp">
+                <source>label.video</source>
+                <target>Vaizdo įrašas</target>
+            </trans-unit>
+            <trans-unit id="WFlu1B4">
+                <source>label.video_cover-help</source>
+                <target>16:9 formato paveikslėlis, kurį programėlės rodo prieš paleisdamos knygos vaizdo įrašą; svetainės puslapyje jis nerodomas.</target>
+            </trans-unit>
+            <trans-unit id="J3JiqWF">
+                <source>label.video_upload_date</source>
+                <target>Paskelbimo data</target>
+            </trans-unit>
+            <trans-unit id="XLTn4A2">
+                <source>label.video_upload_date-help</source>
+                <target>Diena, kai vaizdo įrašas paskelbtas platformoje, įrašoma komanda c975l:book:video-upload-dates; pagal ją vaizdo įrašo datą nustato „Google“, o jei jos nėra, naudojama knygos išleidimo data</target>
+            </trans-unit>
+            <trans-unit id="eRXVDgZ">
+                <source>label.videos</source>
+                <target>Vaizdo įrašai</target>
+            </trans-unit>
+            <trans-unit id="bihMliu">
+                <source>label.videos-help</source>
+                <target>Knygos vaizdo įrašai: įkeltas failas, patalpinto vaizdo įrašo adresas arba abu; pastaruoju atveju puslapyje rodomas patalpintas vaizdo įrašas.</target>
+            </trans-unit>
+            <trans-unit id="m7mVNh_">
+                <source>label.watch</source>
+                <target>Žiūrėti</target>
+            </trans-unit>
+            <trans-unit id="haFwvlg">
+                <source>label.watch-intro</source>
+                <target>Pažiūrėkite šią knygą vaizdais: jos vaizdo įrašai.</target>
+            </trans-unit>
+            <trans-unit id="KIMWThR">
+                <source>label.watch_links-help</source>
+                <target>Platformos, kuriose knygą galima žiūrėti.</target>
+            </trans-unit>
+            <trans-unit id="yNfDnqa">
+                <source>label.watch_on_youtube</source>
+                <target>Žiūrėti per „YouTube“</target>
+            </trans-unit>
+            <trans-unit id="rJFIqnF">
+                <source>label.website</source>
+                <target>Svetainė</target>
+            </trans-unit>
+            <trans-unit id="mRRxT4w">
+                <source>text.books_explanation</source>
+                <target>Šias knygas galima įsigyti įvairiose platformose ir įvairiais formatais. Pasirinkite knygą ir rasite visą informaciją apie ją.</target>
+            </trans-unit>
+            <trans-unit id="fuR_yEp">
+                <source>text.meta_books</source>
+                <target>%site% – visos išleistos knygos: perskaitykite santraukas, pavartykite puslapius ir užsisakykite internetu.</target>
+            </trans-unit>
+            <trans-unit id="KBPaYJS">
+                <source>text.meta_categories</source>
+                <target>%site% – knygų kategorijos: naršykite visą katalogą pagal žanrą ir temą.</target>
+            </trans-unit>
+            <trans-unit id="9zvmHg9">
+                <source>text.meta_contributor</source>
+                <target>%name% – pristatymas ir visų knygų sąrašas. Leidėjas: %site%.</target>
+            </trans-unit>
+            <trans-unit id="GG.83Id">
+                <source>text.meta_contributors</source>
+                <target>%site% – leidžiami autoriai ir iliustruotojai, jų biografijos ir knygų sąrašai.</target>
+            </trans-unit>
+            <trans-unit id="a8Qr9ym">
+                <source>text.meta_listen</source>
+                <target>%site% – klausomos knygos: balsu skaitomos istorijos, kurių galima klausytis tiesiog internete.</target>
+            </trans-unit>
+            <trans-unit id="Xd9p5cD">
+                <source>text.meta_series</source>
+                <target>%site% – visos knygų serijos: kiekviena su savo tomais, pasauliu ir santrauka.</target>
+            </trans-unit>
+            <trans-unit id="mF9uVqb">
+                <source>text.meta_strip</source>
+                <target>%title% – komikso puslapis, kurį galima skaityti internete. Svetainė: %site%. %summary%</target>
+            </trans-unit>
+            <trans-unit id="P.DE_dT">
+                <source>text.meta_strips</source>
+                <target>%site% – visos komiksų serijos, kurias galima skaityti internete puslapis po puslapio.</target>
+            </trans-unit>
+            <trans-unit id="SYzuLh_">
+                <source>text.release_alert_already_published</source>
+                <target>Ši knyga jau išleista: galite ją atrasti jau dabar.</target>
+            </trans-unit>
+            <trans-unit id="Ga3wjSz">
+                <source>text.release_alert_privacy</source>
+                <target>Jūsų adresas saugomas tik pranešimui apie šį pasirodymą ir ištrinamas iš karto jį išsiuntus. Iš karto gausite patvirtinimo laišką su nuoroda, kuria galėsite pranešimo atsisakyti.</target>
+            </trans-unit>
+            <trans-unit id="A3vhiwv">
+                <source>text.release_alert_subscribed</source>
+                <target>Užregistruota: gausite pranešimą, kai tik pasirodys. Ką tik išsiuntėme jums patvirtinimo laišką.</target>
+            </trans-unit>
+            <trans-unit id="qfS4PRc">
+                <source>text.release_alert_unavailable</source>
+                <target>Šios knygos kataloge nebėra, todėl laiškas apie jos išleidimą nebus siunčiamas.</target>
+            </trans-unit>
+            <trans-unit id="dxjjuJP">
+                <source>text.release_alert_unsubscribe_confirm</source>
+                <target>Vienas spustelėjimas, ir jūsų adresas bus pašalintas iš šio laukimo sąrašo: apie šį pasirodymą pranešimo negausite.</target>
+            </trans-unit>
+            <trans-unit id="ofTxT19">
+                <source>text.release_alert_unsubscribed</source>
+                <target>Jūsų adresas ištrintas: pranešimo apie pasirodymą negausite.</target>
+            </trans-unit>
+            <trans-unit id="7TID4un">
+                <source>text.series</source>
+                <target>Ši istorija priklauso mūsų serijai</target>
+            </trans-unit>
+            <trans-unit id="vHINqha">
+                <source>text.strip_release_alert_already_published</source>
+                <target>Šis komikso puslapis jau pasirodė: galite jį skaityti jau dabar.</target>
+            </trans-unit>
+            <trans-unit id="X24pGlU">
+                <source>text.strip_release_alert_unavailable</source>
+                <target>Šio komikso puslapio svetainėje nebėra, todėl laiškas apie jo pasirodymą nebus siunčiamas.</target>
+            </trans-unit>
+            <trans-unit id="qkILXsD">
+                <source>text.strip_release_date</source>
+                <target>Pasirodymo data: %date%</target>
+            </trans-unit>
+        </body>
+    </file>
+</xliff>

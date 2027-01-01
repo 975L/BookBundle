@@ -1,0 +1,3447 @@
+<?xml version="1.0"?>
+<xliff version="1.2" xmlns="urn:oasis:names:tc:xliff:document:1.2">
+    <file source-language="en" target-language="hu" datatype="plaintext" original="book.en.xlf">
+        <body>
+            <trans-unit id="IzBoXOt">
+                <source>action.duplicate</source>
+                <target>Másolat készítése</target>
+            </trans-unit>
+            <trans-unit id="dmZnPi4">
+                <source>action.preview_colorings</source>
+                <target>A kiszínezhető rajzok megtekintése</target>
+            </trans-unit>
+            <trans-unit id="cm16A9p">
+                <source>action.publish_new_version</source>
+                <target>Új változat közzététele</target>
+            </trans-unit>
+            <trans-unit id="He.mYrO">
+                <source>action.publish_new_version_disabled</source>
+                <target>Ezt a könyvet már felváltotta egy újabb változat – a következő új változat abból készíthető</target>
+            </trans-unit>
+            <trans-unit id="KrzhzB_">
+                <source>action.restore</source>
+                <target>Visszaállítás</target>
+            </trans-unit>
+            <trans-unit id="VOwL1H0">
+                <source>action.translate</source>
+                <target>Fordítás</target>
+            </trans-unit>
+            <trans-unit id="8w7xgsI">
+                <source>action.trash</source>
+                <target>Lomtár</target>
+            </trans-unit>
+            <trans-unit id="CTyRVpC">
+                <source>action.view_on_site</source>
+                <target>Megtekintés a webhelyen</target>
+            </trans-unit>
+            <trans-unit id="X4j.TeG">
+                <source>confirm.delete_permanently</source>
+                <target>Véglegesen törli a következőt az összes fájljával együtt: „%title%”? A címe ettől kezdve mindig 410-es választ ad.</target>
+            </trans-unit>
+            <trans-unit id="gtzKxeG">
+                <source>confirm.duplicate</source>
+                <target>Másolatot készít a következőről a teljes tartalmával együtt: „%title%”?</target>
+            </trans-unit>
+            <trans-unit id="dm8sVDz">
+                <source>confirm.move_to_trash</source>
+                <target>A Lomtárba helyezi a következőt: „%title%”? Az oldala nem lesz többé elérhető, de semmi sem vész el: minden visszaállítható.</target>
+            </trans-unit>
+            <trans-unit id="2pKncNB">
+                <source>confirm.publish_new_version</source>
+                <target>Félreteszi mindazt, ami ebből a könyvből eddig megjelent? Létrejön egy ikerkönyv, amely megkapja a megjelent formátumokat a fájljaikkal és a platformjaikkal együtt; ez a könyv megtartja a címét, az értékeléseit és a fordításait, és kitöltendő formátumokkal indul újra. Az ikerkönyv a saját ISBN-je alatt továbbra is kapható, csupán a katalógusból kerül ki.</target>
+            </trans-unit>
+            <trans-unit id="C1W6ukw">
+                <source>description.guided_project_book_apple_delivery</source>
+                <target>Az Apple Books nem tölt le semmit magától: a katalógus minden éjjel elküldi neki az „Apple Books” jelölésű e-könyveket a kiszolgálóra telepített Transporter segítségével. Csak adminisztrátoroknak: a konfigurációban állítható be.</target>
+            </trans-unit>
+            <trans-unit id="Q5BJ8Ui">
+                <source>description.guided_project_book_category_creation</source>
+                <target>A katalógus rendezése témák szerint: egy kategória, a bemutató mondata, és a könyvek, amelyeket utána a saját adatlapjukon sorolhat be. Nincs rá szükség, ha a könyveit csak sorozatok szerint rendezi.</target>
+            </trans-unit>
+            <trans-unit id="g4K6Jac">
+                <source>description.guided_project_book_character_creation</source>
+                <target>Ki beszél a képregényoldalakon: egy szereplő, a portréja és az őt bemutató mondat.</target>
+            </trans-unit>
+            <trans-unit id="V9Li2YL">
+                <source>description.guided_project_book_colorings</source>
+                <target>Töltsön fel a könyvhöz PNG-rajzokat és mindegyikhez a hozzá tartozó illusztrációt: az alkalmazásban egy érintéssel kiszínezhetők, a történet színeivel.</target>
+            </trans-unit>
+            <trans-unit id="YT.YFdA">
+                <source>description.guided_project_book_composition</source>
+                <target>A könyv oldala a saját mezőin túl blokkokból áll össze: sáv, szöveg, galéria, cselekvésre ösztönző elem.</target>
+            </trans-unit>
+            <trans-unit id="CP6tvUt">
+                <source>description.guided_project_book_contributor_creation</source>
+                <target>Minden személy a katalógus egy sora, saját oldallal, amely felsorolja a műveit. Először őt hozza létre: a sorozatoknál és a könyveknél utána ebből a listából választhatja ki.</target>
+            </trans-unit>
+            <trans-unit id="5r9vpv2">
+                <source>description.guided_project_book_creation</source>
+                <target>Egy könyv, a sorozata, a megjelenési dátuma és a borítója: ennyi kell ahhoz, hogy legyen oldala.</target>
+            </trans-unit>
+            <trans-unit id="IVy93Pr">
+                <source>description.guided_project_book_duplication</source>
+                <target>Egy másikhoz hasonló könyv – ugyanaz a sorozat, ugyanaz a forma, ugyanazok a linkek – egy kattintással lemásolható, majd átnevezhető. Ugyanez a gomb a sorozatoknál, a képregényoldalaknál és a személyeknél is megtalálható.</target>
+            </trans-unit>
+            <trans-unit id="HjeId48">
+                <source>description.guided_project_book_edition_sale</source>
+                <target>A digitális vagy hangoskiadást a fájljai révén lehet árulni – EPUB, PDF, füzet, MP3: ha árral együtt feltölti őket, és bejelöli a „Bolt” lehetőséget, a könyv mentésekor bekerülnek a webhely boltjába.</target>
+            </trans-unit>
+            <trans-unit id="UE7K7rp">
+                <source>description.guided_project_book_edition_withdrawal</source>
+                <target>A már nem árult kiadást jelölje elfogyottként: a bolt leveszi a kínálatból, az ONIX-adatfolyam értesíti róla a könyvesboltokat, amelyek megtartják az adatlapját, de már nem kínálják megvételre, az Apple Books pedig kivonja az értékesítésből.</target>
+            </trans-unit>
+            <trans-unit id="jlCH.8q">
+                <source>description.guided_project_book_export</source>
+                <target>A katalógus SQL, CSV vagy JSON formátumban exportálható – biztonsági mentéshez, másik webhelyre költözéshez vagy táblázatkezelőben való olvasáshoz. Csak adminisztrátoroknak: a teljes tábla kikerül.</target>
+            </trans-unit>
+            <trans-unit id="d0sG8Yc">
+                <source>description.guided_project_book_hidden</source>
+                <target>Az elrejtett könyv a fájljaival együtt a katalógusban marad, de a nyilvánosság számára sehol sem jelenik meg.</target>
+            </trans-unit>
+            <trans-unit id="kQFItdn">
+                <source>description.guided_project_book_index</source>
+                <target>A katalógus nyitóoldala: a látogatót fogadó mondat és a lista fölé helyezett blokkok.</target>
+            </trans-unit>
+            <trans-unit id="eCev1E_">
+                <source>description.guided_project_book_listen</source>
+                <target>A hallgatási oldal lejátssza a könyv felvételét, és vele együtt lapozza az oldalait; ehhez egyetlen blokkot sem kell összeállítani.</target>
+            </trans-unit>
+            <trans-unit id="FJkrFzq">
+                <source>description.guided_project_book_media_move</source>
+                <target>A rossz listába feltöltött fájl áthúzható a megfelelőbe, és maga a fájl megmarad – nem kell törölni és újra feltölteni.</target>
+            </trans-unit>
+            <trans-unit id="0usgzut">
+                <source>description.guided_project_book_onix_feed</source>
+                <target>Az ONIX 3.0 adatfolyam minden ISBN-13 számmal rendelkező kiadást leír – ár, elérhetőség, hossz, besorolás – az online könyvesboltok és a terjesztők számára. Csak adminisztrátoroknak: a konfigurációban állítható be.</target>
+            </trans-unit>
+            <trans-unit id="GaHpoWp">
+                <source>description.guided_project_book_printables</source>
+                <target>Színezők, feladatlapok, szabásminták: töltsön fel PDF-fájlokat a könyvhöz, és az oldala azonnal kínálja is őket nyomtatásra.</target>
+            </trans-unit>
+            <trans-unit id="qKPaJ8x">
+                <source>description.guided_project_book_reader</source>
+                <target>A lejátszó megszólaltatja egy album felvételét, és vele együtt lapozza az oldalait, az Ön által megadott másodpercekben.</target>
+            </trans-unit>
+            <trans-unit id="vfRiQY8">
+                <source>description.guided_project_book_serie_creation</source>
+                <target>A sorozat az összetartozó könyveket vagy képregényoldalakat fogja össze. Ha először ezt hozza létre, utólag nem kell minden könyvhöz visszatérnie, hogy hozzárendelje.</target>
+            </trans-unit>
+            <trans-unit id="MDctu1g">
+                <source>description.guided_project_book_sorting</source>
+                <target>A sorozatok, a személyek, a kategóriák és a szereplők abban a sorrendben láthatók a webhelyen, amelyet itt a sorok húzásával beállít – ezt a képernyő sehol sem jelzi, az oszlop szerinti rendezés pedig csak az Ön nézetét érinti.</target>
+            </trans-unit>
+            <trans-unit id="0ebzwCX">
+                <source>description.guided_project_book_strip_creation</source>
+                <target>Egy képregényoldal, a sorozata, a sorszáma és a rajza: ennyi kell a közzétételéhez.</target>
+            </trans-unit>
+            <trans-unit id="Sr_0fZh">
+                <source>description.guided_project_book_translation</source>
+                <target>Ugyanaz a könyv egy másik nyelven: a címe és az összefoglalója külön hozzá tartozik, a sorszám, a kiadások és a vásárlási linkek viszont mindenhol azonosak.</target>
+            </trans-unit>
+            <trans-unit id="pNsC2xL">
+                <source>description.guided_project_book_trash</source>
+                <target>Egy kattintással semmi sem vész el: a Lomtárba helyezett könyv megtartja az oldalát és a fájljait, és ugyanez a képernyő megmutatja, mi van a Lomtárban.</target>
+            </trans-unit>
+            <trans-unit id="5xAALK6">
+                <source>description.guided_project_book_version_publication</source>
+                <target>Az eddig megjelent tartalom egy ikerkönyvbe kerül, a könyv pedig megtartja a címét, az értékeléseit és a fordításait, hogy befogadja az új szöveget.</target>
+            </trans-unit>
+            <trans-unit id="V_kgLDK">
+                <source>description.guided_project_book_video</source>
+                <target>Előzetes, felolvasás, interjú: a YouTube-on közzétett vagy feltöltött videó megjelenik a könyv oldalán, és a keresőmotorok is értesülnek róla.</target>
+            </trans-unit>
+            <trans-unit id="aGA6z6B">
+                <source>description.guided_step_book_apple_delivery_account</source>
+                <target>A szolgáltató, ahogyan a Transporter listázza, az Apple-azonosító, valamint egy alkalmazásspecifikus jelszó, amely az account.apple.com címen hozható létre: így nem kell SMS-ben kapott kódot megadni.</target>
+            </trans-unit>
+            <trans-unit id="V5yCiMz">
+                <source>description.guided_step_book_apple_delivery_done</source>
+                <target>Minden éjjel azok a bejelölt kiadások kerülnek az Apple-höz, amelyeknek valamelyik fájlja megváltozott; ha az Apple-nél még nincs meg a könyv, létrejön: az ingyenes a megjelenés napján elérhető lesz, a fizetős pedig addig nem kapható, amíg az iTunes Connectben ki nem választja az árát. Az Apple Books-link magától hozzáadódik a könyvhöz, amint az Apple árulni kezdi.</target>
+            </trans-unit>
+            <trans-unit id="8I_Y7hc">
+                <source>description.guided_step_book_apple_delivery_edit</source>
+                <target>Kezdje a Transporterrel, utána jöhet a többi.</target>
+            </trans-unit>
+            <trans-unit id="LUbahVj">
+                <source>description.guided_step_book_apple_delivery_editions</source>
+                <target>Minden könyvnél jelölje be az „Apple Books” lehetőséget a digitális kiadásban, és adja meg az EPUB-fájlt, a legalább 1400 képpontos első borítót, a hangosan felolvasott EPUB-nál pedig a részletet is.</target>
+            </trans-unit>
+            <trans-unit id="Xon1aHX">
+                <source>description.guided_step_book_apple_delivery_open</source>
+                <target>Az Apple Books négy beállítása: Transporter, szolgáltató, Apple-azonosító és alkalmazásspecifikus jelszó.</target>
+            </trans-unit>
+            <trans-unit id="UeW8pUN">
+                <source>description.guided_step_book_apple_delivery_transporter</source>
+                <target>Az iTMSTransporter teljes útvonala a kiszolgálón, például /home/fiok/itms/bin/iTMSTransporter. Ha üres, semmi sem kerül átadásra. Mentse a beállítást.</target>
+            </trans-unit>
+            <trans-unit id="5kHBelb">
+                <source>description.guided_step_book_category_creation_code</source>
+                <target>A szakmai kódok (CLIL, Thema, BISAC), besorolásonként egy mező, amelyeket az ONIX-adatfolyam továbbít az online könyvesboltoknak. Hagyja üresen, ha nincs szüksége rájuk.</target>
+            </trans-unit>
+            <trans-unit id="R8Rp9q8">
+                <source>description.guided_step_book_category_creation_done</source>
+                <target>A kategória létrejött. Soroljon be könyveket a saját adatlapjukról, majd ha szeretné, hogy a kategóriának külön oldala legyen, töltse ki „A könyvkategóriák listájának URL-előtagja” mezőt a konfigurációban: enélkül a neve megjelenik az adatlapokon, de nem kattintható.</target>
+            </trans-unit>
+            <trans-unit id="0KowA7R">
+                <source>description.guided_step_book_category_creation_new</source>
+                <target>A gomb megnyitja a létrehozási űrlapot.</target>
+            </trans-unit>
+            <trans-unit id="SrfnwAx">
+                <source>description.guided_step_book_category_creation_open</source>
+                <target>A képernyő a katalógus kategóriáit sorolja fel. A kategória azt mondja meg, miről szól a könyv, a sorozat pedig azt, hogy hová tartozik: egy könyvnek tetszőleges számú kategóriája lehet, vagy akár egy sem.</target>
+            </trans-unit>
+            <trans-unit id="aBC4DCa">
+                <source>description.guided_step_book_category_creation_summary</source>
+                <target>Az oldala tetején álló mondat, amely a keresési találatokban is megjelenik. Ha egy lista egyetlen saját szót sem tartalmaz, az oldalnak nincs önálló tartalma.</target>
+            </trans-unit>
+            <trans-unit id="e8YAjV3">
+                <source>description.guided_step_book_category_creation_title</source>
+                <target>Az a szó, amely alatt az olvasók megtalálják ezeket a könyveket: „Regények”, „Gyermekkönyvek”, „Jegyzetfüzetek”. Ebből jön létre az oldala címe.</target>
+            </trans-unit>
+            <trans-unit id="ZOKSiW4">
+                <source>description.guided_step_book_character_creation_done</source>
+                <target>A képregényoldalaknál mostantól ebből a listából választhatja ki, ki beszél.</target>
+            </trans-unit>
+            <trans-unit id="FcCmxJl">
+                <source>description.guided_step_book_character_creation_group</source>
+                <target>„Hősök”, „Gonoszok”: ez osztja több sorra a sorozat oldalát. Ha üres, mindenki egyetlen sorba kerül.</target>
+            </trans-unit>
+            <trans-unit id="MpAo1.W">
+                <source>description.guided_step_book_character_creation_name</source>
+                <target>A név, ahogyan a képregényoldalakon elhangzik: ez áll a jelvényeken.</target>
+            </trans-unit>
+            <trans-unit id="nkDuwic">
+                <source>description.guided_step_book_character_creation_new</source>
+                <target>A gomb egy szereplő üres adatlapját nyitja meg.</target>
+            </trans-unit>
+            <trans-unit id="YyikeqZ">
+                <source>description.guided_step_book_character_creation_open</source>
+                <target>A „Szereplők” az összes sorozat szereplőit felsorolja, mindegyiket a saját sorozatához rendelve.</target>
+            </trans-unit>
+            <trans-unit id="R4qHwEG">
+                <source>description.guided_step_book_character_creation_portrait</source>
+                <target>Ez a portré látható minden olyan képregényoldalon, ahol a szereplő beszél; csak egyszer kell feltölteni.</target>
+            </trans-unit>
+            <trans-unit id="xSCoGJX">
+                <source>description.guided_step_book_character_creation_presentation</source>
+                <target>A portréja alatt olvasható mondat a sorozat oldalán.</target>
+            </trans-unit>
+            <trans-unit id="BhLOSNP">
+                <source>description.guided_step_book_character_creation_serie</source>
+                <target>Egy szereplő egyetlen sorozathoz tartozik: két sorozatnak is lehet saját „Papája”.</target>
+            </trans-unit>
+            <trans-unit id="v6XO8dt">
+                <source>description.guided_step_book_character_creation_slug</source>
+                <target>A névből jön létre, és ez szűri a képregényoldalak listáját. Az első közzététel előtt módosítsa, ne utána.</target>
+            </trans-unit>
+            <trans-unit id="Ek0rtWb">
+                <source>description.guided_step_book_colorings_done</source>
+                <target>Amint a könyv megjelent, az alkalmazás kínálja a közzétett rajzait, mindegyiket a saját színes ceruzáival.</target>
+            </trans-unit>
+            <trans-unit id="eDpofr.">
+                <source>description.guided_step_book_colorings_edit</source>
+                <target>Válassza ki a könyvet, amelyhez a rajzok kerülnek.</target>
+            </trans-unit>
+            <trans-unit id="In7m337">
+                <source>description.guided_step_book_colorings_list</source>
+                <target>Rajzonként egy sor: egy cím, a fekete vonalas PNG, a színes illusztráció, amelyből a rajz készült, és amely a ceruzák színeit adja, valamint egy szint, ha a webhelyén van ilyen. A közzétételi dátum megadásával a rajz azon a napon magától megjelenik.</target>
+            </trans-unit>
+            <trans-unit id="8OkeSWe">
+                <source>description.guided_step_book_colorings_open</source>
+                <target>A kiszínezhető rajzokat ahhoz a könyvhöz kell feltölteni, amelyből származnak.</target>
+            </trans-unit>
+            <trans-unit id="G_OK2fs">
+                <source>description.guided_step_book_colorings_preview</source>
+                <target>Ez a gomb szintenként megmutatja a könyv összes rajzát, a címükkel, a napjukkal és a ceruzáikkal együtt, azokat is, amelyek még nem jelentek meg.</target>
+            </trans-unit>
+            <trans-unit id="QmMk4WE">
+                <source>description.guided_step_book_composition_add</source>
+                <target>Minden blokknak saját típusa és űrlapja van, és az oldalon látható sorrendben követik egymást.</target>
+            </trans-unit>
+            <trans-unit id="X53.ITK">
+                <source>description.guided_step_book_composition_done</source>
+                <target>A blokkok a könyv adatai alatt jelennek meg a nyilvános oldalán.</target>
+            </trans-unit>
+            <trans-unit id="wF6oKEe">
+                <source>description.guided_step_book_composition_edit</source>
+                <target>A ceruza egy már létrehozott könyv űrlapját nyitja meg.</target>
+            </trans-unit>
+            <trans-unit id=".WXSibX">
+                <source>description.guided_step_book_composition_heading</source>
+                <target>A listáknak már saját felcímük, címük, bekezdésük és háttérszínük van: nem kell többé „Szöveges szakasz” blokkot helyezni a rács fölé.</target>
+            </trans-unit>
+            <trans-unit id="acTCj2X">
+                <source>description.guided_step_book_composition_listing</source>
+                <target>A listatípusok – könyvek, sorozatok, kategóriák, személyek, hamarosan megjelenő kötetek, képregényoldalak – mind a katalógusból állítják össze a rácsukat, és maguktól frissülnek.</target>
+            </trans-unit>
+            <trans-unit id="xM7BPum">
+                <source>description.guided_step_book_composition_open</source>
+                <target>A könyvek képernyője a teljes katalógust felsorolja.</target>
+            </trans-unit>
+            <trans-unit id=".GfS8Qj">
+                <source>description.guided_step_book_composition_tab</source>
+                <target>Az űrlap utolsó lapfülén állítható össze az oldal.</target>
+            </trans-unit>
+            <trans-unit id="YJAmTzg">
+                <source>description.guided_step_book_contributor_creation_done</source>
+                <target>Az oldala már elérhető a webhelyen, egyelőre művek nélkül. A sorozatoknál és a könyveknél mostantól kiválasztható a „Szerző” és az „Illusztrátor” mezőben, és a művei maguktól megjelennek az oldalán.</target>
+            </trans-unit>
+            <trans-unit id="BloTzU.">
+                <source>description.guided_step_book_contributor_creation_links</source>
+                <target>Platformonként egy sor, amely az összes művét felsoroló oldalra mutat – a saját oldalára, nem egyetlen könyvére. Minden linkhez meg kell adni a platformot és a teljes címet.</target>
+            </trans-unit>
+            <trans-unit id="ZZSrxfd">
+                <source>description.guided_step_book_contributor_creation_name</source>
+                <target>Az oldalán és minden általa jegyzett könyv alatt megjelenő név – ebből jön létre az oldal címe is.</target>
+            </trans-unit>
+            <trans-unit id="QWKuofP">
+                <source>description.guided_step_book_contributor_creation_new</source>
+                <target>A gomb egy új személy űrlapját nyitja meg.</target>
+            </trans-unit>
+            <trans-unit id="lHJ5XhH">
+                <source>description.guided_step_book_contributor_creation_open</source>
+                <target>A katalógusban közreműködőként szereplő összes személyt felsoroló képernyő.</target>
+            </trans-unit>
+            <trans-unit id="TabWxmg">
+                <source>description.guided_step_book_contributor_creation_portrait</source>
+                <target>Egyetlen kép, amely az oldala tetején jelenik meg – ha a már meglévő sorhoz másik fájlt tölt fel, az lecseréli.</target>
+            </trans-unit>
+            <trans-unit id="Tot.bTt">
+                <source>description.guided_step_book_contributor_creation_summary</source>
+                <target>Az a néhány sor, amely az oldalát nyitja, a művei felett.</target>
+            </trans-unit>
+            <trans-unit id="3W3CD9A">
+                <source>description.guided_step_book_contributor_creation_website</source>
+                <target>A saját webcíme, amelyre az oldala hivatkozik – az őt feltüntető könyveknél ezt már nem kell megadni.</target>
+            </trans-unit>
+            <trans-unit id="jpNzYRk">
+                <source>description.guided_step_book_creation_author</source>
+                <target>Ugyanaz a lista, mint a sorozatnál. Ha üres, a sorozathoz tartozó könyvnél a sorozat szerzője jelenik meg – csak akkor töltse ki, ha a könyvet valaki más írta.</target>
+            </trans-unit>
+            <trans-unit id="OKcYtbC">
+                <source>description.guided_step_book_creation_categories</source>
+                <target>Miről szól a könyv: tetszőleges számú kategória, vagy akár egy sem. A felette lévő sorozat azt mondja meg, hová tartozik, ami más kérdés.</target>
+            </trans-unit>
+            <trans-unit id="aQ0akEr">
+                <source>description.guided_step_book_creation_contributors</source>
+                <target>Ki vett még részt benne – aki felolvasta, aki lefordította –, személyenként és szerepenként egy sor</target>
+            </trans-unit>
+            <trans-unit id="rlVv156">
+                <source>description.guided_step_book_creation_done</source>
+                <target>Az oldala elérhető a webhelyen, és a következő újragenerálásnál a webhelytérképbe is bekerül; ennek gyorsművelete a vezérlőpulton található.</target>
+            </trans-unit>
+            <trans-unit id="9uBK1xq">
+                <source>description.guided_step_book_creation_edition_channels</source>
+                <target>Jelölje be, hová kerüljön a kiadás: a webhely boltja, a könyvesboltok által olvasott ONIX-adatfolyam, Google Play Könyvek</target>
+            </trans-unit>
+            <trans-unit id="QLpGkWa">
+                <source>description.guided_step_book_creation_editions</source>
+                <target>A könyv minden megjelent formája – nyomtatott, digitális, hangoskönyv – az ISBN-jével és a megjelenési dátumával, helyben kinyitva</target>
+            </trans-unit>
+            <trans-unit id="6qon4AP">
+                <source>description.guided_step_book_creation_editions_add</source>
+                <target>A gomb egy újabb kiadást nyit meg: az ára, az árult fájlok és az értékesítési csatornák ugyanazon a panelen állíthatók be</target>
+            </trans-unit>
+            <trans-unit id=".KDAbfg">
+                <source>description.guided_step_book_creation_new</source>
+                <target>A hozzáadás gombja egy üres könyv űrlapját nyitja meg.</target>
+            </trans-unit>
+            <trans-unit id="A3d48nx">
+                <source>description.guided_step_book_creation_open</source>
+                <target>A könyvek képernyője a teljes katalógust felsorolja.</target>
+            </trans-unit>
+            <trans-unit id="2Y_mLVH">
+                <source>description.guided_step_book_creation_page_tab</source>
+                <target>Az űrlap második lapfüle, ahol a kiadások és a közösségi finanszírozás található</target>
+            </trans-unit>
+            <trans-unit id="veI3Jgo">
+                <source>description.guided_step_book_creation_published</source>
+                <target>A dátum nélküli vagy jövőbeli dátumú könyv nem kerül be a nyilvános listákba, hanem a hamarosan megjelenők között látható.</target>
+            </trans-unit>
+            <trans-unit id="qKmbdpy">
+                <source>description.guided_step_book_creation_report</source>
+                <target>Ha a bejelentések engedélyezettek, a látogatók a könyv oldala alatt jelezhetik a problémákat. Ha az általános beállításon hagyja, a könyv a Bejelentések beállításait követi, amelyek a könyveknél zárva vannak, amíg meg nem nyitja őket.</target>
+            </trans-unit>
+            <trans-unit id="Gcj9PEQ">
+                <source>description.guided_step_book_creation_serie</source>
+                <target>A könyv elfoglalja a helyét a sorozatban, amelynek oldala ezután felsorolja a köteteit.</target>
+            </trans-unit>
+            <trans-unit id="x5k_Kqu">
+                <source>description.guided_step_book_creation_title</source>
+                <target>A cím kitölti a közvetlenül alatta lévő slug mezőt, amely a könyv oldalának címét adja.</target>
+            </trans-unit>
+            <trans-unit id="MsQoDAS">
+                <source>description.guided_step_book_duplication_done</source>
+                <target>Már semmi sem köti az eredetihez: ha az egyiket módosítja, a másik érintetlen marad.</target>
+            </trans-unit>
+            <trans-unit id="Pu.1HXm">
+                <source>description.guided_step_book_duplication_duplicate</source>
+                <target>Erősítse meg, és a másolat azonnal, elrejtve mentésre kerül a fájljaival, a linkjeivel és a blokkjaival együtt, majd megnyílik a saját szerkesztőképernyője: ha végzett az átdolgozással, törölje a „Rejtett” jelölését. A sorozat könyveiről sosem készül vele együtt másolat: arról külön kell dönteni.</target>
+            </trans-unit>
+            <trans-unit id="NmG1rVc">
+                <source>description.guided_step_book_duplication_open</source>
+                <target>A katalógus, ahol kiválaszthatja a másolandó könyvet.</target>
+            </trans-unit>
+            <trans-unit id="5z2N2SP">
+                <source>description.guided_step_book_duplication_title</source>
+                <target>A cím és az URL-cím másolatként megjelölve jön létre, hogy ne ütközzön az eredetivel – mindkettőt Önnek kell átírnia.</target>
+            </trans-unit>
+            <trans-unit id="ScFOzvw">
+                <source>description.guided_step_book_edition_sale_channels</source>
+                <target>A „Bolt” a webhelyen teszi megvásárolhatóvá; az ONIX és a Google a könyvesboltokkal és a Google Play Könyvekkel ismerteti meg.</target>
+            </trans-unit>
+            <trans-unit id="iXIngu.">
+                <source>description.guided_step_book_edition_sale_covers</source>
+                <target>Az első és a hátsó borító, ahogyan megtervezték őket; sosem eladók, hanem a könyvet díszítik a boltban és a Google-nál. A hangoskiadáshoz négyzetes borító kell, enélkül nem kerül a Google-hoz.</target>
+            </trans-unit>
+            <trans-unit id="S5uubtb">
+                <source>description.guided_step_book_edition_sale_done</source>
+                <target>A könyv terméke bekerült a boltba, fájlonként egy tétellel; az e-könyveket és a hangoskönyveket a Google magától letölti.</target>
+            </trans-unit>
+            <trans-unit id="O.G..T1">
+                <source>description.guided_step_book_edition_sale_edit</source>
+                <target>Amelyiknek egy digitális vagy hangoskiadása készen áll az értékesítésre.</target>
+            </trans-unit>
+            <trans-unit id="LgOc2qn">
+                <source>description.guided_step_book_edition_sale_files</source>
+                <target>A kiadás minden árult fájljához egy hely tartozik, mindegyik a saját, áfával számolt árával: a digitális kiadáshoz az EPUB (jelölje be a „Hangosan felolvasva” lehetőséget, ha felolvassa a szövegét), a PDF és a füzet, a hangoskiadáshoz az MP3. Ha a digitális kiadásnak a fájlok felett megadott nyilvános ára 0, a könyv ingyenes: az oldalán ekkor az „Ingyenes letöltés” felirat áll.</target>
+            </trans-unit>
+            <trans-unit id="wdXHhRC">
+                <source>description.guided_step_book_edition_sale_open</source>
+                <target>A katalógus, ahol kiválaszthatja az eladásra szánt könyvet.</target>
+            </trans-unit>
+            <trans-unit id="4_lptoQ">
+                <source>description.guided_step_book_edition_sale_tab</source>
+                <target>A könyv kiadásait tartalmazó lapfül.</target>
+            </trans-unit>
+            <trans-unit id="FRdlJpz">
+                <source>description.guided_step_book_edition_sale_unfold</source>
+                <target>Kattintson az eladásra szánt kiadás címére: megnyílik a panelje.</target>
+            </trans-unit>
+            <trans-unit id="ywSsFKr">
+                <source>description.guided_step_book_edition_withdrawal_done</source>
+                <target>A bolt leveszi a kínálatból, az ONIX-adatfolyam mostantól elfogyottként jelzi, az Apple Books pedig ma éjjel kivonja az értékesítésből; a könyvesboltok megtartják az adatlapját, de már nem kínálják megvételre.</target>
+            </trans-unit>
+            <trans-unit id="xG0xtYi">
+                <source>description.guided_step_book_edition_withdrawal_edit</source>
+                <target>Amelyiknek a kiadása már nem kapható.</target>
+            </trans-unit>
+            <trans-unit id="ChsQGND">
+                <source>description.guided_step_book_edition_withdrawal_open</source>
+                <target>A katalógus, ahol kiválaszthatja a könyvet.</target>
+            </trans-unit>
+            <trans-unit id="iEQFDqb">
+                <source>description.guided_step_book_edition_withdrawal_out_of_print</source>
+                <target>Az a nap, amikortól a kiadás már nem kapható.</target>
+            </trans-unit>
+            <trans-unit id="xkLH2qO">
+                <source>description.guided_step_book_edition_withdrawal_tab</source>
+                <target>A könyv kiadásait tartalmazó lapfül.</target>
+            </trans-unit>
+            <trans-unit id="e4QQ7dn">
+                <source>description.guided_step_book_edition_withdrawal_unfold</source>
+                <target>Kattintson a visszavonandó kiadás címére: megnyílik a panelje.</target>
+            </trans-unit>
+            <trans-unit id="_tWJalT">
+                <source>description.guided_step_book_export_done</source>
+                <target>A JSON egy másik webhelyre importálással tölthető vissza, amely ugyanazokat a kulcsokat olvassa, amelyeket ez a webhely kiírt.</target>
+            </trans-unit>
+            <trans-unit id="bpp2yWI">
+                <source>description.guided_step_book_export_format</source>
+                <target>A CSV táblázatkezelőben nyitható meg, a JSON importálással olvasható vissza, az SQL változatlanul újra létrehozza a táblát. A fájl azonnal letöltődik.</target>
+            </trans-unit>
+            <trans-unit id="5u7hs_M">
+                <source>description.guided_step_book_export_group</source>
+                <target>A gomb egy menübe gyűjti a három formátumot.</target>
+            </trans-unit>
+            <trans-unit id="H48OCeo">
+                <source>description.guided_step_book_export_open</source>
+                <target>Ugyanezek a gombok a sorozatoknál, a képregényoldalaknál és a személyeknél is megtalálhatók, és mindegyik a saját tábláját exportálja.</target>
+            </trans-unit>
+            <trans-unit id="73hHOCy">
+                <source>description.guided_step_book_export_select</source>
+                <target>Ha a teljes tábla helyett csak néhány könyvet szeretne exportálni, jelölje be őket – a fejléc jelölőnégyzete egyszerre kijelöli az egész oldalt.</target>
+            </trans-unit>
+            <trans-unit id="EYOLNre">
+                <source>description.guided_step_book_export_selection</source>
+                <target>A sáv megjelenik, amint egy sor be van jelölve, és csak a bejelölteket exportálja.</target>
+            </trans-unit>
+            <trans-unit id="xivBkbL">
+                <source>description.guided_step_book_hidden_done</source>
+                <target>Az oldala 404-es választ ad, de semmi sem lett eltávolítva: ez nem a Lomtár.</target>
+            </trans-unit>
+            <trans-unit id="CRFYTFB">
+                <source>description.guided_step_book_hidden_edit</source>
+                <target>Ugyanez a kapcsoló az adatlapon is megtalálható, ahol alatta olvasható, mit változtat.</target>
+            </trans-unit>
+            <trans-unit id="vY1T86z">
+                <source>description.guided_step_book_hidden_field</source>
+                <target>Az első lapfülön, a „Közzétéve” mellett: a súgósor leírja, hol nem jelenik meg többé az elrejtett könyv.</target>
+            </trans-unit>
+            <trans-unit id="pK3uZII">
+                <source>description.guided_step_book_hidden_open</source>
+                <target>A könyvek listája, ahol a kapcsoló minden sorban elérhető.</target>
+            </trans-unit>
+            <trans-unit id="nlryHN4">
+                <source>description.guided_step_book_hidden_switch</source>
+                <target>Egy kattintás leveszi a könyvet a webhelyről, egy második visszateszi; semmi mást nem kell menteni.</target>
+            </trans-unit>
+            <trans-unit id="7lewQY3">
+                <source>description.guided_step_book_index_blocks</source>
+                <target>Újdonság, érvek, üdvözlő üzenet: ugyanazok a típusok, mint a webhely oldalainál.</target>
+            </trans-unit>
+            <trans-unit id="gLdlRhn">
+                <source>description.guided_step_book_index_intro</source>
+                <target>A katalógus saját mondata, amely minden más felett jelenik meg; ha üres, az oldal a megszokott mondatot mutatja.</target>
+            </trans-unit>
+            <trans-unit id="TbW_RRv">
+                <source>description.guided_step_book_index_open</source>
+                <target>Egyetlen sorhoz tartozó képernyő, amely közvetlenül az űrlapján nyílik meg: itt nincs mit listázni.</target>
+            </trans-unit>
+            <trans-unit id="u4mVPl1">
+                <source>description.guided_step_book_index_save</source>
+                <target>A könyvek oldala azonnal megjeleníti a mondatot és a blokkokat, amint a sort menti.</target>
+            </trans-unit>
+            <trans-unit id="uM1RqSY">
+                <source>description.guided_step_book_listen_audios</source>
+                <target>A könyvet felolvasó hang, mp3, ogg, m4a vagy wav formátumban.</target>
+            </trans-unit>
+            <trans-unit id="Nq1TAE5">
+                <source>description.guided_step_book_listen_cues</source>
+                <target>WebVTT-fájl: megadja, hogy az egyes oldalak a felvétel melyik másodpercében kezdődnek. Segítségével az oldalak a hang ütemére lapozódnak.</target>
+            </trans-unit>
+            <trans-unit id="u7M2BLI">
+                <source>description.guided_step_book_listen_done</source>
+                <target>A hallgatási oldal csak akkor működik, ha a webhely címet adott neki: ez „A hallgatható könyvek URL-előtagja” a konfigurációban. Az oldal csak a könyv megjelenésekor nyílik meg: addig a könyv oldalán csupán a podcastalkalmazásokra mutató linkek láthatók. A „Lapozási hang” beállítás rövid hangot ad minden laphoz, amelyet a felolvasás lapoz. A rendszer minden végigjátszott meghallgatást megszámol; a szám a könyv oldalán és a hallgatási oldalon jelenik meg, amint eléri a „Meghallgatások megjelenítése ettől a számtól” beállítást.</target>
+            </trans-unit>
+            <trans-unit id="GBg0WvF">
+                <source>description.guided_step_book_listen_edit</source>
+                <target>Egy már mentett könyv, amelynek az oldalai és a felvétele is kéznél vannak.</target>
+            </trans-unit>
+            <trans-unit id="z1BcUAF">
+                <source>description.guided_step_book_listen_open</source>
+                <target>A könyvek listája, ahonnan megnyitható a meghallgatásra szánt könyv.</target>
+            </trans-unit>
+            <trans-unit id="IpcXafE">
+                <source>description.guided_step_book_listen_pages</source>
+                <target>Oldalanként egy kép, olvasási sorrendben: ezek lapozódnak a hallgatás közben.</target>
+            </trans-unit>
+            <trans-unit id="GpzK0KT">
+                <source>description.guided_step_book_listen_tab</source>
+                <target>A második lapfül, amely a könyv fájljait tartalmazza.</target>
+            </trans-unit>
+            <trans-unit id="xJJ7KLd">
+                <source>description.guided_step_book_media_move_done</source>
+                <target>A fájl a saját könyvében marad: másik könyv listája nem lehet cél, akárhová húzza is.</target>
+            </trans-unit>
+            <trans-unit id="gn8tH8A">
+                <source>description.guided_step_book_media_move_edit</source>
+                <target>Ez csak már mentett könyvnél lehetséges: az éppen létrehozott könyvnek még nincs áthelyezhető fájlja.</target>
+            </trans-unit>
+            <trans-unit id="MDyaxOd">
+                <source>description.guided_step_book_media_move_handle</source>
+                <target>Húzza a másik listára, és engedje el: az oldal újratöltődik, a fájl pedig listát váltott, de a könyvben maradt.</target>
+            </trans-unit>
+            <trans-unit id="Dg0w7Ly">
+                <source>description.guided_step_book_media_move_open</source>
+                <target>A katalógus, ahol kiválaszthatja a fájlt tartalmazó könyvet.</target>
+            </trans-unit>
+            <trans-unit id="GTYiCCL">
+                <source>description.guided_step_book_media_move_pages</source>
+                <target>Az a lista, amelyből a fájl kikerül, vagy amelybe bekerül – a közvetlenül felette lévő belelapozás ugyanezeket a fájlokat fogadja, ezért lehetséges a csere.</target>
+            </trans-unit>
+            <trans-unit id="WK1Sl_R">
+                <source>description.guided_step_book_media_move_tab</source>
+                <target>A könyv fájljait tartalmazó lapfül: belelapozás, oldalak, hangfájlok és videók.</target>
+            </trans-unit>
+            <trans-unit id="AJb3MDd">
+                <source>description.guided_step_book_onix_feed_codes</source>
+                <target>Minden kategóriának saját CLIL-, Thema- és BISAC-kódja van: ezek alapján kerül a könyv a megfelelő polcra a könyvesboltokban.</target>
+            </trans-unit>
+            <trans-unit id="9DG6nJ7">
+                <source>description.guided_step_book_onix_feed_done</source>
+                <target>Adja meg a címét a könyvesboltoknak és a terjesztőknek. Csak az ISBN-13 számmal rendelkező kiadások szerepelnek benne.</target>
+            </trans-unit>
+            <trans-unit id="LZhbLfT">
+                <source>description.guided_step_book_onix_feed_edit</source>
+                <target>Először az adatfolyam címét nyissa meg, a kiadóhoz később tér vissza.</target>
+            </trans-unit>
+            <trans-unit id="bAVzUr_">
+                <source>description.guided_step_book_onix_feed_open</source>
+                <target>A konfigurációs képernyőn csak az ONIX-adatfolyam két beállítása látható: a címe és a kiadó neve.</target>
+            </trans-unit>
+            <trans-unit id="ndiNCCV">
+                <source>description.guided_step_book_onix_feed_price</source>
+                <target>A könyv minden kiadásához megadható az áfával számolt ár és a pénznem. Ár nélkül az adatfolyam azt jelzi, hogy a kiadás hamarosan megjelenik, vagy az ára a kiadótól kérdezhető meg.</target>
+            </trans-unit>
+            <trans-unit id="oAm3W89">
+                <source>description.guided_step_book_onix_feed_publisher</source>
+                <target>Tegye ugyanezt az ONIX-kiadóval: ezt a nevet kapják meg a könyvesboltok. Ha üres, a webhely neve szerepel.</target>
+            </trans-unit>
+            <trans-unit id="b3IBzk8">
+                <source>description.guided_step_book_onix_feed_route</source>
+                <target>Az „onix.xml” cím például a /onix.xml útvonalon teszi elérhetővé az adatfolyamot. Ha üres, az adatfolyam nem érhető el. Mentse a beállítást.</target>
+            </trans-unit>
+            <trans-unit id="s.UyuGM">
+                <source>description.guided_step_book_printables_done</source>
+                <target>Amint a könyv megjelent, az oldalán, közvetlenül az adatok előtt megjelenik egy szakasz, és egy blokk a webhely egyik oldalán felsorolhatja az összes ilyen könyvet.</target>
+            </trans-unit>
+            <trans-unit id="EhuWwah">
+                <source>description.guided_step_book_printables_edit</source>
+                <target>Válassza ki a könyvet, amelyhez a dokumentumok kerülnek.</target>
+            </trans-unit>
+            <trans-unit id="9ADdrUI">
+                <source>description.guided_step_book_printables_list</source>
+                <target>Dokumentumonként egy sor: egy cím, a PDF-fájl, és egy szint, ha a webhelyén van ilyen. A bélyegkép a PDF első oldalából készül. A közzétételi dátum megadásával a dokumentum azon a napon magától megjelenik: így egyenként is kiadhatja a színezőit.</target>
+            </trans-unit>
+            <trans-unit id="XhT2pVC">
+                <source>description.guided_step_book_printables_open</source>
+                <target>A nyomtatható dokumentumokat ahhoz a könyvhöz kell feltölteni, amelyből származnak.</target>
+            </trans-unit>
+            <trans-unit id="6aPMgWR">
+                <source>description.guided_step_book_printables_tab</source>
+                <target>A második lapfül, amely a könyv fájljait tartalmazza.</target>
+            </trans-unit>
+            <trans-unit id="rjCPwF3">
+                <source>description.guided_step_book_reader_add</source>
+                <target>Az új sor magától megnyitja a típusok palettáját.</target>
+            </trans-unit>
+            <trans-unit id="2XM.fH2">
+                <source>description.guided_step_book_reader_auto_advance</source>
+                <target>Ha nincs bejelölve, az időjelölők csak a kézi lapozást szolgálják.</target>
+            </trans-unit>
+            <trans-unit id="__.ujDX">
+                <source>description.guided_step_book_reader_cues</source>
+                <target>Oldalanként egy sor: az oldal száma és a felvételnek az a másodperce, amikor lapozni kell. Ha üres, a lejátszó magától lapozza az oldalakat.</target>
+            </trans-unit>
+            <trans-unit id="qeISV6S">
+                <source>description.guided_step_book_reader_done</source>
+                <target>Nyissa meg a nyilvános oldalt: a felvétel elindul, és az album magától lapozódik.</target>
+            </trans-unit>
+            <trans-unit id="kGIrCrq">
+                <source>description.guided_step_book_reader_edit</source>
+                <target>Nyissa meg azt a könyvet, amelynek az oldalai és a felvétele is kéznél vannak.</target>
+            </trans-unit>
+            <trans-unit id="MtEL4oD">
+                <source>description.guided_step_book_reader_id</source>
+                <target>Ez az azonosító a lejátszó horgonya az oldalon, és csak egyetlen lejátszóé lehet.</target>
+            </trans-unit>
+            <trans-unit id="1LAfhmB">
+                <source>description.guided_step_book_reader_kind</source>
+                <target>A palettán az „Illusztrált lejátszó” nevű csempe: a sziluettje egy oldalt és egy lejátszási sávot ábrázol.</target>
+            </trans-unit>
+            <trans-unit id="jHORAYN">
+                <source>description.guided_step_book_reader_listen</source>
+                <target>A hallgatási oldal nem ezt a blokkot használja: a könyvhöz az „Oldal” lapfülön feltöltött időkódfájl alapján lapozza az oldalakat.</target>
+            </trans-unit>
+            <trans-unit id="98v3aXG">
+                <source>description.guided_step_book_reader_medias</source>
+                <target>Minden egyszerre tölthető fel: a képek az oldalak, a megfelelő sorrendben, a hangfájl pedig a felvétel.</target>
+            </trans-unit>
+            <trans-unit id="c3yi.Qb">
+                <source>description.guided_step_book_reader_open</source>
+                <target>A lejátszó a könyv oldalának egyik blokkja, ezért az albumot tartalmazó könyvből kell kiindulni.</target>
+            </trans-unit>
+            <trans-unit id="SGm84w6">
+                <source>description.guided_step_book_reader_save</source>
+                <target>A blokk az oldallal együtt mentődik, a fájljai pedig a végleges helyükre kerülnek.</target>
+            </trans-unit>
+            <trans-unit id="4fD3sJ1">
+                <source>description.guided_step_book_reader_tab</source>
+                <target>Az űrlap utolsó lapfülén állítható össze az oldal.</target>
+            </trans-unit>
+            <trans-unit id="7HxJV3F">
+                <source>description.guided_step_book_serie_creation_author</source>
+                <target>Írjon be néhány betűt, és válassza ki a katalógusban szereplő személyek közül – a sorozat minden könyve örökli, kivéve ha saját szerzője van. Az illusztrátor közvetlenül alatta, ugyanígy adható meg.</target>
+            </trans-unit>
+            <trans-unit id="nhaVq7U">
+                <source>description.guided_step_book_serie_creation_covers</source>
+                <target>A sorozat képei bélyegképként szolgálnak a listákban, és ezek jelennek meg a közösségi oldalakon megosztott képként is.</target>
+            </trans-unit>
+            <trans-unit id="VHKDJqm">
+                <source>description.guided_step_book_serie_creation_done</source>
+                <target>Mostantól könyvek adhatók hozzá, és a webhely menüjében is beállítható célként.</target>
+            </trans-unit>
+            <trans-unit id="DTcVNVp">
+                <source>description.guided_step_book_serie_creation_flyer</source>
+                <target>Nem kötelező: a sorozatot bemutató PDF, amelyet a látogatók az oldala alján tölthetnek le.</target>
+            </trans-unit>
+            <trans-unit id="CxMs4Xs">
+                <source>description.guided_step_book_serie_creation_kind</source>
+                <target>Egy sorozat vagy könyveket, vagy képregényoldalakat fog össze; ettől függ, melyik oldal sorolja fel.</target>
+            </trans-unit>
+            <trans-unit id="ffxeW1q">
+                <source>description.guided_step_book_serie_creation_new</source>
+                <target>A hozzáadás gombja egy üres sorozat űrlapját nyitja meg.</target>
+            </trans-unit>
+            <trans-unit id="G.Rq1Gq">
+                <source>description.guided_step_book_serie_creation_open</source>
+                <target>A sorozatok képernyője a katalógus gyűjteményeit sorolja fel.</target>
+            </trans-unit>
+            <trans-unit id="cNn2kWY">
+                <source>description.guided_step_book_serie_creation_summary</source>
+                <target>Ez a szöveg mutatja be a sorozatot a nyilvános oldalán.</target>
+            </trans-unit>
+            <trans-unit id="5iS67WA">
+                <source>description.guided_step_book_serie_creation_title</source>
+                <target>A cím a sorozat nyilvános oldalán és a rá mutató menükben jelenik meg.</target>
+            </trans-unit>
+            <trans-unit id="2.9gtX9">
+                <source>description.guided_step_book_sorting_column</source>
+                <target>A nyilvános oldalak az itt látható számot követik – az alábbi húzással módosul, ide sosem kell beírni.</target>
+            </trans-unit>
+            <trans-unit id="CbkLAuu">
+                <source>description.guided_step_book_sorting_done</source>
+                <target>Az eredményt egy olyan nyilvános oldal újratöltésekor láthatja, amely felsorolja a sorozatokat. A később hozzáadott sorozat a végére kerül, amíg a helyére nem húzza.</target>
+            </trans-unit>
+            <trans-unit id="4fZEPut">
+                <source>description.guided_step_book_sorting_handle</source>
+                <target>Engedje el ott, ahová szánja: az új sorrend azonnal mentődik, semmilyen gombot sem kell megnyomni.</target>
+            </trans-unit>
+            <trans-unit id="tmNeMsJ">
+                <source>description.guided_step_book_sorting_open</source>
+                <target>A sorozatok listája. A szerzők és illusztrátorok, a kategóriák és a szereplők listája pontosan ugyanígy rendezhető, a szereplőké a sorozatukon belül.</target>
+            </trans-unit>
+            <trans-unit id="hualbfA">
+                <source>description.guided_step_book_strip_creation_characters</source>
+                <target>Válassza ki őket a sorozat szereplői közül: létrehozáskor a lista minden sorozat szereplőit kínálja, a képregényoldal újbóli megnyitásakor már szűkítve jelenik meg.</target>
+            </trans-unit>
+            <trans-unit id="i_zWQS3">
+                <source>description.guided_step_book_strip_creation_done</source>
+                <target>A sorozatában olvasható, a szereplői szerint szűrhető, és a számával is elérhető.</target>
+            </trans-unit>
+            <trans-unit id="0L78Tsk">
+                <source>description.guided_step_book_strip_creation_media_tab</source>
+                <target>Az űrlap második lapfüle, ahová a rajz feltölthető.</target>
+            </trans-unit>
+            <trans-unit id="354TFBQ">
+                <source>description.guided_step_book_strip_creation_medias</source>
+                <target>Ezt a képet mutatja az oldal nagyban, a kártyája pedig kicsiben.</target>
+            </trans-unit>
+            <trans-unit id="2AOvCAN">
+                <source>description.guided_step_book_strip_creation_new</source>
+                <target>A „Létrehozás” gomb egy üres képregényoldal űrlapját nyitja meg.</target>
+            </trans-unit>
+            <trans-unit id="sk.4dMp">
+                <source>description.guided_step_book_strip_creation_number</source>
+                <target>A szám megadja a helyét a sorozatban, és rövid címként is működik.</target>
+            </trans-unit>
+            <trans-unit id="1JBYG2.">
+                <source>description.guided_step_book_strip_creation_open</source>
+                <target>Az összes képregényoldal listája, ahonnan a következő is létrehozható.</target>
+            </trans-unit>
+            <trans-unit id="DlIbzRk">
+                <source>description.guided_step_book_strip_creation_published</source>
+                <target>A jövőbeli dátum távol tartja a képregényoldalt a listáktól: az oldala a dátummal együtt jelzi előre, és az olvasók értesítést kérhetnek a megjelenéséről.</target>
+            </trans-unit>
+            <trans-unit id="JL9wRS1">
+                <source>description.guided_step_book_strip_creation_serie</source>
+                <target>A sorozat révén olvasható a többi után, és a navigációs útvonal is ehhez vezet vissza.</target>
+            </trans-unit>
+            <trans-unit id="FckYTEl">
+                <source>description.guided_step_book_strip_creation_title</source>
+                <target>A cím nevezi meg a képregényoldalt minden listában, és ebből jön létre az URL-címe is.</target>
+            </trans-unit>
+            <trans-unit id="_wv.XJy">
+                <source>description.guided_step_book_translation_action</source>
+                <target>A gomb a könyvet rögtön az első lefordítandó nyelven nyitja meg. Csak akkor jelenik meg, ha a webhely egynél több nyelven érhető el.</target>
+            </trans-unit>
+            <trans-unit id="TUsX0g7">
+                <source>description.guided_step_book_translation_done</source>
+                <target>Nyissa meg az oldalát ennek a nyelvnek a címén: ott már a lefordított cím és összefoglaló áll az eredeti nyelvűek helyén.</target>
+            </trans-unit>
+            <trans-unit id="mQxATAo">
+                <source>description.guided_step_book_translation_locale</source>
+                <target>A lapfülekkel válthat a nyelvek között; az első az, amelyen a könyv íródott.</target>
+            </trans-unit>
+            <trans-unit id="i2PSx7s">
+                <source>description.guided_step_book_translation_open</source>
+                <target>A fordítás a könyvek listájából indul.</target>
+            </trans-unit>
+            <trans-unit id="9mQftLS">
+                <source>description.guided_step_book_translation_summary</source>
+                <target>Az eredeti nyelvű összefoglaló szögletes zárójelben jelenik meg, és Donovan a mező alatt át is tudja fogalmazni.</target>
+            </trans-unit>
+            <trans-unit id="sHdWjPg">
+                <source>description.guided_step_book_translation_title</source>
+                <target>A szögletes zárójelben álló cím az eredeti nyelvé: addig látható, amíg be nem ír valamit.</target>
+            </trans-unit>
+            <trans-unit id="Kl4RXD0">
+                <source>description.guided_step_book_trash_delete</source>
+                <target>Az ikon megerősítést kér; a könyv kikerül a katalógusból, de semmi más nem vész el. Több könyvet is bejelölhet, hogy egyszerre helyezze át őket.</target>
+            </trans-unit>
+            <trans-unit id="jd8UjNW">
+                <source>description.guided_step_book_trash_done</source>
+                <target>A visszaállítás és a végleges törlés a webhely adminisztrátorának feladata, aki több könyvet is bejelölhet, hogy egyszerre ürítse ki a Lomtárat.</target>
+            </trans-unit>
+            <trans-unit id="Tgr4TqW">
+                <source>description.guided_step_book_trash_open</source>
+                <target>A könyvek listája, ahonnan az áthelyezés indul, és ahová a könyv visszakerül.</target>
+            </trans-unit>
+            <trans-unit id="Qzxgk28">
+                <source>description.guided_step_book_trash_switch</source>
+                <target>Ugyanez a képernyő átvált a Lomtár tartalmára, és egy második kattintással visszatér.</target>
+            </trans-unit>
+            <trans-unit id="W_pjSq.">
+                <source>description.guided_step_book_version_publication_done</source>
+                <target>A könyv megtartja a címét és az olvasóit, a korábbi változat pedig innen érhető el.</target>
+            </trans-unit>
+            <trans-unit id="A7nY5mN">
+                <source>description.guided_step_book_version_publication_editions</source>
+                <target>Az ISBN-je és a megjelenési dátuma: ezektől jelenik meg az új szöveg.</target>
+            </trans-unit>
+            <trans-unit id="b3DtjTg">
+                <source>description.guided_step_book_version_publication_open</source>
+                <target>A könyvek listája, ahol minden sorban elérhető az új változat készítése.</target>
+            </trans-unit>
+            <trans-unit id="sz4ha5a">
+                <source>description.guided_step_book_version_publication_page_tab</source>
+                <target>Az űrlap második lapfüle, ahol a formátumok megadhatók.</target>
+            </trans-unit>
+            <trans-unit id="_.gaGuJ">
+                <source>description.guided_step_book_version_publication_pages</source>
+                <target>Az oldalak, a belelapozás és az időkódok az ikerkönyvhöz kerültek: a korábbi szöveget mutatták.</target>
+            </trans-unit>
+            <trans-unit id="BgcIQsS">
+                <source>description.guided_step_book_version_publication_previous</source>
+                <target>A „Mit vált fel” mező nevezi meg a félretett változatot: az megtartja az oldalát és az ISBN-jét, csupán a katalógusból kerül ki.</target>
+            </trans-unit>
+            <trans-unit id="RYYQFGu">
+                <source>description.guided_step_book_version_publication_publish</source>
+                <target>A gomb megerősítést kér, majd megnyitja a megmaradó könyvet – a formátumai nélkül, mert azok az ikerkönyvhöz kerültek.</target>
+            </trans-unit>
+            <trans-unit id="pVaCw8n">
+                <source>description.guided_step_book_video_add</source>
+                <target>Új sor nyílik a már meglévő videók alatt.</target>
+            </trans-unit>
+            <trans-unit id="sRWHL8F">
+                <source>description.guided_step_book_video_done</source>
+                <target>A könyv oldalán játszható le; ha a feltöltési dátum üres, a rendszer a platformtól kérdezi le.</target>
+            </trans-unit>
+            <trans-unit id="gyncYWQ">
+                <source>description.guided_step_book_video_edit</source>
+                <target>Amelyikről a videó szól.</target>
+            </trans-unit>
+            <trans-unit id="3pVj_YG">
+                <source>description.guided_step_book_video_open</source>
+                <target>A katalógus, ahol kiválaszthatja a könyvet.</target>
+            </trans-unit>
+            <trans-unit id="gICn1kT">
+                <source>description.guided_step_book_video_tab</source>
+                <target>A könyv videóit tartalmazó lapfül, a „Megtekintés” részben.</target>
+            </trans-unit>
+            <trans-unit id="FXS4Ghj">
+                <source>description.guided_step_book_video_url</source>
+                <target>A máshol tárolt videó címe; vagy hagyja üresen, és töltse fel a fájlt alább. Az alkalmazásokban látható bélyegkép a videók alatt tölthető fel.</target>
+            </trans-unit>
+            <trans-unit id="YKVN37A">
+                <source>flash.book_deleted_permanently</source>
+                <target>A könyv véglegesen törölve</target>
+            </trans-unit>
+            <trans-unit id="0Mn0vSP">
+                <source>flash.book_duplicated</source>
+                <target>A könyvről másolat készült, most a másolatot szerkeszti</target>
+            </trans-unit>
+            <trans-unit id="eSzpG8h">
+                <source>flash.book_restored</source>
+                <target>A könyv visszaállítva</target>
+            </trans-unit>
+            <trans-unit id="NihCQZ4">
+                <source>flash.category_deleted_permanently</source>
+                <target>A kategória véglegesen törölve</target>
+            </trans-unit>
+            <trans-unit id="530kFU8">
+                <source>flash.category_duplicated</source>
+                <target>A kategóriáról másolat készült, most a másolatot szerkeszti</target>
+            </trans-unit>
+            <trans-unit id="GKjtT3u">
+                <source>flash.category_restored</source>
+                <target>A kategória visszaállítva</target>
+            </trans-unit>
+            <trans-unit id="conGOGB">
+                <source>flash.contributor_deleted_permanently</source>
+                <target>A szerző/illusztrátor véglegesen törölve.</target>
+            </trans-unit>
+            <trans-unit id="DSEdkBV">
+                <source>flash.contributor_duplicated</source>
+                <target>A szerzőről/illusztrátorról másolat készült.</target>
+            </trans-unit>
+            <trans-unit id="5bnN6NN">
+                <source>flash.contributor_holds_content</source>
+                <target>Nem lehetséges: még szerepel könyvek vagy sorozatok közreműködőjeként.</target>
+            </trans-unit>
+            <trans-unit id="LZHMnfn">
+                <source>flash.contributor_holds_shown_content</source>
+                <target>Nem rejthető el: még szerepel megjelenített könyvek vagy sorozatok közreműködőjeként.</target>
+            </trans-unit>
+            <trans-unit id="zlKuted">
+                <source>flash.contributor_restored</source>
+                <target>A szerző/illusztrátor visszaállítva.</target>
+            </trans-unit>
+            <trans-unit id="GaG0Yzc">
+                <source>flash.import_waiting_serie</source>
+                <target>A sorozat elrejtve jött létre, amíg saját importálása meg nem történik; rá vár: %list%</target>
+            </trans-unit>
+            <trans-unit id="eNUVmpk">
+                <source>flash.media_move_failed</source>
+                <target>A fájlt nem sikerült áthelyezni</target>
+            </trans-unit>
+            <trans-unit id="eqbgrdb">
+                <source>flash.media_moved</source>
+                <target>A fájl áthelyezve</target>
+            </trans-unit>
+            <trans-unit id="NRvx77P">
+                <source>flash.serie_deleted_permanently</source>
+                <target>A sorozat véglegesen törölve</target>
+            </trans-unit>
+            <trans-unit id="QU4rm78">
+                <source>flash.serie_duplicated</source>
+                <target>A sorozatról másolat készült, most a másolatot szerkeszti</target>
+            </trans-unit>
+            <trans-unit id="6yEyPcO">
+                <source>flash.serie_holds_content</source>
+                <target>Ehhez a sorozathoz még könyvek vagy képregényoldalak tartoznak: előbb rendelje őket máshová, vagy törölje őket</target>
+            </trans-unit>
+            <trans-unit id="2LQn9_H">
+                <source>flash.serie_holds_shown_content</source>
+                <target>Ehhez a sorozathoz még látható könyvek vagy képregényoldalak tartoznak: előbb rejtse el őket, különben az oldaluk nem található sorozatra hivatkozna</target>
+            </trans-unit>
+            <trans-unit id="cBZeBZe">
+                <source>flash.serie_restored</source>
+                <target>A sorozat visszaállítva</target>
+            </trans-unit>
+            <trans-unit id="9FAEA3k">
+                <source>flash.strip_deleted_permanently</source>
+                <target>A képregényoldal véglegesen törölve</target>
+            </trans-unit>
+            <trans-unit id="5_bZbvB">
+                <source>flash.strip_duplicated</source>
+                <target>A képregényoldalról másolat készült, most a másolatot szerkeszti</target>
+            </trans-unit>
+            <trans-unit id="0cOiVcE">
+                <source>flash.strip_restored</source>
+                <target>A képregényoldal visszaállítva</target>
+            </trans-unit>
+            <trans-unit id="bVh5q5f">
+                <source>flash.version_already_published</source>
+                <target>Ezt a könyvet már felváltotta egy újabb változat: a következő új változat abból készíthető</target>
+            </trans-unit>
+            <trans-unit id="HZ5ISPs">
+                <source>flash.version_published</source>
+                <target>A korábbi változat új címe: „%title%” – itt töltse ki az új változat formátumait</target>
+            </trans-unit>
+            <trans-unit id="dnzVgba">
+                <source>label.age</source>
+                <target>Életkor</target>
+            </trans-unit>
+            <trans-unit id="mI27.Xt">
+                <source>label.age-help</source>
+                <target>A könyv célközönsége, ahogyan a keresőmotorok olvassák: „3-6”, „7-10”. Csak a számok, az „év” szó nélkül: a mértékegységet az adat már tartalmazza.</target>
+            </trans-unit>
+            <trans-unit id="PmT6SQr">
+                <source>label.anchor</source>
+                <target>Horgony</target>
+            </trans-unit>
+            <trans-unit id="ufovuez">
+                <source>label.anchor_help</source>
+                <target>Rövid azonosító, amellyel a menü erre a szakaszra hivatkozhat (pl. „series”). Ha üres, a címből jön létre.</target>
+            </trans-unit>
+            <trans-unit id="cUeKXyD">
+                <source>label.audios-help</source>
+                <target>A könyv felvétele az olvasók által letölthető összes formátumban. Magához a könyvhöz tartozik: a lejjebb lévő hangformátum csak azt az ISBN-t adja meg, amelyen megjelenik.</target>
+            </trans-unit>
+            <trans-unit id="J2_zmdF">
+                <source>label.author</source>
+                <target>Szerző</target>
+            </trans-unit>
+            <trans-unit id="XlAvQVJ">
+                <source>label.author-help</source>
+                <target>Ha üres, a könyvnél a sorozat szerzője jelenik meg.</target>
+            </trans-unit>
+            <trans-unit id="qoFIukP">
+                <source>label.author_website</source>
+                <target>A szerző webhelye</target>
+            </trans-unit>
+            <trans-unit id="BOFffHi">
+                <source>label.back_cover</source>
+                <target>Hátsó borító</target>
+            </trans-unit>
+            <trans-unit id="8GWFHc0">
+                <source>label.back_cover-help</source>
+                <target>Hátsó borító. Ha itt feltölti, a borító kattintásra megfordul, és láthatóvá válik</target>
+            </trans-unit>
+            <trans-unit id="LsBidrc">
+                <source>label.background</source>
+                <target>A nyitókép háttere</target>
+            </trans-unit>
+            <trans-unit id="N42gEu7">
+                <source>label.background-help</source>
+                <target>A könyv oldalán látható fejléc háttérképe. Nélküle a fejléc a webhely hátterén marad</target>
+            </trans-unit>
+            <trans-unit id="_qvWPOd">
+                <source>label.block_books</source>
+                <target>Megjelent könyvek</target>
+            </trans-unit>
+            <trans-unit id="UcMKySL">
+                <source>label.block_books_description</source>
+                <target>Könyvek válogatását emeli ki</target>
+            </trans-unit>
+            <trans-unit id="9OUEqIr">
+                <source>label.block_books_variant</source>
+                <target>Megjelenítés telefonon</target>
+            </trans-unit>
+            <trans-unit id="jq7_iQ.">
+                <source>label.block_books_variant_grid</source>
+                <target>Rács</target>
+            </trans-unit>
+            <trans-unit id=".WKGHr8">
+                <source>label.block_books_variant_help</source>
+                <target>Telefonnál nagyobb képernyőn mindkét megjelenítés ugyanaz a rács.</target>
+            </trans-unit>
+            <trans-unit id="mYRriul">
+                <source>label.block_books_variant_rail</source>
+                <target>Görgethető sáv</target>
+            </trans-unit>
+            <trans-unit id="8T9Q76Z">
+                <source>label.block_categories</source>
+                <target>Kategóriák</target>
+            </trans-unit>
+            <trans-unit id="g7.CWul">
+                <source>label.block_categories_description</source>
+                <target>A katalógus kategóriáinak válogatását emeli ki</target>
+            </trans-unit>
+            <trans-unit id="8EhvItE">
+                <source>label.block_category_slug</source>
+                <target>A kategória slugja</target>
+            </trans-unit>
+            <trans-unit id="L6HeG8y">
+                <source>label.block_category_slug_help</source>
+                <target>Hagyja üresen a teljes katalógus megjelenítéséhez</target>
+            </trans-unit>
+            <trans-unit id="diEBoLH">
+                <source>label.block_content</source>
+                <target>Leírás</target>
+            </trans-unit>
+            <trans-unit id="cC4x2kn">
+                <source>label.block_contributors</source>
+                <target>Szerzők/illusztrátorok</target>
+            </trans-unit>
+            <trans-unit id="4j9p1.J">
+                <source>label.block_contributors_description</source>
+                <target>A katalógus szerzőinek és illusztrátorainak rácsa, mindegyik a saját oldalára vezet.</target>
+            </trans-unit>
+            <trans-unit id="8iWTa1A">
+                <source>label.block_display_more_books</source>
+                <target>Az „Összes könyv” link megjelenítése</target>
+            </trans-unit>
+            <trans-unit id="Kse8UC4">
+                <source>label.block_display_more_categories</source>
+                <target>Az „Összes kategória” link megjelenítése</target>
+            </trans-unit>
+            <trans-unit id="9S1iovi">
+                <source>label.block_display_more_contributors</source>
+                <target>Az „Összes szerzőnk” link megjelenítése</target>
+            </trans-unit>
+            <trans-unit id="GqUll0x">
+                <source>label.block_display_more_series</source>
+                <target>Az „Összes sorozat” link megjelenítése</target>
+            </trans-unit>
+            <trans-unit id="EOPRqPX">
+                <source>label.block_eyebrow</source>
+                <target>Felcím</target>
+            </trans-unit>
+            <trans-unit id="XvzdMRN">
+                <source>label.block_link_label</source>
+                <target>A szakasz linkjének felirata</target>
+            </trans-unit>
+            <trans-unit id="lUsV6nU">
+                <source>label.block_link_url</source>
+                <target>A szakasz linkjének címe</target>
+            </trans-unit>
+            <trans-unit id="TbQrtiQ">
+                <source>label.block_link_url_help</source>
+                <target>A link a címsor végén jelenik meg. Mindkét mező szükséges: ha csak az egyik van kitöltve, semmi sem látható.</target>
+            </trans-unit>
+            <trans-unit id="yNut8oi">
+                <source>label.block_max_books</source>
+                <target>Könyvek száma (üres = összes)</target>
+            </trans-unit>
+            <trans-unit id="AvLaFXa">
+                <source>label.block_max_categories</source>
+                <target>Kategóriák száma (üres = összes)</target>
+            </trans-unit>
+            <trans-unit id="0Nk6p4_">
+                <source>label.block_max_contributors</source>
+                <target>Szerzők/illusztrátorok száma (üres = összes)</target>
+            </trans-unit>
+            <trans-unit id="TL.Ew3D">
+                <source>label.block_max_series</source>
+                <target>Sorozatok száma (üres = összes)</target>
+            </trans-unit>
+            <trans-unit id="ZN0TBrD">
+                <source>label.block_max_strips</source>
+                <target>Képregényoldalak száma (üres = összes)</target>
+            </trans-unit>
+            <trans-unit id="R1IgHIW">
+                <source>label.block_printables</source>
+                <target>Könyvek nyomtatható dokumentumokkal</target>
+            </trans-unit>
+            <trans-unit id="Gd1Ntn7">
+                <source>label.block_printables_description</source>
+                <target>Felsorolja azokat a megjelent könyveket, amelyekhez nyomtatható dokumentumok tartoznak; mindegyik a saját szakaszára vezet</target>
+            </trans-unit>
+            <trans-unit id="LUKicrM">
+                <source>label.block_random</source>
+                <target>Véletlenszerű kiválasztás</target>
+            </trans-unit>
+            <trans-unit id="uSfEtPG">
+                <source>label.block_random_help</source>
+                <target>Ha meg van adva legnagyobb szám, a teljes katalógusból véletlenszerűen választ, és minden megjelenítéskor újat.</target>
+            </trans-unit>
+            <trans-unit id="w8_6t_3">
+                <source>label.block_reader</source>
+                <target>Illusztrált lejátszó</target>
+            </trans-unit>
+            <trans-unit id="Db44GbH">
+                <source>label.block_reader_auto_advance</source>
+                <target>A hang lapozza az oldalakat</target>
+            </trans-unit>
+            <trans-unit id="Gmwn8yZ">
+                <source>label.block_reader_auto_advance_help</source>
+                <target>Ha nincs bejelölve, az időjelölők csak a kézi lapozást szolgálják</target>
+            </trans-unit>
+            <trans-unit id="30VcDCA">
+                <source>label.block_reader_cue_page</source>
+                <target>Oldal</target>
+            </trans-unit>
+            <trans-unit id="sdcC2.A">
+                <source>label.block_reader_cue_start</source>
+                <target>A hangsáv másodperce</target>
+            </trans-unit>
+            <trans-unit id="7UDDPMp">
+                <source>label.block_reader_cues</source>
+                <target>Időjelölők</target>
+            </trans-unit>
+            <trans-unit id="0sdtoPO">
+                <source>label.block_reader_cues_help</source>
+                <target>A hangsáv melyik másodpercében kell az egyes oldalakat lapozni</target>
+            </trans-unit>
+            <trans-unit id="bvfK8ka">
+                <source>label.block_reader_description</source>
+                <target>A hangsávval együtt lapozza egy album oldalait</target>
+            </trans-unit>
+            <trans-unit id="Ik.O_zA">
+                <source>label.block_reader_id</source>
+                <target>A lejátszó azonosítója</target>
+            </trans-unit>
+            <trans-unit id="78jgvf1">
+                <source>label.block_reader_id_help</source>
+                <target>Horgonyként szolgál az oldalon; egy azonosító csak egy lejátszóhoz tartozhat</target>
+            </trans-unit>
+            <trans-unit id="us3SJ0p">
+                <source>label.block_reader_media_help</source>
+                <target>Az album oldalai sorrendben, majd a hangsáv</target>
+            </trans-unit>
+            <trans-unit id="MwGdaKc">
+                <source>label.block_reader_title</source>
+                <target>A hangsáv címe</target>
+            </trans-unit>
+            <trans-unit id="XWzsDqO">
+                <source>label.block_serie_slug</source>
+                <target>A sorozat slugja</target>
+            </trans-unit>
+            <trans-unit id="LQ52FLt">
+                <source>label.block_serie_slug_help</source>
+                <target>Egy sorozat, vagy több, vesszővel elválasztva – ekkor a képregényoldalak száma mindegyikre külön érvényes.</target>
+            </trans-unit>
+            <trans-unit id="3B_b.1f">
+                <source>label.block_serie_slugs</source>
+                <target>Megjelenítendő sorozatok (vesszővel elválasztott slugok)</target>
+            </trans-unit>
+            <trans-unit id="IyQ939Z">
+                <source>label.block_serie_slugs_help</source>
+                <target>Üres = a teljes katalógus. Egyébként a megadott sorozatok a beírás sorrendjében jelennek meg.</target>
+            </trans-unit>
+            <trans-unit id="aVV8G4w">
+                <source>label.block_serie_strips</source>
+                <target>Egy sorozat képregénycsíkjai</target>
+            </trans-unit>
+            <trans-unit id="prMBnWg">
+                <source>label.block_serie_strips_description</source>
+                <target>Egy képregénysorozat csíkjait (képregényoldalait) jeleníti meg</target>
+            </trans-unit>
+            <trans-unit id="k3lHlz1">
+                <source>label.block_series</source>
+                <target>Sorozatok</target>
+            </trans-unit>
+            <trans-unit id="vb..Vuq">
+                <source>label.block_series_description</source>
+                <target>Könyvsorozatok válogatását emeli ki</target>
+            </trans-unit>
+            <trans-unit id="GxCNpps">
+                <source>label.block_series_variant</source>
+                <target>Megjelenítés</target>
+            </trans-unit>
+            <trans-unit id="AAnX1ww">
+                <source>label.block_series_variant_cards</source>
+                <target>Kártyák (borító, alatta a cím)</target>
+            </trans-unit>
+            <trans-unit id="8ZjOfwb">
+                <source>label.block_series_variant_help</source>
+                <target>A csempék és a bélyegképek a megjelent könyvek számát és a nyelvet is mutatják.</target>
+            </trans-unit>
+            <trans-unit id="1pXr8c_">
+                <source>label.block_series_variant_thumbnails</source>
+                <target>Négyzetes bélyegképek</target>
+            </trans-unit>
+            <trans-unit id="KfUKmgL">
+                <source>label.block_series_variant_tiles</source>
+                <target>Csempék (a teljes keretet kitöltő borító)</target>
+            </trans-unit>
+            <trans-unit id="t9d9.Qz">
+                <source>label.block_title</source>
+                <target>Cím</target>
+            </trans-unit>
+            <trans-unit id="_LI5GD2">
+                <source>label.block_to_be_published</source>
+                <target>Hamarosan megjelenő könyvek</target>
+            </trans-unit>
+            <trans-unit id="fDNeD9v">
+                <source>label.block_to_be_published_description</source>
+                <target>A hamarosan megjelenő könyveket sorolja fel</target>
+            </trans-unit>
+            <trans-unit id="OncQEBy">
+                <source>label.blocks</source>
+                <target>Blokkok</target>
+            </trans-unit>
+            <trans-unit id="I7CDqV3">
+                <source>label.blocks-help</source>
+                <target>Tartalomblokkok hozzáadása az oldalhoz</target>
+            </trans-unit>
+            <trans-unit id="5VjVcR3">
+                <source>label.book</source>
+                <target>Könyv</target>
+            </trans-unit>
+            <trans-unit id="8UAq6ua">
+                <source>label.book_contributor</source>
+                <target>Személy</target>
+            </trans-unit>
+            <trans-unit id="N.7q3_l">
+                <source>label.book_contributors</source>
+                <target>Közreműködők</target>
+            </trans-unit>
+            <trans-unit id="7OjFZVA">
+                <source>label.book_contributors-help</source>
+                <target>Ki vett még részt a könyv elkészítésében – aki felolvasta, aki más nyelvre átültette. Személyenként és szerepenként egy sor. A szerzőt és az illusztrátort nem itt kell megadni: mindkettőnek saját mezője van feljebb, és ha a könyvnél egyik sincs kitöltve, a sorozatéi érvényesek</target>
+            </trans-unit>
+            <trans-unit id="Cva7dGG">
+                <source>label.book_cover-help</source>
+                <target>A könyv első borítója, amely az oldala tetején jelenik meg</target>
+            </trans-unit>
+            <trans-unit id="ZJlIbsN">
+                <source>label.book_released_discover</source>
+                <target>A könyv megtekintése</target>
+            </trans-unit>
+            <trans-unit id="O4guNPz">
+                <source>label.book_released_intro</source>
+                <target>Értesítést kért a következő könyv megjelenéséről: %book%. A könyv már elérhető.</target>
+            </trans-unit>
+            <trans-unit id="GmpNcwY">
+                <source>label.book_released_last</source>
+                <target>Erről a könyvről nem küldünk több üzenetet, és a címét már töröltük a listáról.</target>
+            </trans-unit>
+            <trans-unit id="QfsBeGk">
+                <source>label.book_released_subject</source>
+                <target>Megjelent a várt könyv</target>
+            </trans-unit>
+            <trans-unit id="o_KHEEL">
+                <source>label.book_sample_book_hours_summary</source>
+                <target>Camille Ferrand készülő, következő regénye.</target>
+            </trans-unit>
+            <trans-unit id="eARFLwk">
+                <source>label.book_sample_book_hours_title</source>
+                <target>Derűs órák</target>
+            </trans-unit>
+            <trans-unit id="lVqHnfz">
+                <source>label.book_sample_book_quay_summary</source>
+                <target>Egy nyár, egy ház a vízparton és három gyerek, akik elhatározzák, hogy semmit sem mondanak el a felnőtteknek.</target>
+            </trans-unit>
+            <trans-unit id="OZJrY2w">
+                <source>label.book_sample_book_quay_title</source>
+                <target>Ház a rakparton</target>
+            </trans-unit>
+            <trans-unit id="AkT5ebM">
+                <source>label.book_sample_book_thread_one_summary</source>
+                <target>Egy régiségkereskedő megörököl egy asztalosműhelyt és egy történet felét, amelyet soha senki sem mesélt el neki.</target>
+            </trans-unit>
+            <trans-unit id="OaSfxTQ">
+                <source>label.book_sample_book_thread_one_title</source>
+                <target>A vörös fonal, 1. kötet</target>
+            </trans-unit>
+            <trans-unit id="UXsWG9O">
+                <source>label.book_sample_book_thread_two_summary</source>
+                <target>A műhely újra működik, de a megrendelők túlságosan is jól tudják, mit keresnek.</target>
+            </trans-unit>
+            <trans-unit id="FBNwI7B">
+                <source>label.book_sample_book_thread_two_title</source>
+                <target>A vörös fonal, 2. kötet</target>
+            </trans-unit>
+            <trans-unit id="npvrC4Q">
+                <source>label.book_sample_category_notebooks_summary</source>
+                <target>Ami a munka mellett íródik: jegyzetek, vázlatok, esszék.</target>
+            </trans-unit>
+            <trans-unit id="mnq9cHw">
+                <source>label.book_sample_category_notebooks_title</source>
+                <target>Jegyzetfüzetek</target>
+            </trans-unit>
+            <trans-unit id="SaArtop">
+                <source>label.book_sample_category_novels_summary</source>
+                <target>Hosszú lélegzetű történetek azoknak, akik szeretnek elidőzni egy könyvvel.</target>
+            </trans-unit>
+            <trans-unit id="HLHXP1Y">
+                <source>label.book_sample_category_novels_title</source>
+                <target>Regények</target>
+            </trans-unit>
+            <trans-unit id="aeOZ3vV">
+                <source>label.book_sample_category_youth_summary</source>
+                <target>Egyedül vagy kettesben olvasható történetek, már az első lapozgatásoktól.</target>
+            </trans-unit>
+            <trans-unit id="n.WVegE">
+                <source>label.book_sample_category_youth_title</source>
+                <target>Gyermekkönyvek</target>
+            </trans-unit>
+            <trans-unit id="L4zYmvJ">
+                <source>label.book_sample_language</source>
+                <target>hu</target>
+            </trans-unit>
+            <trans-unit id="9TgzrBS">
+                <source>label.book_sample_serie_strips_summary</source>
+                <target>Rövid képregényoldalak, mindegyik alján egy csattanóval.</target>
+            </trans-unit>
+            <trans-unit id="8TBl25o">
+                <source>label.book_sample_serie_strips_title</source>
+                <target>Apró kockák</target>
+            </trans-unit>
+            <trans-unit id="H0it.SZ">
+                <source>label.book_sample_serie_thread_summary</source>
+                <target>Két kötet ugyanarról a műhelyről, ahol megjavítják, amit mások kidobnak.</target>
+            </trans-unit>
+            <trans-unit id="K2gvseK">
+                <source>label.book_sample_serie_thread_title</source>
+                <target>A vörös fonal</target>
+            </trans-unit>
+            <trans-unit id="daUoDco">
+                <source>label.book_sample_serie_workshop_summary</source>
+                <target>Rövid történetek abból, amit kétkezi munka közben hall az ember.</target>
+            </trans-unit>
+            <trans-unit id="jGzZzdP">
+                <source>label.book_sample_serie_workshop_title</source>
+                <target>Műhelynaplók</target>
+            </trans-unit>
+            <trans-unit id="8mwJdHJ">
+                <source>label.book_sample_strip_title</source>
+                <target>%number%. képregényoldal</target>
+            </trans-unit>
+            <trans-unit id="l.w15Mh">
+                <source>label.book_search</source>
+                <target>Könyv keresése</target>
+            </trans-unit>
+            <trans-unit id="du_dLxG">
+                <source>label.book_social</source>
+                <target>Közösségi oldalak</target>
+            </trans-unit>
+            <trans-unit id="u9gMY6p">
+                <source>label.book_social_date_format</source>
+                <target>m. d.</target>
+            </trans-unit>
+            <trans-unit id="8.5cP6T">
+                <source>label.book_social_published</source>
+                <target>Közzétéve: %date%</target>
+            </trans-unit>
+            <trans-unit id="g_ZrDBE">
+                <source>label.book_social_reserved</source>
+                <target>Lefoglalva: %date%</target>
+            </trans-unit>
+            <trans-unit id="QMoEfWk">
+                <source>label.books</source>
+                <target>Könyvek</target>
+            </trans-unit>
+            <trans-unit id="sKLYBAY">
+                <source>label.books_index</source>
+                <target>A könyvek oldala</target>
+            </trans-unit>
+            <trans-unit id="pSpJ2NZ">
+                <source>label.books_index_blocks-help</source>
+                <target>Ami a könyvek oldalán a lista felett olvasható</target>
+            </trans-unit>
+            <trans-unit id="sZVAwlI">
+                <source>label.books_more</source>
+                <target>Fedezze fel összes könyvünket</target>
+            </trans-unit>
+            <trans-unit id="eCcX0_G">
+                <source>label.breadcrumb</source>
+                <target>Navigációs útvonal</target>
+            </trans-unit>
+            <trans-unit id="MJfK172">
+                <source>label.buy</source>
+                <target>Vásárlás</target>
+            </trans-unit>
+            <trans-unit id="cr038xh">
+                <source>label.buy-intro</source>
+                <target>Ez a könyv az alábbi helyeken vásárolható meg.</target>
+            </trans-unit>
+            <trans-unit id="lJESZdW">
+                <source>label.buy_links-help</source>
+                <target>Azok a könyvesboltok, ahol a könyv megvásárolható, valamint a webhely saját boltja, amely kiemelten jelenik meg az oldalon.</target>
+            </trans-unit>
+            <trans-unit id="hGAxJ_T">
+                <source>label.catalog</source>
+                <target>Katalógus</target>
+            </trans-unit>
+            <trans-unit id="7qqvm2o">
+                <source>label.categories</source>
+                <target>Kategóriák</target>
+            </trans-unit>
+            <trans-unit id="ptxe5V2">
+                <source>label.categories-help</source>
+                <target>Miről szól a könyv. Egy könyvnek több kategóriája is lehet, vagy akár egy sem.</target>
+            </trans-unit>
+            <trans-unit id="s.qKVcQ">
+                <source>label.categories_all</source>
+                <target>Összes kategóriánk</target>
+            </trans-unit>
+            <trans-unit id="My2i5PY">
+                <source>label.categories_more</source>
+                <target>Fedezze fel összes kategóriánkat</target>
+            </trans-unit>
+            <trans-unit id="xS4pB3k">
+                <source>label.category</source>
+                <target>Kategória</target>
+            </trans-unit>
+            <trans-unit id="xhVIWY9">
+                <source>label.category_books</source>
+                <target>Könyvek</target>
+            </trans-unit>
+            <trans-unit id="eRCGjDU">
+                <source>label.category_code</source>
+                <target>Besorolási kódok</target>
+            </trans-unit>
+            <trans-unit id="GmMf4lO">
+                <source>label.category_code-help</source>
+                <target>A kategória kódjai a szakmai besorolási rendszerekben, amelyeket az ONIX-adatfolyam továbbít az online könyvesboltoknak. Hagyja üresen, ha nincs szüksége rájuk.</target>
+            </trans-unit>
+            <trans-unit id="6ewv1y0">
+                <source>label.category_summary-help</source>
+                <target>A kategóriát bemutató mondat az oldala tetején és a keresési találatokban.</target>
+            </trans-unit>
+            <trans-unit id="DvKtdHA">
+                <source>label.channel_apple</source>
+                <target>Apple Books</target>
+            </trans-unit>
+            <trans-unit id="1pJuIYl">
+                <source>label.channel_google</source>
+                <target>Google Play Könyvek</target>
+            </trans-unit>
+            <trans-unit id="Pjyoz6K">
+                <source>label.channel_onix</source>
+                <target>Nyilvános ONIX-adatfolyam (könyvesboltok)</target>
+            </trans-unit>
+            <trans-unit id="eUavIn2">
+                <source>label.channel_shop</source>
+                <target>A webhely boltja</target>
+            </trans-unit>
+            <trans-unit id="OcWTEKZ">
+                <source>label.character</source>
+                <target>Szereplő</target>
+            </trans-unit>
+            <trans-unit id="T.DlcMr">
+                <source>label.character_group</source>
+                <target>Csoport</target>
+            </trans-unit>
+            <trans-unit id="hufLBdF">
+                <source>label.character_slug-help</source>
+                <target>Ez szerepel a képregényoldalakon és a címekben: ha átnevezi, a szereplőt megnevező összes link megváltozik.</target>
+            </trans-unit>
+            <trans-unit id="J2ePCOx">
+                <source>label.characters</source>
+                <target>Szereplők</target>
+            </trans-unit>
+            <trans-unit id="qkNRraw">
+                <source>label.characters-help</source>
+                <target>Szereplőnként egy kép, az ábrázolt szereplő nevével: a keresési jelvényen így a puszta név helyett ez az arc látható.</target>
+            </trans-unit>
+            <trans-unit id="Hoz1eZl">
+                <source>label.characters_section</source>
+                <target>Kik ők?</target>
+            </trans-unit>
+            <trans-unit id="HRhFPBo">
+                <source>label.coloring</source>
+                <target>Rajz (PNG)</target>
+            </trans-unit>
+            <trans-unit id="LbArub9">
+                <source>label.coloring_crayons</source>
+                <target>Színes ceruzák</target>
+            </trans-unit>
+            <trans-unit id="oIfQzXw">
+                <source>label.coloring_no_kind</source>
+                <target>Szint nélkül</target>
+            </trans-unit>
+            <trans-unit id="G15OnOu">
+                <source>label.coloring_out_now</source>
+                <target>Látható</target>
+            </trans-unit>
+            <trans-unit id="IafW00u">
+                <source>label.coloring_out_on</source>
+                <target>Megjelenés: %date%</target>
+            </trans-unit>
+            <trans-unit id="bTwRHdo">
+                <source>label.coloring_published_on-help</source>
+                <target>Ha üres, a mentéstől kezdve látható. Ha dátumot ad meg, a rajz azon a napon magától megjelenik.</target>
+            </trans-unit>
+            <trans-unit id="ZbWw4qC">
+                <source>label.coloring_source</source>
+                <target>Színes illusztráció</target>
+            </trans-unit>
+            <trans-unit id="ZS5yTJO">
+                <source>label.coloring_source-help</source>
+                <target>Az illusztráció, amelyből a rajz készült: a színei adják a ceruzákat, maga a kép utána nem marad meg. Ha újra feltölti, a ceruzák színei is újra kiszámítódnak.</target>
+            </trans-unit>
+            <trans-unit id="lB9667S">
+                <source>label.colorings</source>
+                <target>Színezés a képernyőn</target>
+            </trans-unit>
+            <trans-unit id="sD3Jww1">
+                <source>label.colorings-help</source>
+                <target>PNG-rajzok fekete vonalakkal, fehér alapon, amelyeket a gyerekek az alkalmazásban egy érintéssel kiszínezhetnek.</target>
+            </trans-unit>
+            <trans-unit id="Z5EF8Ps">
+                <source>label.colorings_preview</source>
+                <target>Kiszínezhető rajzok: %title%</target>
+            </trans-unit>
+            <trans-unit id="SPyzAHG">
+                <source>label.colorings_preview-help</source>
+                <target>Ahogyan az alkalmazásban látszanak majd, azokkal együtt, amelyek még a napjukra várnak.</target>
+            </trans-unit>
+            <trans-unit id="2uyvh3r">
+                <source>label.colorings_preview_none</source>
+                <target>Ehhez a könyvhöz nem tartozik képernyőn kiszínezhető rajz.</target>
+            </trans-unit>
+            <trans-unit id="fBgQMYT">
+                <source>label.contributor</source>
+                <target>Szerző/illusztrátor</target>
+            </trans-unit>
+            <trans-unit id="sQ8j0Zw">
+                <source>label.contributor_books</source>
+                <target>Könyvei</target>
+            </trans-unit>
+            <trans-unit id="iEFxilh">
+                <source>label.contributor_buy</source>
+                <target>Vásárlás</target>
+            </trans-unit>
+            <trans-unit id="nSTkSch">
+                <source>label.contributor_link_url-help</source>
+                <target>A személy oldalának címe a platformon, pontosan úgy beillesztve, ahogyan megkapta – a szerzői oldaláé, nem egy könyvéé.</target>
+            </trans-unit>
+            <trans-unit id="CkEdMQp">
+                <source>label.contributor_links-help</source>
+                <target>Azok a platformok, ahol a könyvei megtalálhatók, valamint a webhely saját boltja, amely kiemelten jelenik meg az oldalon.</target>
+            </trans-unit>
+            <trans-unit id="NpZVHh8">
+                <source>label.contributor_series</source>
+                <target>Sorozatai</target>
+            </trans-unit>
+            <trans-unit id="fHT3Bmp">
+                <source>label.contributor_summary-help</source>
+                <target>Ki ez a személy, néhány mondatban: ez a szöveg nyitja az oldalát, és ez lesz a leírás a közösségi oldalakon.</target>
+            </trans-unit>
+            <trans-unit id="C5TwOKs">
+                <source>label.contributors</source>
+                <target>Szerzők/illusztrátorok</target>
+            </trans-unit>
+            <trans-unit id="qv.kxFP">
+                <source>label.contributors_all</source>
+                <target>Összes szerzőnk és illusztrátorunk</target>
+            </trans-unit>
+            <trans-unit id="s7LRnf0">
+                <source>label.contributors_more</source>
+                <target>Fedezze fel összes szerzőnket</target>
+            </trans-unit>
+            <trans-unit id="eyjXZ2b">
+                <source>label.copy_suffix</source>
+                <target>másolat</target>
+            </trans-unit>
+            <trans-unit id="iFh7z4x">
+                <source>label.cover</source>
+                <target>Borító</target>
+            </trans-unit>
+            <trans-unit id="J918vOD">
+                <source>label.cover-help</source>
+                <target>A sorozat borítóképe</target>
+            </trans-unit>
+            <trans-unit id="emPIlPf">
+                <source>label.creation</source>
+                <target>Létrehozva</target>
+            </trans-unit>
+            <trans-unit id="65YupRM">
+                <source>label.crowdfunding</source>
+                <target>Közösségi finanszírozás</target>
+            </trans-unit>
+            <trans-unit id="fC9uyAS">
+                <source>label.crowdfunding_end_date</source>
+                <target>A közösségi finanszírozás záró dátuma</target>
+            </trans-unit>
+            <trans-unit id="x5e1r02">
+                <source>label.crowdfunding_ended</source>
+                <target>A kampány véget ért</target>
+            </trans-unit>
+            <trans-unit id="vFl.DpO">
+                <source>label.crowdfunding_support</source>
+                <target>A könyv támogatása</target>
+            </trans-unit>
+            <trans-unit id="QDj0v.K">
+                <source>label.cues-help</source>
+                <target>WebVTT-fájl (.vtt): megadja, mikor kezdődnek az egyes oldalak a felvételen; minden időjelölő azonosítója az oldal száma. Segítségével a hallgatási oldal a hang ütemére lapozza az oldalakat.</target>
+            </trans-unit>
+            <trans-unit id="aIZFxNx">
+                <source>label.data</source>
+                <target>A webhely saját adatai</target>
+            </trans-unit>
+            <trans-unit id="TdQ3Sze">
+                <source>label.edition</source>
+                <target>Formátum</target>
+            </trans-unit>
+            <trans-unit id="gFCcRcr">
+                <source>label.edition_apple_delivered_at</source>
+                <target>Átadva az Apple Booksnak</target>
+            </trans-unit>
+            <trans-unit id="fkuJAKg">
+                <source>label.edition_apple_vendor_id</source>
+                <target>Apple Books-azonosító</target>
+            </trans-unit>
+            <trans-unit id="Q0IAhm2">
+                <source>label.edition_apple_vendor_id-help</source>
+                <target>Az Apple Booksnak történő átadás tölti ki; csak akkor kell beírni, ha a könyvet az Apple webhelyén hozták létre, és hiányzik az Apple Books-linkje</target>
+            </trans-unit>
+            <trans-unit id="fC_vJAg">
+                <source>label.edition_audio</source>
+                <target>Hang</target>
+            </trans-unit>
+            <trans-unit id="m_M6n_4">
+                <source>label.edition_channels</source>
+                <target>Terjesztés</target>
+            </trans-unit>
+            <trans-unit id="vIcKNIZ">
+                <source>label.edition_channels-help</source>
+                <target>Ahová ez a kiadás eljut. A fájlok a nyilvánosság számára nem elérhető helyen vannak, és minden bejelölt csatornára másolat kerül belőlük.</target>
+            </trans-unit>
+            <trans-unit id="bCtPwn9">
+                <source>label.edition_currency</source>
+                <target>Pénznem</target>
+            </trans-unit>
+            <trans-unit id="RSLhjze">
+                <source>label.edition_digital</source>
+                <target>Digitális</target>
+            </trans-unit>
+            <trans-unit id="Kfl8WNl">
+                <source>label.edition_file_audio</source>
+                <target>Hangfájl (MP3)</target>
+            </trans-unit>
+            <trans-unit id="Pi3nbdx">
+                <source>label.edition_file_booklet</source>
+                <target>PDF-füzet</target>
+            </trans-unit>
+            <trans-unit id="jECCFRS">
+                <source>label.edition_file_cover_back</source>
+                <target>Hátsó borító (JPEG)</target>
+            </trans-unit>
+            <trans-unit id="Ge_gKv4">
+                <source>label.edition_file_cover_front</source>
+                <target>Első borító (JPEG)</target>
+            </trans-unit>
+            <trans-unit id="1zVyB1K">
+                <source>label.edition_file_cover_front-help</source>
+                <target>Ahogyan megtervezték, a rövidebb oldalán legalább 1024 képponttal, az Apple Booksnak átadott EPUB-hoz pedig 1400-zal: a könyvesboltok és a bolt ezt kapják meg, és maguk méretezik át</target>
+            </trans-unit>
+            <trans-unit id="5sApxF0">
+                <source>label.edition_file_earlier_version</source>
+                <target>%title% eredeti változat</target>
+            </trans-unit>
+            <trans-unit id="xpZYJz1">
+                <source>label.edition_file_epub</source>
+                <target>EPUB-fájl</target>
+            </trans-unit>
+            <trans-unit id="_nDuLPZ">
+                <source>label.edition_file_epub_read_aloud</source>
+                <target>Hangosan felolvasott EPUB-fájl</target>
+            </trans-unit>
+            <trans-unit id="d6syFiI">
+                <source>label.edition_file_epub_sample</source>
+                <target>EPUB-részlet</target>
+            </trans-unit>
+            <trans-unit id="rYPH10H">
+                <source>label.edition_file_epub_sample-help</source>
+                <target>A hangosan felolvasott EPUB első oldalai, a hangjukkal együtt: az Apple Books részlet nélkül elutasítja az ilyen könyvet. Sosem eladó</target>
+            </trans-unit>
+            <trans-unit id="61LczxL">
+                <source>label.edition_file_pdf</source>
+                <target>PDF-fájl</target>
+            </trans-unit>
+            <trans-unit id="m8NP.UV">
+                <source>label.edition_file_price</source>
+                <target>Bolti ár</target>
+            </trans-unit>
+            <trans-unit id="9gyzQZp">
+                <source>label.edition_file_price-help</source>
+                <target>A fájl áfával számolt ára a webhely boltjában, ingyenes fájlnál 0; a fájl feltöltése után lesz érvényes. Az ONIX-adatfolyam a kiadás árát közli.</target>
+            </trans-unit>
+            <trans-unit id="jcIPZDZ">
+                <source>label.edition_file_read_aloud</source>
+                <target>Hangosan felolvasva</target>
+            </trans-unit>
+            <trans-unit id="PYHsetH">
+                <source>label.edition_file_read_aloud-help</source>
+                <target>Az EPUB a szöveg megjelenítésével egyidejűleg hangosan felolvassa az oldalait. A vásárló erről a boltban tájékoztatást kap.</target>
+            </trans-unit>
+            <trans-unit id="8EpoZoD">
+                <source>label.edition_file_read_aloud_description</source>
+                <target>Hangosan felolvasott EPUB: a szöveg megjelenik, és egy hang oldalról oldalra felolvassa. A felolvasás az e-könyv-olvasó beállításaiban kikapcsolható.</target>
+            </trans-unit>
+            <trans-unit id="JsXZydc">
+                <source>label.edition_format-help</source>
+                <target>Milyen formában jelenik meg ez a formátum: 15 x 21 cm, PDF, MP3…</target>
+            </trans-unit>
+            <trans-unit id="l9nCA.O">
+                <source>label.edition_kind</source>
+                <target>Formátum</target>
+            </trans-unit>
+            <trans-unit id="N1XBJc6">
+                <source>label.edition_links-help</source>
+                <target>Az ezt a formátumot árusító vagy terjesztő platformok – platformonként egy sor. Nyomtatott könyvnél annak a boltnak a címe, ahol megrendelhető</target>
+            </trans-unit>
+            <trans-unit id="ouaKwGN">
+                <source>label.edition_medias-help</source>
+                <target>Csak ennek a formátumnak a fájljai – az oldalai, a felvétele, a borítója</target>
+            </trans-unit>
+            <trans-unit id="OWlt0ni">
+                <source>label.edition_out_of_print</source>
+                <target>Elfogyott</target>
+            </trans-unit>
+            <trans-unit id="CgtmpOn">
+                <source>label.edition_out_of_print-help</source>
+                <target>A kiadás már nem kapható: a bolt leveszi a kínálatból, az ONIX-adatfolyam elfogyottként jelzi, a könyvesboltok megtartják az adatlapját, de nem kínálják megvételre, az Apple Books pedig kivonja az értékesítésből.</target>
+            </trans-unit>
+            <trans-unit id="7FRsJeY">
+                <source>label.edition_pages-help</source>
+                <target>Ennek a változatnak az oldalszáma</target>
+            </trans-unit>
+            <trans-unit id="cC9wtp5">
+                <source>label.edition_paper</source>
+                <target>Nyomtatott</target>
+            </trans-unit>
+            <trans-unit id="F3toTwm">
+                <source>label.edition_price</source>
+                <target>Ár</target>
+            </trans-unit>
+            <trans-unit id="cnPlkIL">
+                <source>label.edition_price-help</source>
+                <target>Áfával számolt nyilvános ár, amelyet az ONIX-adatfolyam közöl az online könyvesboltokkal. Ingyenes könyvnél 0. Ha üres, a kiadás ár nélkül szerepel.</target>
+            </trans-unit>
+            <trans-unit id="NbK0Mua">
+                <source>label.editions</source>
+                <target>Formátumok</target>
+            </trans-unit>
+            <trans-unit id="dA4zsHN">
+                <source>label.editions-help</source>
+                <target>A könyv összes megjelenési formátuma – hangos, digitális, nyomtatott – itt helyben kinyitva, az ISBN-jével, a dátumával, a fájljaival és a platformjaival. Az átírt, átdolgozott vagy újonnan illusztrált szöveg nem formátum, hanem külön könyv, amelyet a „Felváltotta” mező köt ehhez. A formátum törlésével a fájljai is törlődnek</target>
+            </trans-unit>
+            <trans-unit id="J2sBc_e">
+                <source>label.export</source>
+                <target>Exportálás</target>
+            </trans-unit>
+            <trans-unit id="qn48T.y">
+                <source>label.export_csv</source>
+                <target>CSV</target>
+            </trans-unit>
+            <trans-unit id="eofHajn">
+                <source>label.export_json</source>
+                <target>JSON</target>
+            </trans-unit>
+            <trans-unit id="D3JAAvE">
+                <source>label.export_selection</source>
+                <target>Kijelölt elemek exportálása</target>
+            </trans-unit>
+            <trans-unit id="u_a7b8K">
+                <source>label.export_sql</source>
+                <target>SQL</target>
+            </trans-unit>
+            <trans-unit id="FY6ur3b">
+                <source>label.feed_books</source>
+                <target>Új könyvek</target>
+            </trans-unit>
+            <trans-unit id="3fSWto9">
+                <source>label.feed_strips</source>
+                <target>Legújabb képregényoldalak</target>
+            </trans-unit>
+            <trans-unit id="LHpZe.c">
+                <source>label.fieldset_this_language</source>
+                <target>Ezen a nyelven (%language%)</target>
+            </trans-unit>
+            <trans-unit id="p8XUdUk">
+                <source>label.fieldset_this_language_help</source>
+                <target>Ezek a szövegek csak ehhez a nyelvhez tartoznak. A többi mező – sorszám, slug, ISBN, dátumok, vásárlási linkek – mindenhol azonos, és az eredeti nyelv képernyőjén módosítható.</target>
+            </trans-unit>
+            <trans-unit id="Na2sWb9">
+                <source>label.flipbook</source>
+                <target>Belelapozás</target>
+            </trans-unit>
+            <trans-unit id="tqRCFmw">
+                <source>label.flipbook-help</source>
+                <target>A könyvet lapozó videó, mp4 formátumban. Az albumok belelapozója ahhoz a kiadáshoz tartozik, amelyben megjelent, és ott adható hozzá.</target>
+            </trans-unit>
+            <trans-unit id="3W1V4Dv">
+                <source>label.flyer</source>
+                <target>Szórólap</target>
+            </trans-unit>
+            <trans-unit id="LGIQaI0">
+                <source>label.flyer-help</source>
+                <target>A sorozat szórólapja PDF-ben, amely az oldala alján tölthető le (automatikus neve flyer-{slug}.pdf)</target>
+            </trans-unit>
+            <trans-unit id="T_NhlJ6">
+                <source>label.flyer_download</source>
+                <target>A szórólap letöltése</target>
+            </trans-unit>
+            <trans-unit id="9MH_2LN">
+                <source>label.flyer_intro</source>
+                <target>A teljes sorozat egy pillantásra, nyomtatásra vagy megosztásra.</target>
+            </trans-unit>
+            <trans-unit id="gv8hrJY">
+                <source>label.format</source>
+                <target>Megjelenés</target>
+            </trans-unit>
+            <trans-unit id="bNuzkC8">
+                <source>label.gallery_showcase_book_books</source>
+                <target>Könyvek (blokk)</target>
+            </trans-unit>
+            <trans-unit id="E2G1hsf">
+                <source>label.gallery_showcase_book_books_description</source>
+                <target>A legutóbb megjelent könyvek listája</target>
+            </trans-unit>
+            <trans-unit id="ZQmWP93">
+                <source>label.gallery_showcase_book_categories</source>
+                <target>Kategóriák (blokk)</target>
+            </trans-unit>
+            <trans-unit id="m1A0orl">
+                <source>label.gallery_showcase_book_categories_description</source>
+                <target>A katalógus kategóriáinak listája</target>
+            </trans-unit>
+            <trans-unit id="6WoIf1t">
+                <source>label.gallery_showcase_book_serie_strips</source>
+                <target>Egy sorozat képregényoldalai (blokk)</target>
+            </trans-unit>
+            <trans-unit id="kTjDJpb">
+                <source>label.gallery_showcase_book_serie_strips_description</source>
+                <target>Egy sorozat közzétett képregényoldalainak listája</target>
+            </trans-unit>
+            <trans-unit id="dt0pFIs">
+                <source>label.gallery_showcase_book_series</source>
+                <target>Sorozatok (blokk)</target>
+            </trans-unit>
+            <trans-unit id="dGn5mKO">
+                <source>label.gallery_showcase_book_series_description</source>
+                <target>Képregény- vagy könyvsorozatok listája</target>
+            </trans-unit>
+            <trans-unit id="IwPUWI9">
+                <source>label.gallery_showcase_book_to_be_published</source>
+                <target>Hamarosan megjelenő könyvek (blokk)</target>
+            </trans-unit>
+            <trans-unit id="4VaL1RS">
+                <source>label.gallery_showcase_book_to_be_published_description</source>
+                <target>A megjelenés előtt álló könyvek listája</target>
+            </trans-unit>
+            <trans-unit id="jwfpzUj">
+                <source>label.get_free</source>
+                <target>Ingyenes letöltés</target>
+            </trans-unit>
+            <trans-unit id="kX5XMTj">
+                <source>label.get_free-intro</source>
+                <target>A könyv digitális változata ingyenesen elérhető az alábbi helyeken.</target>
+            </trans-unit>
+            <trans-unit id="A0pNxaG">
+                <source>label.guided_project_book_apple_delivery</source>
+                <target>E-könyvek átadása az Apple Booksnak</target>
+            </trans-unit>
+            <trans-unit id="oPngwpd">
+                <source>label.guided_project_book_category_creation</source>
+                <target>Kategória létrehozása</target>
+            </trans-unit>
+            <trans-unit id="aTTwAAP">
+                <source>label.guided_project_book_character_creation</source>
+                <target>Sorozat benépesítése szereplőkkel</target>
+            </trans-unit>
+            <trans-unit id="8CSwMvy">
+                <source>label.guided_project_book_colorings</source>
+                <target>Képernyőn kiszínezhető rajzok közzététele</target>
+            </trans-unit>
+            <trans-unit id="xHGOxRr">
+                <source>label.guided_project_book_composition</source>
+                <target>A könyv oldalának gazdagítása</target>
+            </trans-unit>
+            <trans-unit id="ys9Iyq_">
+                <source>label.guided_project_book_contributor_creation</source>
+                <target>Szerző vagy illusztrátor hozzáadása</target>
+            </trans-unit>
+            <trans-unit id="MTgV_FZ">
+                <source>label.guided_project_book_creation</source>
+                <target>Könyv közzététele</target>
+            </trans-unit>
+            <trans-unit id="2Cx7Ddy">
+                <source>label.guided_project_book_duplication</source>
+                <target>Könyv másolása újbóli beírás helyett</target>
+            </trans-unit>
+            <trans-unit id="_2ZkC5e">
+                <source>label.guided_project_book_edition_sale</source>
+                <target>Kiadás árusítása fájlokként</target>
+            </trans-unit>
+            <trans-unit id="JPFRtvT">
+                <source>label.guided_project_book_edition_withdrawal</source>
+                <target>Kiadás kivonása az értékesítésből</target>
+            </trans-unit>
+            <trans-unit id="TUyJ6vi">
+                <source>label.guided_project_book_export</source>
+                <target>A katalógus exportálása fájlba</target>
+            </trans-unit>
+            <trans-unit id="oyXCY_1">
+                <source>label.guided_project_book_hidden</source>
+                <target>Könyv levétele a webhelyről</target>
+            </trans-unit>
+            <trans-unit id="pn5Sg_O">
+                <source>label.guided_project_book_index</source>
+                <target>A könyvek oldalának beállítása</target>
+            </trans-unit>
+            <trans-unit id="lwr0zp0">
+                <source>label.guided_project_book_listen</source>
+                <target>Könyv meghallgathatóvá tétele</target>
+            </trans-unit>
+            <trans-unit id="TJaUAmd">
+                <source>label.guided_project_book_media_move</source>
+                <target>Fájl áthelyezése egyik listából a másikba</target>
+            </trans-unit>
+            <trans-unit id="pid02Cs">
+                <source>label.guided_project_book_onix_feed</source>
+                <target>A katalógus megnyitása a könyvesboltok előtt (ONIX)</target>
+            </trans-unit>
+            <trans-unit id="pT1QbYD">
+                <source>label.guided_project_book_printables</source>
+                <target>Nyomtatható dokumentumok közzététele</target>
+            </trans-unit>
+            <trans-unit id="j9o3bim">
+                <source>label.guided_project_book_reader</source>
+                <target>Az oldalanként lapozó lejátszó beállítása</target>
+            </trans-unit>
+            <trans-unit id="fp0G5g8">
+                <source>label.guided_project_book_serie_creation</source>
+                <target>Sorozat létrehozása</target>
+            </trans-unit>
+            <trans-unit id="i17PpOE">
+                <source>label.guided_project_book_sorting</source>
+                <target>A listák sorrendjének beállítása</target>
+            </trans-unit>
+            <trans-unit id="9Q84XCP">
+                <source>label.guided_project_book_strip_creation</source>
+                <target>Képregényoldal közzététele</target>
+            </trans-unit>
+            <trans-unit id="qwcFsNd">
+                <source>label.guided_project_book_translation</source>
+                <target>Könyv fordítása</target>
+            </trans-unit>
+            <trans-unit id="dMs_Dy.">
+                <source>label.guided_project_book_trash</source>
+                <target>Könyv áthelyezése a Lomtárba</target>
+            </trans-unit>
+            <trans-unit id="a0rsniN">
+                <source>label.guided_project_book_version_publication</source>
+                <target>Új változat közzététele</target>
+            </trans-unit>
+            <trans-unit id="B1nyFL3">
+                <source>label.guided_project_book_video</source>
+                <target>Videó hozzáadása egy könyvhöz</target>
+            </trans-unit>
+            <trans-unit id="YYyofAp">
+                <source>label.guided_step_book_apple_delivery_account</source>
+                <target>A szolgáltató és a fiók</target>
+            </trans-unit>
+            <trans-unit id="OoYAjhu">
+                <source>label.guided_step_book_apple_delivery_done</source>
+                <target>Az átadás beállítása kész</target>
+            </trans-unit>
+            <trans-unit id="2Qk6ksm">
+                <source>label.guided_step_book_apple_delivery_edit</source>
+                <target>Beállítás szerkesztése</target>
+            </trans-unit>
+            <trans-unit id="yrcDu3g">
+                <source>label.guided_step_book_apple_delivery_editions</source>
+                <target>Az átadandó kiadások</target>
+            </trans-unit>
+            <trans-unit id="EYQUYwz">
+                <source>label.guided_step_book_apple_delivery_open</source>
+                <target>Az Apple Books beállításai</target>
+            </trans-unit>
+            <trans-unit id="yQf.53Q">
+                <source>label.guided_step_book_apple_delivery_transporter</source>
+                <target>A Transporter útvonala</target>
+            </trans-unit>
+            <trans-unit id="CsL_Bx8">
+                <source>label.guided_step_book_category_creation_code</source>
+                <target>A besorolási kódok</target>
+            </trans-unit>
+            <trans-unit id="brfTO8G">
+                <source>label.guided_step_book_category_creation_done</source>
+                <target>Kész</target>
+            </trans-unit>
+            <trans-unit id="JHMjd6m">
+                <source>label.guided_step_book_category_creation_new</source>
+                <target>Létrehozás</target>
+            </trans-unit>
+            <trans-unit id="magZAfd">
+                <source>label.guided_step_book_category_creation_open</source>
+                <target>Kategóriák megnyitása</target>
+            </trans-unit>
+            <trans-unit id="0q5di8m">
+                <source>label.guided_step_book_category_creation_save</source>
+                <target>Mentés</target>
+            </trans-unit>
+            <trans-unit id="kNKbB.o">
+                <source>label.guided_step_book_category_creation_summary</source>
+                <target>A bemutatás</target>
+            </trans-unit>
+            <trans-unit id="XfYYiRM">
+                <source>label.guided_step_book_category_creation_title</source>
+                <target>A név</target>
+            </trans-unit>
+            <trans-unit id="98hgU5A">
+                <source>label.guided_step_book_character_creation_done</source>
+                <target>A sorozat szereplői készen állnak</target>
+            </trans-unit>
+            <trans-unit id="jRhfcsm">
+                <source>label.guided_step_book_character_creation_group</source>
+                <target>Csoportba sorolás, ha szükséges</target>
+            </trans-unit>
+            <trans-unit id="T3y7829">
+                <source>label.guided_step_book_character_creation_name</source>
+                <target>A szereplő elnevezése</target>
+            </trans-unit>
+            <trans-unit id="16jqOCM">
+                <source>label.guided_step_book_character_creation_new</source>
+                <target>Szereplő létrehozása</target>
+            </trans-unit>
+            <trans-unit id="FaVl9Mo">
+                <source>label.guided_step_book_character_creation_open</source>
+                <target>A szereplők megnyitása</target>
+            </trans-unit>
+            <trans-unit id="EHfTCTO">
+                <source>label.guided_step_book_character_creation_portrait</source>
+                <target>Arckép hozzáadása</target>
+            </trans-unit>
+            <trans-unit id="Ie2Pt6y">
+                <source>label.guided_step_book_character_creation_presentation</source>
+                <target>A szereplő bemutatása</target>
+            </trans-unit>
+            <trans-unit id="D7KTHA7">
+                <source>label.guided_step_book_character_creation_save</source>
+                <target>Mentés</target>
+            </trans-unit>
+            <trans-unit id="LmEfPv4">
+                <source>label.guided_step_book_character_creation_serie</source>
+                <target>Hozzárendelés a sorozathoz</target>
+            </trans-unit>
+            <trans-unit id="rJJeM9m">
+                <source>label.guided_step_book_character_creation_slug</source>
+                <target>Az URL-cím ellenőrzése</target>
+            </trans-unit>
+            <trans-unit id="a3gAtCW">
+                <source>label.guided_step_book_colorings_list</source>
+                <target>Rajzok hozzáadása</target>
+            </trans-unit>
+            <trans-unit id="Yx5Zlct">
+                <source>label.guided_step_book_colorings_preview</source>
+                <target>Ellenőrzés a megjelenés előtt</target>
+            </trans-unit>
+            <trans-unit id="8EtrFFM">
+                <source>label.guided_step_book_composition_add</source>
+                <target>Blokk hozzáadása</target>
+            </trans-unit>
+            <trans-unit id="EAWPGoE">
+                <source>label.guided_step_book_composition_done</source>
+                <target>Az oldal összeállt</target>
+            </trans-unit>
+            <trans-unit id="LCHRmAw">
+                <source>label.guided_step_book_composition_edit</source>
+                <target>Könyv szerkesztése</target>
+            </trans-unit>
+            <trans-unit id="s0X0VjJ">
+                <source>label.guided_step_book_composition_heading</source>
+                <target>A bevezető megírása a blokkban</target>
+            </trans-unit>
+            <trans-unit id="XUDzoXg">
+                <source>label.guided_step_book_composition_listing</source>
+                <target>A katalógus egyik listájának kiválasztása</target>
+            </trans-unit>
+            <trans-unit id="hiz8WZC">
+                <source>label.guided_step_book_composition_open</source>
+                <target>A könyvek megnyitása</target>
+            </trans-unit>
+            <trans-unit id="PDm39I8">
+                <source>label.guided_step_book_composition_save</source>
+                <target>A könyv mentése</target>
+            </trans-unit>
+            <trans-unit id="llAwvx2">
+                <source>label.guided_step_book_composition_tab</source>
+                <target>A Blokkok lapfül megnyitása</target>
+            </trans-unit>
+            <trans-unit id="ezePHfM">
+                <source>label.guided_step_book_contributor_creation_done</source>
+                <target>A személy bekerült a katalógusba</target>
+            </trans-unit>
+            <trans-unit id="T7ttjxD">
+                <source>label.guided_step_book_contributor_creation_links</source>
+                <target>Hol kaphatók a könyvei</target>
+            </trans-unit>
+            <trans-unit id="W2.gBd2">
+                <source>label.guided_step_book_contributor_creation_name</source>
+                <target>A név beírása</target>
+            </trans-unit>
+            <trans-unit id="dK1LnYl">
+                <source>label.guided_step_book_contributor_creation_new</source>
+                <target>Kattintás a „Hozzáadás” gombra</target>
+            </trans-unit>
+            <trans-unit id="Nj3zdsg">
+                <source>label.guided_step_book_contributor_creation_open</source>
+                <target>A „Szerzők/illusztrátorok” megnyitása</target>
+            </trans-unit>
+            <trans-unit id="L9u2_8t">
+                <source>label.guided_step_book_contributor_creation_portrait</source>
+                <target>A portré feltöltése</target>
+            </trans-unit>
+            <trans-unit id="y0guhNO">
+                <source>label.guided_step_book_contributor_creation_save</source>
+                <target>Mentés</target>
+            </trans-unit>
+            <trans-unit id="GcLYalj">
+                <source>label.guided_step_book_contributor_creation_summary</source>
+                <target>Az életrajz megírása</target>
+            </trans-unit>
+            <trans-unit id="Fs4JtHA">
+                <source>label.guided_step_book_contributor_creation_website</source>
+                <target>A webhely megadása</target>
+            </trans-unit>
+            <trans-unit id="kBrZaFD">
+                <source>label.guided_step_book_creation_author</source>
+                <target>A készítő feltüntetése</target>
+            </trans-unit>
+            <trans-unit id="_VVsFwO">
+                <source>label.guided_step_book_creation_categories</source>
+                <target>A kategóriák</target>
+            </trans-unit>
+            <trans-unit id="r3JBrmu">
+                <source>label.guided_step_book_creation_contributors</source>
+                <target>A többi közreműködő feltüntetése</target>
+            </trans-unit>
+            <trans-unit id="AHQWS0V">
+                <source>label.guided_step_book_creation_done</source>
+                <target>A könyv közzétéve</target>
+            </trans-unit>
+            <trans-unit id="GgaitM0">
+                <source>label.guided_step_book_creation_edition_channels</source>
+                <target>A csatornák kiválasztása</target>
+            </trans-unit>
+            <trans-unit id="PwRtO8d">
+                <source>label.guided_step_book_creation_editions</source>
+                <target>A kiadások hozzáadása</target>
+            </trans-unit>
+            <trans-unit id="kHcVJom">
+                <source>label.guided_step_book_creation_editions_add</source>
+                <target>Kiadás hozzáadása</target>
+            </trans-unit>
+            <trans-unit id="bCq2l8L">
+                <source>label.guided_step_book_creation_new</source>
+                <target>Könyv létrehozása</target>
+            </trans-unit>
+            <trans-unit id="Wmxx5wx">
+                <source>label.guided_step_book_creation_open</source>
+                <target>A könyvek megnyitása</target>
+            </trans-unit>
+            <trans-unit id="HeNzTmi">
+                <source>label.guided_step_book_creation_page_tab</source>
+                <target>Az „Oldal” lapfül megnyitása</target>
+            </trans-unit>
+            <trans-unit id="WRbMRY9">
+                <source>label.guided_step_book_creation_published</source>
+                <target>A megjelenés dátumának megadása</target>
+            </trans-unit>
+            <trans-unit id="St9PERz">
+                <source>label.guided_step_book_creation_report</source>
+                <target>Bejelentések engedélyezése vagy letiltása</target>
+            </trans-unit>
+            <trans-unit id="X0hP6co">
+                <source>label.guided_step_book_creation_save</source>
+                <target>A könyv mentése</target>
+            </trans-unit>
+            <trans-unit id="Q6u5St9">
+                <source>label.guided_step_book_creation_serie</source>
+                <target>Hozzárendelés sorozathoz</target>
+            </trans-unit>
+            <trans-unit id="r8dIS66">
+                <source>label.guided_step_book_creation_title</source>
+                <target>Cím megadása</target>
+            </trans-unit>
+            <trans-unit id="uaCOur8">
+                <source>label.guided_step_book_duplication_done</source>
+                <target>A másolat önálló könyv</target>
+            </trans-unit>
+            <trans-unit id="iEuaVgv">
+                <source>label.guided_step_book_duplication_duplicate</source>
+                <target>Kattintás a „Másolat készítése” gombra</target>
+            </trans-unit>
+            <trans-unit id="MZ4szrN">
+                <source>label.guided_step_book_duplication_open</source>
+                <target>A „Könyvek” megnyitása</target>
+            </trans-unit>
+            <trans-unit id="u2VTaV1">
+                <source>label.guided_step_book_duplication_save</source>
+                <target>Mentés</target>
+            </trans-unit>
+            <trans-unit id="t8L9Ndy">
+                <source>label.guided_step_book_duplication_title</source>
+                <target>A másolat átnevezése</target>
+            </trans-unit>
+            <trans-unit id="8ksUY7n">
+                <source>label.guided_step_book_edition_sale_channels</source>
+                <target>A csatornák bejelölése</target>
+            </trans-unit>
+            <trans-unit id="nyyUER3">
+                <source>label.guided_step_book_edition_sale_covers</source>
+                <target>A borítók feltöltése</target>
+            </trans-unit>
+            <trans-unit id="WecJhTI">
+                <source>label.guided_step_book_edition_sale_done</source>
+                <target>A kiadás megvásárolható</target>
+            </trans-unit>
+            <trans-unit id="1iQb8Z2">
+                <source>label.guided_step_book_edition_sale_edit</source>
+                <target>A könyv szerkesztése</target>
+            </trans-unit>
+            <trans-unit id="XhoSfGm">
+                <source>label.guided_step_book_edition_sale_files</source>
+                <target>A fájlok és az árak megadása</target>
+            </trans-unit>
+            <trans-unit id="4Pewzfi">
+                <source>label.guided_step_book_edition_sale_open</source>
+                <target>A „Könyvek” megnyitása</target>
+            </trans-unit>
+            <trans-unit id="lXoSolY">
+                <source>label.guided_step_book_edition_sale_save</source>
+                <target>A könyv mentése</target>
+            </trans-unit>
+            <trans-unit id="DYcLftq">
+                <source>label.guided_step_book_edition_sale_tab</source>
+                <target>Az „Oldal” lapfül megnyitása</target>
+            </trans-unit>
+            <trans-unit id="tghcDPW">
+                <source>label.guided_step_book_edition_sale_unfold</source>
+                <target>A kiadás kinyitása</target>
+            </trans-unit>
+            <trans-unit id="vzfT2bF">
+                <source>label.guided_step_book_edition_withdrawal_done</source>
+                <target>A kiadás elfogyott</target>
+            </trans-unit>
+            <trans-unit id="1tWrgXi">
+                <source>label.guided_step_book_edition_withdrawal_edit</source>
+                <target>A könyv szerkesztése</target>
+            </trans-unit>
+            <trans-unit id="v2XZDc2">
+                <source>label.guided_step_book_edition_withdrawal_open</source>
+                <target>A „Könyvek” megnyitása</target>
+            </trans-unit>
+            <trans-unit id="40uX7Qf">
+                <source>label.guided_step_book_edition_withdrawal_out_of_print</source>
+                <target>Az „Elfogyott” bejelölése</target>
+            </trans-unit>
+            <trans-unit id="3hmcziC">
+                <source>label.guided_step_book_edition_withdrawal_save</source>
+                <target>A könyv mentése</target>
+            </trans-unit>
+            <trans-unit id="m4XDwgO">
+                <source>label.guided_step_book_edition_withdrawal_tab</source>
+                <target>Az „Oldal” lapfül megnyitása</target>
+            </trans-unit>
+            <trans-unit id="0uXQKs.">
+                <source>label.guided_step_book_edition_withdrawal_unfold</source>
+                <target>A kiadás kinyitása</target>
+            </trans-unit>
+            <trans-unit id="._biBpn">
+                <source>label.guided_step_book_export_done</source>
+                <target>A fájl a számítógépén van</target>
+            </trans-unit>
+            <trans-unit id="ULdRQkW">
+                <source>label.guided_step_book_export_format</source>
+                <target>Formátum kiválasztása</target>
+            </trans-unit>
+            <trans-unit id="dUz.hdf">
+                <source>label.guided_step_book_export_group</source>
+                <target>Az „Exportálás” menü kinyitása</target>
+            </trans-unit>
+            <trans-unit id="l8fxUAK">
+                <source>label.guided_step_book_export_open</source>
+                <target>A „Könyvek” megnyitása</target>
+            </trans-unit>
+            <trans-unit id="iNRwswL">
+                <source>label.guided_step_book_export_select</source>
+                <target>Sorok bejelölése</target>
+            </trans-unit>
+            <trans-unit id="Gzulau8">
+                <source>label.guided_step_book_export_selection</source>
+                <target>A kijelöltek exportálása</target>
+            </trans-unit>
+            <trans-unit id="DPrkE93">
+                <source>label.guided_step_book_hidden_done</source>
+                <target>A könyv lekerült a webhelyről</target>
+            </trans-unit>
+            <trans-unit id="oSG6SO3">
+                <source>label.guided_step_book_hidden_edit</source>
+                <target>A könyv megnyitása</target>
+            </trans-unit>
+            <trans-unit id="bGUB4rq">
+                <source>label.guided_step_book_hidden_field</source>
+                <target>Az „Elrejtve” kapcsoló megkeresése</target>
+            </trans-unit>
+            <trans-unit id="FcFWNoI">
+                <source>label.guided_step_book_hidden_open</source>
+                <target>A katalógus megnyitása</target>
+            </trans-unit>
+            <trans-unit id="BWLwocj">
+                <source>label.guided_step_book_hidden_save</source>
+                <target>A könyv mentése</target>
+            </trans-unit>
+            <trans-unit id="gVP4uae">
+                <source>label.guided_step_book_hidden_switch</source>
+                <target>A sor átállítása „Elrejtve” állapotra</target>
+            </trans-unit>
+            <trans-unit id="31MTdyQ">
+                <source>label.guided_step_book_index_blocks</source>
+                <target>A lista fölötti rész összeállítása</target>
+            </trans-unit>
+            <trans-unit id="pn9Tn0T">
+                <source>label.guided_step_book_index_intro</source>
+                <target>Üdvözlő mondat megírása</target>
+            </trans-unit>
+            <trans-unit id="LUl78yT">
+                <source>label.guided_step_book_index_open</source>
+                <target>A könyvek oldalának megnyitása</target>
+            </trans-unit>
+            <trans-unit id="wRYLiMx">
+                <source>label.guided_step_book_index_save</source>
+                <target>Mentés</target>
+            </trans-unit>
+            <trans-unit id="k5fy8jR">
+                <source>label.guided_step_book_listen_audios</source>
+                <target>A felvétel feltöltése</target>
+            </trans-unit>
+            <trans-unit id="gqnjuSc">
+                <source>label.guided_step_book_listen_cues</source>
+                <target>Az időkódok feltöltése</target>
+            </trans-unit>
+            <trans-unit id="uXd2u7h">
+                <source>label.guided_step_book_listen_done</source>
+                <target>A könyv meghallgatható</target>
+            </trans-unit>
+            <trans-unit id="FWaDppm">
+                <source>label.guided_step_book_listen_edit</source>
+                <target>Meglévő könyv szerkesztése</target>
+            </trans-unit>
+            <trans-unit id="V2owBho">
+                <source>label.guided_step_book_listen_open</source>
+                <target>A katalógus megnyitása</target>
+            </trans-unit>
+            <trans-unit id="ezskkFE">
+                <source>label.guided_step_book_listen_pages</source>
+                <target>Az oldalak feltöltése</target>
+            </trans-unit>
+            <trans-unit id="IPn5pmX">
+                <source>label.guided_step_book_listen_save</source>
+                <target>Mentés</target>
+            </trans-unit>
+            <trans-unit id="q3nYC.p">
+                <source>label.guided_step_book_listen_tab</source>
+                <target>Az „Oldal” lapfül megnyitása</target>
+            </trans-unit>
+            <trans-unit id="gyflFGQ">
+                <source>label.guided_step_book_media_move_done</source>
+                <target>A fájl listát váltott</target>
+            </trans-unit>
+            <trans-unit id="q8b9XiV">
+                <source>label.guided_step_book_media_move_edit</source>
+                <target>Meglévő könyv szerkesztése</target>
+            </trans-unit>
+            <trans-unit id="cbJARJb">
+                <source>label.guided_step_book_media_move_handle</source>
+                <target>Egy sor megfogása a fogantyújánál</target>
+            </trans-unit>
+            <trans-unit id="YJB04Qd">
+                <source>label.guided_step_book_media_move_open</source>
+                <target>A „Könyvek” megnyitása</target>
+            </trans-unit>
+            <trans-unit id="vwfszAl">
+                <source>label.guided_step_book_media_move_pages</source>
+                <target>Az oldalak megkeresése</target>
+            </trans-unit>
+            <trans-unit id="tpdpeQW">
+                <source>label.guided_step_book_media_move_tab</source>
+                <target>Az „Oldal” lapfül megnyitása</target>
+            </trans-unit>
+            <trans-unit id="kqliaXO">
+                <source>label.guided_step_book_onix_feed_codes</source>
+                <target>A kategóriák kódjai</target>
+            </trans-unit>
+            <trans-unit id="NXtCHE5">
+                <source>label.guided_step_book_onix_feed_done</source>
+                <target>Az adatfolyam elérhető</target>
+            </trans-unit>
+            <trans-unit id="1EEfXJp">
+                <source>label.guided_step_book_onix_feed_edit</source>
+                <target>Beállítás szerkesztése</target>
+            </trans-unit>
+            <trans-unit id="9NwuK0O">
+                <source>label.guided_step_book_onix_feed_open</source>
+                <target>Az adatfolyam beállításai</target>
+            </trans-unit>
+            <trans-unit id="MVORvCk">
+                <source>label.guided_step_book_onix_feed_price</source>
+                <target>Az egyes kiadások ára</target>
+            </trans-unit>
+            <trans-unit id="g69EUAU">
+                <source>label.guided_step_book_onix_feed_publisher</source>
+                <target>A kiadó neve</target>
+            </trans-unit>
+            <trans-unit id="wGrW78y">
+                <source>label.guided_step_book_onix_feed_route</source>
+                <target>Az adatfolyam címe</target>
+            </trans-unit>
+            <trans-unit id="lo66gRg">
+                <source>label.guided_step_book_printables_done</source>
+                <target>Mentés</target>
+            </trans-unit>
+            <trans-unit id="fsw4ulY">
+                <source>label.guided_step_book_printables_edit</source>
+                <target>Könyv szerkesztése</target>
+            </trans-unit>
+            <trans-unit id="wWx6YW7">
+                <source>label.guided_step_book_printables_list</source>
+                <target>A PDF-ek hozzáadása</target>
+            </trans-unit>
+            <trans-unit id="IJR7QyX">
+                <source>label.guided_step_book_printables_open</source>
+                <target>A könyvek listájának megnyitása</target>
+            </trans-unit>
+            <trans-unit id="9s_P1GA">
+                <source>label.guided_step_book_printables_tab</source>
+                <target>Az „Oldal” lapfül megnyitása</target>
+            </trans-unit>
+            <trans-unit id="yilasXR">
+                <source>label.guided_step_book_reader_add</source>
+                <target>Blokk hozzáadása</target>
+            </trans-unit>
+            <trans-unit id="sMLYucH">
+                <source>label.guided_step_book_reader_auto_advance</source>
+                <target>Lapozás a hang ütemére</target>
+            </trans-unit>
+            <trans-unit id="Bj0THum">
+                <source>label.guided_step_book_reader_cues</source>
+                <target>Az oldalak időzítése</target>
+            </trans-unit>
+            <trans-unit id="59KYh2N">
+                <source>label.guided_step_book_reader_done</source>
+                <target>A lejátszó a helyén van</target>
+            </trans-unit>
+            <trans-unit id="aDR2EaP">
+                <source>label.guided_step_book_reader_edit</source>
+                <target>A könyv szerkesztése</target>
+            </trans-unit>
+            <trans-unit id="QnJi367">
+                <source>label.guided_step_book_reader_id</source>
+                <target>A lejátszó elnevezése</target>
+            </trans-unit>
+            <trans-unit id="RjacHFG">
+                <source>label.guided_step_book_reader_kind</source>
+                <target>A lejátszó kiválasztása</target>
+            </trans-unit>
+            <trans-unit id="Ca.4d_U">
+                <source>label.guided_step_book_reader_listen</source>
+                <target>És a hallgatási oldal?</target>
+            </trans-unit>
+            <trans-unit id="p84J8SH">
+                <source>label.guided_step_book_reader_medias</source>
+                <target>Az oldalak és a felvétel csatolása</target>
+            </trans-unit>
+            <trans-unit id="95a8yt3">
+                <source>label.guided_step_book_reader_open</source>
+                <target>A katalógus megnyitása</target>
+            </trans-unit>
+            <trans-unit id="i_.kfxi">
+                <source>label.guided_step_book_reader_save</source>
+                <target>Mentés</target>
+            </trans-unit>
+            <trans-unit id="GF.Nu1N">
+                <source>label.guided_step_book_reader_tab</source>
+                <target>Ugrás a blokkokhoz</target>
+            </trans-unit>
+            <trans-unit id="vxlTXH9">
+                <source>label.guided_step_book_serie_creation_author</source>
+                <target>A készítő feltüntetése</target>
+            </trans-unit>
+            <trans-unit id="rA2nQBx">
+                <source>label.guided_step_book_serie_creation_covers</source>
+                <target>A borító feltöltése</target>
+            </trans-unit>
+            <trans-unit id="wm4.DVG">
+                <source>label.guided_step_book_serie_creation_done</source>
+                <target>A sorozat létrejött</target>
+            </trans-unit>
+            <trans-unit id="LYxNJbH">
+                <source>label.guided_step_book_serie_creation_flyer</source>
+                <target>A szórólap feltöltése</target>
+            </trans-unit>
+            <trans-unit id="cS2j7Cd">
+                <source>label.guided_step_book_serie_creation_kind</source>
+                <target>A típus kiválasztása</target>
+            </trans-unit>
+            <trans-unit id="X7WOJ_w">
+                <source>label.guided_step_book_serie_creation_new</source>
+                <target>Sorozat létrehozása</target>
+            </trans-unit>
+            <trans-unit id="uIiGkw2">
+                <source>label.guided_step_book_serie_creation_open</source>
+                <target>A sorozatok megnyitása</target>
+            </trans-unit>
+            <trans-unit id="uuhUdEM">
+                <source>label.guided_step_book_serie_creation_save</source>
+                <target>A sorozat mentése</target>
+            </trans-unit>
+            <trans-unit id="U9U3glF">
+                <source>label.guided_step_book_serie_creation_summary</source>
+                <target>Az összefoglaló megírása</target>
+            </trans-unit>
+            <trans-unit id="2IxEFDa">
+                <source>label.guided_step_book_serie_creation_title</source>
+                <target>Cím megadása</target>
+            </trans-unit>
+            <trans-unit id="6oYJgSV">
+                <source>label.guided_step_book_sorting_column</source>
+                <target>A „Pozíció” oszlop megkeresése</target>
+            </trans-unit>
+            <trans-unit id="E6Vuuwp">
+                <source>label.guided_step_book_sorting_done</source>
+                <target>A webhely ezt a sorrendet követi</target>
+            </trans-unit>
+            <trans-unit id="SMsJMZH">
+                <source>label.guided_step_book_sorting_handle</source>
+                <target>Egy sor húzása a fogantyújánál</target>
+            </trans-unit>
+            <trans-unit id="Yb79XfM">
+                <source>label.guided_step_book_sorting_open</source>
+                <target>A „Sorozatok” megnyitása</target>
+            </trans-unit>
+            <trans-unit id="0LQKKD8">
+                <source>label.guided_step_book_strip_creation_characters</source>
+                <target>A beszélő szereplők megadása</target>
+            </trans-unit>
+            <trans-unit id="KCK8HEk">
+                <source>label.guided_step_book_strip_creation_done</source>
+                <target>A képregényoldal elérhető a webhelyen</target>
+            </trans-unit>
+            <trans-unit id="iqbMk5d">
+                <source>label.guided_step_book_strip_creation_media_tab</source>
+                <target>A „Média” lapfül megnyitása</target>
+            </trans-unit>
+            <trans-unit id="Et9Ju5b">
+                <source>label.guided_step_book_strip_creation_medias</source>
+                <target>A rajz feltöltése</target>
+            </trans-unit>
+            <trans-unit id="KQ_EU6l">
+                <source>label.guided_step_book_strip_creation_new</source>
+                <target>Képregényoldal létrehozása</target>
+            </trans-unit>
+            <trans-unit id="cdYPadH">
+                <source>label.guided_step_book_strip_creation_number</source>
+                <target>A sorszám megadása</target>
+            </trans-unit>
+            <trans-unit id="mUJ6X4C">
+                <source>label.guided_step_book_strip_creation_open</source>
+                <target>A képregényoldalak megnyitása</target>
+            </trans-unit>
+            <trans-unit id="ibSAfpH">
+                <source>label.guided_step_book_strip_creation_published</source>
+                <target>A megjelenés dátumának megadása</target>
+            </trans-unit>
+            <trans-unit id="Lvu9crm">
+                <source>label.guided_step_book_strip_creation_save</source>
+                <target>Mentés</target>
+            </trans-unit>
+            <trans-unit id="V_B.uPO">
+                <source>label.guided_step_book_strip_creation_serie</source>
+                <target>Hozzárendelés a sorozatához</target>
+            </trans-unit>
+            <trans-unit id="eJnKowv">
+                <source>label.guided_step_book_strip_creation_title</source>
+                <target>A cím megadása</target>
+            </trans-unit>
+            <trans-unit id="BFz211V">
+                <source>label.guided_step_book_translation_action</source>
+                <target>Nyelvi képernyő megnyitása</target>
+            </trans-unit>
+            <trans-unit id="f2sd9FI">
+                <source>label.guided_step_book_translation_done</source>
+                <target>A könyv ezen a nyelven is olvasható</target>
+            </trans-unit>
+            <trans-unit id="zYWWz4X">
+                <source>label.guided_step_book_translation_locale</source>
+                <target>Nyelv kiválasztása</target>
+            </trans-unit>
+            <trans-unit id="QqkW.Ip">
+                <source>label.guided_step_book_translation_open</source>
+                <target>A katalógus megnyitása</target>
+            </trans-unit>
+            <trans-unit id="7hk52yW">
+                <source>label.guided_step_book_translation_save</source>
+                <target>Mentés</target>
+            </trans-unit>
+            <trans-unit id="WadSqJk">
+                <source>label.guided_step_book_translation_summary</source>
+                <target>Az összefoglaló lefordítása</target>
+            </trans-unit>
+            <trans-unit id="M.t_Yip">
+                <source>label.guided_step_book_translation_title</source>
+                <target>Cím fordítása</target>
+            </trans-unit>
+            <trans-unit id="omgz67L">
+                <source>label.guided_step_book_trash_delete</source>
+                <target>A könyv áthelyezése a Lomtárba</target>
+            </trans-unit>
+            <trans-unit id="pA9ispE">
+                <source>label.guided_step_book_trash_done</source>
+                <target>A könyv a Lomtárban van</target>
+            </trans-unit>
+            <trans-unit id="tw899tf">
+                <source>label.guided_step_book_trash_open</source>
+                <target>A katalógus megnyitása</target>
+            </trans-unit>
+            <trans-unit id="zTUSiEd">
+                <source>label.guided_step_book_trash_switch</source>
+                <target>A Lomtár megtekintése</target>
+            </trans-unit>
+            <trans-unit id="6nOpxha">
+                <source>label.guided_step_book_version_publication_done</source>
+                <target>Az új változat megjelent</target>
+            </trans-unit>
+            <trans-unit id="7ej4vQO">
+                <source>label.guided_step_book_version_publication_editions</source>
+                <target>Az új formátum megadása</target>
+            </trans-unit>
+            <trans-unit id="IXNadIW">
+                <source>label.guided_step_book_version_publication_open</source>
+                <target>A katalógus megnyitása</target>
+            </trans-unit>
+            <trans-unit id="SecFyj3">
+                <source>label.guided_step_book_version_publication_page_tab</source>
+                <target>Az „Oldal” lapfül megnyitása</target>
+            </trans-unit>
+            <trans-unit id="DMk5Xgn">
+                <source>label.guided_step_book_version_publication_pages</source>
+                <target>Az új oldalak feltöltése</target>
+            </trans-unit>
+            <trans-unit id="IreQ5kh">
+                <source>label.guided_step_book_version_publication_previous</source>
+                <target>Az ikerkönyv ellenőrzése</target>
+            </trans-unit>
+            <trans-unit id="9CpPQbg">
+                <source>label.guided_step_book_version_publication_publish</source>
+                <target>Új változat készítése a könyvből</target>
+            </trans-unit>
+            <trans-unit id="zsR1kmI">
+                <source>label.guided_step_book_version_publication_save</source>
+                <target>Mentés</target>
+            </trans-unit>
+            <trans-unit id="2E2NOD8">
+                <source>label.guided_step_book_video_add</source>
+                <target>Videó hozzáadása</target>
+            </trans-unit>
+            <trans-unit id="D1IGu3B">
+                <source>label.guided_step_book_video_done</source>
+                <target>A videó elérhető a webhelyen</target>
+            </trans-unit>
+            <trans-unit id=".0mqGSz">
+                <source>label.guided_step_book_video_edit</source>
+                <target>A könyv szerkesztése</target>
+            </trans-unit>
+            <trans-unit id="c7.mb6v">
+                <source>label.guided_step_book_video_open</source>
+                <target>A „Könyvek” megnyitása</target>
+            </trans-unit>
+            <trans-unit id="gV6CARg">
+                <source>label.guided_step_book_video_save</source>
+                <target>A könyv mentése</target>
+            </trans-unit>
+            <trans-unit id="Jhq1dKn">
+                <source>label.guided_step_book_video_tab</source>
+                <target>Az „Oldal” lapfül megnyitása</target>
+            </trans-unit>
+            <trans-unit id="c2c4Uz4">
+                <source>label.guided_step_book_video_url</source>
+                <target>A videó címének beillesztése</target>
+            </trans-unit>
+            <trans-unit id="T5sqP.N">
+                <source>label.health_check_link_broken</source>
+                <target>Hibás link (HTTP %code%)</target>
+            </trans-unit>
+            <trans-unit id="DOJ7pMz">
+                <source>label.health_check_link_internal</source>
+                <target>Magának a webhelynek a címe: nincs mit ellenőrizni, amíg a webhely címe nincs megadva.</target>
+            </trans-unit>
+            <trans-unit id="7cT9Emx">
+                <source>label.health_check_link_invalid</source>
+                <target>Érvénytelen cím: a platformot a teljes címével kell megadni, a protokollal együtt</target>
+            </trans-unit>
+            <trans-unit id="0Mnj4tJ">
+                <source>label.health_check_link_ok</source>
+                <target>A link elérhető (HTTP %code%)</target>
+            </trans-unit>
+            <trans-unit id="7QuGHmg">
+                <source>label.health_check_link_refused</source>
+                <target>A platform elutasítja az automatikus ellenőrzéseket (HTTP %code%)</target>
+            </trans-unit>
+            <trans-unit id="CXF8rlr">
+                <source>label.health_check_link_unreachable</source>
+                <target>Nincs válasz: időtúllépés, ismeretlen domain vagy elutasított kapcsolat</target>
+            </trans-unit>
+            <trans-unit id="F3Oy_bs">
+                <source>label.hero</source>
+                <target>Fejléc</target>
+            </trans-unit>
+            <trans-unit id="w3xdU2K">
+                <source>label.hidden</source>
+                <target>Rejtett</target>
+            </trans-unit>
+            <trans-unit id="lnkpGAh">
+                <source>label.hidden-help</source>
+                <target>Elrejtve is itt marad a teljes tartalmával, de a webhelyen már nem látható, és a webhelytérképről is lekerül a következő létrehozásakor</target>
+            </trans-unit>
+            <trans-unit id="n8eShlM">
+                <source>label.illustrator</source>
+                <target>Illusztrátor</target>
+            </trans-unit>
+            <trans-unit id="96Owpzg">
+                <source>label.illustrator-help</source>
+                <target>Ha üres, a könyvnél a sorozat illusztrátora jelenik meg.</target>
+            </trans-unit>
+            <trans-unit id="ak4Wfta">
+                <source>label.illustrator_website</source>
+                <target>Az illusztrátor webhelye</target>
+            </trans-unit>
+            <trans-unit id="vdNqq8K">
+                <source>label.info_book</source>
+                <target>Az összes közzétett könyv listája. Itt hozhat létre, szerkeszthet vagy törölhet könyveket: adatok, szerző, illusztrátor, vásárlási linkek, marketing, sajtó és tartalomblokkok.</target>
+            </trans-unit>
+            <trans-unit id="4A6KvGV">
+                <source>label.info_books_index</source>
+                <target>A könyvek gyűjtőoldala: ami a felsorolt könyvek felett olvasható, ugyanazokból a blokkokból összeállítva, mint egy könyv oldala.</target>
+            </trans-unit>
+            <trans-unit id="rBI9eRF">
+                <source>label.info_category</source>
+                <target>A katalógus összes kategóriájának listája. Itt hozhat létre, szerkeszthet vagy törölhet kategóriákat; az oldaluk tartalomblokkjai is itt kezelhetők. Egy könyvhöz a saját adatlapján annyi kategória rendelhető, amennyi szükséges.</target>
+            </trans-unit>
+            <trans-unit id="_GRvq0D">
+                <source>label.info_character</source>
+                <target>Akik a sorozatait benépesítik: minden szereplőnek van arcképe, bemutatása és slugja, amely alapján a képregényoldalai szűrhetők.</target>
+            </trans-unit>
+            <trans-unit id="nD1o3ug">
+                <source>label.info_contributor</source>
+                <target>A katalógus szerzői és illusztrátorai. Mindegyiküknek saját oldala van, amely felsorolja a műveiket. A könyveknél és a sorozatoknál ebből a listából kell kiválasztani őket, a nevük újbóli beírása helyett.</target>
+            </trans-unit>
+            <trans-unit id="GnG1EEx">
+                <source>label.info_serie</source>
+                <target>Az összes elérhető (könyv- vagy képregény-) sorozat listája. Itt hozhat létre, szerkeszthet vagy törölhet sorozatokat; a borítók, logók és tartalomblokkok is itt kezelhetők.</target>
+            </trans-unit>
+            <trans-unit id="5jiWcnN">
+                <source>label.info_strip</source>
+                <target>Az összes közzétett képregényoldal listája. Itt hozhat létre, szerkeszthet vagy törölhet képregényoldalakat, a sorozatukhoz rendelve; a médiafájlok és a tartalomblokkok is itt kezelhetők.</target>
+            </trans-unit>
+            <trans-unit id="JiCbNQT">
+                <source>label.info_versions</source>
+                <target>PDF-, EPUB- és hangos változatban is kapható a boltban</target>
+            </trans-unit>
+            <trans-unit id="4meBJqw">
+                <source>label.informations</source>
+                <target>Adatok</target>
+            </trans-unit>
+            <trans-unit id="YtqDGiK">
+                <source>label.intro</source>
+                <target>Bevezető mondat</target>
+            </trans-unit>
+            <trans-unit id="e9WnV3E">
+                <source>label.intro-help</source>
+                <target>Az a mondat, amely a katalógusban minden más felett olvasható; ha üres, az oldal az alapértelmezettet jeleníti meg</target>
+            </trans-unit>
+            <trans-unit id="epzp_XV">
+                <source>label.isbn</source>
+                <target>ISBN</target>
+            </trans-unit>
+            <trans-unit id="NdoELG0">
+                <source>label.kind</source>
+                <target>Típus</target>
+            </trans-unit>
+            <trans-unit id="Ogsv.lD">
+                <source>label.language</source>
+                <target>Nyelv</target>
+            </trans-unit>
+            <trans-unit id="O2cYnja">
+                <source>label.link_kind</source>
+                <target>Platform</target>
+            </trans-unit>
+            <trans-unit id="1o36fiC">
+                <source>label.link_shop</source>
+                <target>Boltunk</target>
+            </trans-unit>
+            <trans-unit id="a_COAJl">
+                <source>label.link_url</source>
+                <target>Cím</target>
+            </trans-unit>
+            <trans-unit id="QFClv0P">
+                <source>label.link_url-help</source>
+                <target>A könyv oldalának címe a platformon, változtatás nélkül bemásolva</target>
+            </trans-unit>
+            <trans-unit id="7BYqEbj">
+                <source>label.links</source>
+                <target>Linkek</target>
+            </trans-unit>
+            <trans-unit id="cmegPzc">
+                <source>label.listen_book_page</source>
+                <target>A könyv oldalának megtekintése</target>
+            </trans-unit>
+            <trans-unit id="lEOK178">
+                <source>label.listen_download</source>
+                <target>Letöltés offline hallgatáshoz</target>
+            </trans-unit>
+            <trans-unit id="dlHaEys">
+                <source>label.listen_empty</source>
+                <target>Jelenleg nincs meghallgatható könyv.</target>
+            </trans-unit>
+            <trans-unit id="m_ePHcV">
+                <source>label.listen_index</source>
+                <target>Meghallgatható</target>
+            </trans-unit>
+            <trans-unit id="GJrzplD">
+                <source>label.listen_links-help</source>
+                <target>Azok a podcastalkalmazások és hangoskönyvboltok, ahol a könyv meghallgatható.</target>
+            </trans-unit>
+            <trans-unit id="S_Q22.F">
+                <source>label.listen_plays</source>
+                <target>%count% meghallgatás|%count% meghallgatás</target>
+            </trans-unit>
+            <trans-unit id="3GxSEoz">
+                <source>label.listen_to</source>
+                <target>Meghallgatás: %title%</target>
+            </trans-unit>
+            <trans-unit id="QTcROVI">
+                <source>label.listen_with_pages</source>
+                <target>Hallgatás az oldalak követésével</target>
+            </trans-unit>
+            <trans-unit id="knMSD8.">
+                <source>label.load_more</source>
+                <target>Továbbiak megjelenítése</target>
+            </trans-unit>
+            <trans-unit id="CicLx_A">
+                <source>label.logo</source>
+                <target>Logó</target>
+            </trans-unit>
+            <trans-unit id="pHhCyEQ">
+                <source>label.logo-help</source>
+                <target>A sorozat logója (automatikus neve logo-{slug}.webp)</target>
+            </trans-unit>
+            <trans-unit id="Tvz9Ozb">
+                <source>label.marketing</source>
+                <target>Marketing</target>
+            </trans-unit>
+            <trans-unit id="hC0xs1.">
+                <source>label.media</source>
+                <target>Média</target>
+            </trans-unit>
+            <trans-unit id="NjiEgem">
+                <source>label.media_audio_mp3</source>
+                <target>MP3-hangfájl</target>
+            </trans-unit>
+            <trans-unit id="Toeh2vi">
+                <source>label.media_audio_ogg</source>
+                <target>OGG-hangfájl</target>
+            </trans-unit>
+            <trans-unit id="N.4jGcp">
+                <source>label.media_background</source>
+                <target>Oldalháttér</target>
+            </trans-unit>
+            <trans-unit id="KVlWaEg">
+                <source>label.media_cover</source>
+                <target>Borító</target>
+            </trans-unit>
+            <trans-unit id="q.6gwge">
+                <source>label.media_cover_back</source>
+                <target>Hátsó borító</target>
+            </trans-unit>
+            <trans-unit id="UlP8A1b">
+                <source>label.media_cues</source>
+                <target>Az oldalak időkódjai (VTT)</target>
+            </trans-unit>
+            <trans-unit id="JkZCnc5">
+                <source>label.media_flipbook</source>
+                <target>Belelapozás</target>
+            </trans-unit>
+            <trans-unit id="RrU6t5I">
+                <source>label.media_kind</source>
+                <target>Fájltípus</target>
+            </trans-unit>
+            <trans-unit id="gNZs8lY">
+                <source>label.media_page</source>
+                <target>Oldal</target>
+            </trans-unit>
+            <trans-unit id="ePhkkFg">
+                <source>label.media_video_cover</source>
+                <target>A videó bélyegképe</target>
+            </trans-unit>
+            <trans-unit id="baXk6pr">
+                <source>label.modification</source>
+                <target>Módosítva</target>
+            </trans-unit>
+            <trans-unit id="aSiMEIt">
+                <source>label.name</source>
+                <target>Név</target>
+            </trans-unit>
+            <trans-unit id="h4VMNLj">
+                <source>label.newer_version</source>
+                <target>Felváltotta</target>
+            </trans-unit>
+            <trans-unit id="uNwDDu9">
+                <source>label.newer_version-help</source>
+                <target>Az a könyv, amely ezt felváltja – egy újonnan illusztrált, átdolgozott vagy újratördelt változat. Ha ki van töltve, ez a könyv kikerül a katalógusból, de megtartja az oldalát, az ISBN-jét és a helyét a webhelytérképen: az őt felváltó könyvből érhető el. Csak az új változat közzétételekor kapcsolja össze őket: ez a könyv azonnal kikerül a katalógusból, akkor is, ha az új még el van rejtve, vagy csak később jelenik meg.</target>
+            </trans-unit>
+            <trans-unit id="C62419s">
+                <source>label.next</source>
+                <target>Következő</target>
+            </trans-unit>
+            <trans-unit id="hNBabny">
+                <source>label.next_strip</source>
+                <target>Következő képregényoldal</target>
+            </trans-unit>
+            <trans-unit id="soosUuE">
+                <source>label.no_result</source>
+                <target>A keresés nem hozott találatot.</target>
+            </trans-unit>
+            <trans-unit id="ETm69DF">
+                <source>label.number</source>
+                <target>Sorszám</target>
+            </trans-unit>
+            <trans-unit id="_uPHbFb">
+                <source>label.number-help</source>
+                <target>A kötet száma a sorozatban</target>
+            </trans-unit>
+            <trans-unit id="NO1olHI">
+                <source>label.other_links-help</source>
+                <target>Olyan platformok, amelyek típusa nem szerepel a bundle szókészletében: az oldal egyik kártyáján sem jelennek meg.</target>
+            </trans-unit>
+            <trans-unit id="NNJfHkT">
+                <source>label.other_shops</source>
+                <target>További boltok</target>
+            </trans-unit>
+            <trans-unit id="v3vowTX">
+                <source>label.other_versions</source>
+                <target>További változatok</target>
+            </trans-unit>
+            <trans-unit id="OmyXHwr">
+                <source>label.page</source>
+                <target>Oldal</target>
+            </trans-unit>
+            <trans-unit id="dfCuHTM">
+                <source>label.pages</source>
+                <target>Oldalak</target>
+            </trans-unit>
+            <trans-unit id="_lq_oHy">
+                <source>label.pages-help</source>
+                <target>A könyv megmutatott oldalai: néhány, amelybe vásárlás előtt bele lehet lapozni, vagy az összes. Időkódfájllal (VTT) ezeket lapozza a felvétel.</target>
+            </trans-unit>
+            <trans-unit id="Nupwtac">
+                <source>label.podcasts</source>
+                <target>Meghallgatás</target>
+            </trans-unit>
+            <trans-unit id="G6x7ccq">
+                <source>label.podcasts-intro</source>
+                <target>Hallgassa meg ezt a könyvet felolvasva, vigye magával a felvételt, vagy kövesse a podcastalkalmazásában.</target>
+            </trans-unit>
+            <trans-unit id="LFTVZ7g">
+                <source>label.portrait</source>
+                <target>Portré</target>
+            </trans-unit>
+            <trans-unit id="ZfZHbC.">
+                <source>label.portrait-help</source>
+                <target>Az a fénykép, amely a kártyáján látható, és az oldalát nyitja. Csak egy lehet: ha másik fájlt tölt fel, az a mostani helyére lép.</target>
+            </trans-unit>
+            <trans-unit id="Rfi.GLm">
+                <source>label.position</source>
+                <target>Pozíció</target>
+            </trans-unit>
+            <trans-unit id="Q1eLOqX">
+                <source>label.presentation</source>
+                <target>Megjelenés</target>
+            </trans-unit>
+            <trans-unit id="Sf1AIVC">
+                <source>label.presse</source>
+                <target>Sajtó</target>
+            </trans-unit>
+            <trans-unit id="qRwFlMY">
+                <source>label.previous</source>
+                <target>Előző</target>
+            </trans-unit>
+            <trans-unit id="NP8UY1s">
+                <source>label.previous_strip</source>
+                <target>Előző képregényoldal</target>
+            </trans-unit>
+            <trans-unit id="iRGRYsw">
+                <source>label.previous_version</source>
+                <target>Mit vált fel</target>
+            </trans-unit>
+            <trans-unit id="zqt.DUP">
+                <source>label.previous_version-help</source>
+                <target>Az a könyv, amelyet ez felvált – az illusztrálás, átdolgozás vagy újratördelés előtti változat. Ugyanaz a kapcsolat, mint a „Felváltotta”, csak a másik irányból nézve: ha itt tölti ki, az ugyanaz, mintha a másik könyvet megnyitva ott írná be.</target>
+            </trans-unit>
+            <trans-unit id="._9LubL">
+                <source>label.previous_version_suffix</source>
+                <target> – korábbi változat</target>
+            </trans-unit>
+            <trans-unit id="RhmJhza">
+                <source>label.printable</source>
+                <target>Nyomtatható dokumentum (PDF)</target>
+            </trans-unit>
+            <trans-unit id="ytPF5.m">
+                <source>label.printable_kind</source>
+                <target>Szint</target>
+            </trans-unit>
+            <trans-unit id="DQzNWp0">
+                <source>label.printable_published_on</source>
+                <target>Közzétéve</target>
+            </trans-unit>
+            <trans-unit id="dD69zYv">
+                <source>label.printable_published_on-help</source>
+                <target>Ha üres, a mentéstől kezdve látható. Ha dátumot ad meg, a dokumentum azon a napon magától megjelenik.</target>
+            </trans-unit>
+            <trans-unit id="buEZzM2">
+                <source>label.printables</source>
+                <target>Nyomtatható</target>
+            </trans-unit>
+            <trans-unit id="oELlJcB">
+                <source>label.printables-intro</source>
+                <target>A könyvből készült, ingyenes dokumentumok, amelyeket otthon kinyomtathat.</target>
+            </trans-unit>
+            <trans-unit id="JNo2Slc">
+                <source>label.published</source>
+                <target>Közzétéve</target>
+            </trans-unit>
+            <trans-unit id="mjjW62t">
+                <source>label.published_date</source>
+                <target>Megjelenés dátuma</target>
+            </trans-unit>
+            <trans-unit id="beGy9uw">
+                <source>label.published_on</source>
+                <target>Közzétéve</target>
+            </trans-unit>
+            <trans-unit id="MbC7mHW">
+                <source>label.read</source>
+                <target>Olvasás</target>
+            </trans-unit>
+            <trans-unit id="WJDa7ZT">
+                <source>label.read-intro</source>
+                <target>Lapozzon bele a könyv első oldalaiba.</target>
+            </trans-unit>
+            <trans-unit id="pqqOcjv">
+                <source>label.release_alert_confirmation_intro</source>
+                <target>E-mailben értesítjük, amint megjelenik a következő könyv: %book%.</target>
+            </trans-unit>
+            <trans-unit id="4YQFjgT">
+                <source>label.release_alert_confirmation_once</source>
+                <target>Egyetlen üzenetet kap, a megjelenésről szólót, semmi mást.</target>
+            </trans-unit>
+            <trans-unit id="gk.U.BZ">
+                <source>label.release_alert_confirmation_subject</source>
+                <target>Értesítjük a megjelenésről</target>
+            </trans-unit>
+            <trans-unit id="QM7PYkW">
+                <source>label.release_alert_confirmation_unsubscribe</source>
+                <target>Nem Ön kérte, vagy meggondolta magát? Itt leiratkozhat: %url%</target>
+            </trans-unit>
+            <trans-unit id="1MkoJRR">
+                <source>label.release_alert_email</source>
+                <target>E-mail-címe</target>
+            </trans-unit>
+            <trans-unit id="5VP4hMt">
+                <source>label.release_alert_email_help</source>
+                <target>Csak arra használjuk, hogy értesítsük erről a megjelenésről.</target>
+            </trans-unit>
+            <trans-unit id="8_vS6eM">
+                <source>label.release_alert_intro</source>
+                <target>Adja meg az e-mail-címét, és értesítjük, amint megjelenik a következő könyv: %book%.</target>
+            </trans-unit>
+            <trans-unit id="bZs81Nz">
+                <source>label.release_alert_notify_me</source>
+                <target>Értesítést kérek a megjelenésről</target>
+            </trans-unit>
+            <trans-unit id="ru2YlIe">
+                <source>label.release_alert_submit</source>
+                <target>Értesítés kérése</target>
+            </trans-unit>
+            <trans-unit id="kKub2X9">
+                <source>label.release_alert_title</source>
+                <target>Értesítés a megjelenésről: %book%</target>
+            </trans-unit>
+            <trans-unit id="0WA254k">
+                <source>label.release_alert_unsubscribe_submit</source>
+                <target>Leiratkozás megerősítése</target>
+            </trans-unit>
+            <trans-unit id="j6qQsJz">
+                <source>label.release_alert_unsubscribe_title</source>
+                <target>Leiratkozás a megjelenési értesítésről</target>
+            </trans-unit>
+            <trans-unit id="vduZRt9">
+                <source>label.release_alert_unsubscribed_title</source>
+                <target>Leiratkozás</target>
+            </trans-unit>
+            <trans-unit id="Gj4Ca1d">
+                <source>label.role</source>
+                <target>Szerep</target>
+            </trans-unit>
+            <trans-unit id="8Ss6PNi">
+                <source>label.role_narrator</source>
+                <target>Felolvasó</target>
+            </trans-unit>
+            <trans-unit id="z3jpW2W">
+                <source>label.role_translator</source>
+                <target>Fordító</target>
+            </trans-unit>
+            <trans-unit id="wuLVBeQ">
+                <source>label.search_placeholder</source>
+                <target>Írja be a keresett karaktereket</target>
+            </trans-unit>
+            <trans-unit id="LqQIe5o">
+                <source>label.section_background</source>
+                <target>Szakasz háttere</target>
+            </trans-unit>
+            <trans-unit id="S3aOJc1">
+                <source>label.section_background_dark</source>
+                <target>Sötét</target>
+            </trans-unit>
+            <trans-unit id="dG59CiC">
+                <source>label.section_background_help</source>
+                <target>Egyszínű, teljes szélességű háttérrel tölti ki a szakaszt – a benne lévő szövegek, elválasztó vonalak és gombok színe automatikusan megfordul, hogy olvashatók maradjanak.</target>
+            </trans-unit>
+            <trans-unit id="gxWXTr3">
+                <source>label.section_background_muted</source>
+                <target>Világosszürke</target>
+            </trans-unit>
+            <trans-unit id="UcA_IiR">
+                <source>label.section_background_none</source>
+                <target>Nincs (az oldal háttere)</target>
+            </trans-unit>
+            <trans-unit id="r82HE3G">
+                <source>label.section_background_primary</source>
+                <target>Elsődleges szín</target>
+            </trans-unit>
+            <trans-unit id="k_6r8.5">
+                <source>label.serie</source>
+                <target>Sorozat</target>
+            </trans-unit>
+            <trans-unit id="PGie5WM">
+                <source>label.serie_books</source>
+                <target>A sorozat könyvei</target>
+            </trans-unit>
+            <trans-unit id="_9bIEnd">
+                <source>label.series</source>
+                <target>Sorozatok</target>
+            </trans-unit>
+            <trans-unit id="0_AR.rM">
+                <source>label.series_all</source>
+                <target>Összes sorozatunk</target>
+            </trans-unit>
+            <trans-unit id="5zU4NCz">
+                <source>label.series_more</source>
+                <target>Fedezze fel összes sorozatunkat</target>
+            </trans-unit>
+            <trans-unit id="0kGqgMZ">
+                <source>label.slug</source>
+                <target>Slug</target>
+            </trans-unit>
+            <trans-unit id="cAzQ79U">
+                <source>label.source_url</source>
+                <target>Forrás URL-címe</target>
+            </trans-unit>
+            <trans-unit id="RTbheVs">
+                <source>label.source_url_link</source>
+                <target>A forrás megtekintése</target>
+            </trans-unit>
+            <trans-unit id="zKIDThO">
+                <source>label.strip</source>
+                <target>Képregényoldal</target>
+            </trans-unit>
+            <trans-unit id="pXlAsPE">
+                <source>label.strip_cases</source>
+                <target>Kockáról kockára</target>
+            </trans-unit>
+            <trans-unit id="JtBKS58">
+                <source>label.strip_media_card</source>
+                <target>Kártya</target>
+            </trans-unit>
+            <trans-unit id=".wVoLZE">
+                <source>label.strip_media_case</source>
+                <target>Képkocka</target>
+            </trans-unit>
+            <trans-unit id="axhBYPd">
+                <source>label.strip_media_gallery</source>
+                <target>Nincs szerepe (galéria)</target>
+            </trans-unit>
+            <trans-unit id=".weY5CM">
+                <source>label.strip_media_gallery-help</source>
+                <target>Ami a fenti két csoport egyikébe sem tartozik: az olyan képregényoldal, amelynek képei egyben olvashatók, valamint a parancsok által elhelyezett képek. Szerep nélkül egyetlen galériaként jelennek meg.</target>
+            </trans-unit>
+            <trans-unit id="oo4oP63">
+                <source>label.strip_media_page</source>
+                <target>Teljes képregényoldal</target>
+            </trans-unit>
+            <trans-unit id="VEcCTny">
+                <source>label.strip_media_thumbnail</source>
+                <target>Bélyegkép</target>
+            </trans-unit>
+            <trans-unit id="EEBE_JH">
+                <source>label.strip_page</source>
+                <target>Teljes képregényoldal</target>
+            </trans-unit>
+            <trans-unit id="Ek58H82">
+                <source>label.strip_read_serie</source>
+                <target>A sorozat képregényoldalainak olvasása: %serie%</target>
+            </trans-unit>
+            <trans-unit id="ggs_2Ko">
+                <source>label.strip_released_intro</source>
+                <target>Értesítést kért a következő képregényoldal megjelenéséről: %strip%. Már olvasható a webhelyen.</target>
+            </trans-unit>
+            <trans-unit id="uiP2FBD">
+                <source>label.strip_released_last</source>
+                <target>Erről a képregényoldalról nem küldünk több üzenetet, és a címét már töröltük a listáról.</target>
+            </trans-unit>
+            <trans-unit id="MDSgnQp">
+                <source>label.strip_released_read</source>
+                <target>A képregényoldal olvasása</target>
+            </trans-unit>
+            <trans-unit id="PKyQJzb">
+                <source>label.strip_released_subject</source>
+                <target>Megjelent a várt képregényoldal</target>
+            </trans-unit>
+            <trans-unit id="DSj269.">
+                <source>label.strip_search</source>
+                <target>Képregényoldal keresése</target>
+            </trans-unit>
+            <trans-unit id="iXv7ipA">
+                <source>label.strip_social</source>
+                <target>Közösségi oldalak</target>
+            </trans-unit>
+            <trans-unit id="O3AIz2a">
+                <source>label.strip_social_date_format</source>
+                <target>m. d.</target>
+            </trans-unit>
+            <trans-unit id="DeDP9.R">
+                <source>label.strip_social_published</source>
+                <target>Közzétéve: %date%</target>
+            </trans-unit>
+            <trans-unit id="RyLMKF9">
+                <source>label.strip_social_reserved</source>
+                <target>Lefoglalva: %date%</target>
+            </trans-unit>
+            <trans-unit id="dMmVK80">
+                <source>label.strip_to_be_published</source>
+                <target>Hamarosan megjelenő képregényoldal</target>
+            </trans-unit>
+            <trans-unit id="D88P91q">
+                <source>label.strip_transcription</source>
+                <target>Szöveges átirat</target>
+            </trans-unit>
+            <trans-unit id="3ORIptn">
+                <source>label.strips</source>
+                <target>Képregényoldalak</target>
+            </trans-unit>
+            <trans-unit id="rU_RhF3">
+                <source>label.strips_series</source>
+                <target>Képregénysorozatok</target>
+            </trans-unit>
+            <trans-unit id="vE2_pUg">
+                <source>label.subject_scheme_bisac</source>
+                <target>BISAC</target>
+            </trans-unit>
+            <trans-unit id="yBNXJ5e">
+                <source>label.subject_scheme_bisac-help</source>
+                <target>Amerikai besorolási rendszer, amelyet az Apple, a Kobo és a Google olvas, pl. JUV010000.</target>
+            </trans-unit>
+            <trans-unit id="S0ZcehE">
+                <source>label.subject_scheme_clil</source>
+                <target>CLIL</target>
+            </trans-unit>
+            <trans-unit id="bOqvwUX">
+                <source>label.subject_scheme_clil-help</source>
+                <target>A francia könyvszakma besorolási rendszere, pl. 3730 (Albumok).</target>
+            </trans-unit>
+            <trans-unit id="OcszL82">
+                <source>label.subject_scheme_thema</source>
+                <target>Thema</target>
+            </trans-unit>
+            <trans-unit id="zFoM9WY">
+                <source>label.subject_scheme_thema-help</source>
+                <target>Nemzetközi besorolási rendszer: a téma, majd a minősítői, szóközzel elválasztva, pl. YBCS1 5AC.</target>
+            </trans-unit>
+            <trans-unit id="WuyBhau">
+                <source>label.summary</source>
+                <target>Összefoglaló</target>
+            </trans-unit>
+            <trans-unit id="ZIbme0L">
+                <source>label.title</source>
+                <target>Cím</target>
+            </trans-unit>
+            <trans-unit id="ILdbCR.">
+                <source>label.to_be_published</source>
+                <target>Hamarosan megjelenik</target>
+            </trans-unit>
+            <trans-unit id="R_14dQa">
+                <source>label.translations</source>
+                <target>Fordítások</target>
+            </trans-unit>
+            <trans-unit id="m8LmJYp">
+                <source>label.video</source>
+                <target>Videó</target>
+            </trans-unit>
+            <trans-unit id="WFlu1B4">
+                <source>label.video_cover-help</source>
+                <target>16:9 arányú kép, amelyet az alkalmazások a könyv videójának lejátszása előtt mutatnak; a webhely oldalán nem jelenik meg.</target>
+            </trans-unit>
+            <trans-unit id="J3JiqWF">
+                <source>label.video_upload_date</source>
+                <target>Feltöltés dátuma</target>
+            </trans-unit>
+            <trans-unit id="XLTn4A2">
+                <source>label.video_upload_date-help</source>
+                <target>Az a nap, amikor a videó a platformján megjelent; a c975l:book:video-upload-dates parancs tölti ki. Ez adja meg a videó dátumát a Google számára, ennek hiányában pedig a könyv megjelenési dátuma</target>
+            </trans-unit>
+            <trans-unit id="eRXVDgZ">
+                <source>label.videos</source>
+                <target>Videók</target>
+            </trans-unit>
+            <trans-unit id="bihMliu">
+                <source>label.videos-help</source>
+                <target>A könyv videói: egy feltöltött fájl, egy máshol tárolt videó címe, vagy mindkettő – ez utóbbi esetben az oldal a máshol tárolt videót mutatja.</target>
+            </trans-unit>
+            <trans-unit id="m7mVNh_">
+                <source>label.watch</source>
+                <target>Megtekintés</target>
+            </trans-unit>
+            <trans-unit id="haFwvlg">
+                <source>label.watch-intro</source>
+                <target>Nézze meg ezt a könyvet képekben: íme a videói.</target>
+            </trans-unit>
+            <trans-unit id="KIMWThR">
+                <source>label.watch_links-help</source>
+                <target>Azok a platformok, ahol a könyv megtekinthető.</target>
+            </trans-unit>
+            <trans-unit id="yNfDnqa">
+                <source>label.watch_on_youtube</source>
+                <target>Megtekintés a YouTube-on</target>
+            </trans-unit>
+            <trans-unit id="rJFIqnF">
+                <source>label.website</source>
+                <target>Webhely</target>
+            </trans-unit>
+            <trans-unit id="mRRxT4w">
+                <source>text.books_explanation</source>
+                <target>Ezek a könyvek különböző platformokon és formátumokban érhetők el. Válasszon ki egy könyvet az adatai megtekintéséhez.</target>
+            </trans-unit>
+            <trans-unit id="fuR_yEp">
+                <source>text.meta_books</source>
+                <target>Összes megjelent könyv – %site%: olvassa el az összefoglalójukat, lapozzon beléjük, és rendelje meg őket online.</target>
+            </trans-unit>
+            <trans-unit id="KBPaYJS">
+                <source>text.meta_categories</source>
+                <target>Könyvkategóriák – %site%: böngéssze végig a teljes katalógust műfaj és téma szerint.</target>
+            </trans-unit>
+            <trans-unit id="9zvmHg9">
+                <source>text.meta_contributor</source>
+                <target>%name% – %site%: a szerző vagy illusztrátor bemutatása és könyveinek listája.</target>
+            </trans-unit>
+            <trans-unit id="GG.83Id">
+                <source>text.meta_contributors</source>
+                <target>Szerzők és illusztrátorok – %site%: az életrajzuk és a könyveik listája.</target>
+            </trans-unit>
+            <trans-unit id="a8Qr9ym">
+                <source>text.meta_listen</source>
+                <target>Meghallgatható könyvek – %site%: hangosan felolvasott történetek, közvetlenül online hallgathatók.</target>
+            </trans-unit>
+            <trans-unit id="Xd9p5cD">
+                <source>text.meta_series</source>
+                <target>Összes könyvsorozat – %site%: mindegyik a köteteivel, a világával és az összefoglalójával.</target>
+            </trans-unit>
+            <trans-unit id="mF9uVqb">
+                <source>text.meta_strip</source>
+                <target>%title% – online olvasható képregényoldal, %site%. %summary%</target>
+            </trans-unit>
+            <trans-unit id="P.DE_dT">
+                <source>text.meta_strips</source>
+                <target>Összes képregénysorozat – %site%: olvassa őket online, oldalról oldalra.</target>
+            </trans-unit>
+            <trans-unit id="SYzuLh_">
+                <source>text.release_alert_already_published</source>
+                <target>Ez a könyv már megjelent: máris felfedezheti.</target>
+            </trans-unit>
+            <trans-unit id="Ga3wjSz">
+                <source>text.release_alert_privacy</source>
+                <target>A címét csak azért őrizzük meg, hogy értesítsük erről a megjelenésről, és a küldés után azonnal töröljük. Rögtön kap egy megerősítő e-mailt, benne a leiratkozási linkkel.</target>
+            </trans-unit>
+            <trans-unit id="A3vhiwv">
+                <source>text.release_alert_subscribed</source>
+                <target>Feljegyeztük: értesítjük, amint megjelenik. Az imént küldtünk egy megerősítő e-mailt.</target>
+            </trans-unit>
+            <trans-unit id="qfS4PRc">
+                <source>text.release_alert_unavailable</source>
+                <target>Ez a könyv már nem szerepel a katalógusban, ezért nem küldünk értesítést a megjelenéséről.</target>
+            </trans-unit>
+            <trans-unit id="dxjjuJP">
+                <source>text.release_alert_unsubscribe_confirm</source>
+                <target>Egy kattintás, és a címe lekerül erről a várólistáról: nem értesítjük erről a megjelenésről.</target>
+            </trans-unit>
+            <trans-unit id="ofTxT19">
+                <source>text.release_alert_unsubscribed</source>
+                <target>A címét töröltük: nem kap értesítést a megjelenésről.</target>
+            </trans-unit>
+            <trans-unit id="7TID4un">
+                <source>text.series</source>
+                <target>Ez a történet a következő sorozatunk része</target>
+            </trans-unit>
+            <trans-unit id="vHINqha">
+                <source>text.strip_release_alert_already_published</source>
+                <target>Ez a képregényoldal már megjelent: máris elolvashatja.</target>
+            </trans-unit>
+            <trans-unit id="X24pGlU">
+                <source>text.strip_release_alert_unavailable</source>
+                <target>Ez a képregényoldal már nem érhető el a webhelyen, ezért nem küldünk értesítést a megjelenéséről.</target>
+            </trans-unit>
+            <trans-unit id="qkILXsD">
+                <source>text.strip_release_date</source>
+                <target>Megjelenés: %date%</target>
+            </trans-unit>
+        </body>
+    </file>
+</xliff>

@@ -1,0 +1,27 @@
+<?xml version="1.0"?>
+<xliff version="1.2" xmlns="urn:oasis:names:tc:xliff:document:1.2">
+    <file source-language="en" target-language="hu" datatype="plaintext" original="validators.en.xlf">
+        <body>
+            <trans-unit id="TZixjD4">
+                <source>label.character_slug-unique</source>
+                <target>Ennek a sorozatnak egy másik szereplője már ezt a címet használja</target>
+            </trans-unit>
+            <trans-unit id="nHuBlaU">
+                <source>label.coloring_not_png</source>
+                <target>Ennek a rajznak PNG-fájlnak kell lennie</target>
+            </trans-unit>
+            <trans-unit id="Ri_Y7jV">
+                <source>label.contributor_role_duplicate</source>
+                <target>Ez a személy már ebben a szerepben közreműködik a könyvben, válasszon másik szerepet vagy másik személyt</target>
+            </trans-unit>
+            <trans-unit id="62M6aq9">
+                <source>label.media_without_file</source>
+                <target>Ehhez a sorhoz nem tartozik fájl, adjon hozzá egyet, vagy törölje a sort</target>
+            </trans-unit>
+            <trans-unit id="PcOHM_7">
+                <source>label.printable_not_pdf</source>
+                <target>Ennek a dokumentumnak PDF-fájlnak kell lennie</target>
+            </trans-unit>
+        </body>
+    </file>
+</xliff>

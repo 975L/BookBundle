@@ -1,0 +1,279 @@
+<?xml version="1.0"?>
+<xliff version="1.2" xmlns="urn:oasis:names:tc:xliff:document:1.2">
+    <file source-language="en" target-language="lv" datatype="plaintext" original="site_config.fr.xlf">
+        <body>
+            <trans-unit id="ns87f4F">
+                <source>description.book_apple_password</source>
+                <target>Šī identifikatora lietotnes parole (account.apple.com, pierakstīšanās un drošība); ar to nav vajadzīgs divfaktoru autentifikācijas kods</target>
+            </trans-unit>
+            <trans-unit id="E1Ag1vx">
+                <source>description.book_apple_provider</source>
+                <target>Izdevniecības iTunes Connect pakalpojuma sniedzēja īsais nosaukums, kādu to rāda “iTMSTransporter -m provider”</target>
+            </trans-unit>
+            <trans-unit id="mpxXzGR">
+                <source>description.book_apple_store</source>
+                <target>Tās valsts divu burtu kods, kuras Apple Books veikals tiek pārbaudīts katru nakti un uz kuru ved grāmatām pievienotās saites; pēc noklusējuma “fr”</target>
+            </trans-unit>
+            <trans-unit id="806Ksia">
+                <source>description.book_apple_transporter</source>
+                <target>Absolūtais ceļš uz iTMSTransporter serverī (piemēram, /home/account/itms/bin/iTMSTransporter, instalēts no iTunes Connect), kas piegādā Apple Books izdevumus ar atzīmi “Apple Books”; ja lauks ir tukšs, nekas netiek piegādāts</target>
+            </trans-unit>
+            <trans-unit id="Af2ueAE">
+                <source>description.book_apple_user</source>
+                <target>Apple ID tam iTunes Connect kontam, kas piegādā grāmatas</target>
+            </trans-unit>
+            <trans-unit id="Q6bTgHt">
+                <source>description.book_catalog_title</source>
+                <target>Nosaukums, ar kādu sevi piesaka grāmatu saraksta lapa (“Stāsti”, “Mūsu albumi”). Ja lauks ir tukšs, paliek pakotnes nosaukums.</target>
+            </trans-unit>
+            <trans-unit id="0kXsg9a">
+                <source>description.book_confetti</source>
+                <target>Atverot grāmatas lapu, birst konfeti. Apmeklētājam, kurš lūdzis mazāk animāciju, nekas netiek rādīts.</target>
+            </trans-unit>
+            <trans-unit id="kH1_oBJ">
+                <source>description.book_google_collection</source>
+                <target>Kolekcijas kods, ko Google Play grāmatas piešķīrušas izdevniecībai (partneru centrs, veidņu pārvaldība, papildu iestatījumi), piem., “337R84F”. Tas ir nosaukumā mapēm, no kurām Google iegūst failus.</target>
+            </trans-unit>
+            <trans-unit id="UocoDeC">
+                <source>description.book_google_password</source>
+                <target>Parole, kas Google dota kopā ar identifikatoru; tikai burti un cipari. Bez identifikatora un paroles nekas nav pieejams.</target>
+            </trans-unit>
+            <trans-unit id="17JmN_c">
+                <source>description.book_google_user</source>
+                <target>Identifikators, ko izdevniecība dod Google, lai tas varētu iegūt failus no mapēm; tikai burti un cipari.</target>
+            </trans-unit>
+            <trans-unit id="HC5m5kS">
+                <source>description.book_gplay_affiliate</source>
+                <target>Tiek pievienots grāmatu Google Play adresēm, lai pārdošana, kas nāk no vietnes, tiktu ieskaitīta jums. Ja lauks ir tukšs, adrese tiek atvērta tieši tā, kā saglabāta</target>
+            </trans-unit>
+            <trans-unit id="4hRTGMu">
+                <source>description.book_isbn_prefixes</source>
+                <target>Izdevniecības ISBN saknes, pa vienai rindā un ar defisēm, piem., “978-2-488750”. Kur ISBN dalās, no paša numura nevar noteikt: to nosaka Starptautiskās ISBN aģentūras oficiālie diapazoni. Numurs, kas nesākas ne ar vienu no norādītajām saknēm, tiek rādīts bez defisēm.</target>
+            </trans-unit>
+            <trans-unit id="sauDePq">
+                <source>description.book_listen_data</source>
+                <target>Pašas vietnes lauki (atdalīti ar komatiem, piemēram, idea), ko klausīšanās lapa JSON formātā nodod mobilajām lietotnēm. Tukšs: neviens</target>
+            </trans-unit>
+            <trans-unit id="L6F9Rf2">
+                <source>description.book_onix_publisher</source>
+                <target>Izdevniecības nosaukums, ko paziņo ONIX plūsma, piem., “Éditions Lolant”. Ja lauks ir tukšs, lieto vietnes nosaukumu.</target>
+            </trans-unit>
+            <trans-unit id="J.AoxnV">
+                <source>description.book_page_sound</source>
+                <target>Klausīšanās lapā atskaņo īsu skaņu, kad grāmatas ieraksts pāršķir lapu</target>
+            </trans-unit>
+            <trans-unit id="0QyXXPC">
+                <source>description.book_plays_minimum</source>
+                <target>Noklausīšanās reižu skaits (vietnē un lietotnēs), no kura stāsta klausīšanās lapā un tā paša lapā tiek rādīts kopskaits</target>
+            </trans-unit>
+            <trans-unit id="DXvp5yF">
+                <source>description.book_rating</source>
+                <target>Rāda lasītāju vērtējumu grāmatas, sērijas un komiksa lapas lapā, kā arī katrā sīktēlā grāmatu un komiksa lapu sarakstos. Gaidāmai grāmatai vērtējums netiek rādīts līdz iznākšanas dienai. Ikonu un skalu nosaka UiBundle iestatījumos.</target>
+            </trans-unit>
+            <trans-unit id="FVHF9Tx">
+                <source>description.book_route_book</source>
+                <target>Grāmatas URL pirmais segments, piem., "gramata" adresei /gramata/mans-virsraksts. Ja lauks ir tukšs, lapa vairs nav pieejama vispār.</target>
+            </trans-unit>
+            <trans-unit id="JLsjBEA">
+                <source>description.book_route_book_shortcut</source>
+                <target>Burts īsajā saitē, ar kuru kopīgo grāmatu, piem., “b” adresei /b3, kur skaitlis ir grāmatas numurs. Noder sociālajos tīklos, kur īsu adresi var viegli izlasīt un ierakstīt. Ja lauks ir tukšs, šādas adreses nav pieejamas.</target>
+            </trans-unit>
+            <trans-unit id="sKxO26f">
+                <source>description.book_route_books</source>
+                <target>Grāmatu saraksta URL pirmais segments, piem., "gramatas" adresei /gramatas. Izmaiņas stājas spēkā uzreiz, bet iepriekšējie URL ved uz neatrastu lapu: ja tie ir indeksēti, paredziet pāradresāciju. Ja lauks ir tukšs, lapa vairs nav pieejama vispār – tā rīkojas vietne, kuras grāmatas ir lasāmas tās pašas adresēs.</target>
+            </trans-unit>
+            <trans-unit id="S.gP_be">
+                <source>description.book_route_categories</source>
+                <target>Kataloga kategoriju saraksta URL pirmais segments, piem., "kategorijas", un zem tā katras kategorijas lapa (/kategorijas/romani). Ja lauks ir tukšs, lapas nav pieejamas: grāmatu lapās kategorijas joprojām redzamas kā vienkārši atslēgvārdi.</target>
+            </trans-unit>
+            <trans-unit id="TzhcPoc">
+                <source>description.book_route_contributor</source>
+                <target>Katra autora vai ilustratora lapas URL pirmais segments, piem., "autors" (/autors/vards-uzvards). Ja lauks ir tukšs, lapas vairs nav pieejamas vispār.</target>
+            </trans-unit>
+            <trans-unit id="jPP.wp2">
+                <source>description.book_route_contributors</source>
+                <target>Autoru un ilustratoru saraksta URL pirmais segments, piem., "autori". Ja lauks ir tukšs, saraksts vairs nav pieejams vispār.</target>
+            </trans-unit>
+            <trans-unit id="jXRXnlN">
+                <source>description.book_route_google</source>
+                <target>Adreses segments mapēm, no kurām Google Play grāmatas pašas iegūst failus (“automated content fetching”), piem., “google-gramatas” (/google-gramatas/onix/ un /google-gramatas/ebooks/). Ja lauks ir tukšs, nekas nav pieejams.</target>
+            </trans-unit>
+            <trans-unit id="qIHKFOC">
+                <source>description.book_route_listen</source>
+                <target>To grāmatu saraksta URL pirmais segments, kurām ir ieraksts, piem., "klausities", un zem tā katras grāmatas atskaņotājs (/klausities/mana-gramata), kurā lapas šķiras līdzi audio, ja ir laika kodu fails. Ja lauks ir tukšs, lapas nav pieejamas.</target>
+            </trans-unit>
+            <trans-unit id="U0yqlO4">
+                <source>description.book_route_onix</source>
+                <target>Kataloga ONIX 3.0 plūsmas adrese, piem., "onix.xml" (/onix.xml), ieskaitot gaidāmās grāmatas; to lasa tiešsaistes grāmatnīcas un augšupielādes skripti. Ja lauks ir tukšs, plūsma nav pieejama.</target>
+            </trans-unit>
+            <trans-unit id=".Lh8WS.">
+                <source>description.book_route_series</source>
+                <target>Grāmatu sēriju saraksta URL pirmais segments, piem., "serijas", un zem tā katras sērijas lapa (/serijas/mana-serija). Ja lauks ir tukšs, lapas vairs nav pieejamas vispār.</target>
+            </trans-unit>
+            <trans-unit id="WHOfVA_">
+                <source>description.book_route_strip</source>
+                <target>Komiksa lapas URL pirmais segments, piem., "komikss" adresei /komikss/mana-lapa. Ja lauks ir tukšs, lapa vairs nav pieejama vispār.</target>
+            </trans-unit>
+            <trans-unit id="1VPI5Vc">
+                <source>description.book_route_strip_shortcut</source>
+                <target>Burts īsajā saitē, ar kuru kopīgo komiksa lapu, piem., “s” adresei /s3, kur skaitlis ir komiksa lapas numurs. Ja lauks ir tukšs, šādas adreses nav pieejamas.</target>
+            </trans-unit>
+            <trans-unit id="dSr9fKF">
+                <source>description.book_route_strips</source>
+                <target>Komiksa lapu sēriju saraksta URL pirmais segments, piem., "komiksi", un zem tā katras sērijas lapa (/komiksi/mana-serija). Komiksa lapu lasa tās sērijā, nekad šeit. Ja lauks ir tukšs, lapas vairs nav pieejamas vispār.</target>
+            </trans-unit>
+            <trans-unit id="sM83c.J">
+                <source>description.book_serie_blocks</source>
+                <target>Kur sērijas lapā redzami administrēšanas vidē veidotie bloki: "after" – zem sērijas satura saraksta, "before" – virs tā.</target>
+            </trans-unit>
+            <trans-unit id="50YtJwJ">
+                <source>description.book_strip_card</source>
+                <target>Ko sarakstā rāda komiksa lapas kartīte: "image" – zīmējumu, "text" – kopsavilkumu, "both" – abus, "thumbnail" – komiksa lapu kā klikšķināmu sīktēlu ar virsrakstu, bez kartītes ap to.</target>
+            </trans-unit>
+            <trans-unit id="V3_94QE">
+                <source>description.book_strip_card_icon</source>
+                <target>Zīmes fails, ko liek uz komiksa lapas kartītes, piem., "logo.webp". Ja lauks ir tukšs, kartītei zīmes nav.</target>
+            </trans-unit>
+            <trans-unit id="97tKwDe">
+                <source>description.book_strip_rating_icon</source>
+                <target>Ikona, ar kuru vērtē komiksa lapu, ja tai jāatšķiras no pārējā vietnē lietotās. Ja lauks ir tukšs, komiksa lapai lieto vispārīgo iestatījumu.</target>
+            </trans-unit>
+            <trans-unit id="rqRLEqH">
+                <source>label.book_apple_password</source>
+                <target>Apple Books: lietotnes parole</target>
+            </trans-unit>
+            <trans-unit id="YlDH4rN">
+                <source>label.book_apple_provider</source>
+                <target>Apple Books: pakalpojuma sniedzējs</target>
+            </trans-unit>
+            <trans-unit id="cWsWYsN">
+                <source>label.book_apple_store</source>
+                <target>Apple Books: veikala valsts</target>
+            </trans-unit>
+            <trans-unit id="ZbWPSYt">
+                <source>label.book_apple_transporter</source>
+                <target>Apple Books: Transporter</target>
+            </trans-unit>
+            <trans-unit id="4ly76J2">
+                <source>label.book_apple_user</source>
+                <target>Apple Books: Apple ID</target>
+            </trans-unit>
+            <trans-unit id="71hczgd">
+                <source>label.book_catalog_title</source>
+                <target>Kataloga virsraksts</target>
+            </trans-unit>
+            <trans-unit id="YqtsJyE">
+                <source>label.book_confetti</source>
+                <target>Konfeti atverot</target>
+            </trans-unit>
+            <trans-unit id="mnx3AbU">
+                <source>label.book_google_collection</source>
+                <target>Google kolekcijas kods</target>
+            </trans-unit>
+            <trans-unit id="C1QsqbV">
+                <source>label.book_google_password</source>
+                <target>Google Play grāmatu parole</target>
+            </trans-unit>
+            <trans-unit id="OoLCZk_">
+                <source>label.book_google_user</source>
+                <target>Google Play grāmatu identifikators</target>
+            </trans-unit>
+            <trans-unit id="pasNlFf">
+                <source>label.book_gplay_affiliate</source>
+                <target>Google Play partnerprogrammas identifikators</target>
+            </trans-unit>
+            <trans-unit id="S6xSPpL">
+                <source>label.book_isbn_prefixes</source>
+                <target>ISBN saknes</target>
+            </trans-unit>
+            <trans-unit id="NPmHruI">
+                <source>label.book_listen_data</source>
+                <target>Lietotnēm nodotie pašu lauki</target>
+            </trans-unit>
+            <trans-unit id="rGKmHO2">
+                <source>label.book_onix_publisher</source>
+                <target>ONIX izdevniecība</target>
+            </trans-unit>
+            <trans-unit id="4VFjkIr">
+                <source>label.book_page_sound</source>
+                <target>Lapas skaņa</target>
+            </trans-unit>
+            <trans-unit id="90IkMeu">
+                <source>label.book_plays_minimum</source>
+                <target>Rādīt noklausīšanās reizes, sākot no</target>
+            </trans-unit>
+            <trans-unit id="ZRe0eUt">
+                <source>label.book_rating</source>
+                <target>Lasītāju vērtējumi</target>
+            </trans-unit>
+            <trans-unit id="WO0oclL">
+                <source>label.book_route_book</source>
+                <target>Grāmatas lapas URL prefikss</target>
+            </trans-unit>
+            <trans-unit id="KF3jgYn">
+                <source>label.book_route_book_shortcut</source>
+                <target>Grāmatas īsās saites burts</target>
+            </trans-unit>
+            <trans-unit id="MGsjb2q">
+                <source>label.book_route_books</source>
+                <target>Grāmatu saraksta URL prefikss</target>
+            </trans-unit>
+            <trans-unit id="zIWscEd">
+                <source>label.book_route_categories</source>
+                <target>Grāmatu kategoriju saraksta URL prefikss</target>
+            </trans-unit>
+            <trans-unit id="77RpenE">
+                <source>label.book_route_contributor</source>
+                <target>Autora lapas URL prefikss</target>
+            </trans-unit>
+            <trans-unit id="Q28nR8K">
+                <source>label.book_route_contributors</source>
+                <target>Autoru saraksta URL prefikss</target>
+            </trans-unit>
+            <trans-unit id="drYsZpv">
+                <source>label.book_route_google</source>
+                <target>Google Play grāmatu mape</target>
+            </trans-unit>
+            <trans-unit id="Cn3xAEJ">
+                <source>label.book_route_listen</source>
+                <target>Klausāmo grāmatu URL prefikss</target>
+            </trans-unit>
+            <trans-unit id="fOYZtyV">
+                <source>label.book_route_onix</source>
+                <target>ONIX plūsmas adrese</target>
+            </trans-unit>
+            <trans-unit id="2Rx4Gha">
+                <source>label.book_route_series</source>
+                <target>Grāmatu sēriju saraksta URL prefikss</target>
+            </trans-unit>
+            <trans-unit id="HBhNDc6">
+                <source>label.book_route_strip</source>
+                <target>Komiksa lapas URL prefikss</target>
+            </trans-unit>
+            <trans-unit id="3xRtgFn">
+                <source>label.book_route_strip_shortcut</source>
+                <target>Komiksa lapas īsās saites burts</target>
+            </trans-unit>
+            <trans-unit id="hLojFlN">
+                <source>label.book_route_strips</source>
+                <target>Komiksa lapu sēriju saraksta URL prefikss</target>
+            </trans-unit>
+            <trans-unit id="MiScnGM">
+                <source>label.book_serie_blocks</source>
+                <target>Sērijas bloki</target>
+            </trans-unit>
+            <trans-unit id="V.QanLq">
+                <source>label.book_strip_card</source>
+                <target>Komiksa lapas kartīte</target>
+            </trans-unit>
+            <trans-unit id="eTyg50T">
+                <source>label.book_strip_card_icon</source>
+                <target>Komiksa lapu kartīšu zīme</target>
+            </trans-unit>
+            <trans-unit id="QBcKIBY">
+                <source>label.book_strip_rating_icon</source>
+                <target>Komiksa lapu vērtējuma ikona</target>
+            </trans-unit>
+        </body>
+    </file>
+</xliff>

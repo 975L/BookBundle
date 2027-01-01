@@ -1,0 +1,279 @@
+<?xml version="1.0"?>
+<xliff version="1.2" xmlns="urn:oasis:names:tc:xliff:document:1.2">
+    <file source-language="en" target-language="ro" datatype="plaintext" original="site_config.fr.xlf">
+        <body>
+            <trans-unit id="ns87f4F">
+                <source>description.book_apple_password</source>
+                <target>Parola specifică aplicației pentru acest ID Apple (account.apple.com, Conectare și securitate), care evită codul de autentificare cu doi factori</target>
+            </trans-unit>
+            <trans-unit id="E1Ag1vx">
+                <source>description.book_apple_provider</source>
+                <target>Numele scurt al furnizorului iTunes Connect al editurii, așa cum îl listează „iTMSTransporter -m provider”</target>
+            </trans-unit>
+            <trans-unit id="mpxXzGR">
+                <source>description.book_apple_store</source>
+                <target>Codul din două litere al țării al cărei magazin Apple Books este interogat în fiecare noapte și spre care duc linkurile adăugate cărților, implicit „fr”</target>
+            </trans-unit>
+            <trans-unit id="806Ksia">
+                <source>description.book_apple_transporter</source>
+                <target>Calea absolută către iTMSTransporter pe server (de exemplu /home/account/itms/bin/iTMSTransporter, instalat din iTunes Connect), care livrează către Apple Books edițiile bifate „Apple Books”; dacă rămâne goală, nu se livrează nimic</target>
+            </trans-unit>
+            <trans-unit id="Af2ueAE">
+                <source>description.book_apple_user</source>
+                <target>ID-ul Apple al contului iTunes Connect care livrează cărțile</target>
+            </trans-unit>
+            <trans-unit id="Q6bTgHt">
+                <source>description.book_catalog_title</source>
+                <target>Cuvântul sub care se prezintă pagina care listează cărțile („Poveștile”, „Albumele noastre”). Dacă rămâne gol, ea păstrează cuvântul bundle-ului.</target>
+            </trans-unit>
+            <trans-unit id="0kXsg9a">
+                <source>description.book_confetti</source>
+                <target>Lansează o ploaie de confetti la deschiderea paginii unei cărți. Nu se declanșează nimic pentru un vizitator care a cerut mai puține animații.</target>
+            </trans-unit>
+            <trans-unit id="kH1_oBJ">
+                <source>description.book_google_collection</source>
+                <target>Codul de colecție pe care Cărți Google Play l-a atribuit editurii (Centrul pentru parteneri, Gestionați șabloanele, Avansat), de ex. „337R84F”. El dă numele dosarelor preluate.</target>
+            </trans-unit>
+            <trans-unit id="UocoDeC">
+                <source>description.book_google_password</source>
+                <target>Parola dată lui Google împreună cu numele de utilizator, doar litere și cifre. Fără nume de utilizator și parolă, nu se servește nimic.</target>
+            </trans-unit>
+            <trans-unit id="17JmN_c">
+                <source>description.book_google_user</source>
+                <target>Numele de utilizator pe care editura îl dă lui Google pentru preluarea dosarelor ei, doar litere și cifre.</target>
+            </trans-unit>
+            <trans-unit id="HC5m5kS">
+                <source>description.book_gplay_affiliate</source>
+                <target>Adăugat la adresele Google Play ale cărților, pentru ca vânzările venite de pe site să vă fie atribuite. Dacă rămâne gol, o adresă se deschide exact cum este salvată</target>
+            </trans-unit>
+            <trans-unit id="4hRTGMu">
+                <source>description.book_isbn_prefixes</source>
+                <target>Rădăcinile ISBN ale editurii, câte una pe rând și cu cratimele lor, de ex. „978-2-488750”. Împărțirea unui ISBN nu se deduce din număr: ea vine din intervalele oficiale ale Agenției Internaționale ISBN. Un număr care nu începe cu nicio rădăcină declarată este afișat fără cratime.</target>
+            </trans-unit>
+            <trans-unit id="sauDePq">
+                <source>description.book_listen_data</source>
+                <target>Câmpuri proprii site-ului (separate prin virgule, de exemplu idea) pe care pagina de ascultare în format JSON le dă aplicațiilor mobile. Gol: niciunul</target>
+            </trans-unit>
+            <trans-unit id="L6F9Rf2">
+                <source>description.book_onix_publisher</source>
+                <target>Numele editurii anunțat în fluxul ONIX, de ex. „Éditions Lolant”. Gol, este folosit numele site-ului.</target>
+            </trans-unit>
+            <trans-unit id="J.AoxnV">
+                <source>description.book_page_sound</source>
+                <target>Redă un sunet scurt când înregistrarea unei cărți întoarce pagina, pe pagina de ascultare</target>
+            </trans-unit>
+            <trans-unit id="0QyXXPC">
+                <source>description.book_plays_minimum</source>
+                <target>Numărul de ascultări (site și aplicații) de la care o poveste își afișează totalul pe pagina ei de ascultare și pe pagina ei</target>
+            </trans-unit>
+            <trans-unit id="DXvp5yF">
+                <source>description.book_rating</source>
+                <target>Afișează nota cititorilor pe pagina unei cărți, a unei serii și a unei planșe, precum și pe fiecare miniatură din listele de cărți și de planșe. O carte în curs de apariție nu arată nicio notă înainte de ziua apariției. Pictograma și scala se stabilesc în setările UiBundle.</target>
+            </trans-unit>
+            <trans-unit id="FVHF9Tx">
+                <source>description.book_route_book</source>
+                <target>Primul segment al URL-ului unei cărți, de ex. "carte" pentru /carte/titlul-meu. Gol, pagina nu mai este servită deloc.</target>
+            </trans-unit>
+            <trans-unit id="JLsjBEA">
+                <source>description.book_route_book_shortcut</source>
+                <target>Litera linkului scurt prin care se distribuie o carte, de ex. „b” pentru /b3, numărul fiind cel al cărții. Practic pe o rețea socială, unde o adresă scurtă se citește și se tastează. Gol, nu este servită nicio astfel de adresă.</target>
+            </trans-unit>
+            <trans-unit id="sKxO26f">
+                <source>description.book_route_books</source>
+                <target>Primul segment al URL-ului care listează cărțile, de ex. "carti" pentru /carti. Modificarea este imediată, dar vechile URL-uri duc la o pagină negăsită: pregătiți o redirecționare dacă sunt indexate. Gol, pagina nu mai este servită deloc – este ceea ce stabilește un site ale cărui cărți se citesc la propriile adrese.</target>
+            </trans-unit>
+            <trans-unit id="S.gP_be">
+                <source>description.book_route_categories</source>
+                <target>Primul segment al URL-ului care listează categoriile din catalog, de ex. "categorii", și al paginii fiecărei categorii dedesubt (/categorii/romane). Gol, paginile nu sunt servite: categoriile rămân afișate pe fișele cărților, ca simple cuvinte-cheie.</target>
+            </trans-unit>
+            <trans-unit id="TzhcPoc">
+                <source>description.book_route_contributor</source>
+                <target>Primul segment al URL-ului paginii fiecărui autor sau ilustrator, de ex. "autor" (/autor/numele-sau). Gol, paginile nu mai sunt servite deloc.</target>
+            </trans-unit>
+            <trans-unit id="jPP.wp2">
+                <source>description.book_route_contributors</source>
+                <target>Primul segment al URL-ului care listează autorii și ilustratorii, de ex. "autori". Gol, lista nu mai este servită deloc.</target>
+            </trans-unit>
+            <trans-unit id="jXRXnlN">
+                <source>description.book_route_google</source>
+                <target>Segmentul de adresă al dosarelor pe care Cărți Google Play le preia singur („automated content fetching”), de ex. „google-carti” (/google-carti/onix/ și /google-carti/ebooks/). Gol, nu se servește nimic.</target>
+            </trans-unit>
+            <trans-unit id="qIHKFOC">
+                <source>description.book_route_listen</source>
+                <target>Primul segment al URL-ului care listează cărțile care au o înregistrare, de ex. "asculta", și al playerului fiecărei cărți dedesubt (/asculta/cartea-mea), ale cărei pagini se derulează odată cu sunetul când are un fișier cu repere de timp. Gol, paginile nu sunt servite.</target>
+            </trans-unit>
+            <trans-unit id="U0yqlO4">
+                <source>description.book_route_onix</source>
+                <target>Adresa fluxului ONIX 3.0 al catalogului, de ex. "onix.xml" (/onix.xml), inclusiv cărțile în curs de apariție, citit de librăriile online și de scripturile de încărcare. Gol, fluxul nu este servit.</target>
+            </trans-unit>
+            <trans-unit id=".Lh8WS.">
+                <source>description.book_route_series</source>
+                <target>Primul segment al URL-ului care listează seriile de cărți, de ex. "serii", și al paginii fiecărei serii dedesubt (/serii/seria-mea). Gol, paginile nu mai sunt servite deloc.</target>
+            </trans-unit>
+            <trans-unit id="WHOfVA_">
+                <source>description.book_route_strip</source>
+                <target>Primul segment al URL-ului unei planșe, de ex. "strip" pentru /strip/plansa-mea. Gol, pagina nu mai este servită deloc.</target>
+            </trans-unit>
+            <trans-unit id="1VPI5Vc">
+                <source>description.book_route_strip_shortcut</source>
+                <target>Litera linkului scurt prin care se distribuie o planșă, de ex. „s” pentru /s3, numărul fiind cel al planșei. Gol, nu este servită nicio astfel de adresă.</target>
+            </trans-unit>
+            <trans-unit id="dSr9fKF">
+                <source>description.book_route_strips</source>
+                <target>Primul segment al URL-ului care listează seriile de planșe, de ex. "strips", și al paginii fiecărei serii dedesubt (/strips/seria-mea). O planșă se citește în seria ei, niciodată aici. Gol, paginile nu mai sunt servite deloc.</target>
+            </trans-unit>
+            <trans-unit id="sM83c.J">
+                <source>description.book_serie_blocks</source>
+                <target>Unde apar, pe pagina unei serii, blocurile compuse în zona de administrare: "after" sub lista a ceea ce conține, "before" deasupra ei.</target>
+            </trans-unit>
+            <trans-unit id="50YtJwJ">
+                <source>description.book_strip_card</source>
+                <target>Ce arată cardul unei planșe în listă: "image" desenul ei, "text" rezumatul ei, "both" pe amândouă, "thumbnail" planșa ca miniatură pe care se poate da clic, cu titlul ei, fără card în jur.</target>
+            </trans-unit>
+            <trans-unit id="V3_94QE">
+                <source>description.book_strip_card_icon</source>
+                <target>Fișierul însemnului pus pe cardul unei planșe, de ex. "logo.webp". Gol, cardul nu poartă niciunul.</target>
+            </trans-unit>
+            <trans-unit id="97tKwDe">
+                <source>description.book_strip_rating_icon</source>
+                <target>Pictograma cu care se notează o planșă, când trebuie să difere de cea din restul site-ului. Gol, planșa urmează setarea generală.</target>
+            </trans-unit>
+            <trans-unit id="rqRLEqH">
+                <source>label.book_apple_password</source>
+                <target>Apple Books: parolă specifică aplicației</target>
+            </trans-unit>
+            <trans-unit id="YlDH4rN">
+                <source>label.book_apple_provider</source>
+                <target>Apple Books: furnizor</target>
+            </trans-unit>
+            <trans-unit id="cWsWYsN">
+                <source>label.book_apple_store</source>
+                <target>Apple Books: țara magazinului</target>
+            </trans-unit>
+            <trans-unit id="ZbWPSYt">
+                <source>label.book_apple_transporter</source>
+                <target>Apple Books: Transporter</target>
+            </trans-unit>
+            <trans-unit id="4ly76J2">
+                <source>label.book_apple_user</source>
+                <target>Apple Books: ID Apple</target>
+            </trans-unit>
+            <trans-unit id="71hczgd">
+                <source>label.book_catalog_title</source>
+                <target>Titlul catalogului</target>
+            </trans-unit>
+            <trans-unit id="YqtsJyE">
+                <source>label.book_confetti</source>
+                <target>Confetti la deschidere</target>
+            </trans-unit>
+            <trans-unit id="mnx3AbU">
+                <source>label.book_google_collection</source>
+                <target>Codul de colecție Google</target>
+            </trans-unit>
+            <trans-unit id="C1QsqbV">
+                <source>label.book_google_password</source>
+                <target>Parola Cărți Google Play</target>
+            </trans-unit>
+            <trans-unit id="OoLCZk_">
+                <source>label.book_google_user</source>
+                <target>Numele de utilizator Cărți Google Play</target>
+            </trans-unit>
+            <trans-unit id="pasNlFf">
+                <source>label.book_gplay_affiliate</source>
+                <target>Identificatorul de afiliere Google Play</target>
+            </trans-unit>
+            <trans-unit id="S6xSPpL">
+                <source>label.book_isbn_prefixes</source>
+                <target>Rădăcini ISBN</target>
+            </trans-unit>
+            <trans-unit id="NPmHruI">
+                <source>label.book_listen_data</source>
+                <target>Câmpuri proprii date aplicațiilor</target>
+            </trans-unit>
+            <trans-unit id="rGKmHO2">
+                <source>label.book_onix_publisher</source>
+                <target>Editura ONIX</target>
+            </trans-unit>
+            <trans-unit id="4VFjkIr">
+                <source>label.book_page_sound</source>
+                <target>Sunet de pagină</target>
+            </trans-unit>
+            <trans-unit id="90IkMeu">
+                <source>label.book_plays_minimum</source>
+                <target>Ascultări afișate începând de la</target>
+            </trans-unit>
+            <trans-unit id="ZRe0eUt">
+                <source>label.book_rating</source>
+                <target>Notele cititorilor</target>
+            </trans-unit>
+            <trans-unit id="WO0oclL">
+                <source>label.book_route_book</source>
+                <target>Prefixul URL al paginii unei cărți</target>
+            </trans-unit>
+            <trans-unit id="KF3jgYn">
+                <source>label.book_route_book_shortcut</source>
+                <target>Litera linkului scurt al unei cărți</target>
+            </trans-unit>
+            <trans-unit id="MGsjb2q">
+                <source>label.book_route_books</source>
+                <target>Prefixul URL al listei de cărți</target>
+            </trans-unit>
+            <trans-unit id="zIWscEd">
+                <source>label.book_route_categories</source>
+                <target>Prefixul URL al listei de categorii de cărți</target>
+            </trans-unit>
+            <trans-unit id="77RpenE">
+                <source>label.book_route_contributor</source>
+                <target>Prefixul URL al paginii unui autor</target>
+            </trans-unit>
+            <trans-unit id="Q28nR8K">
+                <source>label.book_route_contributors</source>
+                <target>Prefixul URL al listei de autori</target>
+            </trans-unit>
+            <trans-unit id="drYsZpv">
+                <source>label.book_route_google</source>
+                <target>Dosarul Cărți Google Play</target>
+            </trans-unit>
+            <trans-unit id="Cn3xAEJ">
+                <source>label.book_route_listen</source>
+                <target>Prefixul URL al cărților de ascultat</target>
+            </trans-unit>
+            <trans-unit id="fOYZtyV">
+                <source>label.book_route_onix</source>
+                <target>Adresa fluxului ONIX</target>
+            </trans-unit>
+            <trans-unit id="2Rx4Gha">
+                <source>label.book_route_series</source>
+                <target>Prefixul URL al listei de serii de cărți</target>
+            </trans-unit>
+            <trans-unit id="HBhNDc6">
+                <source>label.book_route_strip</source>
+                <target>Prefixul URL al paginii unei planșe</target>
+            </trans-unit>
+            <trans-unit id="3xRtgFn">
+                <source>label.book_route_strip_shortcut</source>
+                <target>Litera linkului scurt al unei planșe</target>
+            </trans-unit>
+            <trans-unit id="hLojFlN">
+                <source>label.book_route_strips</source>
+                <target>Prefixul URL al listei de serii de planșe</target>
+            </trans-unit>
+            <trans-unit id="MiScnGM">
+                <source>label.book_serie_blocks</source>
+                <target>Blocurile unei serii</target>
+            </trans-unit>
+            <trans-unit id="V.QanLq">
+                <source>label.book_strip_card</source>
+                <target>Cardul unei planșe</target>
+            </trans-unit>
+            <trans-unit id="eTyg50T">
+                <source>label.book_strip_card_icon</source>
+                <target>Însemnul cardurilor de planșe</target>
+            </trans-unit>
+            <trans-unit id="QBcKIBY">
+                <source>label.book_strip_rating_icon</source>
+                <target>Pictograma notelor planșelor</target>
+            </trans-unit>
+        </body>
+    </file>
+</xliff>

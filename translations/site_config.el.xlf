@@ -1,0 +1,279 @@
+<?xml version="1.0"?>
+<xliff version="1.2" xmlns="urn:oasis:names:tc:xliff:document:1.2">
+    <file source-language="en" target-language="el" datatype="plaintext" original="site_config.fr.xlf">
+        <body>
+            <trans-unit id="ns87f4F">
+                <source>description.book_apple_password</source>
+                <target>Κωδικός πρόσβασης για εφαρμογή αυτού του αναγνωριστικού (account.apple.com, Σύνδεση και ασφάλεια), με τον οποίο δεν χρειάζεται ο κωδικός ελέγχου ταυτότητας δύο παραγόντων</target>
+            </trans-unit>
+            <trans-unit id="E1Ag1vx">
+                <source>description.book_apple_provider</source>
+                <target>Σύντομο όνομα του παρόχου iTunes Connect του εκδοτικού οίκου, όπως το εμφανίζει η εντολή «iTMSTransporter -m provider»</target>
+            </trans-unit>
+            <trans-unit id="mpxXzGR">
+                <source>description.book_apple_store</source>
+                <target>Κωδικός δύο γραμμάτων της χώρας στο κατάστημα Apple Books της οποίας γίνεται αναζήτηση κάθε νύχτα και οδηγούν οι σύνδεσμοι που προστίθενται στα βιβλία, «fr» από προεπιλογή</target>
+            </trans-unit>
+            <trans-unit id="806Ksia">
+                <source>description.book_apple_transporter</source>
+                <target>Απόλυτη διαδρομή του iTMSTransporter στον διακομιστή (για παράδειγμα /home/account/itms/bin/iTMSTransporter, εγκατεστημένο από το iTunes Connect), που παραδίδει στην Apple Books τις εκδόσεις με επιλεγμένο το «Apple Books». Αν μείνει κενή, δεν παραδίδεται τίποτα</target>
+            </trans-unit>
+            <trans-unit id="Af2ueAE">
+                <source>description.book_apple_user</source>
+                <target>Αναγνωριστικό Apple του λογαριασμού iTunes Connect που παραδίδει τα βιβλία</target>
+            </trans-unit>
+            <trans-unit id="Q6bTgHt">
+                <source>description.book_catalog_title</source>
+                <target>Η λέξη με την οποία παρουσιάζεται η σελίδα που παραθέτει τα βιβλία («Οι ιστορίες», «Τα άλμπουμ μας»). Αν μείνει κενή, κρατά τη λέξη του bundle.</target>
+            </trans-unit>
+            <trans-unit id="0kXsg9a">
+                <source>description.book_confetti</source>
+                <target>Ρίχνει μια βροχή από κομφετί όταν ανοίγει η σελίδα ενός βιβλίου. Δεν ενεργοποιείται για επισκέπτες που έχουν ζητήσει λιγότερα εφέ κίνησης.</target>
+            </trans-unit>
+            <trans-unit id="kH1_oBJ">
+                <source>description.book_google_collection</source>
+                <target>Ο κωδικός συλλογής που έδωσε το Google Play Books στον εκδοτικό οίκο (Κέντρο συνεργατών, Διαχείριση προτύπων, Για προχωρημένους), π.χ. «337R84F». Δίνει το όνομα στους φακέλους που παραλαμβάνονται.</target>
+            </trans-unit>
+            <trans-unit id="UocoDeC">
+                <source>description.book_google_password</source>
+                <target>Ο κωδικός πρόσβασης που δίνεται στην Google μαζί με το αναγνωριστικό, μόνο με γράμματα και ψηφία. Χωρίς αναγνωριστικό και κωδικό πρόσβασης, δεν προσφέρεται τίποτα.</target>
+            </trans-unit>
+            <trans-unit id="17JmN_c">
+                <source>description.book_google_user</source>
+                <target>Το αναγνωριστικό που δίνει ο εκδοτικός οίκος στην Google για να παραλαμβάνει τους φακέλους του, μόνο με γράμματα και ψηφία.</target>
+            </trans-unit>
+            <trans-unit id="HC5m5kS">
+                <source>description.book_gplay_affiliate</source>
+                <target>Προστίθεται στις διευθύνσεις Google Play των βιβλίων, ώστε οι πωλήσεις που προέρχονται από τον ιστότοπο να πιστώνονται σε εσάς. Αν μείνει κενό, κάθε διεύθυνση ανοίγει όπως είναι αποθηκευμένη</target>
+            </trans-unit>
+            <trans-unit id="4hRTGMu">
+                <source>description.book_isbn_prefixes</source>
+                <target>Τα προθέματα ISBN του εκδοτικού οίκου, ένα ανά γραμμή και με τις παύλες τους, π.χ. «978-2-488750». Ο χωρισμός ενός ISBN δεν προκύπτει από τον αριθμό: προέρχεται από τα επίσημα εύρη του Διεθνούς Οργανισμού ISBN. Ένας αριθμός που δεν αρχίζει με κανένα δηλωμένο πρόθεμα εμφανίζεται χωρίς παύλες.</target>
+            </trans-unit>
+            <trans-unit id="sauDePq">
+                <source>description.book_listen_data</source>
+                <target>Πεδία που έχει μόνο ο ιστότοπος (χωρισμένα με κόμματα, για παράδειγμα idea) και που η σελίδα ακρόασης σε JSON δίνει στις εφαρμογές για κινητά. Κενό: κανένα</target>
+            </trans-unit>
+            <trans-unit id="L6F9Rf2">
+                <source>description.book_onix_publisher</source>
+                <target>Το όνομα του εκδοτικού οίκου που ανακοινώνεται στη ροή ONIX, π.χ. «Éditions Lolant». Αν μείνει κενό, είναι το όνομα του ιστότοπου.</target>
+            </trans-unit>
+            <trans-unit id="J.AoxnV">
+                <source>description.book_page_sound</source>
+                <target>Παίζει έναν μικρό ήχο όταν η ηχογράφηση ενός βιβλίου γυρίζει σελίδα στη σελίδα ακρόασης</target>
+            </trans-unit>
+            <trans-unit id="0QyXXPC">
+                <source>description.book_plays_minimum</source>
+                <target>Πλήθος ακροάσεων (ιστότοπος και εφαρμογές) από το οποίο και πάνω μια ιστορία δείχνει το σύνολό της στη σελίδα ακρόασης και στη σελίδα της</target>
+            </trans-unit>
+            <trans-unit id="DXvp5yF">
+                <source>description.book_rating</source>
+                <target>Δείχνει τη βαθμολογία των αναγνωστών στη σελίδα ενός βιβλίου, μιας σειράς και μιας σελίδας κόμικ, καθώς και σε κάθε μικρογραφία στις λίστες βιβλίων και σελίδων κόμικ. Ένα προσεχές βιβλίο δεν δείχνει καμία πριν από την ημέρα της κυκλοφορίας του. Το εικονίδιο και η κλίμακα ορίζονται στις ρυθμίσεις του UiBundle.</target>
+            </trans-unit>
+            <trans-unit id="FVHF9Tx">
+                <source>description.book_route_book</source>
+                <target>Πρώτο τμήμα του URL ενός βιβλίου, π.χ. «vivlio» για το /vivlio/o-titlos-mou. Αν μείνει κενό, η σελίδα δεν προσφέρεται πια καθόλου.</target>
+            </trans-unit>
+            <trans-unit id="JLsjBEA">
+                <source>description.book_route_book_shortcut</source>
+                <target>Γράμμα του σύντομου συνδέσμου με τον οποίο κοινοποιείται ένα βιβλίο, π.χ. «b» για το /b3, όπου ο αριθμός είναι ο αριθμός του βιβλίου. Πρακτικό σε ένα κοινωνικό δίκτυο, όπου μια σύντομη διεύθυνση διαβάζεται και πληκτρολογείται εύκολα. Αν μείνει κενό, δεν προσφέρεται καμία τέτοια διεύθυνση.</target>
+            </trans-unit>
+            <trans-unit id="sKxO26f">
+                <source>description.book_route_books</source>
+                <target>Πρώτο τμήμα του URL που παραθέτει τα βιβλία, π.χ. «vivlia» για το /vivlia. Η αλλαγή ισχύει αμέσως, αλλά τα παλιά URL οδηγούν σε σελίδα που δεν βρέθηκε: προβλέψτε μια ανακατεύθυνση αν έχουν ευρετηριαστεί. Αν μείνει κενό, η σελίδα δεν προσφέρεται πια καθόλου: αυτό επιλέγει ένας ιστότοπος που τα βιβλία του διαβάζονται στις δικές του διευθύνσεις.</target>
+            </trans-unit>
+            <trans-unit id="S.gP_be">
+                <source>description.book_route_categories</source>
+                <target>Πρώτο τμήμα του URL που παραθέτει τις κατηγορίες του καταλόγου, π.χ. «katigories», και της σελίδας κάθε κατηγορίας κάτω από αυτό (/katigories/mythistorimata). Αν μείνει κενό, οι σελίδες δεν προσφέρονται: οι κατηγορίες εμφανίζονται ακόμη στις σελίδες των βιβλίων, ως απλές λέξεις-κλειδιά.</target>
+            </trans-unit>
+            <trans-unit id="TzhcPoc">
+                <source>description.book_route_contributor</source>
+                <target>Πρώτο τμήμα του URL της σελίδας κάθε συγγραφέα ή εικονογράφου, π.χ. «syngrafeas» (/syngrafeas/to-onoma). Αν μείνει κενό, οι σελίδες δεν προσφέρονται πια καθόλου.</target>
+            </trans-unit>
+            <trans-unit id="jPP.wp2">
+                <source>description.book_route_contributors</source>
+                <target>Πρώτο τμήμα του URL που παραθέτει τους συγγραφείς και τους εικονογράφους, π.χ. «syngrafeis». Αν μείνει κενό, η λίστα δεν προσφέρεται πια καθόλου.</target>
+            </trans-unit>
+            <trans-unit id="jXRXnlN">
+                <source>description.book_route_google</source>
+                <target>Τμήμα διεύθυνσης των φακέλων που το Google Play Books παραλαμβάνει μόνο του («automated content fetching»), π.χ. «google-books» (/google-books/onix/ και /google-books/ebooks/). Αν μείνει κενό, δεν προσφέρεται τίποτα.</target>
+            </trans-unit>
+            <trans-unit id="qIHKFOC">
+                <source>description.book_route_listen</source>
+                <target>Πρώτο τμήμα του URL που παραθέτει τα βιβλία με ηχογράφηση, π.χ. «akroasi», και της σελίδας ακρόασης κάθε βιβλίου κάτω από αυτό (/akroasi/to-vivlio-mou), όπου οι σελίδες γυρίζουν μαζί με τον ήχο όταν υπάρχει αρχείο χρονισμού. Αν μείνει κενό, οι σελίδες δεν προσφέρονται.</target>
+            </trans-unit>
+            <trans-unit id="U0yqlO4">
+                <source>description.book_route_onix</source>
+                <target>Διεύθυνση της ροής ONIX 3.0 του καταλόγου, π.χ. «onix.xml» (/onix.xml), μαζί με τα προσεχή βιβλία, που διαβάζουν τα online βιβλιοπωλεία και τα σενάρια κατάθεσης. Αν μείνει κενή, η ροή δεν προσφέρεται.</target>
+            </trans-unit>
+            <trans-unit id=".Lh8WS.">
+                <source>description.book_route_series</source>
+                <target>Πρώτο τμήμα του URL που παραθέτει τις σειρές βιβλίων, π.χ. «seires», και της σελίδας κάθε σειράς κάτω από αυτό (/seires/i-seira-mou). Αν μείνει κενό, οι σελίδες δεν προσφέρονται πια καθόλου.</target>
+            </trans-unit>
+            <trans-unit id="WHOfVA_">
+                <source>description.book_route_strip</source>
+                <target>Πρώτο τμήμα του URL μιας σελίδας κόμικ, π.χ. «strip» για το /strip/i-selida-mou. Αν μείνει κενό, η σελίδα δεν προσφέρεται πια καθόλου.</target>
+            </trans-unit>
+            <trans-unit id="1VPI5Vc">
+                <source>description.book_route_strip_shortcut</source>
+                <target>Γράμμα του σύντομου συνδέσμου με τον οποίο κοινοποιείται μια σελίδα κόμικ, π.χ. «s» για το /s3, όπου ο αριθμός είναι ο αριθμός της σελίδας κόμικ. Αν μείνει κενό, δεν προσφέρεται καμία τέτοια διεύθυνση.</target>
+            </trans-unit>
+            <trans-unit id="dSr9fKF">
+                <source>description.book_route_strips</source>
+                <target>Πρώτο τμήμα του URL που παραθέτει τις σειρές κόμικ, π.χ. «strips», και της σελίδας κάθε σειράς κάτω από αυτό (/strips/i-seira-mou). Μια σελίδα κόμικ διαβάζεται μέσα στη σειρά της, ποτέ εδώ. Αν μείνει κενό, οι σελίδες δεν προσφέρονται πια καθόλου.</target>
+            </trans-unit>
+            <trans-unit id="sM83c.J">
+                <source>description.book_serie_blocks</source>
+                <target>Πού εμφανίζονται στη σελίδα μιας σειράς τα μπλοκ που συνθέτετε στο περιβάλλον διαχείρισης: «after» κάτω από τη λίστα με όσα περιέχει, «before» από πάνω.</target>
+            </trans-unit>
+            <trans-unit id="50YtJwJ">
+                <source>description.book_strip_card</source>
+                <target>Τι δείχνει η κάρτα μιας σελίδας κόμικ στη λίστα: «image» το σχέδιό της, «text» την περίληψή της, «both» και τα δύο, «thumbnail» τη σελίδα ως μικρογραφία με σύνδεσμο και με τον τίτλο της, χωρίς κάρτα γύρω της.</target>
+            </trans-unit>
+            <trans-unit id="V3_94QE">
+                <source>description.book_strip_card_icon</source>
+                <target>Το αρχείο του σήματος που μπαίνει σε μια κάρτα σελίδας κόμικ, π.χ. «logo.webp». Αν μείνει κενό, η κάρτα δεν έχει σήμα.</target>
+            </trans-unit>
+            <trans-unit id="97tKwDe">
+                <source>description.book_strip_rating_icon</source>
+                <target>Το εικονίδιο με το οποίο βαθμολογείται μια σελίδα κόμικ, όταν πρέπει να διαφέρει από του υπόλοιπου ιστότοπου. Αν μείνει κενό, η σελίδα κόμικ ακολουθεί τη γενική ρύθμιση.</target>
+            </trans-unit>
+            <trans-unit id="rqRLEqH">
+                <source>label.book_apple_password</source>
+                <target>Apple Books: κωδικός πρόσβασης για εφαρμογή</target>
+            </trans-unit>
+            <trans-unit id="YlDH4rN">
+                <source>label.book_apple_provider</source>
+                <target>Apple Books: πάροχος</target>
+            </trans-unit>
+            <trans-unit id="cWsWYsN">
+                <source>label.book_apple_store</source>
+                <target>Apple Books: χώρα του καταστήματος</target>
+            </trans-unit>
+            <trans-unit id="ZbWPSYt">
+                <source>label.book_apple_transporter</source>
+                <target>Apple Books: Transporter</target>
+            </trans-unit>
+            <trans-unit id="4ly76J2">
+                <source>label.book_apple_user</source>
+                <target>Apple Books: αναγνωριστικό Apple</target>
+            </trans-unit>
+            <trans-unit id="71hczgd">
+                <source>label.book_catalog_title</source>
+                <target>Τίτλος του καταλόγου</target>
+            </trans-unit>
+            <trans-unit id="YqtsJyE">
+                <source>label.book_confetti</source>
+                <target>Κομφετί στο άνοιγμα</target>
+            </trans-unit>
+            <trans-unit id="mnx3AbU">
+                <source>label.book_google_collection</source>
+                <target>Κωδικός συλλογής Google</target>
+            </trans-unit>
+            <trans-unit id="C1QsqbV">
+                <source>label.book_google_password</source>
+                <target>Κωδικός πρόσβασης Google Play Books</target>
+            </trans-unit>
+            <trans-unit id="OoLCZk_">
+                <source>label.book_google_user</source>
+                <target>Αναγνωριστικό Google Play Books</target>
+            </trans-unit>
+            <trans-unit id="pasNlFf">
+                <source>label.book_gplay_affiliate</source>
+                <target>Αναγνωριστικό συνεργάτη Google Play</target>
+            </trans-unit>
+            <trans-unit id="S6xSPpL">
+                <source>label.book_isbn_prefixes</source>
+                <target>Προθέματα ISBN</target>
+            </trans-unit>
+            <trans-unit id="NPmHruI">
+                <source>label.book_listen_data</source>
+                <target>Ειδικά πεδία για τις εφαρμογές</target>
+            </trans-unit>
+            <trans-unit id="rGKmHO2">
+                <source>label.book_onix_publisher</source>
+                <target>Εκδοτικός οίκος ONIX</target>
+            </trans-unit>
+            <trans-unit id="4VFjkIr">
+                <source>label.book_page_sound</source>
+                <target>Ήχος σελίδας</target>
+            </trans-unit>
+            <trans-unit id="90IkMeu">
+                <source>label.book_plays_minimum</source>
+                <target>Εμφάνιση ακροάσεων από</target>
+            </trans-unit>
+            <trans-unit id="ZRe0eUt">
+                <source>label.book_rating</source>
+                <target>Βαθμολογίες αναγνωστών</target>
+            </trans-unit>
+            <trans-unit id="WO0oclL">
+                <source>label.book_route_book</source>
+                <target>Πρόθεμα URL της σελίδας ενός βιβλίου</target>
+            </trans-unit>
+            <trans-unit id="KF3jgYn">
+                <source>label.book_route_book_shortcut</source>
+                <target>Γράμμα του σύντομου συνδέσμου ενός βιβλίου</target>
+            </trans-unit>
+            <trans-unit id="MGsjb2q">
+                <source>label.book_route_books</source>
+                <target>Πρόθεμα URL της λίστας βιβλίων</target>
+            </trans-unit>
+            <trans-unit id="zIWscEd">
+                <source>label.book_route_categories</source>
+                <target>Πρόθεμα URL της λίστας κατηγοριών βιβλίων</target>
+            </trans-unit>
+            <trans-unit id="77RpenE">
+                <source>label.book_route_contributor</source>
+                <target>Πρόθεμα URL της σελίδας ενός συγγραφέα</target>
+            </trans-unit>
+            <trans-unit id="Q28nR8K">
+                <source>label.book_route_contributors</source>
+                <target>Πρόθεμα URL της λίστας συγγραφέων</target>
+            </trans-unit>
+            <trans-unit id="drYsZpv">
+                <source>label.book_route_google</source>
+                <target>Φάκελος Google Play Books</target>
+            </trans-unit>
+            <trans-unit id="Cn3xAEJ">
+                <source>label.book_route_listen</source>
+                <target>Πρόθεμα URL των βιβλίων για ακρόαση</target>
+            </trans-unit>
+            <trans-unit id="fOYZtyV">
+                <source>label.book_route_onix</source>
+                <target>Διεύθυνση της ροής ONIX</target>
+            </trans-unit>
+            <trans-unit id="2Rx4Gha">
+                <source>label.book_route_series</source>
+                <target>Πρόθεμα URL της λίστας σειρών βιβλίων</target>
+            </trans-unit>
+            <trans-unit id="HBhNDc6">
+                <source>label.book_route_strip</source>
+                <target>Πρόθεμα URL μιας σελίδας κόμικ</target>
+            </trans-unit>
+            <trans-unit id="3xRtgFn">
+                <source>label.book_route_strip_shortcut</source>
+                <target>Γράμμα του σύντομου συνδέσμου μιας σελίδας κόμικ</target>
+            </trans-unit>
+            <trans-unit id="hLojFlN">
+                <source>label.book_route_strips</source>
+                <target>Πρόθεμα URL της λίστας σειρών κόμικ</target>
+            </trans-unit>
+            <trans-unit id="MiScnGM">
+                <source>label.book_serie_blocks</source>
+                <target>Μπλοκ μιας σειράς</target>
+            </trans-unit>
+            <trans-unit id="V.QanLq">
+                <source>label.book_strip_card</source>
+                <target>Κάρτα μιας σελίδας κόμικ</target>
+            </trans-unit>
+            <trans-unit id="eTyg50T">
+                <source>label.book_strip_card_icon</source>
+                <target>Σήμα στις κάρτες των σελίδων κόμικ</target>
+            </trans-unit>
+            <trans-unit id="QBcKIBY">
+                <source>label.book_strip_rating_icon</source>
+                <target>Εικονίδιο βαθμολογίας των σελίδων κόμικ</target>
+            </trans-unit>
+        </body>
+    </file>
+</xliff>

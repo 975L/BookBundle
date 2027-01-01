@@ -20,7 +20,7 @@ use Symfony\Component\HttpFoundation\RequestStack;
 // What the books and planches screens hand UiBundle's SocialStatusCrudTrait: a wrong type asks SocialBundle about other rows, a wrong domain or a missing key shows raw keys
 class SocialColumnTest extends TestCase
 {
-    private const array LOCALES = ['fr', 'en', 'es', 'it', 'no', 'pt', 'sv', 'nl', 'de', 'fi', 'da', 'pl'];
+    private const array LOCALES = ['fr', 'en', 'es', 'it', 'no', 'pt', 'sv', 'nl', 'de', 'fi', 'da', 'pl', 'el', 'cs', 'hu', 'ro', 'sk', 'bg', 'hr', 'sl', 'et', 'lv', 'lt', 'is'];
 
     /** @return iterable<string, array{class-string, string}> */
     public static function controllers(): iterable

@@ -18,7 +18,7 @@ use PHPUnit\Framework\TestCase;
 // A label renamed in a form and forgotten in the catalogs shows as its raw key, which nothing else here would catch
 class TranslationCatalogTest extends TestCase
 {
-    private const array LOCALES = ['fr', 'en', 'es', 'it', 'no', 'pt', 'sv', 'nl', 'de', 'fi', 'da', 'pl'];
+    private const array LOCALES = ['fr', 'en', 'es', 'it', 'no', 'pt', 'sv', 'nl', 'de', 'fi', 'da', 'pl', 'el', 'cs', 'hu', 'ro', 'sk', 'bg', 'hr', 'sl', 'et', 'lv', 'lt', 'is'];
 
     /** @return array<string, string> */
     private static function catalog(string $locale): array

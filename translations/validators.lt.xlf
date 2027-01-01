@@ -1,0 +1,27 @@
+<?xml version="1.0"?>
+<xliff version="1.2" xmlns="urn:oasis:names:tc:xliff:document:1.2">
+    <file source-language="en" target-language="lt" datatype="plaintext" original="validators.en.xlf">
+        <body>
+            <trans-unit id="TZixjD4">
+                <source>label.character_slug-unique</source>
+                <target>Kitas šios serijos veikėjas jau turi šį adresą</target>
+            </trans-unit>
+            <trans-unit id="nHuBlaU">
+                <source>label.coloring_not_png</source>
+                <target>Šis piešinys turi būti PNG failas</target>
+            </trans-unit>
+            <trans-unit id="Ri_Y7jV">
+                <source>label.contributor_role_duplicate</source>
+                <target>Šis asmuo knygoje jau atlieka šį vaidmenį – pasirinkite kitą vaidmenį arba kitą asmenį</target>
+            </trans-unit>
+            <trans-unit id="62M6aq9">
+                <source>label.media_without_file</source>
+                <target>Šiame įraše nėra failo – pridėkite jį arba pašalinkite eilutę</target>
+            </trans-unit>
+            <trans-unit id="PcOHM_7">
+                <source>label.printable_not_pdf</source>
+                <target>Šis dokumentas turi būti PDF failas</target>
+            </trans-unit>
+        </body>
+    </file>
+</xliff>

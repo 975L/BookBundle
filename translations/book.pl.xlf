@@ -2288,7 +2288,7 @@
             </trans-unit>
             <trans-unit id="dUz.hdf">
                 <source>label.guided_step_book_export_group</source>
-                <target>Rozwiń „Eksport”</target>
+                <target>Rozwiń „Eksportuj”</target>
             </trans-unit>
             <trans-unit id="l8fxUAK">
                 <source>label.guided_step_book_export_open</source>

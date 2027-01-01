@@ -1,0 +1,279 @@
+<?xml version="1.0"?>
+<xliff version="1.2" xmlns="urn:oasis:names:tc:xliff:document:1.2">
+    <file source-language="en" target-language="hu" datatype="plaintext" original="site_config.fr.xlf">
+        <body>
+            <trans-unit id="ns87f4F">
+                <source>description.book_apple_password</source>
+                <target>Az Apple-azonosító alkalmazásspecifikus jelszava (account.apple.com, Bejelentkezés és biztonság), amellyel elkerülhető a kétfaktoros hitelesítési kód</target>
+            </trans-unit>
+            <trans-unit id="E1Ag1vx">
+                <source>description.book_apple_provider</source>
+                <target>A kiadó iTunes Connect-szolgáltatójának rövid neve, ahogyan az „iTMSTransporter -m provider” parancs felsorolja</target>
+            </trans-unit>
+            <trans-unit id="mpxXzGR">
+                <source>description.book_apple_store</source>
+                <target>Annak az országnak a kétbetűs kódja, amelynek Apple Books-boltját a rendszer minden éjjel lekérdezi, és amelyre a könyvekhez hozzáadott linkek mutatnak; alapértelmezés szerint „fr”</target>
+            </trans-unit>
+            <trans-unit id="806Ksia">
+                <source>description.book_apple_transporter</source>
+                <target>Az iTMSTransporter abszolút útvonala a szerveren (például /home/fiok/itms/bin/iTMSTransporter, az iTunes Connectből telepítve), amely az „Apple Books” csatornára bejelölt kiadásokat átadja az Apple Booksnak; ha üres, semmi sem kerül átadásra</target>
+            </trans-unit>
+            <trans-unit id="Af2ueAE">
+                <source>description.book_apple_user</source>
+                <target>A könyveket átadó iTunes Connect-fiók Apple-azonosítója</target>
+            </trans-unit>
+            <trans-unit id="Q6bTgHt">
+                <source>description.book_catalog_title</source>
+                <target>Az a szó, amellyel a könyveket felsoroló oldal bemutatkozik („Történetek”, „Albumaink”). Ha üres, a bundle saját szava marad.</target>
+            </trans-unit>
+            <trans-unit id="0kXsg9a">
+                <source>description.book_confetti</source>
+                <target>Konfettieső egy könyv oldalának megnyitásakor. Nem indul el azoknál a látogatóknál, akik kevesebb animációt kértek.</target>
+            </trans-unit>
+            <trans-unit id="kH1_oBJ">
+                <source>description.book_google_collection</source>
+                <target>A gyűjteménykód, amelyet a Google Play Könyvek a kiadóhoz rendelt (Partnerközpont, Sablonok kezelése, Speciális), pl. „337R84F”. Ez adja a begyűjtött mappák nevét.</target>
+            </trans-unit>
+            <trans-unit id="UocoDeC">
+                <source>description.book_google_password</source>
+                <target>A Google-nak a felhasználónévvel együtt megadott jelszó, csak betűkből és számjegyekből. Felhasználónév és jelszó nélkül semmi sem érhető el.</target>
+            </trans-unit>
+            <trans-unit id="17JmN_c">
+                <source>description.book_google_user</source>
+                <target>Az a felhasználónév, amelyet a kiadó a mappái begyűjtéséhez ad meg a Google-nak, csak betűkből és számjegyekből.</target>
+            </trans-unit>
+            <trans-unit id="HC5m5kS">
+                <source>description.book_gplay_affiliate</source>
+                <target>A könyvek Google Play-címeihez adódik hozzá, hogy a webhelyről érkező eladásokat a saját fiókjában írják jóvá. Ha üres, a cím pontosan úgy nyílik meg, ahogyan mentve van</target>
+            </trans-unit>
+            <trans-unit id="4hRTGMu">
+                <source>description.book_isbn_prefixes</source>
+                <target>A kiadó saját ISBN-gyökerei, soronként egy, kötőjelekkel együtt, pl. „978-2-488750”. Az ISBN tagolása nem vezethető le magából a számból: a Nemzetközi ISBN Ügynökség hivatalos tartományaiból következik. Az a szám, amely egyik megadott gyökérrel sem kezdődik, kötőjelek nélkül jelenik meg.</target>
+            </trans-unit>
+            <trans-unit id="sauDePq">
+                <source>description.book_listen_data</source>
+                <target>A webhely saját mezői (vesszővel elválasztva, például idea), amelyeket a hallgatási oldal JSON-változata átad a mobilalkalmazásoknak. Ha üres, egy sem</target>
+            </trans-unit>
+            <trans-unit id="L6F9Rf2">
+                <source>description.book_onix_publisher</source>
+                <target>A kiadónak az ONIX-adatfolyamban közölt neve, pl. „Éditions Lolant”. Ha üres, a webhely neve szerepel.</target>
+            </trans-unit>
+            <trans-unit id="J.AoxnV">
+                <source>description.book_page_sound</source>
+                <target>Rövid hangot játszik le, amikor a könyv felvétele lapoz a hallgatási oldalon</target>
+            </trans-unit>
+            <trans-unit id="0QyXXPC">
+                <source>description.book_plays_minimum</source>
+                <target>Az a meghallgatásszám (webhely és alkalmazások együtt), amelytől egy történet összesített száma megjelenik a hallgatási oldalán és a saját oldalán</target>
+            </trans-unit>
+            <trans-unit id="DXvp5yF">
+                <source>description.book_rating</source>
+                <target>Az olvasók értékelését mutatja a könyvek, a sorozatok és a képregényoldalak oldalán, valamint a könyvek és a képregényoldalak listáinak minden kártyáján. A hamarosan megjelenő könyveknél a megjelenés napjáig nem látható. Az ikon és a skála az UiBundle beállításaiban adható meg.</target>
+            </trans-unit>
+            <trans-unit id="FVHF9Tx">
+                <source>description.book_route_book</source>
+                <target>A könyv URL-címének első szegmense, pl. "konyv" a /konyv/a-cimem címhez. Ha üres, az oldal egyáltalán nem érhető el.</target>
+            </trans-unit>
+            <trans-unit id="JLsjBEA">
+                <source>description.book_route_book_shortcut</source>
+                <target>A könyv megosztására szolgáló rövid link betűje, pl. „b” a /b3 címhez, ahol a szám a könyv száma. Hasznos a közösségi oldalakon, ahol a rövid cím könnyen olvasható és beírható. Ha üres, ilyen cím nem érhető el.</target>
+            </trans-unit>
+            <trans-unit id="sKxO26f">
+                <source>description.book_route_books</source>
+                <target>A könyveket felsoroló URL-cím első szegmense, pl. "konyvek" a /konyvek címhez. A módosítás azonnal érvényes, de a régi URL-címek „az oldal nem található” választ adnak: ha a keresők már indexelték őket, állítson be átirányítást. Ha üres, az oldal egyáltalán nem érhető el – így kell beállítani azt a webhelyet, amelynek könyvei a saját címein olvashatók.</target>
+            </trans-unit>
+            <trans-unit id="S.gP_be">
+                <source>description.book_route_categories</source>
+                <target>A katalógus kategóriáit felsoroló URL-cím első szegmense, pl. "kategoriak", alatta pedig az egyes kategóriák oldalával (/kategoriak/regenyek). Ha üres, az oldalak nem érhetők el: a kategóriák a könyvek oldalán továbbra is láthatók, egyszerű kulcsszavakként.</target>
+            </trans-unit>
+            <trans-unit id="TzhcPoc">
+                <source>description.book_route_contributor</source>
+                <target>A szerzők és illusztrátorok saját oldalának első URL-szegmense, pl. "szerzo" (/szerzo/a-neve). Ha üres, az oldalak egyáltalán nem érhetők el.</target>
+            </trans-unit>
+            <trans-unit id="jPP.wp2">
+                <source>description.book_route_contributors</source>
+                <target>A szerzőket és illusztrátorokat felsoroló URL-cím első szegmense, pl. "szerzok". Ha üres, a lista egyáltalán nem érhető el.</target>
+            </trans-unit>
+            <trans-unit id="jXRXnlN">
+                <source>description.book_route_google</source>
+                <target>Azoknak a mappáknak a címszegmense, amelyeket a Google Play Könyvek magától begyűjt („automated content fetching”), pl. „google-konyvek” (/google-konyvek/onix/ és /google-konyvek/ebooks/). Ha üres, semmi sem érhető el.</target>
+            </trans-unit>
+            <trans-unit id="qIHKFOC">
+                <source>description.book_route_listen</source>
+                <target>A felvétellel rendelkező könyveket felsoroló URL-cím első szegmense, pl. "hallgatas", alatta pedig az egyes könyvek lejátszójával (/hallgatas/a-konyvem), amelynek oldalai időkódfájl esetén a hanggal együtt lapozódnak. Ha üres, az oldalak nem érhetők el.</target>
+            </trans-unit>
+            <trans-unit id="U0yqlO4">
+                <source>description.book_route_onix</source>
+                <target>A katalógus ONIX 3.0-adatfolyamának címe, pl. "onix.xml" (/onix.xml), a hamarosan megjelenő könyvekkel együtt; az online könyvesboltok és a feltöltő szkriptek olvassák. Ha üres, az adatfolyam nem érhető el.</target>
+            </trans-unit>
+            <trans-unit id=".Lh8WS.">
+                <source>description.book_route_series</source>
+                <target>A könyvsorozatokat felsoroló URL-cím első szegmense, pl. "sorozatok", alatta pedig az egyes sorozatok oldalával (/sorozatok/a-sorozatom). Ha üres, az oldalak egyáltalán nem érhetők el.</target>
+            </trans-unit>
+            <trans-unit id="WHOfVA_">
+                <source>description.book_route_strip</source>
+                <target>A képregényoldal URL-címének első szegmense, pl. "strip" a /strip/a-kepregenyoldalam címhez. Ha üres, az oldal egyáltalán nem érhető el.</target>
+            </trans-unit>
+            <trans-unit id="1VPI5Vc">
+                <source>description.book_route_strip_shortcut</source>
+                <target>A képregényoldal megosztására szolgáló rövid link betűje, pl. „s” a /s3 címhez, ahol a szám a képregényoldal száma. Ha üres, ilyen cím nem érhető el.</target>
+            </trans-unit>
+            <trans-unit id="dSr9fKF">
+                <source>description.book_route_strips</source>
+                <target>A képregénysorozatokat felsoroló URL-cím első szegmense, pl. "strips", alatta pedig az egyes sorozatok oldalával (/strips/a-sorozatom). A képregényoldalak a sorozatukon belül olvashatók, sosem itt. Ha üres, az oldalak egyáltalán nem érhetők el.</target>
+            </trans-unit>
+            <trans-unit id="sM83c.J">
+                <source>description.book_serie_blocks</source>
+                <target>Hol jelenjenek meg a sorozat oldalán az adminisztrációs felületen összeállított blokkok: "after" – a sorozat tartalmának listája alatt, "before" – felette.</target>
+            </trans-unit>
+            <trans-unit id="50YtJwJ">
+                <source>description.book_strip_card</source>
+                <target>Mit mutasson a képregényoldal kártyája a listában: "image" – a rajzát, "text" – az összefoglalóját, "both" – mindkettőt, "thumbnail" – a képregényoldalt kattintható bélyegképként, a címével, kártya nélkül.</target>
+            </trans-unit>
+            <trans-unit id="V3_94QE">
+                <source>description.book_strip_card_icon</source>
+                <target>A képregényoldalak kártyáján elhelyezett jel fájlja, pl. "logo.webp". Ha üres, a kártyán nincs jel.</target>
+            </trans-unit>
+            <trans-unit id="97tKwDe">
+                <source>description.book_strip_rating_icon</source>
+                <target>Az az ikon, amellyel a képregényoldalak értékelhetők, ha ennek el kell térnie a webhely többi részén használttól. Ha üres, az általános beállítás érvényes.</target>
+            </trans-unit>
+            <trans-unit id="rqRLEqH">
+                <source>label.book_apple_password</source>
+                <target>Apple Books: alkalmazásspecifikus jelszó</target>
+            </trans-unit>
+            <trans-unit id="YlDH4rN">
+                <source>label.book_apple_provider</source>
+                <target>Apple Books: szolgáltató</target>
+            </trans-unit>
+            <trans-unit id="cWsWYsN">
+                <source>label.book_apple_store</source>
+                <target>Apple Books: a bolt országa</target>
+            </trans-unit>
+            <trans-unit id="ZbWPSYt">
+                <source>label.book_apple_transporter</source>
+                <target>Apple Books: Transporter</target>
+            </trans-unit>
+            <trans-unit id="4ly76J2">
+                <source>label.book_apple_user</source>
+                <target>Apple Books: Apple-azonosító</target>
+            </trans-unit>
+            <trans-unit id="71hczgd">
+                <source>label.book_catalog_title</source>
+                <target>A katalógus címe</target>
+            </trans-unit>
+            <trans-unit id="YqtsJyE">
+                <source>label.book_confetti</source>
+                <target>Konfetti megnyitáskor</target>
+            </trans-unit>
+            <trans-unit id="mnx3AbU">
+                <source>label.book_google_collection</source>
+                <target>Google-gyűjteménykód</target>
+            </trans-unit>
+            <trans-unit id="C1QsqbV">
+                <source>label.book_google_password</source>
+                <target>Google Play Könyvek: jelszó</target>
+            </trans-unit>
+            <trans-unit id="OoLCZk_">
+                <source>label.book_google_user</source>
+                <target>Google Play Könyvek: felhasználónév</target>
+            </trans-unit>
+            <trans-unit id="pasNlFf">
+                <source>label.book_gplay_affiliate</source>
+                <target>Google Play-partnerazonosító</target>
+            </trans-unit>
+            <trans-unit id="S6xSPpL">
+                <source>label.book_isbn_prefixes</source>
+                <target>ISBN-gyökerek</target>
+            </trans-unit>
+            <trans-unit id="NPmHruI">
+                <source>label.book_listen_data</source>
+                <target>Az alkalmazásoknak átadott saját mezők</target>
+            </trans-unit>
+            <trans-unit id="rGKmHO2">
+                <source>label.book_onix_publisher</source>
+                <target>ONIX-kiadó</target>
+            </trans-unit>
+            <trans-unit id="4VFjkIr">
+                <source>label.book_page_sound</source>
+                <target>Lapozási hang</target>
+            </trans-unit>
+            <trans-unit id="90IkMeu">
+                <source>label.book_plays_minimum</source>
+                <target>Meghallgatások megjelenítése ettől a számtól</target>
+            </trans-unit>
+            <trans-unit id="ZRe0eUt">
+                <source>label.book_rating</source>
+                <target>Az olvasók értékelései</target>
+            </trans-unit>
+            <trans-unit id="WO0oclL">
+                <source>label.book_route_book</source>
+                <target>A könyvek oldalának URL-előtagja</target>
+            </trans-unit>
+            <trans-unit id="KF3jgYn">
+                <source>label.book_route_book_shortcut</source>
+                <target>A könyvek rövid linkjének betűje</target>
+            </trans-unit>
+            <trans-unit id="MGsjb2q">
+                <source>label.book_route_books</source>
+                <target>A könyvek listájának URL-előtagja</target>
+            </trans-unit>
+            <trans-unit id="zIWscEd">
+                <source>label.book_route_categories</source>
+                <target>A könyvkategóriák listájának URL-előtagja</target>
+            </trans-unit>
+            <trans-unit id="77RpenE">
+                <source>label.book_route_contributor</source>
+                <target>A szerzők oldalának URL-előtagja</target>
+            </trans-unit>
+            <trans-unit id="Q28nR8K">
+                <source>label.book_route_contributors</source>
+                <target>A szerzők listájának URL-előtagja</target>
+            </trans-unit>
+            <trans-unit id="drYsZpv">
+                <source>label.book_route_google</source>
+                <target>Google Play Könyvek: mappa</target>
+            </trans-unit>
+            <trans-unit id="Cn3xAEJ">
+                <source>label.book_route_listen</source>
+                <target>A hallgatható könyvek URL-előtagja</target>
+            </trans-unit>
+            <trans-unit id="fOYZtyV">
+                <source>label.book_route_onix</source>
+                <target>Az ONIX-adatfolyam címe</target>
+            </trans-unit>
+            <trans-unit id="2Rx4Gha">
+                <source>label.book_route_series</source>
+                <target>A könyvsorozatok listájának URL-előtagja</target>
+            </trans-unit>
+            <trans-unit id="HBhNDc6">
+                <source>label.book_route_strip</source>
+                <target>A képregényoldalak URL-előtagja</target>
+            </trans-unit>
+            <trans-unit id="3xRtgFn">
+                <source>label.book_route_strip_shortcut</source>
+                <target>A képregényoldalak rövid linkjének betűje</target>
+            </trans-unit>
+            <trans-unit id="hLojFlN">
+                <source>label.book_route_strips</source>
+                <target>A képregénysorozatok listájának URL-előtagja</target>
+            </trans-unit>
+            <trans-unit id="MiScnGM">
+                <source>label.book_serie_blocks</source>
+                <target>A sorozat blokkjai</target>
+            </trans-unit>
+            <trans-unit id="V.QanLq">
+                <source>label.book_strip_card</source>
+                <target>A képregényoldal kártyája</target>
+            </trans-unit>
+            <trans-unit id="eTyg50T">
+                <source>label.book_strip_card_icon</source>
+                <target>A képregényoldalak kártyáinak jele</target>
+            </trans-unit>
+            <trans-unit id="QBcKIBY">
+                <source>label.book_strip_rating_icon</source>
+                <target>A képregényoldalak értékelésének ikonja</target>
+            </trans-unit>
+        </body>
+    </file>
+</xliff>

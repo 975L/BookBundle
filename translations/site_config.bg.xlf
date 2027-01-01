@@ -1,0 +1,279 @@
+<?xml version="1.0"?>
+<xliff version="1.2" xmlns="urn:oasis:names:tc:xliff:document:1.2">
+    <file source-language="en" target-language="bg" datatype="plaintext" original="site_config.fr.xlf">
+        <body>
+            <trans-unit id="ns87f4F">
+                <source>description.book_apple_password</source>
+                <target>Парола за приложение за този Apple ID (account.apple.com, вход и сигурност), която спестява кода за двуфакторно удостоверяване</target>
+            </trans-unit>
+            <trans-unit id="E1Ag1vx">
+                <source>description.book_apple_provider</source>
+                <target>Кратко име на доставчика в iTunes Connect на издателството, както го изписва „iTMSTransporter -m provider“</target>
+            </trans-unit>
+            <trans-unit id="mpxXzGR">
+                <source>description.book_apple_store</source>
+                <target>Двубуквен код на държавата, в чийто магазин Apple Books се търси всяка нощ и към който водят линковете, добавяни към книгите; по подразбиране „fr“</target>
+            </trans-unit>
+            <trans-unit id="806Ksia">
+                <source>description.book_apple_transporter</source>
+                <target>Абсолютен път до iTMSTransporter на сървъра (например /home/account/itms/bin/iTMSTransporter, инсталиран от iTunes Connect), който изпраща до Apple Books изданията с отметка „Apple Books“; ако е празно, нищо не се изпраща</target>
+            </trans-unit>
+            <trans-unit id="Af2ueAE">
+                <source>description.book_apple_user</source>
+                <target>Apple ID на акаунта в iTunes Connect, който изпраща книгите</target>
+            </trans-unit>
+            <trans-unit id="Q6bTgHt">
+                <source>description.book_catalog_title</source>
+                <target>Думата, с която се представя страницата със списъка на книгите („Историите“, „Нашите албуми“). Ако е празно, остава думата на бъндъла.</target>
+            </trans-unit>
+            <trans-unit id="0kXsg9a">
+                <source>description.book_confetti</source>
+                <target>Пуска дъжд от конфети при отваряне на страницата на книга. Не се задейства при посетител, поискал по-малко анимации.</target>
+            </trans-unit>
+            <trans-unit id="kH1_oBJ">
+                <source>description.book_google_collection</source>
+                <target>Кодът на колекцията, който Google Play Книги е дал на издателството (Център за партньори, управление на шаблоните, раздел за напреднали), напр. „337R84F“. С него се именуват папките, които се взимат.</target>
+            </trans-unit>
+            <trans-unit id="UocoDeC">
+                <source>description.book_google_password</source>
+                <target>Паролата, дадена на Google заедно с потребителското име, само с букви и цифри. Без потребителско име и парола нищо не е достъпно.</target>
+            </trans-unit>
+            <trans-unit id="17JmN_c">
+                <source>description.book_google_user</source>
+                <target>Потребителското име, което издателството дава на Google, за да взима папките му, само с букви и цифри.</target>
+            </trans-unit>
+            <trans-unit id="HC5m5kS">
+                <source>description.book_gplay_affiliate</source>
+                <target>Добавя се към адресите на книгите в Google Play, за да ви се зачитат продажбите, дошли от сайта. Ако е празно, адресът се отваря така, както е записан</target>
+            </trans-unit>
+            <trans-unit id="4hRTGMu">
+                <source>description.book_isbn_prefixes</source>
+                <target>ISBN корените на издателството, по един на ред и с тиретата им, напр. „978-2-488750“. Къде се разделя ISBN, не личи от самия номер: това идва от официалните диапазони на Международната агенция за ISBN. Номер, който не започва с нито един от посочените корени, се показва без тирета.</target>
+            </trans-unit>
+            <trans-unit id="sauDePq">
+                <source>description.book_listen_data</source>
+                <target>Собствени полета на сайта (разделени със запетаи, например idea), които страницата за слушане в JSON дава на мобилните приложения. Празно: няма такива</target>
+            </trans-unit>
+            <trans-unit id="L6F9Rf2">
+                <source>description.book_onix_publisher</source>
+                <target>Името на издателството, което ONIX емисията обявява, напр. „Éditions Lolant“. Ако е празно, това е името на сайта.</target>
+            </trans-unit>
+            <trans-unit id="J.AoxnV">
+                <source>description.book_page_sound</source>
+                <target>Възпроизвежда кратък звук, когато записът на книгата прелисти страница на страницата за слушане</target>
+            </trans-unit>
+            <trans-unit id="0QyXXPC">
+                <source>description.book_plays_minimum</source>
+                <target>Брой слушания (сайт и приложения), от който нататък историята показва общия си брой на страницата си за слушане и на собствената си страница</target>
+            </trans-unit>
+            <trans-unit id="DXvp5yF">
+                <source>description.book_rating</source>
+                <target>Показва оценката на читателите на страницата на книга, поредица и комиксова страница, както и на всяка миниатюра в списъците с книги и комиксови страници. Предстоящата книга не показва оценка преди деня на излизането си. Иконата и скалата се задават в настройките на UiBundle.</target>
+            </trans-unit>
+            <trans-unit id="FVHF9Tx">
+                <source>description.book_route_book</source>
+                <target>Първи сегмент от URL адреса на книга, напр. "kniga" за /kniga/moeto-zaglavie. Ако е празно, страницата изобщо не е достъпна.</target>
+            </trans-unit>
+            <trans-unit id="JLsjBEA">
+                <source>description.book_route_book_shortcut</source>
+                <target>Буква на краткия линк, с който се споделя книга, напр. „b“ за /b3, като числото е номерът на книгата. Удобно в социална мрежа, където кратък адрес се чете и въвежда лесно. Ако е празно, такива адреси не са достъпни.</target>
+            </trans-unit>
+            <trans-unit id="sKxO26f">
+                <source>description.book_route_books</source>
+                <target>Първи сегмент от URL адреса със списъка на книгите, напр. "knigi" за /knigi. Промяната влиза в сила веднага, но старите URL адреси водят до ненамерена страница: предвидете пренасочване, ако са индексирани. Ако е празно, страницата изобщо не е достъпна – така се настройва сайт, чиито книги се четат на негови собствени адреси.</target>
+            </trans-unit>
+            <trans-unit id="S.gP_be">
+                <source>description.book_route_categories</source>
+                <target>Първи сегмент от URL адреса със списъка на категориите в каталога, напр. "kategorii", и от страницата на всяка категория под него (/kategorii/romani). Ако е празно, страниците не са достъпни: категориите остават на страниците на книгите като обикновени ключови думи.</target>
+            </trans-unit>
+            <trans-unit id="TzhcPoc">
+                <source>description.book_route_contributor</source>
+                <target>Първи сегмент от URL адреса на страницата на всеки автор или илюстратор, напр. "avtor" (/avtor/negovoto-ime). Ако е празно, страниците изобщо не са достъпни.</target>
+            </trans-unit>
+            <trans-unit id="jPP.wp2">
+                <source>description.book_route_contributors</source>
+                <target>Първи сегмент от URL адреса със списъка на авторите и илюстраторите, напр. "avtori". Ако е празно, списъкът изобщо не е достъпен.</target>
+            </trans-unit>
+            <trans-unit id="jXRXnlN">
+                <source>description.book_route_google</source>
+                <target>Сегмент от адреса на папките, които Google Play Книги взима само („automated content fetching“), напр. „google-knigi“ (/google-knigi/onix/ и /google-knigi/ebooks/). Ако е празно, нищо не е достъпно.</target>
+            </trans-unit>
+            <trans-unit id="qIHKFOC">
+                <source>description.book_route_listen</source>
+                <target>Първи сегмент от URL адреса със списъка на книгите със запис, напр. "slushane", и от плейъра на всяка книга под него (/slushane/moyata-kniga), чиито страници се прелистват заедно със звука, когато има файл с времеви кодове. Ако е празно, страниците не са достъпни.</target>
+            </trans-unit>
+            <trans-unit id="U0yqlO4">
+                <source>description.book_route_onix</source>
+                <target>Адрес на ONIX 3.0 емисията на каталога, напр. "onix.xml" (/onix.xml), включително предстоящите книги, която се чете от онлайн книжарниците и скриптовете за качване. Ако е празно, емисията не е достъпна.</target>
+            </trans-unit>
+            <trans-unit id=".Lh8WS.">
+                <source>description.book_route_series</source>
+                <target>Първи сегмент от URL адреса със списъка на поредиците от книги, напр. "poreditsi", и от страницата на всяка поредица под него (/poreditsi/moyata-poreditsa). Ако е празно, страниците изобщо не са достъпни.</target>
+            </trans-unit>
+            <trans-unit id="WHOfVA_">
+                <source>description.book_route_strip</source>
+                <target>Първи сегмент от URL адреса на комиксова страница, напр. "strip" за /strip/moyata-stranitsa. Ако е празно, страницата изобщо не е достъпна.</target>
+            </trans-unit>
+            <trans-unit id="1VPI5Vc">
+                <source>description.book_route_strip_shortcut</source>
+                <target>Буква на краткия линк, с който се споделя комиксова страница, напр. „s“ за /s3, като числото е номерът на комиксовата страница. Ако е празно, такива адреси не са достъпни.</target>
+            </trans-unit>
+            <trans-unit id="dSr9fKF">
+                <source>description.book_route_strips</source>
+                <target>Първи сегмент от URL адреса със списъка на поредиците от комиксови страници, напр. "strips", и от страницата на всяка поредица под него (/strips/moyata-poreditsa). Комиксовата страница се чете в поредицата си, никога тук. Ако е празно, страниците изобщо не са достъпни.</target>
+            </trans-unit>
+            <trans-unit id="sM83c.J">
+                <source>description.book_serie_blocks</source>
+                <target>Къде на страницата на поредица се показват блоковете, съставени в административния панел: "after" под списъка със съдържанието ѝ, "before" над него.</target>
+            </trans-unit>
+            <trans-unit id="50YtJwJ">
+                <source>description.book_strip_card</source>
+                <target>Какво показва картата на комиксова страница в списъка: "image" рисунката ѝ, "text" резюмето ѝ, "both" и двете, "thumbnail" комиксовата страница като миниатюра с линк и заглавие, без карта около нея.</target>
+            </trans-unit>
+            <trans-unit id="V3_94QE">
+                <source>description.book_strip_card_icon</source>
+                <target>Файлът със знака, поставен върху картата на комиксова страница, напр. "logo.webp". Ако е празно, картата няма знак.</target>
+            </trans-unit>
+            <trans-unit id="97tKwDe">
+                <source>description.book_strip_rating_icon</source>
+                <target>Иконата, с която се оценява комиксова страница, когато трябва да се различава от иконата в останалата част на сайта. Ако е празно, комиксовата страница следва общата настройка.</target>
+            </trans-unit>
+            <trans-unit id="rqRLEqH">
+                <source>label.book_apple_password</source>
+                <target>Apple Books: парола за приложение</target>
+            </trans-unit>
+            <trans-unit id="YlDH4rN">
+                <source>label.book_apple_provider</source>
+                <target>Apple Books: доставчик</target>
+            </trans-unit>
+            <trans-unit id="cWsWYsN">
+                <source>label.book_apple_store</source>
+                <target>Apple Books: държава на магазина</target>
+            </trans-unit>
+            <trans-unit id="ZbWPSYt">
+                <source>label.book_apple_transporter</source>
+                <target>Apple Books: Transporter</target>
+            </trans-unit>
+            <trans-unit id="4ly76J2">
+                <source>label.book_apple_user</source>
+                <target>Apple Books: Apple ID</target>
+            </trans-unit>
+            <trans-unit id="71hczgd">
+                <source>label.book_catalog_title</source>
+                <target>Заглавие на каталога</target>
+            </trans-unit>
+            <trans-unit id="YqtsJyE">
+                <source>label.book_confetti</source>
+                <target>Конфети при отваряне</target>
+            </trans-unit>
+            <trans-unit id="mnx3AbU">
+                <source>label.book_google_collection</source>
+                <target>Код на колекцията в Google</target>
+            </trans-unit>
+            <trans-unit id="C1QsqbV">
+                <source>label.book_google_password</source>
+                <target>Парола за Google Play Книги</target>
+            </trans-unit>
+            <trans-unit id="OoLCZk_">
+                <source>label.book_google_user</source>
+                <target>Потребителско име за Google Play Книги</target>
+            </trans-unit>
+            <trans-unit id="pasNlFf">
+                <source>label.book_gplay_affiliate</source>
+                <target>Партньорски идентификатор за Google Play</target>
+            </trans-unit>
+            <trans-unit id="S6xSPpL">
+                <source>label.book_isbn_prefixes</source>
+                <target>ISBN корени</target>
+            </trans-unit>
+            <trans-unit id="NPmHruI">
+                <source>label.book_listen_data</source>
+                <target>Собствени полета за приложенията</target>
+            </trans-unit>
+            <trans-unit id="rGKmHO2">
+                <source>label.book_onix_publisher</source>
+                <target>Издателство в ONIX</target>
+            </trans-unit>
+            <trans-unit id="4VFjkIr">
+                <source>label.book_page_sound</source>
+                <target>Звук при прелистване</target>
+            </trans-unit>
+            <trans-unit id="90IkMeu">
+                <source>label.book_plays_minimum</source>
+                <target>Най-малко слушания за показване</target>
+            </trans-unit>
+            <trans-unit id="ZRe0eUt">
+                <source>label.book_rating</source>
+                <target>Оценки на читателите</target>
+            </trans-unit>
+            <trans-unit id="WO0oclL">
+                <source>label.book_route_book</source>
+                <target>Префикс на URL адреса на страницата на книга</target>
+            </trans-unit>
+            <trans-unit id="KF3jgYn">
+                <source>label.book_route_book_shortcut</source>
+                <target>Буква на краткия линк на книга</target>
+            </trans-unit>
+            <trans-unit id="MGsjb2q">
+                <source>label.book_route_books</source>
+                <target>Префикс на URL адреса на списъка с книги</target>
+            </trans-unit>
+            <trans-unit id="zIWscEd">
+                <source>label.book_route_categories</source>
+                <target>Префикс на URL адреса на списъка с категории книги</target>
+            </trans-unit>
+            <trans-unit id="77RpenE">
+                <source>label.book_route_contributor</source>
+                <target>Префикс на URL адреса на страницата на автор</target>
+            </trans-unit>
+            <trans-unit id="Q28nR8K">
+                <source>label.book_route_contributors</source>
+                <target>Префикс на URL адреса на списъка с автори</target>
+            </trans-unit>
+            <trans-unit id="drYsZpv">
+                <source>label.book_route_google</source>
+                <target>Папка за Google Play Книги</target>
+            </trans-unit>
+            <trans-unit id="Cn3xAEJ">
+                <source>label.book_route_listen</source>
+                <target>Префикс на URL адресите на книгите за слушане</target>
+            </trans-unit>
+            <trans-unit id="fOYZtyV">
+                <source>label.book_route_onix</source>
+                <target>Адрес на ONIX емисията</target>
+            </trans-unit>
+            <trans-unit id="2Rx4Gha">
+                <source>label.book_route_series</source>
+                <target>Префикс на URL адреса на списъка с поредици от книги</target>
+            </trans-unit>
+            <trans-unit id="HBhNDc6">
+                <source>label.book_route_strip</source>
+                <target>Префикс на URL адреса на комиксова страница</target>
+            </trans-unit>
+            <trans-unit id="3xRtgFn">
+                <source>label.book_route_strip_shortcut</source>
+                <target>Буква на краткия линк на комиксова страница</target>
+            </trans-unit>
+            <trans-unit id="hLojFlN">
+                <source>label.book_route_strips</source>
+                <target>Префикс на URL адреса на списъка с поредици от комиксови страници</target>
+            </trans-unit>
+            <trans-unit id="MiScnGM">
+                <source>label.book_serie_blocks</source>
+                <target>Блокове на поредица</target>
+            </trans-unit>
+            <trans-unit id="V.QanLq">
+                <source>label.book_strip_card</source>
+                <target>Карта на комиксова страница</target>
+            </trans-unit>
+            <trans-unit id="eTyg50T">
+                <source>label.book_strip_card_icon</source>
+                <target>Знак върху картите на комиксовите страници</target>
+            </trans-unit>
+            <trans-unit id="QBcKIBY">
+                <source>label.book_strip_rating_icon</source>
+                <target>Икона за оценките на комиксовите страници</target>
+            </trans-unit>
+        </body>
+    </file>
+</xliff>

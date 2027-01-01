@@ -1,5 +1,14 @@
 # Changelog
 
+## v2.57.0
+
+Interface in twelve more languages
+
+- Interface in Greek, Romanian, Czech, Slovak, Hungarian, Bulgarian, Croatian, Slovenian, Estonian, Latvian, Lithuanian and Icelandic, the spoken narrations staying in English, French and Spanish (01/01/2027)
+- Books and series: written in these languages too, on the back office, by MCP and by `c975l:book:publish` (01/01/2027)
+- English settings: quotation marks as English writes them (01/01/2027)
+- Polish guided project on exports: button named as the screen shows it (01/01/2027)
+
 ## v2.56.2
 
 CI actions up to date

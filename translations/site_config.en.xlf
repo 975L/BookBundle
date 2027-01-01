@@ -8,15 +8,15 @@
             </trans-unit>
             <trans-unit id="E1Ag1vx">
                 <source>description.book_apple_provider</source>
-                <target>Short name of the publisher's iTunes Connect provider, as « iTMSTransporter -m provider » lists it</target>
+                <target>Short name of the publisher's iTunes Connect provider, as "iTMSTransporter -m provider" lists it</target>
             </trans-unit>
             <trans-unit id="mpxXzGR">
                 <source>description.book_apple_store</source>
-                <target>Two-letter code of the country whose Apple Books store is searched every night and the links added to the books lead to, « fr » by default</target>
+                <target>Two-letter code of the country whose Apple Books store is searched every night and the links added to the books lead to, "fr" by default</target>
             </trans-unit>
             <trans-unit id="806Ksia">
                 <source>description.book_apple_transporter</source>
-                <target>Absolute path of iTMSTransporter on the server (for instance /home/account/itms/bin/iTMSTransporter, installed from iTunes Connect), which delivers the editions ticked « Apple Books » to Apple Books; empty, nothing is delivered</target>
+                <target>Absolute path of iTMSTransporter on the server (for instance /home/account/itms/bin/iTMSTransporter, installed from iTunes Connect), which delivers the editions ticked "Apple Books" to Apple Books; empty, nothing is delivered</target>
             </trans-unit>
             <trans-unit id="Af2ueAE">
                 <source>description.book_apple_user</source>

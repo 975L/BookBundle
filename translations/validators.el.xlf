@@ -1,0 +1,27 @@
+<?xml version="1.0"?>
+<xliff version="1.2" xmlns="urn:oasis:names:tc:xliff:document:1.2">
+    <file source-language="en" target-language="el" datatype="plaintext" original="validators.en.xlf">
+        <body>
+            <trans-unit id="TZixjD4">
+                <source>label.character_slug-unique</source>
+                <target>Ένας χαρακτήρας αυτής της σειράς έχει ήδη αυτή τη διεύθυνση</target>
+            </trans-unit>
+            <trans-unit id="nHuBlaU">
+                <source>label.coloring_not_png</source>
+                <target>Αυτή η ζωγραφιά πρέπει να είναι αρχείο PNG</target>
+            </trans-unit>
+            <trans-unit id="Ri_Y7jV">
+                <source>label.contributor_role_duplicate</source>
+                <target>Αυτό το άτομο έχει ήδη αυτόν τον ρόλο στο βιβλίο, επιλέξτε άλλον ρόλο ή άλλο άτομο</target>
+            </trans-unit>
+            <trans-unit id="62M6aq9">
+                <source>label.media_without_file</source>
+                <target>Αυτή η καταχώριση δεν έχει κανένα αρχείο, προσθέστε ένα ή διαγράψτε τη γραμμή</target>
+            </trans-unit>
+            <trans-unit id="PcOHM_7">
+                <source>label.printable_not_pdf</source>
+                <target>Αυτό το έγγραφο πρέπει να είναι αρχείο PDF</target>
+            </trans-unit>
+        </body>
+    </file>
+</xliff>

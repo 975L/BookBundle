@@ -1,0 +1,279 @@
+<?xml version="1.0"?>
+<xliff version="1.2" xmlns="urn:oasis:names:tc:xliff:document:1.2">
+    <file source-language="en" target-language="sk" datatype="plaintext" original="site_config.fr.xlf">
+        <body>
+            <trans-unit id="ns87f4F">
+                <source>description.book_apple_password</source>
+                <target>Heslo pre aplikáciu k tomuto účtu Apple (account.apple.com, Prihlásenie a bezpečnosť), vďaka ktorému netreba kód dvojfaktorového overenia</target>
+            </trans-unit>
+            <trans-unit id="E1Ag1vx">
+                <source>description.book_apple_provider</source>
+                <target>Krátky názov poskytovateľa iTunes Connect daného vydavateľstva tak, ako ho vypíše „iTMSTransporter -m provider“</target>
+            </trans-unit>
+            <trans-unit id="mpxXzGR">
+                <source>description.book_apple_store</source>
+                <target>Dvojpísmenový kód krajiny, ktorej obchod Apple Books sa každú noc prehľadáva a na ktorý vedú odkazy pridané ku knihám, predvolene „fr“</target>
+            </trans-unit>
+            <trans-unit id="806Ksia">
+                <source>description.book_apple_transporter</source>
+                <target>Absolútna cesta k iTMSTransporter na serveri (napríklad /home/account/itms/bin/iTMSTransporter, nainštalovaný z iTunes Connect), ktorý do Apple Books doručuje vydania so začiarknutým políčkom „Apple Books“; ak je pole prázdne, nič sa nedoručuje</target>
+            </trans-unit>
+            <trans-unit id="Af2ueAE">
+                <source>description.book_apple_user</source>
+                <target>Apple ID účtu iTunes Connect, ktorý doručuje knihy</target>
+            </trans-unit>
+            <trans-unit id="Q6bTgHt">
+                <source>description.book_catalog_title</source>
+                <target>Slovo, pod ktorým sa predstavuje stránka so zoznamom kníh („Príbehy“, „Naše obrázkové knihy“). Ak je pole prázdne, ponechá si slovo z bundlu.</target>
+            </trans-unit>
+            <trans-unit id="0kXsg9a">
+                <source>description.book_confetti</source>
+                <target>Pri otvorení stránky knihy spustí dážď konfiet. Návštevníkovi, ktorý si zvolil menej animácií, sa nič nespustí.</target>
+            </trans-unit>
+            <trans-unit id="kH1_oBJ">
+                <source>description.book_google_collection</source>
+                <target>Kód kolekcie, ktorý Google Play Books pridelil vydavateľstvu (Centrum pre partnerov, Spravovať šablóny, Rozšírené), napr. „337R84F“. Pomenúvajú sa ním preberané priečinky.</target>
+            </trans-unit>
+            <trans-unit id="UocoDeC">
+                <source>description.book_google_password</source>
+                <target>Heslo odovzdané spoločnosti Google spolu s používateľským menom, len písmená a číslice. Bez používateľského mena a hesla sa nič neposkytuje.</target>
+            </trans-unit>
+            <trans-unit id="17JmN_c">
+                <source>description.book_google_user</source>
+                <target>Používateľské meno, ktoré vydavateľstvo dáva spoločnosti Google na preberanie svojich priečinkov, len písmená a číslice.</target>
+            </trans-unit>
+            <trans-unit id="HC5m5kS">
+                <source>description.book_gplay_affiliate</source>
+                <target>Pridáva sa k adresám kníh na Google Play, aby sa vám pripísali predaje pochádzajúce z webu. Ak je pole prázdne, adresa sa otvorí presne tak, ako je uložená</target>
+            </trans-unit>
+            <trans-unit id="4hRTGMu">
+                <source>description.book_isbn_prefixes</source>
+                <target>Korene ISBN vydavateľstva, jeden na riadok a so spojovníkmi, napr. „978-2-488750“. Rozdelenie ISBN sa nedá odvodiť z čísla: vychádza z oficiálnych rozsahov Medzinárodnej agentúry ISBN. Číslo, ktoré sa nezačína žiadnym zadaným koreňom, sa zobrazí bez spojovníkov.</target>
+            </trans-unit>
+            <trans-unit id="sauDePq">
+                <source>description.book_listen_data</source>
+                <target>Vlastné polia webu (oddelené čiarkami, napríklad idea), ktoré stránka Počúvať vo formáte JSON odovzdáva mobilným aplikáciám. Prázdne: žiadne</target>
+            </trans-unit>
+            <trans-unit id="L6F9Rf2">
+                <source>description.book_onix_publisher</source>
+                <target>Názov vydavateľstva oznamovaný v kanáli ONIX, napr. „Éditions Lolant“. Ak je pole prázdne, použije sa názov webu.</target>
+            </trans-unit>
+            <trans-unit id="J.AoxnV">
+                <source>description.book_page_sound</source>
+                <target>Prehrá krátky zvuk, keď nahrávka knihy otočí stranu na stránke na počúvanie</target>
+            </trans-unit>
+            <trans-unit id="0QyXXPC">
+                <source>description.book_plays_minimum</source>
+                <target>Počet vypočutí (web a aplikácie), od ktorého príbeh zobrazuje ich súčet na stránke Počúvať a na svojej stránke</target>
+            </trans-unit>
+            <trans-unit id="DXvp5yF">
+                <source>description.book_rating</source>
+                <target>Zobrazí hodnotenie čitateľov na stránke knihy, série a komiksovej strany, ako aj na každej miniatúre v zoznamoch kníh a komiksových strán. Pripravovaná kniha pred dňom vydania žiadne nezobrazuje. Ikona a stupnica sa určujú v nastaveniach UiBundle.</target>
+            </trans-unit>
+            <trans-unit id="FVHF9Tx">
+                <source>description.book_route_book</source>
+                <target>Prvý segment URL knihy, napr. „kniha“ pre /kniha/moj-nazov. Ak je pole prázdne, stránka sa vôbec neposkytuje.</target>
+            </trans-unit>
+            <trans-unit id="JLsjBEA">
+                <source>description.book_route_book_shortcut</source>
+                <target>Písmeno krátkeho odkazu, ktorým sa kniha zdieľa, napr. „b“ pre /b3, pričom číslo je číslom knihy. Praktické na sociálnej sieti, kde sa krátka adresa dobre číta aj píše. Ak je pole prázdne, žiadna takáto adresa sa neposkytuje.</target>
+            </trans-unit>
+            <trans-unit id="sKxO26f">
+                <source>description.book_route_books</source>
+                <target>Prvý segment URL so zoznamom kníh, napr. „knihy“ pre /knihy. Zmena sa prejaví okamžite, ale pôvodné URL budú vracať nenájdenú stránku: ak sú indexované, pripravte presmerovanie. Ak je pole prázdne, stránka sa vôbec neposkytuje – tak to nastaví web, ktorého knihy sa čítajú na jeho vlastných adresách.</target>
+            </trans-unit>
+            <trans-unit id="S.gP_be">
+                <source>description.book_route_categories</source>
+                <target>Prvý segment URL so zoznamom kategórií katalógu, napr. „kategorie“, a pod ním stránky každej kategórie (/kategorie/romany). Ak je pole prázdne, stránky sa neposkytujú: kategórie sa na stránkach kníh naďalej zobrazujú ako obyčajné kľúčové slová.</target>
+            </trans-unit>
+            <trans-unit id="TzhcPoc">
+                <source>description.book_route_contributor</source>
+                <target>Prvý segment URL stránky každého autora alebo ilustrátora, napr. „autor“ (/autor/jeho-meno). Ak je pole prázdne, stránky sa vôbec neposkytujú.</target>
+            </trans-unit>
+            <trans-unit id="jPP.wp2">
+                <source>description.book_route_contributors</source>
+                <target>Prvý segment URL so zoznamom autorov a ilustrátorov, napr. „autori“. Ak je pole prázdne, zoznam sa vôbec neposkytuje.</target>
+            </trans-unit>
+            <trans-unit id="jXRXnlN">
+                <source>description.book_route_google</source>
+                <target>Segment adresy priečinkov, ktoré si Google Play Books preberá sám („automated content fetching“), napr. „google-knihy“ (/google-knihy/onix/ a /google-knihy/ebooks/). Ak je pole prázdne, nič sa neposkytuje.</target>
+            </trans-unit>
+            <trans-unit id="qIHKFOC">
+                <source>description.book_route_listen</source>
+                <target>Prvý segment URL so zoznamom kníh, ktoré majú nahrávku, napr. „pocuvat“, a pod ním prehrávač každej knihy (/pocuvat/moja-kniha), v ktorom sa strany otáčajú so zvukom, ak má kniha súbor s časovými značkami. Ak je pole prázdne, stránky sa neposkytujú.</target>
+            </trans-unit>
+            <trans-unit id="U0yqlO4">
+                <source>description.book_route_onix</source>
+                <target>Adresa kanála ONIX 3.0 katalógu vrátane pripravovaných kníh, napr. „onix.xml“ (/onix.xml), ktorý čítajú internetové kníhkupectvá a skripty na nahrávanie. Ak je pole prázdne, kanál sa neposkytuje.</target>
+            </trans-unit>
+            <trans-unit id=".Lh8WS.">
+                <source>description.book_route_series</source>
+                <target>Prvý segment URL so zoznamom knižných sérií, napr. „serie“, a pod ním stránky každej série (/serie/moja-seria). Ak je pole prázdne, stránky sa vôbec neposkytujú.</target>
+            </trans-unit>
+            <trans-unit id="WHOfVA_">
+                <source>description.book_route_strip</source>
+                <target>Prvý segment URL komiksovej strany, napr. „strip“ pre /strip/moja-strana. Ak je pole prázdne, stránka sa vôbec neposkytuje.</target>
+            </trans-unit>
+            <trans-unit id="1VPI5Vc">
+                <source>description.book_route_strip_shortcut</source>
+                <target>Písmeno krátkeho odkazu, ktorým sa komiksová strana zdieľa, napr. „s“ pre /s3, pričom číslo je číslom komiksovej strany. Ak je pole prázdne, žiadna takáto adresa sa neposkytuje.</target>
+            </trans-unit>
+            <trans-unit id="dSr9fKF">
+                <source>description.book_route_strips</source>
+                <target>Prvý segment URL so zoznamom sérií komiksových strán, napr. „strips“, a pod ním stránky každej série (/strips/moja-seria). Komiksová strana sa číta vo svojej sérii, nikdy nie tu. Ak je pole prázdne, stránky sa vôbec neposkytujú.</target>
+            </trans-unit>
+            <trans-unit id="sM83c.J">
+                <source>description.book_serie_blocks</source>
+                <target>Kde sa na stránke série zobrazia bloky zložené v administrácii: "after" pod zoznamom toho, čo obsahuje, "before" nad ním.</target>
+            </trans-unit>
+            <trans-unit id="50YtJwJ">
+                <source>description.book_strip_card</source>
+                <target>Čo ukazuje karta komiksovej strany v zozname: "image" jej kresbu, "text" jej zhrnutie, "both" oboje, "thumbnail" komiksovú stranu ako klikateľnú miniatúru s názvom, bez karty okolo nej.</target>
+            </trans-unit>
+            <trans-unit id="V3_94QE">
+                <source>description.book_strip_card_icon</source>
+                <target>Súbor so značkou umiestnenou na karte komiksovej strany, napr. „logo.webp“. Ak je pole prázdne, karta žiadnu nemá.</target>
+            </trans-unit>
+            <trans-unit id="97tKwDe">
+                <source>description.book_strip_rating_icon</source>
+                <target>Ikona, ktorou sa komiksová strana hodnotí, ak sa má líšiť od ikony na zvyšku webu. Ak je pole prázdne, komiksová strana sa riadi všeobecným nastavením.</target>
+            </trans-unit>
+            <trans-unit id="rqRLEqH">
+                <source>label.book_apple_password</source>
+                <target>Apple Books: heslo pre aplikáciu</target>
+            </trans-unit>
+            <trans-unit id="YlDH4rN">
+                <source>label.book_apple_provider</source>
+                <target>Apple Books: poskytovateľ</target>
+            </trans-unit>
+            <trans-unit id="cWsWYsN">
+                <source>label.book_apple_store</source>
+                <target>Apple Books: krajina obchodu</target>
+            </trans-unit>
+            <trans-unit id="ZbWPSYt">
+                <source>label.book_apple_transporter</source>
+                <target>Apple Books: Transporter</target>
+            </trans-unit>
+            <trans-unit id="4ly76J2">
+                <source>label.book_apple_user</source>
+                <target>Apple Books: Apple ID</target>
+            </trans-unit>
+            <trans-unit id="71hczgd">
+                <source>label.book_catalog_title</source>
+                <target>Názov katalógu</target>
+            </trans-unit>
+            <trans-unit id="YqtsJyE">
+                <source>label.book_confetti</source>
+                <target>Konfety pri otvorení</target>
+            </trans-unit>
+            <trans-unit id="mnx3AbU">
+                <source>label.book_google_collection</source>
+                <target>Kód kolekcie Google</target>
+            </trans-unit>
+            <trans-unit id="C1QsqbV">
+                <source>label.book_google_password</source>
+                <target>Heslo Google Play Books</target>
+            </trans-unit>
+            <trans-unit id="OoLCZk_">
+                <source>label.book_google_user</source>
+                <target>Používateľské meno Google Play Books</target>
+            </trans-unit>
+            <trans-unit id="pasNlFf">
+                <source>label.book_gplay_affiliate</source>
+                <target>Affiliate identifikátor Google Play</target>
+            </trans-unit>
+            <trans-unit id="S6xSPpL">
+                <source>label.book_isbn_prefixes</source>
+                <target>Korene ISBN</target>
+            </trans-unit>
+            <trans-unit id="NPmHruI">
+                <source>label.book_listen_data</source>
+                <target>Vlastné polia odovzdávané aplikáciám</target>
+            </trans-unit>
+            <trans-unit id="rGKmHO2">
+                <source>label.book_onix_publisher</source>
+                <target>Vydavateľstvo ONIX</target>
+            </trans-unit>
+            <trans-unit id="4VFjkIr">
+                <source>label.book_page_sound</source>
+                <target>Zvuk otočenia strany</target>
+            </trans-unit>
+            <trans-unit id="90IkMeu">
+                <source>label.book_plays_minimum</source>
+                <target>Vypočutia zobrazené od</target>
+            </trans-unit>
+            <trans-unit id="ZRe0eUt">
+                <source>label.book_rating</source>
+                <target>Hodnotenia čitateľov</target>
+            </trans-unit>
+            <trans-unit id="WO0oclL">
+                <source>label.book_route_book</source>
+                <target>Predpona URL stránky knihy</target>
+            </trans-unit>
+            <trans-unit id="KF3jgYn">
+                <source>label.book_route_book_shortcut</source>
+                <target>Písmeno krátkeho odkazu knihy</target>
+            </trans-unit>
+            <trans-unit id="MGsjb2q">
+                <source>label.book_route_books</source>
+                <target>Predpona URL zoznamu kníh</target>
+            </trans-unit>
+            <trans-unit id="zIWscEd">
+                <source>label.book_route_categories</source>
+                <target>Predpona URL zoznamu kategórií kníh</target>
+            </trans-unit>
+            <trans-unit id="77RpenE">
+                <source>label.book_route_contributor</source>
+                <target>Predpona URL stránky autora</target>
+            </trans-unit>
+            <trans-unit id="Q28nR8K">
+                <source>label.book_route_contributors</source>
+                <target>Predpona URL zoznamu autorov</target>
+            </trans-unit>
+            <trans-unit id="drYsZpv">
+                <source>label.book_route_google</source>
+                <target>Priečinok Google Play Books</target>
+            </trans-unit>
+            <trans-unit id="Cn3xAEJ">
+                <source>label.book_route_listen</source>
+                <target>Predpona URL kníh na počúvanie</target>
+            </trans-unit>
+            <trans-unit id="fOYZtyV">
+                <source>label.book_route_onix</source>
+                <target>Adresa kanála ONIX</target>
+            </trans-unit>
+            <trans-unit id="2Rx4Gha">
+                <source>label.book_route_series</source>
+                <target>Predpona URL zoznamu knižných sérií</target>
+            </trans-unit>
+            <trans-unit id="HBhNDc6">
+                <source>label.book_route_strip</source>
+                <target>Predpona URL stránky komiksovej strany</target>
+            </trans-unit>
+            <trans-unit id="3xRtgFn">
+                <source>label.book_route_strip_shortcut</source>
+                <target>Písmeno krátkeho odkazu komiksovej strany</target>
+            </trans-unit>
+            <trans-unit id="hLojFlN">
+                <source>label.book_route_strips</source>
+                <target>Predpona URL zoznamu sérií komiksových strán</target>
+            </trans-unit>
+            <trans-unit id="MiScnGM">
+                <source>label.book_serie_blocks</source>
+                <target>Bloky série</target>
+            </trans-unit>
+            <trans-unit id="V.QanLq">
+                <source>label.book_strip_card</source>
+                <target>Karta komiksovej strany</target>
+            </trans-unit>
+            <trans-unit id="eTyg50T">
+                <source>label.book_strip_card_icon</source>
+                <target>Značka na kartách komiksových strán</target>
+            </trans-unit>
+            <trans-unit id="QBcKIBY">
+                <source>label.book_strip_rating_icon</source>
+                <target>Ikona hodnotenia komiksových strán</target>
+            </trans-unit>
+        </body>
+    </file>
+</xliff>
